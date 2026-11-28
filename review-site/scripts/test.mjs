@@ -496,7 +496,7 @@ console.log('Passed: D062 has ten caption-mapped, exact-hash reference/candidate
 
 const full51=data.chapters.find(c=>c.id===51);assert.ok(full51);assert.deepEqual(full51.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content51=JSON.parse(await fs.readFile(new URL('../../content/daskams/d051.json',import.meta.url)));
-const selected51=JSON.parse(await fs.readFile(new URL('../../art/batches/d051-comparison-v013.json',import.meta.url)));
+const selected51=JSON.parse(await fs.readFile(new URL('../../art/batches/d051-comparison-v018.json',import.meta.url)));
 const provenance51=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected51.rows.length,10);assert.equal(selected51.review_status,'needs-review');assert.ok(full51.reviewNotice.toLowerCase().includes('unapproved'));
 for(const row of full51.rows){
@@ -506,10 +506,12 @@ for(const row of full51.rows){
  const selected=selected51.rows.find(r=>r.n===row.n);assert.ok(selected);
  for(const role of ['reference','matte'])assert.equal(provenance51.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
  assert.match(selected.matte.file,/^artifacts\/d051\/s\d{3}\/landscape\/candidate-v\d{3}\.png$/);
- assert.equal(row.images.find(i=>i.role==='matte').inspectionStatus,'inspected');
+ const matte51=row.images.find(i=>i.role==='matte');
+ if(row.n===6){assert.equal(matte51.inspectionStatus,'historical');assert.ok(matte51.inspectionLabel.includes('Captain-accepted residual per decision d051-s6-call: small ochre forehead stroke on Krishna.'));}
+ else assert.equal(matte51.inspectionStatus,'inspected');
 }
 assert.equal((await feedback(req({...good,daskam:51,sloka:10}),env)).status,201);assert.equal((await feedback(req({...good,daskam:51,sloka:11}),env)).status,400);
-console.log('Passed: D051 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
+console.log('Passed: D051 has ten caption-mapped, exact-hash reference/candidate pairs, with inspected or exact captain-accepted residual labels, unapproved status, and stanza-bounded feedback.');
 
 const full58=data.chapters.find(c=>c.id===58);assert.ok(full58);assert.deepEqual(full58.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content58=JSON.parse(await fs.readFile(new URL('../../content/daskams/d058.json',import.meta.url)));
