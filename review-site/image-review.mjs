@@ -27,8 +27,20 @@ const livePublicationExceptions = [{
   version: 'v015',
   sha256: '9f3e440d7869d3f001a0b1e3305890f7c245b76177e5adc5e2733b2d2bf83038'
 }];
+const captainAcceptedResiduals = [
+  { chapter: 54, sloka: 7, role: 'matte', file: 'artifacts/d054/s007/landscape/candidate-v018.png', version: 'v018', sha256: '6d9fe65bf87e8404910d1011fcaa10b5ba5887fde6aac37740ac240d85969fad', plan_sha256: '49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac', decision_id: 'forehead-marks-call', flaw: 'faint non-U forehead stroke on Krishna' },
+  { chapter: 53, sloka: 3, role: 'matte', file: 'artifacts/d053/s003/landscape/candidate-v020.png', version: 'v020', sha256: 'cee07c4d6c1c6e571addd70e4b2458f0b48d56a29568e61a4215e0c18cb8f929', plan_sha256: '1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f', decision_id: 'forehead-marks-call', flaw: 'faint U mark on a companion cowherd boy' },
+  { chapter: 56, sloka: 2, role: 'matte', file: 'artifacts/d056/s002/landscape/candidate-v012.png', version: 'v012', sha256: '34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037', plan_sha256: 'a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b', decision_id: 'd056-s2-call', flaw: 'clap shown with a gap between the palms' },
+  { chapter: 51, sloka: 6, role: 'matte', file: 'artifacts/d051/s006/landscape/candidate-v016.png', version: 'v016', sha256: 'e81aa739eb8f117a3fd350e5b5bab391a016a2f3555ce00e9362bdf0ce41a84b', plan_sha256: 'da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca', decision_id: 'd051-s6-call', flaw: 'small ochre forehead stroke on Krishna' },
+  { chapter: 55, sloka: 3, role: 'matte', file: 'artifacts/d055/s003/landscape/candidate-v005.png', version: 'v005', sha256: 'a2ebc835f4f223baf228956a89477c2926c91326da2589c6fa6248664e828c3e', plan_sha256: '61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176', decision_id: 'd055-final-call', flaw: 'side-view foot, fifth toe not visible' },
+  { chapter: 52, sloka: 3, role: 'matte', file: 'artifacts/d052/s003/landscape/candidate-v006.png', version: 'v006', sha256: '0664a92e3d2bf21392563a03dd9881ec5866af023a4d7bdae596929a243f75fc', plan_sha256: '0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0', decision_id: 'd052-final-call', flaw: 'faint forehead mark on Krishna' },
+  { chapter: 52, sloka: 7, role: 'matte', file: 'artifacts/d052/s007/landscape/candidate-v004.png', version: 'v004', sha256: 'fe77f96f800dd833645043af00a5ae1ee3cf6c4a7015a0e4fd7751d347c929b1', plan_sha256: '0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0', decision_id: 'd052-final-call', flaw: 'richer ornament on the divine form' }
+];
 function publicationExceptionLabel(exception) {
   return `${historical} Captain-directed D030 S009-only revision retains the exact live S006 ${exception.version} candidate (SHA-256 ${exception.sha256}) per captain decision d030-s006-leave-as-is-s009-priority to leave S006 as is for now; whether Brahma should appear in S006 remains an open captain question; its latest independent review finds the central crown inset and plaque, so it remains not art-approved.`;
+}
+function captainAcceptedResidualLabel(exception) {
+  return `${historical} Captain-accepted residual per decision ${exception.decision_id}: ${exception.flaw}.`;
 }
 function auditLabel(audit, findings) {
   const notes = audit.finding_ids.map(id => {
@@ -48,6 +60,8 @@ async function readJson(root, file) { return JSON.parse(await fs.readFile(localP
 // This validates recorded evidence and byte bindings. It cannot determine visual correctness.
 export async function validateSelections(root, batches, options = {}) {
   batches ??= await loadSelections(root);
+  const batchPlanHashes = new Map();
+  for (const batch of batches) for (const image of selectedImages([batch])) batchPlanHashes.set(identity(image), batch.plan_sha256);
   const publicationExceptions = batches.flatMap(batch => (batch.publication_exceptions || []).map(exception => ({
     ...exception,
     selectionFile: batch.selectionFile,
@@ -55,7 +69,7 @@ export async function validateSelections(root, batches, options = {}) {
     plan_sha256: batch.plan_sha256,
     revisionSelection: batch.rows.find(row => row.n === 9)?.matte
   })));
-  return validateImages(root, selectedImages(batches), { ...options, publicationExceptions });
+  return validateImages(root, selectedImages(batches), { ...options, publicationExceptions, batchPlanHashes });
 }
 
 // Approval clears exact candidate bytes; its lead/alternate display role is irrelevant.
@@ -66,7 +80,7 @@ export async function validateApprovalCandidate(root, candidate) {
   return validateImages(root, (roles.length ? roles : ['matte']).map(role => ({ ...candidate, role })), { final: true });
 }
 
-async function validateImages(root, images, { final = false, publicationExceptions = [] } = {}) {
+async function validateImages(root, images, { final = false, publicationExceptions = [], batchPlanHashes = new Map() } = {}) {
   const frozen = await readJson(root, 'art/reviews/historical-selection.json');
   const records = await readJson(root, 'art/reviews/visual-reviews.json');
   const audits = await readJson(root, 'art/reviews/audit-index.json');
@@ -96,6 +110,14 @@ async function validateImages(root, images, { final = false, publicationExceptio
     });
     if (exception) {
       results.set(key, { status: 'historical', label: publicationExceptionLabel(exception) });
+      continue;
+    }
+    const residual = !final && captainAcceptedResiduals.find(known =>
+      batchPlanHashes.get(key) === known.plan_sha256
+      && ['chapter', 'sloka', 'role', 'file', 'version', 'sha256'].every(field => image[field] === known[field])
+    );
+    if (residual) {
+      results.set(key, { status: 'historical', label: captainAcceptedResidualLabel(residual) });
       continue;
     }
     if (!final && legacy.has(key)) {

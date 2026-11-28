@@ -76,7 +76,13 @@ visual review evidence before building, packaging or uploading. See
 [the inspection procedure](../art/reviews/README.md). The exact frozen historical
 collection remains visible as historical review material, including unresolved
 defects and uncertainties; it is not a cleared final set. All new/revised
-selections must have passing inspection evidence. Run `npm test`,
+selections must have passing inspection evidence, except the exact-checksum
+captain exceptions bound in `image-review.mjs` (the D030 S006 exception below and
+seven captain-accepted residuals: D051 S006 v016, D052 S003 v006 and S007 v004,
+D053 S003 v020, D054 S007 v018, D055 S003 v005 and D056 S002 v012). Each pins
+file, version, SHA-256 and plan SHA-256; a match is labelled historical with its
+decision id and disclosed flaw, never a clean pass or final approval, and any
+mismatch falls back to the normal checks. Run `npm test`,
 `npm run art:review:validate`, and (after building)
 `npm run art:review:validate -- --bundle` before publication.
 
