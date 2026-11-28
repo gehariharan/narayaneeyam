@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "daskam_id": 51,
+  "chapter_label": "Dasakam 51",
+  "description": "Ten caption-mapped native D051 landscape candidates paired with their Facebook group reference pictures for unapproved review.",
+  "review_notice": "Unapproved landscape comparison only. Independent review F passes the exact S001 v006 checksum (boy torso RGB 180,110,54, R-B 126; reads warm medium brown) and S007 v005 (deva torso RGB 143,62,45, R-B 98). It finds S004 v011 needs-fix: child skin RGB 182,101,39, R-B 143, reads orange-ochre. The final full generation S004 v012 remains unselected: same-position 24x24 skin patches are RGB 182,100,37 (R-B 145) and RGB 184,102,36 (R-B 148); no improvement, so v011 remains the lower-deviation lead. S006 v010 remains the lower-deviation lead after the final fresh v013 generation measured four 24x24 child-skin patches R-B 148-153, versus independent D's v010 range 124-133 and E's v010 patch 135. The S006 forehead-mark call remains open; v013 has a plain forehead but worse skin. S002 D/E forehead findings conflict (D needs-fix, E pass) and remain on the captain call. The S004/S006 final generation caps are exhausted. E passed exact checksums for S002, S003, S005, S008, S009 and S010. Nothing is art-approved; portraits remain paused.",
+  "review_status": "needs-review",
+  "visual_review_status": "Independent exact-checksum review F passes S001 v006 and S007 v005, and finds S004 v011 needs-fix on child skin R-B 143. S004 v012 was producer-reviewed needs-fix on skin R-B 145-148 and remains unselected; v011 is retained as lower-deviation lead. S006 v010 remains the selected lower-deviation lead with D skin R-B 124-133 and E R-B 135; final fresh v013 is producer needs-fix at R-B 148-153 and unselected, although its Krishna forehead is bare. No more S004/S006 generations are allowed. D/E disagree on S002 v009 forehead mark (captain call open). S001/S007 are independently passed; other E exact-checksum passes remain recorded. All artwork remains unapproved.",
+  "artwork_approval": "not-approved",
+  "source_mapping_sha256": "930f31bc3a4fc017156ee92c63e938a011a26adb27bc516c5ae1660e9f0ad282",
+  "plan_sha256": "6f4407e9b26f8a27cf6727bbe5c7172c73838ae86de524481bbaa0c2acae9796",
+  "candidate_versions_manifest": {
+    "file": "art/batches/d051-candidate-versions-v014.json",
+    "sha256": "e512758c74b1ef91bd26e729084f150d5db341a95e88da0531265e3432b4cc2f"
+  },
+  "rows": [
+    {
+      "n": 1,
+      "concept_id": "d051-s001",
+      "scene": "Krishna sets out early with the cowherd children and many calves, carrying food for the forest meal.",
+      "reference": {
+        "file": "intake/D051/001.jpg",
+        "sha256": "ab7176263f0265a9b73fad25ec2ee3add376c4c821b41a1db456238dcc3af910",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d051/s001/landscape/candidate-v006.png",
+        "sha256": "e2241731fe420941a00d0a3663e5aa41197fddedaa2ea44359e37197d4981fdd",
+        "version": "v006",
+        "label": "Landscape candidate v006",
+        "displayLabel": "Landscape candidate v006",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 51",
+      "candidate_status": "Independent review F passed this exact checksum. Four 32x32 producer skin patches R-B 126,123,119,126 remain recorded; F’s 30x30 patch RGB(180,110,54), R-B 126, reads warm medium brown rather than orange. Best permitted S001 candidate; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer d051-review-f",
+        "inspected_at": "2026-11-28T07:15Z",
+        "report": "art/reviews/d051-independent-review-f-v001.md",
+        "sha256": "2d69c1b0a000d43b3844864bfe3a0e3bea77b34def9c47699d3379aee01b6f80"
+      },
+      "producer_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Codex producer review",
+        "report": "art/reviews/d051-s001-landscape-v006-producer-v001.md",
+        "sha256": "438526d25c6e2c75cbd2b0f2fac46c621f8ab1816f103a3140fed8266f17bb6c"
+      }
+    },
+    {
+      "n": 2,
+      "concept_id": "d051-s002",
+      "scene": "Sages gather the dust raised by Krishna’s lotus feet and apply it to themselves, rejoicing at seeing him.",
+      "reference": {
+        "file": "intake/D051/002.jpg",
+        "sha256": "ec98f65692f65621385eec8cef2e25399944dff3f43e77cda9384b61cb11f008",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d051/s002/landscape/candidate-v009.png",
+        "sha256": "d67681f39b09760d88b850b7cde07c8e192b27c10ded3359aae2cce6098c4a5e",
+        "version": "v009",
+        "label": "Landscape candidate v009",
+        "displayLabel": "Landscape candidate v009",
+        "dimensions_px": "1670x942"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 51",
+      "candidate_status": "Independent review D found a visible 3x8 px forehead stroke on S002 v009; E independently passed the exact checksum. Keep the D/E disagreement intact; the forehead-mark captain call remains open. No edit made. Five footprints point opposite Krishna’s travel direction but this was recorded as narrative plausibility, not a defect. Sage skin medians R-B 109-121. Unapproved.",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer d051-review-d",
+        "inspected_at": "2026-11-27T23:06:00Z",
+        "report": "art/reviews/d051-independent-review-d-v001.md",
+        "sha256": "50181448dc43ab90219af4255d3670cbe55acc7ea0ffd282d4a7bcc7500ef0ed"
+      },
+      "producer_review": {
+        "outcome": "uncertain",
+        "reviewer": "Codex producer review",
+        "inspected_at": "2026-11-27T22:45:34Z",
+        "report": "art/reviews/d051-s002-landscape-v009-producer-v001.md",
+        "sha256": "ea10013cceae1c27535301b806999593200a1fdeb80f5a030ef5d78cc58224a2"
+      },
+      "additional_independent_reviews": [
+        {
+          "outcome": "pass",
+          "reviewer": "Independent reviewer d051-review-e",
+          "inspected_at": "2026-11-28T06:31:45Z",
+          "report": "art/reviews/d051-independent-review-e-v001.md",
+          "sha256": "fe4debfea3b3baea0dab88b3c889f8a7f000203a7e695499a5570e8974bbfef5"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "concept_id": "d051-s003",
+      "scene": "Aghasura appears as a terrifying giant python and blocks the route while Krishna, boys and cattle move across the grass.",
+      "reference": {
+        "file": "intake/D051/003.jpg",
+        "sha256": "a932e908c760c2add76fb6036eb44e96d315b1afab30aada9c928e1715a66318",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d051/s003/landscape/candidate-v003.png",
+        "sha256": "c5769c3846ad1aa3d43942c47ece535889e36b39b7eaf76d0d38552bc40a6aaa",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 51",
+      "candidate_status": "Independent exact-checksum review passed this exact version. Krishna and four boys face one continuous python; boy sample R-B 127 reads natural warm tan/brown. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report aa)",
+        "inspected_at": "2026-11-26T22:36:02Z",
+        "report": "art/reviews/d051-independent-review-aa-v001.md",
+        "sha256": "e497d9fa70a43d197bc808d802fda726a1ac39faed0398356fd64d8a30bcbfcc"
+      },
+      "additional_independent_reviews": [
+        {
+          "outcome": "pass",
+          "reviewer": "Independent reviewer d051-review-e",
+          "inspected_at": "2026-11-28T06:31:45Z",
+          "report": "art/reviews/d051-independent-review-e-v001.md",
+          "sha256": "fe4debfea3b3baea0dab88b3c889f8a7f000203a7e695499a5570e8974bbfef5"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "concept_id": "d051-s004",
+      "scene": "While Krishna remains some distance away, curious boys enter the serpent’s mountain-sized body through its cave-like open mouth.",
+      "reference": {
+        "file": "intake/D051/004.jpg",
+        "sha256": "2c26dbe93c79c68cd85bced531db349e7c0765b0abfb785b3688728a52d1d4ed",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d051/s004/landscape/candidate-v011.png",
+        "sha256": "198830ab41465e96eba27b655e7dfa6e73fa318ff823d9d6d2d552d25efacad5",
+        "version": "v011",
+        "label": "Landscape candidate v011",
+        "displayLabel": "Landscape candidate v011",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 51",
+      "candidate_status": "Independent review F needs-fix on child skin: a 24x24 patch RGB(182,101,39), R-B 143, reads orange-ochre. Final fresh S004 v012 did not improve skin at comparable points (R-B 145 and 148), so v011 remains the lower-deviation lead. No more S004 generation remains. Unapproved.",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer d051-review-f",
+        "inspected_at": "2026-11-28T07:15Z",
+        "report": "art/reviews/d051-independent-review-f-v001.md",
+        "sha256": "2d69c1b0a000d43b3844864bfe3a0e3bea77b34def9c47699d3379aee01b6f80"
+      },
+      "producer_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Codex producer review",
+        "report": "art/reviews/d051-s004-landscape-v011-producer-v001.md",
+        "sha256": "1a5423e7329d370074a8890f9ae3f762e790bd13e0b5116984efbda1e648a138"
+      },
+      "additional_candidate_versions": [
+        {
+          "version": "v012",
+          "file": "artifacts/d051/s004/landscape/candidate-v012.png",
+          "sha256": "f4f986e5adbdc8a780ea7dd434e17081c756d9cf839a68796633e229d6b36011",
+          "status": "producer-needs-fix-unselected",
+          "skin_patch_r_minus_b": [
+            145,
+            148
+          ]
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "concept_id": "d051-s005",
+      "scene": "Inside the python, the trapped cowherd group and calves suffer from heat; Krishna enters to save them.",
+      "reference": {
+        "file": "intake/D051/005.jpg",
+        "sha256": "6feff0e97c3ea2b709ffb97f534bcc7950917492d742489def593950595052fc",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d051/s005/landscape/candidate-v003.png",
+        "sha256": "14b783645cc8a7da311ab21822848fa9898bdaa7553d349783176fb285c0ad16",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 51",
+      "candidate_status": "Independent exact-checksum review passed this exact version. Four boys and three calves are inside the serpent mouth, with Krishna entering; boy sample R-B 112 reads warm brown. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report aa)",
+        "inspected_at": "2026-11-26T22:36:02Z",
+        "report": "art/reviews/d051-independent-review-aa-v001.md",
+        "sha256": "e497d9fa70a43d197bc808d802fda726a1ac39faed0398356fd64d8a30bcbfcc"
+      },
+      "additional_independent_reviews": [
+        {
+          "outcome": "pass",
+          "reviewer": "Independent reviewer d051-review-e",
+          "inspected_at": "2026-11-28T06:31:45Z",
+          "report": "art/reviews/d051-independent-review-e-v001.md",
+          "sha256": "fe4debfea3b3baea0dab88b3c889f8a7f000203a7e695499a5570e8974bbfef5"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "concept_id": "d051-s006",
+      "scene": "Krishna expands in the serpent’s throat, choking its breath and breaking the neck; he emerges with the boys and calves safe.",
+      "reference": {
+        "file": "intake/D051/006.jpg",
+        "sha256": "00831f67bdb1a61af004d937be630ea09f5364b588f46e6842b3b46d095655f6",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d051/s006/landscape/candidate-v010.png",
+        "sha256": "d0f32086ebf4b10908f207a84962c77cdf659167672ab1a6aea45616f7bb8a44",
+        "version": "v010",
+        "label": "Landscape candidate v010",
+        "displayLabel": "Landscape candidate v010",
+        "dimensions_px": "1670x942"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 51",
+      "candidate_status": "S006 v010 remains the lower-deviation selected lead: D recorded child-skin R-B 124-133; E recorded RGB(184,105,49), R-B 135. Final fresh v013 measured four 24x24 patches R-B 148,151,153,153 and is unselected; it has a plain forehead as instructed but substantially worse skin. The v010 forehead-mark call remains open. No further S006 generation remains. Unapproved.",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer d051-review-d",
+        "inspected_at": "2026-11-27T23:08:03Z",
+        "report": "art/reviews/d051-independent-review-d-v001.md",
+        "sha256": "50181448dc43ab90219af4255d3670cbe55acc7ea0ffd282d4a7bcc7500ef0ed"
+      },
+      "producer_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Codex producer review",
+        "inspected_at": "2026-11-27T22:46:26Z",
+        "report": "art/reviews/d051-s006-landscape-v010-producer-v001.md",
+        "sha256": "f9b51f92395eb97392e39576f0c8abdde622c9bc28a187636025de886b7bec72"
+      },
+      "additional_independent_reviews": [
+        {
+          "outcome": "needs-fix",
+          "reviewer": "Independent reviewer d051-review-e",
+          "inspected_at": "2026-11-28T06:31:45Z",
+          "report": "art/reviews/d051-independent-review-e-v001.md",
+          "sha256": "fe4debfea3b3baea0dab88b3c889f8a7f000203a7e695499a5570e8974bbfef5",
+          "finding_summary": "Boy skin patch RGB(184,105,49), R-B 135; reads orange/copper."
+        }
+      ],
+      "additional_candidate_versions": [
+        {
+          "version": "v013",
+          "file": "artifacts/d051/s006/landscape/candidate-v013.png",
+          "sha256": "173e17c3d05c98b727ad8de819e42cf9ac0077a1cab0f9aa1c3bd6423f3e81c5",
+          "status": "producer-needs-fix-unselected",
+          "skin_patch_r_minus_b": [
+            153,
+            151,
+            153,
+            148
+          ]
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "concept_id": "d051-s007",
+      "scene": "A great light from the slain demon waits in the sky and merges into Krishna as the gods dance and sing.",
+      "reference": {
+        "file": "intake/D051/007.jpg",
+        "sha256": "2c6a142b884857b1be5c2a825060efc6e06914f462c2058785a72f4130bbf012",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d051/s007/landscape/candidate-v005.png",
+        "sha256": "6ca5a69bb183c45461dd43502979ff190f7c199fb0ca0b2e9be2f419199d884f",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
+        "dimensions_px": "1670x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 51",
+      "candidate_status": "Independent review F passed this exact checksum. Five producer 32x32 deva-skin samples measure R-B 96-105; F’s 24x24 patch RGB(143,62,45), R-B 98, reads natural warm brown. The soft merging glow has no rays or shafts. Unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer d051-review-f",
+        "inspected_at": "2026-11-28T07:15Z",
+        "report": "art/reviews/d051-independent-review-f-v001.md",
+        "sha256": "2d69c1b0a000d43b3844864bfe3a0e3bea77b34def9c47699d3379aee01b6f80"
+      },
+      "producer_review": {
+        "outcome": "pass",
+        "reviewer": "Codex producer review",
+        "report": "art/reviews/d051-s007-landscape-v005-producer-v001.md",
+        "sha256": "3a551da1787d046512bf99550c50988064a7061e6dd3503ac0c74f44c3204a81"
+      }
+    },
+    {
+      "n": 8,
+      "concept_id": "d051-s008",
+      "scene": "Krishna and the cowherd boys celebrate a forest meal as astonished Brahma and gods follow.",
+      "reference": {
+        "file": "intake/D051/008.jpg",
+        "sha256": "020cfb69c9f9c93ce795ca9489ac0fe6a91264d72e49445335ec95a16d35092b",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d051/s008/landscape/candidate-v003.png",
+        "sha256": "999296662fef5f19902a06af462aa22ef476fb6bd3160b99b7c3ef62fc2e1a9d",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 51",
+      "candidate_status": "Independent exact-checksum review passed this exact version. Krishna shares the leaf meal with three boys while Brahma (three visible heads/four arms) and two devas watch; sampled skin reads deep blue and warm brown/ochre. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462"
+      },
+      "additional_independent_reviews": [
+        {
+          "outcome": "pass",
+          "reviewer": "Independent reviewer d051-review-e",
+          "inspected_at": "2026-11-28T06:31:45Z",
+          "report": "art/reviews/d051-independent-review-e-v001.md",
+          "sha256": "fe4debfea3b3baea0dab88b3c889f8a7f000203a7e695499a5570e8974bbfef5"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "concept_id": "d051-s009",
+      "scene": "Holding a ball of food, with flute and horn tucked at his waist, Krishna makes the boys laugh as the gods praise him.",
+      "reference": {
+        "file": "intake/D051/009.jpg",
+        "sha256": "2780de9acb83f5c97cfe33066ebd5f0304483b5fdaccab5f0c279bc75bb60da3",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d051/s009/landscape/candidate-v004.png",
+        "sha256": "f7c8828ca5e4fbf7c7af2dc96c6f74eacd3b9fed374e18c19a460849dc8c68f3",
+        "version": "v004",
+        "label": "Landscape candidate v004",
+        "displayLabel": "Landscape candidate v004",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 51",
+      "candidate_status": "Independent exact-checksum review passed this exact version. One Krishna, three laughing boys, two devas and the planned morsel/flute/horn are visible; sampled skin reads deep blue and warm brown. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462"
+      },
+      "additional_independent_reviews": [
+        {
+          "outcome": "pass",
+          "reviewer": "Independent reviewer d051-review-e",
+          "inspected_at": "2026-11-28T06:31:45Z",
+          "report": "art/reviews/d051-independent-review-e-v001.md",
+          "sha256": "fe4debfea3b3baea0dab88b3c889f8a7f000203a7e695499a5570e8974bbfef5"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "concept_id": "d051-s010",
+      "scene": "The gods praise Krishna’s meal with the cowherds as dearer than the gods’ sacrificial feasts; the stanza ends in a prayer for protection.",
+      "reference": {
+        "file": "intake/D051/010.jpg",
+        "sha256": "7157d29a40cc23b18f79937d318a54696bac7532beca3e2418d8858ff8982a58",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d051/s010/landscape/candidate-v007.png",
+        "sha256": "50c10ae7099043b6050018e061877d8031fb64da6fca5b923759984a79735ad4",
+        "version": "v007",
+        "label": "Landscape candidate v007",
+        "displayLabel": "Landscape candidate v007",
+        "dimensions_px": "1671x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 51",
+      "candidate_status": "S010 v007 independent exact-checksum review passed. Three boys share the meal with Krishna and two male-coded devas remain visually distinct; the altar is empty. Producer review skin samples were R−B 117–118 for humans and Krishna face B−R=84. The report C reviewer found no blocking anatomy or identity defect; artwork remains unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer d051-review-c",
+        "inspected_at": "2026-11-27T22:21:08Z",
+        "report": "art/reviews/d051-independent-review-c-v001.md",
+        "sha256": "0758abaa19865c2cbd4c68517b37783033bc6ee089fea0b52f0622840d44f465"
+      },
+      "additional_independent_reviews": [
+        {
+          "outcome": "pass",
+          "reviewer": "Independent reviewer d051-review-e",
+          "inspected_at": "2026-11-28T06:31:45Z",
+          "report": "art/reviews/d051-independent-review-e-v001.md",
+          "sha256": "fe4debfea3b3baea0dab88b3c889f8a7f000203a7e695499a5570e8974bbfef5"
+        }
+      ]
+    }
+  ],
+  "selection_status": "Final leads remain S001 v006 (independent F pass; skin medians R-B 119-126), S002 v009 (D needs-fix for forehead stroke; E pass; open captain call), S003 v003 (E pass), S004 v011 (F needs-fix; child patch R-B 143), S005 v003 (E pass), S006 v010 (D/E needs-fix on child skin; D range 124-133 and E patch 135; captain mark call pending), S007 v005 (independent F pass; samples R-B 96-105), S008 v003 (E pass), S009 v004 (E pass), S010 v007 (E pass). Fresh S004 v012 and S006 v013 generations remain unselected and need-fix: skin R-B 145/148 and 148-153 respectively. Final generation caps for S004 and S006 are exhausted. All artwork remains unapproved."
+}
