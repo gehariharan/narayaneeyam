@@ -373,6 +373,56 @@ test('D030 publication exception is limited to the exact live S006 selection and
   await assert.rejects(validateSelections(root, [changedRevision]), /Unresolved defects or uncertainty: 30\/6\/matte\/v015/);
 });
 
+const captainAcceptedResidualFixtures = [
+  { chapter: 54, sloka: 7, version: 'v018', file: 'artifacts/d054/s007/landscape/candidate-v018.png', sha256: '6d9fe65bf87e8404910d1011fcaa10b5ba5887fde6aac37740ac240d85969fad', plan_sha256: '49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac', decision_id: 'forehead-marks-call', flaw: 'faint non-U forehead stroke on Krishna' },
+  { chapter: 53, sloka: 3, version: 'v020', file: 'artifacts/d053/s003/landscape/candidate-v020.png', sha256: 'cee07c4d6c1c6e571addd70e4b2458f0b48d56a29568e61a4215e0c18cb8f929', plan_sha256: '1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f', decision_id: 'forehead-marks-call', flaw: 'faint U mark on a companion cowherd boy' },
+  { chapter: 56, sloka: 2, version: 'v012', file: 'artifacts/d056/s002/landscape/candidate-v012.png', sha256: '34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037', plan_sha256: 'a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b', decision_id: 'd056-s2-call', flaw: 'clap shown with a gap between the palms' },
+  { chapter: 51, sloka: 6, version: 'v016', file: 'artifacts/d051/s006/landscape/candidate-v016.png', sha256: 'e81aa739eb8f117a3fd350e5b5bab391a016a2f3555ce00e9362bdf0ce41a84b', plan_sha256: 'da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca', decision_id: 'd051-s6-call', flaw: 'small ochre forehead stroke on Krishna' },
+  { chapter: 55, sloka: 3, version: 'v005', file: 'artifacts/d055/s003/landscape/candidate-v005.png', sha256: 'a2ebc835f4f223baf228956a89477c2926c91326da2589c6fa6248664e828c3e', plan_sha256: '61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176', decision_id: 'd055-final-call', flaw: 'side-view foot, fifth toe not visible' },
+  { chapter: 52, sloka: 3, version: 'v006', file: 'artifacts/d052/s003/landscape/candidate-v006.png', sha256: '0664a92e3d2bf21392563a03dd9881ec5866af023a4d7bdae596929a243f75fc', plan_sha256: '0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0', decision_id: 'd052-final-call', flaw: 'faint forehead mark on Krishna' },
+  { chapter: 52, sloka: 7, version: 'v004', file: 'artifacts/d052/s007/landscape/candidate-v004.png', sha256: 'fe77f96f800dd833645043af00a5ae1ee3cf6c4a7015a0e4fd7751d347c929b1', plan_sha256: '0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0', decision_id: 'd052-final-call', flaw: 'richer ornament on the divine form' }
+];
+
+function residualBatch(residual) {
+  return {
+    daskam_id: residual.chapter,
+    plan_sha256: residual.plan_sha256,
+    rows: [{ n: residual.sloka, matte: { role: 'matte', file: residual.file, version: residual.version, sha256: residual.sha256 }, alternates: [] }]
+  };
+}
+
+test('exact captain-accepted residual bindings publish as labelled historical material', async t => {
+  for (const residual of captainAcceptedResidualFixtures) {
+    const f = await fixture(t);
+    const batch = residualBatch(residual);
+    const image = { ...batch.rows[0].matte, chapter: residual.chapter, sloka: residual.sloka };
+    await f.save([]);
+    const state = reviewFor(await validateSelections(f.root, [batch]), image);
+    assert.equal(state.status, 'historical');
+    assert.match(state.label, /not cleared for final publication/);
+    assert.match(state.label, new RegExp(`Captain-accepted residual per decision ${residual.decision_id.replaceAll('-', '\\-')}`));
+    assert.ok(state.label.includes(residual.flaw));
+    assert.doesNotMatch(state.label, /clean pass|visually inspected candidate/i);
+  }
+});
+
+test('a one-field residual mismatch returns to strict independent review checks', async t => {
+  const accepted = captainAcceptedResidualFixtures[0];
+  for (const field of ['sha256', 'version', 'plan_sha256', 'chapter', 'sloka', 'file']) {
+    const f = await fixture(t);
+    const batch = residualBatch(accepted);
+    const image = batch.rows[0].matte;
+    if (field === 'sha256') image.sha256 = '0'.repeat(64);
+    if (field === 'version') image.version = 'v019';
+    if (field === 'plan_sha256') batch.plan_sha256 = '1'.repeat(64);
+    if (field === 'chapter') batch.daskam_id = 999;
+    if (field === 'sloka') batch.rows[0].n = 8;
+    if (field === 'file') image.file = 'artifacts/d054/s007/landscape/candidate-v019.png';
+    await f.save([]);
+    await assert.rejects(validateSelections(f.root, [batch]), /Missing or stale visual inspection/ , field);
+  }
+});
+
 test('D031 selection binds its eleven mapped sources and ten inspected native candidate versions to the plan and cast contracts', async () => {
   const root = fileURLToPath(new URL('..', import.meta.url));
   const batches = await loadSelections(root);

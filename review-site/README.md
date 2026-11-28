@@ -600,6 +600,8 @@ D030 contains ten checksum-pinned landscape candidates paired with their mapped 
 
 Independent review k preserved nine passes and the S008 v006 needs-fix for orange skin, and independent review l passed the earlier v013 selections; those reports remain as history. A fresh exact-checksum review under the revised plan (`art/reviews/d030-independent-review-ma-v001.md`, `-mb-v001.md`, `-na-v001.md`) passed S001–S005 and S007–S010 and found S006 v015 needs-fix for its central crown inset and plaque. S009 v014 passed with disclosed Bali face R−B 101, arm R−B 100 and vessel-hand patch R−B 119. Per captain decision `d030-s006-leave-as-is-s009-priority` in `art/reviews/d030-captain-decisions.json`, S006 v015 stays selected under a one-image historical publication exception and is labelled historical, not inspected; whether Brahma should appear in S006 remains an open captain question. The S006 v017 and v019 regeneration attempts (batches v015 and v016) are paused, unselected history. No candidate is approved. Portraits are paused.
 
+The review gate also has seven narrowly bound captain-accepted residuals: D051 S006 v016, D052 S003 v006 and S007 v004, D053 S003 v020, D054 S007 v018, D055 S003 v005 and D056 S002 v012. Each exception pins the matte file, version, SHA-256, chapter plan SHA-256, decision id and disclosed flaw in `review-site/image-review.mjs`; a match is labelled historical captain-accepted residual material, never a clean visual pass. A mismatch follows the normal independent review checks. These exceptions do not clear final art approval.
+
 Upload only D030 WebP review derivatives with `node review-site/scripts/upload.mjs --daskam=30` before any serialized Worker deployment.
 ## Dasakam 33
 
