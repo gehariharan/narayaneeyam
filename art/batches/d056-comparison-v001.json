@@ -2,11 +2,11 @@
   "schema_version": 1,
   "daskam_id": 56,
   "review_status": "needs-review",
-  "visual_review_status": "Independent passes remain exact S003 v011, S004 v005, S005 v004, S007 v003, S008 v003, S009 v007 and S010 v002. S001 v010 producer-uncertain on two of four measured deva skin patches (R-B 121 and 126); one targeted independent exact-checksum review of S001 v010 only is requested against plan b8f3d7d539c342741c243d6ab5ccf30d7963efe848b226f5e1a40527b7d6815f. S002 v006 is selected over v007 as the fewer-defect option and remains held needs-fix: joined hands are prayer-like; review C saw five toes on both feet while producer saw five lower-foot and four raised-foot toe tips; no ray-like marks. S006 v006 remains held needs-fix only for the white forehead mark. All art remains unapproved.",
+  "visual_review_status": "Plan rebound to series amendment and Krishna v002; all prior independent outcomes are historical because their plan hashes are stale. Request one full independent exact-checksum review of all ten selected versions once remaining repairs are resolved. S001 v010: skin samples max R-B 126 accepted; review D old-contract needs-fix for a pale diagonal mark, which new-contract review must classify. S002 v006 held needs-fix for prayer-like hands and producer/reviewer toe-count disagreement. S006 v006 held needs-fix: producer skin patches R-B 154.5 and 150 remain visibly orange, while independent C sampled different areas at 92 and 116; two localized edits have been used. No art approval.",
   "description": "Ten D056 landscape candidates paired with their caption-mapped numbered Facebook group photos for unapproved reference-versus-candidate comparison.",
-  "review_notice": "This Dasakam 56 chapter is for artwork review only; no candidate updates art/approved/. Independent passes: S003 v011, S004 v005, S005 v004, S007 v003, S008 v003, S009 v007 and S010 v002. S001 v010 is producer-uncertain because two of four deva skin patch medians are R-B 121 and 126; one targeted independent review of that exact candidate only is requested. S002 v006 is the selected fewer-defect option over v007; joined hands still read as prayer, toe counts differ between producer and review C (5 lower/4 raised versus 5/5), and there are no ray-like marks. S002 and S006 v006 (forehead mark only) are held for later decisions. Art remains unapproved; portraits remain paused.",
+  "review_notice": "This Dasakam 56 chapter remains unapproved artwork review only. The plan binds skin amendment v001 and Krishna character v002. Captain decisions allow warm-brown skin readings through about R-B 145 and a small U-shaped namam. Prior independent passes are stale under plan 0f1b97964d5f240cc5b20e6302df4e6ee2b0b2a94fa4bf5dc9e56d916e6c18ed; a single full independent exact-checksum review of all selected candidates is required after repairs are resolved. S002 v006 remains held for prayer-like hands and differing raised-foot toe counts. S006 v006 has two wife-skin patches at R-B 154.5 and 150 that remain visibly orange; its two localized corrections are exhausted pending Firstmate decision. No approval manifest was changed; portraits remain paused.",
   "reference_map_sha256": "ac99f403b5dcdce2c3666aa59dedb12dcde6784dc26185d923464b5796e32daf",
-  "plan_sha256": "b8f3d7d539c342741c243d6ab5ccf30d7963efe848b226f5e1a40527b7d6815f",
+  "plan_sha256": "0f1b97964d5f240cc5b20e6302df4e6ee2b0b2a94fa4bf5dc9e56d916e6c18ed",
   "artwork_approval": "not-approved",
   "approval_manifest_updated": false,
   "portrait_status": "paused",
@@ -32,15 +32,15 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 56",
-      "candidate_status": "Producer review is uncertain: both feet show five distinct toe tips and both open hands show a thumb plus four fingers. Four deva skin-only 10x10 patch median R-B values at (1190,95),(1325,95),(1450,95),(1590,95) are 115,56.5,121,126; two are above the ~120 guide although the skin reads brown visually. Independent review of v010 pending; unapproved. Art remains unapproved.",
+      "candidate_status": "Producer current-contract inspection: skin patches remain warm brown and max R-B 126, within Captain tolerance. Independent review D found one pale diagonal forehead stroke under the old bare-forehead contract; enlarged crop SHA-256 b591bc2cdf44e9e2afee556ac61506fcddd145da02bfa67beb30a534364e9e37 makes it visible but does not classify it. Bound Krishna v002 allows only a small U-shaped namam; full independent review must decide. No redraw pending that review; unapproved.",
       "producer_review": {
         "outcome": "uncertain",
         "reviewer": "producer",
-        "inspected_at": "2026-11-28T07:43:00Z",
-        "report": "art/reviews/d056-final-round-producer.md",
-        "report_sha256": "b6d06d54e33eb557ba1a4ccce7336a2aac1f114b97c5c833723352fea03f78d0",
+        "inspected_at": "2026-11-28T10:57:10Z",
+        "report": "art/reviews/d056-contract-rebind.md",
+        "report_sha256": "88a86ea60e63c3c1b986f8819e08f0a2a1bc39bf4467c3819039cec11862bc9f",
         "candidate_sha256": "06654c0fe8d275275e93742b3da72b09510c9910707ba545603885af13f45cc7",
-        "plan_sha256": "6e1f6f5a2dc31be5c2c1d75e4235b90143f616523758686eda872ccbce1ef33b"
+        "plan_sha256": "0f1b97964d5f240cc5b20e6302df4e6ee2b0b2a94fa4bf5dc9e56d916e6c18ed"
       },
       "notes": "Producer report `art/reviews/d056-s001-landscape-v007-producer.md` (SHA-256 `9332af21db235db401f21ee14d5ba93e8b6c605e3959dc758f2268f638dc9e9c`) records measured remaining deviations. Independent review A needs-fix applies to superseded S001 v005 and does not assess v007; fresh independent review is pending. No art approval.",
       "independent_review_history": [
@@ -66,6 +66,15 @@
           "plan_sha256": "6e1f6f5a2dc31be5c2c1d75e4235b90143f616523758686eda872ccbce1ef33b",
           "outcome": "uncertain",
           "scope": "Exact selected v010; final native and focused crops; producer review only"
+        },
+        {
+          "reviewer": "d056-review-d",
+          "report": "art/reviews/d056-independent-review-d.md",
+          "report_sha256": "db298b67b6161a27c22dc564a86355a76d1f519e056bf3429a5437b11563f87c",
+          "plan_sha256": "b8f3d7d539c342741c243d6ab5ccf30d7963efe848b226f5e1a40527b7d6815f",
+          "candidate_sha256": "06654c0fe8d275275e93742b3da72b09510c9910707ba545603885af13f45cc7",
+          "outcome": "needs-fix",
+          "scope": "Exact S001 v010; old bare-forehead contract; sole finding pale diagonal forehead mark"
         }
       ]
     },
@@ -90,7 +99,7 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 56",
-      "candidate_status": "Producer and independent review C both find the upright joined palms prayer-like rather than a clear rhythmic clap. Review C counted five toe tips on both feet; producer reinspection counted five on the lowered foot and four distinct tips on the raised foot, with a fifth not separated from the hood. The toe-count disagreement is preserved. No pale ray-like action marks are present. Selected over v007 as the fewer-defect available version; stanza held for later decision. Unapproved.",
+      "candidate_status": "Selected v006 as fewer-defect option than v007: no pale ray-like marks. Joined palms remain prayer-like, not a rhythmic clap. Review C counted five toe tips on each foot; producer counted five on lowered foot and four distinct raised-foot tips with a fifth merged against the hood. Preserve disagreement. No further generation; held for later decision; unapproved.",
       "producer_review": {
         "outcome": "needs-fix",
         "reviewer": "producer",
@@ -157,7 +166,7 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 56",
-      "candidate_status": "Independent review B passed this exact v011 checksum under its frozen plan. Producer notes the broad vivid rust-red river and earlier wife skin patch R-B values 126, 117, 116; the river tint remains prominent while the wives read natural warm brown overall. No defect arose from the Firstmate ornament clarification. Candidate remains unapproved.",
+      "candidate_status": "Independent review B passed this exact v011 checksum under its frozen plan. Producer notes the broad vivid rust-red river and earlier wife skin patch R-B values 126, 117, 116; the river tint remains prominent while the wives read natural warm brown overall. No defect arose from the Firstmate ornament clarification. Candidate remains unapproved. Full review under the bound skin amendment and Krishna v002 remains required; prior independent outcome is historical. Unapproved.",
       "producer_review": {
         "outcome": "uncertain",
         "reviewer": "producer",
@@ -198,7 +207,7 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 56",
-      "candidate_status": "Independent review C passed exact v005. It notes the side-facing foot shows three visible toe tips with other digits naturally hidden by angle; face and anatomy are clear, skin reads warm brown, and painted ochre ornaments comply with the clarification. Unapproved.",
+      "candidate_status": "Independent review C passed exact v005. It notes the side-facing foot shows three visible toe tips with other digits naturally hidden by angle; face and anatomy are clear, skin reads warm brown, and painted ochre ornaments comply with the clarification. Unapproved. Full review under the bound skin amendment and Krishna v002 remains required; prior independent outcome is historical. Unapproved.",
       "producer_review": {
         "outcome": "uncertain",
         "reviewer": "producer",
@@ -246,7 +255,7 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 56",
-      "candidate_status": "Independent review C passed exact v004. It notes the rear foot shows three visible toe tips with remaining digits naturally occluded by angle; skin reads warm brown, connected serpent and wives are clear, and painted ochre ornaments comply. Unapproved.",
+      "candidate_status": "Independent review C passed exact v004. It notes the rear foot shows three visible toe tips with remaining digits naturally occluded by angle; skin reads warm brown, connected serpent and wives are clear, and painted ochre ornaments comply. Unapproved. Full review under the bound skin amendment and Krishna v002 remains required; prior independent outcome is historical. Unapproved.",
       "producer_review": {
         "outcome": "uncertain",
         "reviewer": "producer",
@@ -294,13 +303,15 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 56",
-      "candidate_status": "Independent review C needs-fix only for the visible white forehead mark; its wife-skin patches at (620,460) and (900,475) measured R-B 92 and 116 and read warm brown. C records two front-foot toes naturally obscured by angle. The prior producer patch at (600,490) was 154.5, a measurement disagreement; use C's exact review verdict for this pass. Per Firstmate, no edits to S006 while the mark awaits Captain call. Unapproved.",
+      "candidate_status": "Producer current-contract review: wife skin-only 10x10 medians R-B 154.5 at (600,490) and 150 at (573,535), still visibly orange and above Captain tolerance. Other producer areas measured 118 and 87; independent C sampled different areas at 92 and 116. Forehead mark is not a defect if it is a small traditional U under Krishna v002; classification awaits full independent review. Two localized edits v005 and v006 used; no further generation without Firstmate resolution. Held; unapproved.",
       "producer_review": {
         "outcome": "needs-fix",
         "reviewer": "producer",
-        "inspected_at": "2026-11-28T07:03:28Z",
-        "report": "art/reviews/d056-s006-landscape-v006-producer-plan-v002.md",
-        "report_sha256": "cf986f4c1098478655e4d976024466223fcd25fe99026b5fe85ba52834274165"
+        "inspected_at": "2026-11-28T10:57:10Z",
+        "report": "art/reviews/d056-contract-rebind.md",
+        "report_sha256": "88a86ea60e63c3c1b986f8819e08f0a2a1bc39bf4467c3819039cec11862bc9f",
+        "candidate_sha256": "0a14f512ded3e1ebfea65f651572482f42f9bec63ed107fe6485ed0bcf587bf0",
+        "plan_sha256": "0f1b97964d5f240cc5b20e6302df4e6ee2b0b2a94fa4bf5dc9e56d916e6c18ed"
       },
       "notes": "Producer review is recorded in `art/reviews/d056-s006-landscape-v002-producer.md` (SHA-256 `558fe0d2567c6d1afcc094e3c4add364834e2806951776d555bb549cdd7af317`); candidate remains unapproved. Independent exact-checksum review is pending.",
       "independent_review_history": [
@@ -342,7 +353,7 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 56",
-      "candidate_status": "Independent review B passed this exact v003 checksum under the prior plan. Full-frame and focused reinspection found distinct gopas, connected anatomy and the reunion embrace; painted ochre necklaces/armlets are permitted by the Firstmate clarification. Candidate remains unapproved.",
+      "candidate_status": "Independent review B passed this exact v003 checksum under the prior plan. Full-frame and focused reinspection found distinct gopas, connected anatomy and the reunion embrace; painted ochre necklaces/armlets are permitted by the Firstmate clarification. Candidate remains unapproved. Full review under the bound skin amendment and Krishna v002 remains required; prior independent outcome is historical. Unapproved.",
       "producer_review": {
         "outcome": "pass",
         "reviewer": "producer",
@@ -383,7 +394,7 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 56",
-      "candidate_status": "Independent review C passed exact v003. It saw a calm Krishna and distinct sleeping gopas, no visible digit defect despite ordinary overlaps, warm-brown skin, no text/beam artifact, and permitted painted ochre ornaments. Unapproved.",
+      "candidate_status": "Independent review C passed exact v003. It saw a calm Krishna and distinct sleeping gopas, no visible digit defect despite ordinary overlaps, warm-brown skin, no text/beam artifact, and permitted painted ochre ornaments. Unapproved. Full review under the bound skin amendment and Krishna v002 remains required; prior independent outcome is historical. Unapproved.",
       "producer_review": {
         "outcome": "uncertain",
         "reviewer": "producer",
@@ -431,7 +442,7 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 56",
-      "candidate_status": "Independent review C passed exact v007. It saw one continuous flame entering Krishna's mouth and three distinct calling gopas, warm-brown skin in three measured patches, and no visible anatomy or artifact defect. The large saturated painted flame is an observation, not a failing defect. Unapproved.",
+      "candidate_status": "Independent review C passed exact v007. It saw one continuous flame entering Krishna's mouth and three distinct calling gopas, warm-brown skin in three measured patches, and no visible anatomy or artifact defect. The large saturated painted flame is an observation, not a failing defect. Unapproved. Full review under the bound skin amendment and Krishna v002 remains required; prior independent outcome is historical. Unapproved.",
       "producer_review": {
         "outcome": "uncertain",
         "reviewer": "producer",
@@ -479,7 +490,7 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 56",
-      "candidate_status": "Independent review C passed exact v002. It saw the quiet aftermath and praise group, warm-brown skin, ordinary overlaps hiding some digits without visible malformation, and painted ochre ornaments within the clarified identity reference. Unapproved.",
+      "candidate_status": "Independent review C passed exact v002. It saw the quiet aftermath and praise group, warm-brown skin, ordinary overlaps hiding some digits without visible malformation, and painted ochre ornaments within the clarified identity reference. Unapproved. Full review under the bound skin amendment and Krishna v002 remains required; prior independent outcome is historical. Unapproved.",
       "producer_review": {
         "outcome": "uncertain",
         "reviewer": "producer",
@@ -507,7 +518,7 @@
       ]
     }
   ],
-  "candidate_status": "Seven current selected versions have independent passes. S001 v010 awaits one targeted independent exact-checksum review due producer-uncertain skin readings. S002 v006 remains held needs-fix for prayer-like hands and differing raised-foot toe counts; selected over v007 because it has fewer visible defects and no ray-like marks. S006 v006 remains held for the Captain forehead-mark call. No art approval.",
+  "candidate_status": "All art remains unapproved. S001 v010 skin now fits the Captain tolerance; independent review D old-contract forehead finding needs full reclassification against v002. S002 v006 is held for prayer-like hands and a toe-count disagreement. S006 v006 still has two visibly orange patches above about R-B 145 after two localized edits; awaiting Firstmate direction before any further generation. One full independent review of every selected exact version is pending final repair resolution.",
   "review_history": [
     {
       "reviewer": "d056-review-a",
@@ -655,6 +666,20 @@
       "report_sha256": "80d623b2e24d18b1aa55ca800d4b04df520b63101063cd94ebaddee26ffe4acb",
       "scope": "One targeted independent review request, exact S001 v010 only, candidate SHA-256 06654c0fe8d275275e93742b3da72b09510c9910707ba545603885af13f45cc7; final plan SHA-256 b8f3d7d539c342741c243d6ab5ccf30d7963efe848b226f5e1a40527b7d6815f.",
       "result": "Awaiting Firstmate dispatch; producer review is uncertain, not an independent pass."
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-contract-rebind.md",
+      "report_sha256": "88a86ea60e63c3c1b986f8819e08f0a2a1bc39bf4467c3819039cec11862bc9f",
+      "scope": "Contract opt-in review and exact-image reinspection of S001 v010 and S006 v006 against final plan SHA-256 0f1b97964d5f240cc5b20e6302df4e6ee2b0b2a94fa4bf5dc9e56d916e6c18ed; all new contract hashes in the report.",
+      "result": "S001 skin within Captain tolerance; pale diagonal mark deferred for independent classification under Krishna v002. S006 retains two orange wife skin patches R-B 154.5 and 150 after the two-edit limit; needs Firstmate decision. Prior independent outcomes stale under the new plan."
+    },
+    {
+      "reviewer": "d056-review-d",
+      "report": "art/reviews/d056-independent-review-d.md",
+      "report_sha256": "db298b67b6161a27c22dc564a86355a76d1f519e056bf3429a5437b11563f87c",
+      "scope": "Exact S001 v010 under prior frozen plan SHA-256 b8f3d7d539c342741c243d6ab5ccf30d7963efe848b226f5e1a40527b7d6815f and old Krishna contract.",
+      "result": "Needs-fix only for a pale diagonal forehead mark; skin samples 126, 122.5, 123, 126 visually warm brown. Captain subsequently allowed small traditional U-shaped namam and skin through about 145; current plan requires full independent review."
     }
   ]
 }
