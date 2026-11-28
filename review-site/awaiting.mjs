@@ -60,7 +60,8 @@ export async function referenceMap(root, id) {
 
 // Commentary is shown only from an allowlisted source: a Facebook photo-caption file, the
 // numbered #N captions of a Facebook post (facebook-commentary.json#captions.N) or the
-// user-supplied commentary file. Painted chapters require it on every stanza.
+// user-supplied commentary file. Painted chapters require it on every stanza except one
+// recorded as a commentary gap (source.json stanza_gaps["N"].commentary === 'missing').
 const vettedSource = (source, daskam) => new RegExp(`^(?:intake/D${pad(daskam)}/photo-captions\\.txt|content/sources/d${pad(daskam)}/(?:photo-captions\\.txt|COMMENTRY\\.txt))#\\d+$|^content/sources/d${pad(daskam)}/facebook-commentary\\.json#captions\\.\\d+$`).test(source || '');
 export async function commentaryGaps(root, daskam) {
   const source = await readJsonIfPresent(path.join(root, `content/sources/d${pad(daskam)}/source.json`));
