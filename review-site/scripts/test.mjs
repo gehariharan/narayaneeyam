@@ -492,6 +492,23 @@ for(const row of full62.rows){
 assert.ok(full62.rows[5].images.find(i=>i.role==='matte').inspectionLabel.includes('not art approval'));
 assert.equal((await feedback(req({...good,daskam:62,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400);
+const full53=data.chapters.find(c=>c.id===53);assert.ok(full53);assert.deepEqual(full53.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content53=JSON.parse(await fs.readFile(new URL('../../content/daskams/d053.json',import.meta.url)));
+const selected53=JSON.parse(await fs.readFile(new URL('../../art/batches/d053-comparison-v005.json',import.meta.url)));
+assert.equal(selected53.rows.length,10);assert.equal(selected53.review_status,'needs-review');assert.ok(full53.reviewNotice.toLowerCase().includes('unapproved'));
+for(const row of full53.rows){
+ assert.equal(row.commentarySource,`intake/D053/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,content53.stanzas.find(s=>s.n===row.n).commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected53.rows.find(r=>r.n===row.n);
+ for(const role of ['reference','matte'])assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ assert.equal(row.images.find(i=>i.role==='matte').inspectionStatus,'inspected');
+}
+assert.ok(full53.rows[7].images.find(i=>i.role==='matte').inspectionLabel.toLowerCase().includes('not art approval'));
+assert.equal((await feedback(req({...good,daskam:53,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:53,sloka:11}),env)).status,400);
+console.log('Passed: D053 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
+
 console.log('Passed: D062 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
 
 const full58=data.chapters.find(c=>c.id===58);assert.ok(full58);assert.deepEqual(full58.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
