@@ -320,7 +320,10 @@ mapped reference photo shows "No reference photo yet"; commentary flagged in
 `"facebook-truncated"` is followed by "Commentary cut off - full text pending"; and
 commentary with no source, or a source outside the allowlist, is followed by
 "Commentary source not yet checked". The allowlist stays strict for painted chapters:
-the build refuses a selected dasakam whose commentary is not vetted. Reference photos
+the build refuses a selected dasakam whose commentary is not vetted, except a stanza
+recorded in `content/sources/dNNN/source.json` as `stanza_gaps["N"].commentary` =
+`"missing"` with no commentary text or source, which shows "Commentary not yet
+available" (the build refuses the gap once commentary is present). Reference photos
 still must match their checksum and come from `intake/DNNN/`. `validateAwaiting` checks
 the exact bundle: the awaiting list is exactly the content dasakams without a selected
 batch, every stanza is shown, and every image is a mapped reference photo's current

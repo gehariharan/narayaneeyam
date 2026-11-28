@@ -6,7 +6,7 @@ import { loadSelections } from '../selections.mjs';
 import { validateSelections, reviewFor, validateBundle } from '../image-review.mjs';
 import { renderIndex, renderChapter, chapterSlug, isExcludedReference } from '../views.mjs';
 import { readLog, rowFix } from '../feedback-log.mjs';
-import { vettedCommentary, chapterRevision, contentDasakams, awaitingIds, awaitingChapter, validateAwaiting } from '../awaiting.mjs';
+import { vettedCommentary, commentaryGaps, chapterRevision, contentDasakams, awaitingIds, awaitingChapter, validateAwaiting } from '../awaiting.mjs';
 
 const root = path.resolve(import.meta.dirname, '../..');
 const dest = path.join(root, 'artifacts/review-site');
@@ -32,6 +32,7 @@ for (const importedSelection of batches) {
   const d = chapterSlug(id);
   const content=JSON.parse(await fs.readFile(path.join(root, `content/daskams/${d}.json`)));
   const plan=JSON.parse(await fs.readFile(path.join(root, `art/plans/${d}.json`)));
+  const stanzaGaps=await commentaryGaps(root,id);
   const chapter={id,title:`Dasakam ${id}`,description:content.description||importedSelection.description||'',reviewNotice:importedSelection.review_notice||'',rows:[]};
   // The studio's review work list (art/feedback/dNNN.json): notes a new painting or a text fix answers.
   const log=await readLog(root,id);
@@ -66,7 +67,8 @@ for (const importedSelection of batches) {
         fix.previous={key:await asset(answered.previous.file,`${d}-s${s}-previous-${answered.previous.version}`),version:answered.previous.version};
       }
     }
-    chapter.rows.push({n,title:plan.stanzas.find(x=>x.n===n).alt,commentary:vettedCommentary(stanza,id),commentarySource:stanza.commentary_source,sanskrit:stanza.sanskrit||'',transliteration:stanza.stanza_roman||'',editorialStatus:stanza.review_status||'needs-review',images,...(fix?{fix}:{})});
+    const gap=stanzaGaps[String(n)];
+    chapter.rows.push({n,title:plan.stanzas.find(x=>x.n===n).alt,commentary:vettedCommentary(stanza,id,gap),...(gap?.commentary==='missing'?{commentaryPending:true}:{}),commentarySource:stanza.commentary_source,sanskrit:stanza.sanskrit||'',transliteration:stanza.stanza_roman||'',editorialStatus:stanza.review_status||'needs-review',images,...(fix?{fix}:{})});
   }
   chapter.representative=(id === 2 ? chapter.rows[0] : (chapter.rows[2]||chapter.rows[0])).images.find(image=>image.role==='matte').key;
   // Feedback is checked against this dasakam's own revision, so republishing one chapter leaves open forms on the others valid.

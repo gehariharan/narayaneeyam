@@ -158,6 +158,8 @@ test('the captain key is entered once, remembered in a signed cookie, and confir
   approveAll(db);
   const { id } = await (await signoff(post('signoff', signoffBody), env, dataset)).json();
   const confirmBody = { ...signoffBody, reviewer: 'Captain', signoff: id };
+  // One test clock: the captain cookie is issued and checked against the same fixed time.
+  const confirmedAt = new Date('2026-11-28T13:00:00.000Z');
   // Without the captain cookie the page is asked for the key; the passphrase cookie is not a captain cookie.
   const unlockCookie = `narayaneeyam_unlock=${await unlockToken(PASSPHRASE, Math.floor(Date.now() / 1000) + 3600)}`;
   for (const cookie of ['', unlockCookie, `narayaneeyam_captain=${(await unlockToken(PASSPHRASE, Math.floor(Date.now() / 1000) + 3600))}`, await captainCookie('rotated key')]) {
@@ -170,27 +172,27 @@ test('the captain key is entered once, remembered in a signed cookie, and confir
   assert.equal(wrong.status, 403);
   assert.equal(wrong.headers.get('set-cookie'), null);
   assert.deepEqual(env.limits, ['captain:local']);
-  const saved = await captainKey(post('captain-key', { key: CAPTAIN }), env);
+  const saved = await captainKey(post('captain-key', { key: CAPTAIN }), env, confirmedAt.getTime());
   assert.equal(saved.status, 200);
   const setCookie = saved.headers.get('set-cookie');
   assert.match(setCookie, /^narayaneeyam_captain=\d+\.[A-Za-z0-9_-]{43}; Max-Age=7776000; Path=\/narayaneeyam; HttpOnly; Secure; SameSite=Strict$/);
   assert.ok(!setCookie.includes(CAPTAIN));
   const cookie = setCookie.split(';')[0];
   // A confirmation names the current sign-off.
-  assert.equal((await confirm(post('confirm', { ...confirmBody, signoff: 'other' }, { cookie }), env, dataset)).status, 409);
-  const confirmed = await confirm(post('confirm', confirmBody, { cookie }), env, dataset, new Date('2026-11-28T13:00:00.000Z'));
+  assert.equal((await confirm(post('confirm', { ...confirmBody, signoff: 'other' }, { cookie }), env, dataset, confirmedAt)).status, 409);
+  const confirmed = await confirm(post('confirm', confirmBody, { cookie }), env, dataset, confirmedAt);
   assert.equal(confirmed.status, 201);
   const row = db.prepare("SELECT * FROM signoffs WHERE kind='confirm'").get();
   assert.deepEqual([row.reviewer_name, row.signoff_id, row.created_at], ['Captain', id, '2026-11-28T13:00:00.000Z']);
   assert.equal(row.stanzas, db.prepare("SELECT stanzas FROM signoffs WHERE kind='signoff'").get().stanzas);
   assert.deepEqual((await state(env)).confirmation, { id: row.id, reviewer: 'Captain', at: '2026-11-28T13:00:00.000Z' });
   assert.equal((await progress(env)).state, 'confirmed');
-  assert.equal((await confirm(post('confirm', confirmBody, { cookie }), env, dataset)).status, 200, 'a second click returns the same confirmation');
+  assert.equal((await confirm(post('confirm', confirmBody, { cookie }), env, dataset, confirmedAt)).status, 200, 'a second click returns the same confirmation');
   assert.equal(db.prepare("SELECT count(*) AS n FROM signoffs WHERE kind='confirm'").get().n, 1);
   // A redrawn stanza reopens the dasakam; the old confirmation no longer counts.
   record(db, 2, 'redraw', 'v001');
   assert.deepEqual([(await state(env)).signoff, (await state(env)).confirmation], [null, null]);
-  assert.equal((await confirm(post('confirm', confirmBody, { cookie }), env, dataset)).status, 409);
+  assert.equal((await confirm(post('confirm', confirmBody, { cookie }), env, dataset, confirmedAt)).status, 409);
 });
 
 test('sign-off, confirm and the captain key stay behind the passphrase lock', async () => {

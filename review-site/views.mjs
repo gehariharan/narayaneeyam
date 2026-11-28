@@ -82,7 +82,7 @@ function textBlock(row, awaiting) {
   const sanskrit = present(row.sanskrit) ? `<p class="sanskrit" lang="sa">${escapeHtml(row.sanskrit.trim())}</p>` : '<p class="text-missing">Sanskrit text missing</p>';
   const transliteration = present(row.transliteration) ? `<p class="transliteration" lang="sa-Latn">${escapeHtml(row.transliteration.trim())}</p>` : '<p class="text-missing">Transliteration missing</p>';
   const notes = `${row.commentaryTruncated ? '<p class="text-missing">Commentary cut off - full text pending</p>' : ''}${row.commentaryUnchecked ? '<p class="text-missing">Commentary source not yet checked</p>' : ''}`;
-  const commentary = present(row.commentary) ? `<p class="commentary">${escapeHtml(row.commentary)}</p>${notes}` : `<p class="text-missing">${awaiting ? 'Commentary not yet available' : 'Commentary missing'}</p>`;
+  const commentary = present(row.commentary) ? `<p class="commentary">${escapeHtml(row.commentary)}</p>${notes}` : `<p class="text-missing">${awaiting || row.commentaryPending ? 'Commentary not yet available' : 'Commentary missing'}</p>`;
   return `<div class="text"><div class="meaning"><span class="label">Commentary</span>${commentary}</div><div class="verse"><span class="label">Stanza</span>${sanskrit}${transliteration}</div></div>`;
 }
 function studioDetails(row, images, live, awaiting) {
