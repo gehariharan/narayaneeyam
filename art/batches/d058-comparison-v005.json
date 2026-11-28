@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "daskam_id": 58,
+  "description": "Ten mapped D058 landscape candidates pinned to native versions and checksums for unapproved review; v004 selects S009 v004 after the localized right-thumb correction.",
+  "review_notice": "Independent Review C passed all ten exact selected landscape candidate hashes against final plan SHA-256 f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64. Every stanza is shown beside its mapped source photo; the six caption/photo deviations are disclosed in the plan and review report. S009 v004 includes one localized right-thumb correction and passed the same review. Human-skin readings and image-specific observations remain in the reports. All artwork is unapproved comparison material; publication is not art approval. Portraits remain paused.",
+  "review_status": "needs-review",
+  "visual_review_status": "Independent Review C individually inspected all ten exact selected candidates at native resolution and focused detail, compared each to its mapped photo and final plan, and passed all ten against the amended Krishna and series contracts. Exact candidate checksums and per-image review times are recorded in art/reviews/visual-reviews.json and art/reviews/d058-independent-review-c-v001.md. Artwork remains unapproved.",
+  "source_mapping_sha256": "49754e97d189fef635f66b0e17896c1a77a94b541bf9d1f3c7bfadfb7d4643b8",
+  "candidate_history": "art/batches/d058-candidate-versions-v005.json",
+  "candidate_status": "Independent Review C passed all ten selected exact native landscape checksums against final plan SHA-256 f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64. S009 v004 is the selected blue-corrected and right-thumb-corrected image; its skin patch medians B-R 50, 69, 56, 70 and the visible five-digit hand count are disclosed. All candidates remain unapproved.",
+  "artwork_approval": "not-approved",
+  "plan_sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64",
+  "independent_review_reports": [
+    {
+      "id": "d058-independent-review-a-v001",
+      "path": "art/reviews/d058-independent-review-a-v001.md",
+      "sha256": "80b4f10980ac8c49777deab70c211d9daef1025e8d52c5db5ce3972a6566a4cd",
+      "reviewed_at": "2026-11-28T07:30:06Z",
+      "status": "historical-prior-plan-not-current-clearance"
+    },
+    {
+      "id": "d058-independent-review-b-v001",
+      "path": "art/reviews/d058-independent-review-b-v001.md",
+      "sha256": "26c4a624f172286e0ab83da392d39373e83114962730aa2f1e88ac342dcdf245",
+      "reviewed_at": "2026-11-28T07:55:12Z",
+      "status": "historical-prior-plan-not-current-clearance"
+    },
+    {
+      "id": "d058-independent-review-c-v001",
+      "path": "art/reviews/d058-independent-review-c-v001.md",
+      "sha256": "20d4806ebb6dd9b7ce2ad31c09f005f0dfe13cf54a5dede176525e1b6c8e3560",
+      "reviewed_at_range": "2026-11-28T20:16:52Z/2026-11-28T20:17:55Z",
+      "outcome": "pass",
+      "candidate_count": 10
+    }
+  ],
+  "rows": [
+    {
+      "n": 1,
+      "concept_id": "d058-s001",
+      "scene": "A quiet, spacious forest scene of play and grazing, with the cattle drifting farther into the grove.",
+      "reference": {
+        "file": "intake/D058/001.jpg",
+        "sha256": "382c6c53337bd306e7bfc2120c90f500e57dbbcb1b15347998d14042f5305d1f",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d058/s001/landscape/candidate-v003.png",
+        "sha256": "e0fc6fc80a1cba3cd2ea93d134203f998cda848b03009e966d1dd5e9111cc89d",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "candidate_status": "Producer review uncertain: Krishna blue-minus-red 70; sampled gopa skin R-minus-B 89–107; left/rear visible foot shows five toe tips, but right/front profile exposes only three distinct toe forms and the remaining toes are occluded, so a five-toe count is unconfirmed. Independent exact-checksum review pending; artwork unapproved. Independent Review C passed exact SHA-256 e0fc6fc80a1cba3cd2ea93d134203f998cda848b03009e966d1dd5e9111cc89d at 2026-11-28T20:16:52Z under plan f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64; artwork remains unapproved.",
+      "producer_review": {
+        "role": "producer",
+        "outcome": "uncertain",
+        "path": "art/reviews/d058-s001-landscape-v003-producer.md",
+        "sha256": "10480a3767f5685de2bf59e7f9dba35d7921b46d01615cbc63b82dd36a4dc826"
+      },
+      "prior_plan_independent_review": {
+        "review_id": "d058-independent-review-a-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-a-v001.md",
+        "report_sha256": "80b4f10980ac8c49777deab70c211d9daef1025e8d52c5db5ce3972a6566a4cd",
+        "reviewed_at": "2026-11-28T07:30:06Z"
+      },
+      "independent_review": {
+        "review_id": "d058-independent-review-c-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-c-v001.md",
+        "report_sha256": "20d4806ebb6dd9b7ce2ad31c09f005f0dfe13cf54a5dede176525e1b6c8e3560",
+        "reviewed_at": "2026-11-28T20:16:52Z",
+        "candidate_sha256": "e0fc6fc80a1cba3cd2ea93d134203f998cda848b03009e966d1dd5e9111cc89d",
+        "plan_sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+      }
+    },
+    {
+      "n": 2,
+      "concept_id": "d058-s002",
+      "scene": "A still herd seeks shade in a dry summer forest.",
+      "reference": {
+        "file": "intake/D058/002.jpg",
+        "sha256": "e8c77cda845e9e9680cee504fef1069abaab3f03e65cdfc8dac00a5dfbf51dd7",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d058/s002/landscape/candidate-v001.png",
+        "sha256": "02e7d70dfa63c8fb01234c03f894499f1a33295448c97ef0ed026a6a86aff0eb",
+        "version": "v001",
+        "label": "Landscape candidate v001",
+        "displayLabel": "Landscape candidate v001",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "candidate_status": "Producer review pass: cattle-only scene; enlarged individual cattle inspection found coherent distinct bodies and limbs; no human/deity contract applies. Independent exact-checksum review pending; artwork unapproved. Independent Review C passed exact SHA-256 02e7d70dfa63c8fb01234c03f894499f1a33295448c97ef0ed026a6a86aff0eb at 2026-11-28T20:16:58Z under plan f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64; artwork remains unapproved.",
+      "producer_review": {
+        "role": "producer",
+        "outcome": "pass",
+        "path": "art/reviews/d058-s002-landscape-v001-producer.md",
+        "sha256": "d6826dc98e55f64680554579f5028378668921aaf953b8cf53304aa9f1daf290"
+      },
+      "prior_plan_independent_review": {
+        "review_id": "d058-independent-review-a-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-a-v001.md",
+        "report_sha256": "80b4f10980ac8c49777deab70c211d9daef1025e8d52c5db5ce3972a6566a4cd",
+        "reviewed_at": "2026-11-28T07:30:06Z"
+      },
+      "independent_review": {
+        "review_id": "d058-independent-review-c-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-c-v001.md",
+        "report_sha256": "20d4806ebb6dd9b7ce2ad31c09f005f0dfe13cf54a5dede176525e1b6c8e3560",
+        "reviewed_at": "2026-11-28T20:16:58Z",
+        "candidate_sha256": "02e7d70dfa63c8fb01234c03f894499f1a33295448c97ef0ed026a6a86aff0eb",
+        "plan_sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+      }
+    },
+    {
+      "n": 3,
+      "concept_id": "d058-s003",
+      "scene": "Krishna finds the lost herd as fire begins to encircle the Munja forest.",
+      "reference": {
+        "file": "intake/D058/003.jpg",
+        "sha256": "0bb096a705644713e801d228fe2ef45640e0d19fb245e258d2d93be2ed666d05",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d058/s003/landscape/candidate-v004.png",
+        "sha256": "4697e59e1a410138ef23c286780e9f78beb5400a2f75e3fff0bfd674d8204af2",
+        "version": "v004",
+        "label": "Landscape candidate v004",
+        "displayLabel": "Landscape candidate v004",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "candidate_status": "Producer review pass: Krishna skin B-minus-R 60; sampled gopa skin R-minus-B 92–110; open Krishna hand shows thumb plus four fingers; visible feet show five toes. Independent exact-checksum review pending; artwork unapproved. Independent Review C passed exact SHA-256 4697e59e1a410138ef23c286780e9f78beb5400a2f75e3fff0bfd674d8204af2 at 2026-11-28T20:17:05Z under plan f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64; artwork remains unapproved.",
+      "producer_review": {
+        "role": "producer",
+        "outcome": "pass",
+        "path": "art/reviews/d058-s003-landscape-v004-producer.md",
+        "sha256": "6675bfa77aaf3ee60d46b57b63df02ffbdb70b891cf4aab4131db345248ba2ee"
+      },
+      "prior_plan_independent_review": {
+        "review_id": "d058-independent-review-a-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-a-v001.md",
+        "report_sha256": "80b4f10980ac8c49777deab70c211d9daef1025e8d52c5db5ce3972a6566a4cd",
+        "reviewed_at": "2026-11-28T07:30:06Z"
+      },
+      "independent_review": {
+        "review_id": "d058-independent-review-c-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-c-v001.md",
+        "report_sha256": "20d4806ebb6dd9b7ce2ad31c09f005f0dfe13cf54a5dede176525e1b6c8e3560",
+        "reviewed_at": "2026-11-28T20:17:05Z",
+        "candidate_sha256": "4697e59e1a410138ef23c286780e9f78beb5400a2f75e3fff0bfd674d8204af2",
+        "plan_sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+      }
+    },
+    {
+      "n": 4,
+      "concept_id": "d058-s004",
+      "scene": "The cowherds and cattle seek Krishna's refuge as fire blocks the forest paths.",
+      "reference": {
+        "file": "intake/D058/004.jpg",
+        "sha256": "dbf57cd16c0450594b67fd8d96e4f57296cf5219d11c8b9b77891d8349d9f780",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d058/s004/landscape/candidate-v003.png",
+        "sha256": "d2f70af151ca7724aae7efe5d87b1dbf64e8776f3b31be2991128aa6f7f12a7a",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "candidate_status": "Producer review uncertain: Krishna skin B-minus-R 102; sampled gopa skin R-minus-B 97, 126, 123, and 134, with three patches above the approximate 120 target. Independent exact-checksum review pending; artwork unapproved. Independent Review C passed exact SHA-256 d2f70af151ca7724aae7efe5d87b1dbf64e8776f3b31be2991128aa6f7f12a7a at 2026-11-28T20:17:12Z under plan f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64; artwork remains unapproved.",
+      "producer_review": {
+        "role": "producer",
+        "outcome": "uncertain",
+        "path": "art/reviews/d058-s004-landscape-v003-producer.md",
+        "sha256": "03efec7b3a811b5d990c46c0224157650356c0c47389ce123793b279b236680c"
+      },
+      "prior_plan_independent_review": {
+        "review_id": "d058-independent-review-a-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-a-v001.md",
+        "report_sha256": "80b4f10980ac8c49777deab70c211d9daef1025e8d52c5db5ce3972a6566a4cd",
+        "reviewed_at": "2026-11-28T07:30:06Z"
+      },
+      "independent_review": {
+        "review_id": "d058-independent-review-c-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-c-v001.md",
+        "report_sha256": "20d4806ebb6dd9b7ce2ad31c09f005f0dfe13cf54a5dede176525e1b6c8e3560",
+        "reviewed_at": "2026-11-28T20:17:12Z",
+        "candidate_sha256": "d2f70af151ca7724aae7efe5d87b1dbf64e8776f3b31be2991128aa6f7f12a7a",
+        "plan_sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+      }
+    },
+    {
+      "n": 5,
+      "concept_id": "d058-s005",
+      "scene": "Krishna speaks beneath Bhāṇḍīra's banyan as the cowherds close their eyes.",
+      "reference": {
+        "file": "intake/D058/005.jpg",
+        "sha256": "bd291ef4df303e08cbcc4948b12af15ae181f2d25479fe0fd972c103f1b842ac",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d058/s005/landscape/candidate-v004.png",
+        "sha256": "c8bc5940c82ca9a791ddda12b73bb2d3fcd6f65a40df77c876170f971abf2a1d",
+        "version": "v004",
+        "label": "Landscape candidate v004",
+        "displayLabel": "Landscape candidate v004",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "candidate_status": "Producer review uncertain: Krishna skin B-minus-R 79; sampled gopa skin R-minus-B 121, 125, 122, and 126, marginally above the approximate 120 target. Forehead is plain. Independent exact-checksum review pending; artwork unapproved. Independent Review C passed exact SHA-256 c8bc5940c82ca9a791ddda12b73bb2d3fcd6f65a40df77c876170f971abf2a1d at 2026-11-28T20:17:19Z under plan f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64; artwork remains unapproved.",
+      "producer_review": {
+        "role": "producer",
+        "outcome": "uncertain",
+        "path": "art/reviews/d058-s005-landscape-v004-producer.md",
+        "sha256": "fc174a6070ce319518ea3ef87f8d1b181831bdc1b584503a0e58553d90a37db1"
+      },
+      "prior_plan_independent_review": {
+        "review_id": "d058-independent-review-a-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-a-v001.md",
+        "report_sha256": "80b4f10980ac8c49777deab70c211d9daef1025e8d52c5db5ce3972a6566a4cd",
+        "reviewed_at": "2026-11-28T07:30:06Z"
+      },
+      "independent_review": {
+        "review_id": "d058-independent-review-c-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-c-v001.md",
+        "report_sha256": "20d4806ebb6dd9b7ce2ad31c09f005f0dfe13cf54a5dede176525e1b6c8e3560",
+        "reviewed_at": "2026-11-28T20:17:19Z",
+        "candidate_sha256": "c8bc5940c82ca9a791ddda12b73bb2d3fcd6f65a40df77c876170f971abf2a1d",
+        "plan_sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+      }
+    },
+    {
+      "n": 6,
+      "concept_id": "d058-s006",
+      "scene": "The gopas praise smiling Krishna among summer Pāṭala flowers.",
+      "reference": {
+        "file": "intake/D058/006.jpg",
+        "sha256": "2b0678b00fb5f263a71351f5a61ac791bdb175933ee06830bc4f12b9b56efdcc",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d058/s006/landscape/candidate-v003.png",
+        "sha256": "f9708b23fbe039569a763ffb2b43c7818dff1b4dc76b16e06af3ac07bae46d23",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "candidate_status": "Producer review uncertain: Krishna skin B-minus-R 52; sampled gopa skin R-minus-B 130, 127, and 126. The new lead has a plain forehead. Independent exact-checksum review pending; artwork unapproved. Independent Review C passed exact SHA-256 f9708b23fbe039569a763ffb2b43c7818dff1b4dc76b16e06af3ac07bae46d23 at 2026-11-28T20:17:26Z under plan f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64; artwork remains unapproved.",
+      "producer_review": {
+        "role": "producer",
+        "outcome": "uncertain",
+        "path": "art/reviews/d058-s006-landscape-v003-producer.md",
+        "sha256": "894e2dfbb82d77187a3175348b3f14da85c4e6aa9f19f5302a6d5cab4a01a0d2"
+      },
+      "prior_plan_independent_review": {
+        "review_id": "d058-independent-review-a-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-a-v001.md",
+        "report_sha256": "80b4f10980ac8c49777deab70c211d9daef1025e8d52c5db5ce3972a6566a4cd",
+        "reviewed_at": "2026-11-28T07:30:06Z"
+      },
+      "independent_review": {
+        "review_id": "d058-independent-review-c-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-c-v001.md",
+        "report_sha256": "20d4806ebb6dd9b7ce2ad31c09f005f0dfe13cf54a5dede176525e1b6c8e3560",
+        "reviewed_at": "2026-11-28T20:17:26Z",
+        "candidate_sha256": "f9708b23fbe039569a763ffb2b43c7818dff1b4dc76b16e06af3ac07bae46d23",
+        "plan_sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+      }
+    },
+    {
+      "n": 7,
+      "concept_id": "d058-s007",
+      "scene": "Krishna rests alone beside the Yamuna during the summer.",
+      "reference": {
+        "file": "intake/D058/007.jpg",
+        "sha256": "edd7de98326616faf026a36a5d8b9a9fa05af987e2047646d51c1a0a5b538460",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d058/s007/landscape/candidate-v004.png",
+        "sha256": "0325a172739304c9260f18dfe7b1ab124f093e3d549eb097d8c926e4fa704150",
+        "version": "v004",
+        "label": "Landscape candidate v004",
+        "displayLabel": "Landscape candidate v004",
+        "dimensions_px": "1670x941"
+      },
+      "alternates": [],
+      "candidate_status": "Producer review pass after two crown-only localized edits: Krishna cheek patch RGB (43,65,145), blue-minus-red 102; plain forehead and one simple low smooth band with one upright feather, no tiered crown. Full native image and focused headwear, face, hands, and feet inspected. Independent exact-checksum review of this new version pending; artwork unapproved. Independent Review C passed exact SHA-256 0325a172739304c9260f18dfe7b1ab124f093e3d549eb097d8c926e4fa704150 at 2026-11-28T20:17:34Z under plan f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64; artwork remains unapproved.",
+      "producer_review": {
+        "role": "producer",
+        "outcome": "pass",
+        "path": "art/reviews/d058-s007-landscape-v004-producer.md",
+        "sha256": "4eb0dd06ae28fe6dcbc8b3a8768575799cb382c47cc6705a7a228ec26b847afc"
+      },
+      "prior_independent_review": {
+        "review_id": "d058-independent-review-a-v001",
+        "reviewed_version": "v002",
+        "reviewed_sha256": "66a4da82c77f36ce0f7ab5fc7446b6c41be291664714d2d28f4bf47cd03275d6",
+        "outcome": "needs-fix",
+        "finding": "Tall layered beaded coronet violated the youthful Krishna headwear contract; repaired in v004."
+      },
+      "prior_plan_independent_review": {
+        "review_id": "d058-independent-review-b-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-b-v001.md",
+        "report_sha256": "26c4a624f172286e0ab83da392d39373e83114962730aa2f1e88ac342dcdf245",
+        "reviewed_at": "2026-11-28T07:55:12Z",
+        "candidate_sha256": "0325a172739304c9260f18dfe7b1ab124f093e3d549eb097d8c926e4fa704150"
+      },
+      "independent_review": {
+        "review_id": "d058-independent-review-c-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-c-v001.md",
+        "report_sha256": "20d4806ebb6dd9b7ce2ad31c09f005f0dfe13cf54a5dede176525e1b6c8e3560",
+        "reviewed_at": "2026-11-28T20:17:34Z",
+        "candidate_sha256": "0325a172739304c9260f18dfe7b1ab124f093e3d549eb097d8c926e4fa704150",
+        "plan_sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+      }
+    },
+    {
+      "n": 8,
+      "concept_id": "d058-s008",
+      "scene": "Krishna and the herd shelter in a Govardhana cave during the rains.",
+      "reference": {
+        "file": "intake/D058/008.jpg",
+        "sha256": "1550c7782cb2127e7079120855f3335e25d3871ba6f91379f1e5cbdf9743df99",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d058/s008/landscape/candidate-v003.png",
+        "sha256": "62c528a4037f555995571e4da447403787bec3b412299d0d376519b7e57e2d1a",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "candidate_status": "Producer review uncertain: Krishna skin B-minus-R 88; sampled gopa skin R-minus-B 125, 127, and 126, slightly above the approximate 120 target. Independent exact-checksum review pending; artwork unapproved. Independent Review C passed exact SHA-256 62c528a4037f555995571e4da447403787bec3b412299d0d376519b7e57e2d1a at 2026-11-28T20:17:41Z under plan f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64; artwork remains unapproved.",
+      "producer_review": {
+        "role": "producer",
+        "outcome": "uncertain",
+        "path": "art/reviews/d058-s008-landscape-v003-producer.md",
+        "sha256": "c96b58b378050ae3c7c3926c5c8801069bd132a8a24091316b80dde2d412dd5e"
+      },
+      "prior_plan_independent_review": {
+        "review_id": "d058-independent-review-a-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-a-v001.md",
+        "report_sha256": "80b4f10980ac8c49777deab70c211d9daef1025e8d52c5db5ce3972a6566a4cd",
+        "reviewed_at": "2026-11-28T07:30:06Z"
+      },
+      "independent_review": {
+        "review_id": "d058-independent-review-c-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-c-v001.md",
+        "report_sha256": "20d4806ebb6dd9b7ce2ad31c09f005f0dfe13cf54a5dede176525e1b6c8e3560",
+        "reviewed_at": "2026-11-28T20:17:41Z",
+        "candidate_sha256": "62c528a4037f555995571e4da447403787bec3b412299d0d376519b7e57e2d1a",
+        "plan_sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+      }
+    },
+    {
+      "n": 9,
+      "concept_id": "d058-s009",
+      "scene": "Peacocks and cascading blossoms honor Krishna in a Govardhana cave.",
+      "reference": {
+        "file": "intake/D058/009.jpg",
+        "sha256": "88466c8574c5296264fe6b1fd78f65117a1f3ff1e6ac119e6cd3e2ae201064e6",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d058/s009/landscape/candidate-v004.png",
+        "sha256": "79da4fcbd2e3e0c9abb91af774f832c1be6db1e19f4a295572bbe6511b4b7d90",
+        "version": "v004",
+        "label": "Landscape candidate v004",
+        "displayLabel": "Landscape candidate v004",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "candidate_status": "Producer review pass: four skin-only 20×20 patch medians show Krishna B-R 50 (cheek), 69 (torso), 56 (left forearm), and 70 (right forearm). Enlarged hand crops show four fingers plus a short separate attached side thumb on the right hand; the left hand also shows five digits. Both feet show five toe forms. Amended-plan independent exact-checksum review pending; artwork unapproved. Independent Review C passed exact SHA-256 79da4fcbd2e3e0c9abb91af774f832c1be6db1e19f4a295572bbe6511b4b7d90 at 2026-11-28T20:17:48Z under plan f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64; artwork remains unapproved.",
+      "producer_review": {
+        "role": "producer",
+        "outcome": "pass",
+        "path": "art/reviews/d058-s009-landscape-v004-producer.md",
+        "sha256": "b40aee108756b3558d23c98b791d8f84df65f3332119e36f4fc4b1a03804a088"
+      },
+      "prior_plan_independent_review": {
+        "review_id": "d058-independent-review-a-v001",
+        "outcome": "needs-fix-captain-call",
+        "report": "art/reviews/d058-independent-review-a-v001.md",
+        "report_sha256": "80b4f10980ac8c49777deab70c211d9daef1025e8d52c5db5ce3972a6566a4cd",
+        "finding": "Visible pale gold-white U-shaped forehead mark; no edits authorized pending captain call."
+      },
+      "independent_review": {
+        "review_id": "d058-independent-review-c-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-c-v001.md",
+        "report_sha256": "20d4806ebb6dd9b7ce2ad31c09f005f0dfe13cf54a5dede176525e1b6c8e3560",
+        "reviewed_at": "2026-11-28T20:17:48Z",
+        "candidate_sha256": "79da4fcbd2e3e0c9abb91af774f832c1be6db1e19f4a295572bbe6511b4b7d90",
+        "plan_sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+      }
+    },
+    {
+      "n": 10,
+      "concept_id": "d058-s010",
+      "scene": "Krishna lets the cows graze beside clear water in autumn.",
+      "reference": {
+        "file": "intake/D058/010.jpg",
+        "sha256": "4bb3df3335e07443c7c4d48160fb23e8beca9b55a7b83263351c93ff2d402f8a",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d058/s010/landscape/candidate-v003.png",
+        "sha256": "bcfc865881e20d9f0a161315bf2bff0518f2f79d1f1e0047bc12872906c9c1b5",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1670x941"
+      },
+      "alternates": [],
+      "candidate_status": "Producer review pass after one crown-only localized edit: Krishna cheek patch RGB (52,71,101), blue-minus-red 49; plain forehead and one simple low smooth band with one upright feather, no tiered crown. Full native image and focused headwear, face, hands, and feet inspected. Independent exact-checksum review of this new version pending; artwork unapproved. Independent Review C passed exact SHA-256 bcfc865881e20d9f0a161315bf2bff0518f2f79d1f1e0047bc12872906c9c1b5 at 2026-11-28T20:17:55Z under plan f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64; artwork remains unapproved.",
+      "producer_review": {
+        "role": "producer",
+        "outcome": "pass",
+        "path": "art/reviews/d058-s010-landscape-v003-producer.md",
+        "sha256": "fec593af72ed9df7d01ce7efa9b030bee48f235a836aa13dc93a5add466dd62d"
+      },
+      "prior_independent_review": {
+        "review_id": "d058-independent-review-a-v001",
+        "reviewed_version": "v002",
+        "reviewed_sha256": "37048b271c394fce934daba0da782ff4996f8d84b6121bfdd17087664d1071b1",
+        "outcome": "needs-fix",
+        "finding": "Broad multi-row beaded coronet violated the youthful Krishna headwear contract; repaired in v003."
+      },
+      "prior_plan_independent_review": {
+        "review_id": "d058-independent-review-b-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-b-v001.md",
+        "report_sha256": "26c4a624f172286e0ab83da392d39373e83114962730aa2f1e88ac342dcdf245",
+        "reviewed_at": "2026-11-28T07:55:12Z",
+        "candidate_sha256": "bcfc865881e20d9f0a161315bf2bff0518f2f79d1f1e0047bc12872906c9c1b5"
+      },
+      "independent_review": {
+        "review_id": "d058-independent-review-c-v001",
+        "outcome": "pass",
+        "report": "art/reviews/d058-independent-review-c-v001.md",
+        "report_sha256": "20d4806ebb6dd9b7ce2ad31c09f005f0dfe13cf54a5dede176525e1b6c8e3560",
+        "reviewed_at": "2026-11-28T20:17:55Z",
+        "candidate_sha256": "bcfc865881e20d9f0a161315bf2bff0518f2f79d1f1e0047bc12872906c9c1b5",
+        "plan_sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+      }
+    }
+  ]
+}
