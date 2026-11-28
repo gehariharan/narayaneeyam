@@ -183,9 +183,9 @@ test('the captain key is entered once, remembered in a signed cookie, and confir
   const confirmed = await confirm(post('confirm', confirmBody, { cookie }), env, dataset, confirmedAt);
   assert.equal(confirmed.status, 201);
   const row = db.prepare("SELECT * FROM signoffs WHERE kind='confirm'").get();
-  assert.deepEqual([row.reviewer_name, row.signoff_id, row.created_at], ['Captain', id, '2026-11-28T13:00:00.000Z']);
+  assert.deepEqual([row.reviewer_name, row.signoff_id, row.created_at], ['Captain', id, confirmedAt.toISOString()]);
   assert.equal(row.stanzas, db.prepare("SELECT stanzas FROM signoffs WHERE kind='signoff'").get().stanzas);
-  assert.deepEqual((await state(env)).confirmation, { id: row.id, reviewer: 'Captain', at: '2026-11-28T13:00:00.000Z' });
+  assert.deepEqual((await state(env)).confirmation, { id: row.id, reviewer: 'Captain', at: confirmedAt.toISOString() });
   assert.equal((await progress(env)).state, 'confirmed');
   assert.equal((await confirm(post('confirm', confirmBody, { cookie }), env, dataset, confirmedAt)).status, 200, 'a second click returns the same confirmation');
   assert.equal(db.prepare("SELECT count(*) AS n FROM signoffs WHERE kind='confirm'").get().n, 1);
