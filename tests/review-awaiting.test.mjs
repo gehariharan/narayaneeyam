@@ -7,7 +7,7 @@ import crypto from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
 import { parse as parseYaml } from 'yaml';
 import { renderChapter, renderIndex } from '../review-site/views.mjs';
-import { awaitingIds, awaitingChapter, validateAwaiting, referenceLabel, vettedCommentary } from '../review-site/awaiting.mjs';
+import { awaitingIds, awaitingChapter, validateAwaiting, referenceLabel, vettedCommentary, commentaryGaps } from '../review-site/awaiting.mjs';
 import { latestBatch, withSelection, withUploadStep } from '../review-site/scripts/add-dasakam.mjs';
 import { selectionFiles } from '../review-site/selections.mjs';
 
@@ -226,6 +226,27 @@ test('awaiting chapters are built from content with checked reference-photo deri
   // A dasakam with content left out of the bundle is refused.
   await bundle(root, [], [d15], made, dir);
   await assert.rejects(validateAwaiting(root, dir, { batches: [] }), /do not match/);
+});
+
+test('painted commentary gaps require a recorded missing gap and reuse the awaiting notice', async () => {
+  const { root } = await fixtureRoot();
+  await fs.mkdir(path.join(root, 'content/sources/d050'), { recursive: true });
+  await fs.writeFile(path.join(root, 'content/sources/d050/source.json'), JSON.stringify({ stanza_gaps: {
+    5: { commentary: 'missing' },
+    10: { commentary: 'missing' },
+  } }));
+  const gaps = await commentaryGaps(root, 50);
+  const missing = n => ({ n, commentary_en: '', commentary_source: '' });
+  assert.equal(vettedCommentary(missing(5), 50, gaps['5']), '');
+  assert.equal(vettedCommentary(missing(10), 50, gaps['10']), '');
+  assert.throws(() => vettedCommentary(missing(5), 50), /Unvetted commentary source/);
+  assert.throws(() => vettedCommentary({ n: 5, commentary_en: 'Stale text', commentary_source: '' }, 50, gaps['5']), /Stale commentary gap/);
+  assert.throws(() => vettedCommentary({ n: 5, commentary_en: '', commentary_source: 'intake/D050/photo-captions.txt#5' }, 50, gaps['5']), /Stale commentary gap/);
+
+  const chapter = { id: 50, title: 'Dasakam 50', rows: [5, 10].map(n => ({ n, commentary: vettedCommentary(missing(n), 50, gaps[String(n)]), commentaryPending: true, images: [] })) };
+  const html = renderChapter(chapter, 'fixture', './', false);
+  assert.equal((html.match(/<p class="text-missing">Commentary not yet available<\/p>/g) || []).length, 2);
+  assert.ok(!html.includes('Commentary missing'));
 });
 
 test('awaiting chapters carry truncation flags and a sloka-text-only dasakam builds and validates', async () => {

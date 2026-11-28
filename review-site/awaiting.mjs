@@ -62,8 +62,16 @@ export async function referenceMap(root, id) {
 // numbered #N captions of a Facebook post (facebook-commentary.json#captions.N) or the
 // user-supplied commentary file. Painted chapters require it on every stanza.
 const vettedSource = (source, daskam) => new RegExp(`^(?:intake/D${pad(daskam)}/photo-captions\\.txt|content/sources/d${pad(daskam)}/(?:photo-captions\\.txt|COMMENTRY\\.txt))#\\d+$|^content/sources/d${pad(daskam)}/facebook-commentary\\.json#captions\\.\\d+$`).test(source || '');
-export function vettedCommentary(stanza, daskam) {
+export async function commentaryGaps(root, daskam) {
+  const source = await readJsonIfPresent(path.join(root, `content/sources/d${pad(daskam)}/source.json`));
+  return source?.stanza_gaps || {};
+}
+export function vettedCommentary(stanza, daskam, gap) {
   const chapter = pad(daskam);
+  if (gap?.commentary === 'missing') {
+    if (stanza.commentary_en || stanza.commentary_source) throw new Error(`Stale commentary gap for D${chapter} S${pad(stanza.n)}: commentary is present`);
+    return '';
+  }
   if (!vettedSource(stanza.commentary_source, daskam)) throw new Error(`Unvetted commentary source for D${chapter} S${pad(stanza.n)}: ${stanza.commentary_source || '(missing)'}`);
   if (!stanza.commentary_en) throw new Error(`Missing vetted commentary text for D${chapter} S${pad(stanza.n)}`);
   return stanza.commentary_en;
