@@ -516,7 +516,7 @@ const full56=data.chapters.find(c=>c.id===56);assert.ok(full56);assert.deepEqual
 const content56=JSON.parse(await fs.readFile(new URL('../../content/daskams/d056.json',import.meta.url)));
 const selected56=JSON.parse(await fs.readFile(new URL('../../art/batches/d056-comparison-v001.json',import.meta.url)));
 const provenance56=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
-assert.equal(selected56.rows.length,10);assert.equal(selected56.review_status,'needs-review');assert.ok(full56.reviewNotice.toLowerCase().includes('unapproved'));assert.equal(selected56.artwork_approval,'not-approved');assert.equal(selected56.approval_manifest_updated,false);assert.equal(selected56.portrait_status,'paused');
+assert.equal(selected56.rows.length,10);assert.equal(selected56.review_status,'needs-review');assert.ok(full56.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full56.reviewNotice.toLowerCase().includes('publishing is not art approval'));assert.equal(selected56.artwork_approval,'not-approved');assert.equal(selected56.approval_manifest_updated,false);assert.equal(selected56.portrait_status,'paused');
 for(const row of full56.rows){
  assert.equal(row.commentarySource,`intake/D056/photo-captions.txt#${row.n}`);
  assert.equal(row.commentary,content56.stanzas.find(s=>s.n===row.n).commentary_en);
