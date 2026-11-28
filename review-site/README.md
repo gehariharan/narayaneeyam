@@ -76,7 +76,13 @@ visual review evidence before building, packaging or uploading. See
 [the inspection procedure](../art/reviews/README.md). The exact frozen historical
 collection remains visible as historical review material, including unresolved
 defects and uncertainties; it is not a cleared final set. All new/revised
-selections must have passing inspection evidence. Run `npm test`,
+selections must have passing inspection evidence, except the exact-checksum
+captain exceptions bound in `image-review.mjs` (the D030 S006 exception below and
+seven captain-accepted residuals: D051 S006 v016, D052 S003 v006 and S007 v004,
+D053 S003 v020, D054 S007 v018, D055 S003 v005 and D056 S002 v012). Each pins
+file, version, SHA-256 and plan SHA-256; a match is labelled historical with its
+decision id and disclosed flaw, never a clean pass or final approval, and any
+mismatch falls back to the normal checks. Run `npm test`,
 `npm run art:review:validate`, and (after building)
 `npm run art:review:validate -- --bundle` before publication.
 
@@ -599,8 +605,6 @@ images (69 historical, 176 individually inspected).
 D030 contains ten checksum-pinned landscape candidates paired with their mapped reference photos in `art/batches/d030-comparison-v017.json`, which preserves every v013 image selection except S009. Photos 005 and 006 both map to stanza 5; photo 005 depicts the birth rather than stanza 5, photo 007 depicts Bali's later foot-washing welcome rather than stanza 6, and photo 009 depicts the later cosmic stride rather than stanza 8, so canonical Sanskrit controls each scene. Stanza 10 has no supplied photo, and photo 010 stays mapped to stanza 9. S010 was generated from canonical stanza 10 alone under the pinned plan, before caption #10 was located; caption #10, which follows #9 in the raw 010.jpg section, is shown as stanza 10 commentary only and is consistent with the image. S004 v010 retains one short infant neck strand; S006 v015 reduces Brahma's necklace to one fine strand beneath three plain matching crowns. S008 v007 corrects Shukra and the seated elders to sampled deep muted brown skin below R−B 100 while retaining two-armed blue Vamana, the sacrificial hall, horse and altar. S009 v014, a middle-ground revision of v010 under revised plan SHA-256 `a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041`, shows Bali pouring water downward from a vessel onto Vamana's foot and into the basin while his separate wet hand touches his crown, with no upward or airborne stream. S010 v008 shows Vamana's two visible arms and the water path to Bali and Shiva.
 
 Independent review k preserved nine passes and the S008 v006 needs-fix for orange skin, and independent review l passed the earlier v013 selections; those reports remain as history. A fresh exact-checksum review under the revised plan (`art/reviews/d030-independent-review-ma-v001.md`, `-mb-v001.md`, `-na-v001.md`) passed S001–S005 and S007–S010 and found S006 v015 needs-fix for its central crown inset and plaque. S009 v014 passed with disclosed Bali face R−B 101, arm R−B 100 and vessel-hand patch R−B 119. Per captain decision `d030-s006-leave-as-is-s009-priority` in `art/reviews/d030-captain-decisions.json`, S006 v015 stays selected under a one-image historical publication exception and is labelled historical, not inspected; whether Brahma should appear in S006 remains an open captain question. The S006 v017 and v019 regeneration attempts (batches v015 and v016) are paused, unselected history. No candidate is approved. Portraits are paused.
-
-The review gate also has seven narrowly bound captain-accepted residuals: D051 S006 v016, D052 S003 v006 and S007 v004, D053 S003 v020, D054 S007 v018, D055 S003 v005 and D056 S002 v012. Each exception pins the matte file, version, SHA-256, chapter plan SHA-256, decision id and disclosed flaw in `review-site/image-review.mjs`; a match is labelled historical captain-accepted residual material, never a clean visual pass. A mismatch follows the normal independent review checks. These exceptions do not clear final art approval.
 
 Upload only D030 WebP review derivatives with `node review-site/scripts/upload.mjs --daskam=30` before any serialized Worker deployment.
 ## Dasakam 33
