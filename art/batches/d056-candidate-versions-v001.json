@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "daskam_id": 56,
-  "selection_status": "Ten exact landscape leads are pinned. Five original exact candidates passed independent review A; final leads for S001 and S003–S006 have producer inspections, with measured remaining deviations recorded. Fresh independent review of the final exact set is pending. All artwork remains unapproved.",
+  "selection_status": "Ten exact landscape leads are pinned: S001 v009, S002 v006, S003 v011, S004 v005, S005 v004, S006 v006, S007 v003, S008 v003, S009 v007, S010 v002. Independent review B passed S003 and S007 under its frozen plan. Fresh independent exact-checksum review against the final updated plan is pending for the other eight. All artwork remains unapproved.",
   "candidate_versions": [
     {
       "stanza": 1,
@@ -456,7 +456,7 @@
           "sha256": "e39a40b594b26291fdff2638ebb70c4cb08a330573c0a20c9e775f48cd66c96f"
         }
       ],
-      "disposition": "selected-for-comparison",
+      "disposition": "superseded-unselected",
       "producer_review_status": "independent review A pass for this exact version; artwork remains unapproved"
     },
     {
@@ -1548,7 +1548,7 @@
           "sha256": "e39a40b594b26291fdff2638ebb70c4cb08a330573c0a20c9e775f48cd66c96f"
         }
       ],
-      "disposition": "selected-for-comparison",
+      "disposition": "superseded-unselected",
       "producer_review_status": "Producer review needs-fix; see art/reviews/d056-s001-landscape-v008-producer.md SHA-256 eb94f249e8e23ee5fdaaeddc3742cb547208d82b79793362e8a73f6b6893b79e. Exact independent review pending."
     },
     {
@@ -1826,8 +1826,110 @@
           "sha256": "37dcc3df645770976cfb1bbd4bdb6e0dcf3cb8526bdaa2b61ec7676c896b103f"
         }
       ],
-      "disposition": "selected-for-comparison",
+      "disposition": "superseded-unselected",
       "producer_review_status": "Producer review needs-fix; see art/reviews/d056-s006-landscape-v005-producer.md SHA-256 c62105dd4338bcffddb8161e11075a1b5f112b4f9278036cf55165af77c56cc5. Exact independent review pending."
+    },
+    {
+      "stanza": 1,
+      "concept_id": "d056-s001",
+      "version": "v009",
+      "file": "artifacts/d056/s001/landscape/candidate-v009.png",
+      "sha256": "9aa4a8ac8ff23a3bdd4a0777376ac933a9139f3e982dca63a54ae76d32919ae8",
+      "native_dimensions": "1672x941",
+      "prompt": "artifacts/d056/s001/landscape/prompt-submitted-v009.txt",
+      "prompt_sha256": "329208af49287c7f6afd40c4f68ceaa6da80ac3048614347c2a85173b45bbb61",
+      "call_arguments": "artifacts/d056/s001/landscape/reference-arguments-v009.json",
+      "call_arguments_sha256": "bd7f255e722ba36c9e6cda0f32dcd401d42ce5632e5841cd690af6d4dae9cb89",
+      "provenance": "artifacts/d056/s001/landscape/provenance-v009.json",
+      "provenance_sha256": "a59f6ea8754bd8f2f819d1137ed949cfafef4f2ffabb776af6c403fe2a2a6d03",
+      "references": [
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/artifacts/d056/references/warm-brown/d049-s009-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/intake/D056/001.jpg",
+          "sha256": "66f30b09d05b55f88caf8adb3444665bcc6b85de1f1499e7443385430fcf0e62"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/artifacts/d056/s001/landscape/candidate-v008.png",
+          "sha256": "52b5047875278f86c0fb83493c2a7126544a2ff0df64da01fe536ef0cfb4b338"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        }
+      ],
+      "disposition": "selected-for-comparison",
+      "producer_review_status": "Producer review needs-fix; see art/reviews/d056-s001-landscape-v009-producer-plan-v002.md SHA-256 eb9b103da90f6872ab23d664ee39b6ccea49fed5315a2b35619d97484942a26b. Fresh independent review pending; artwork remains unapproved."
+    },
+    {
+      "stanza": 2,
+      "concept_id": "d056-s002",
+      "version": "v006",
+      "file": "artifacts/d056/s002/landscape/candidate-v006.png",
+      "sha256": "daae8955774bca09ed9e063a0d9e572b2e1086db5ffd0247423c1eb388b01474",
+      "native_dimensions": "1672x941",
+      "prompt": "artifacts/d056/s002/landscape/prompt-submitted-v006.txt",
+      "prompt_sha256": "1cb4f82dda2c472fe33009cb5d886865109d0559c55c338f67e1f4ae799abc73",
+      "call_arguments": "artifacts/d056/s002/landscape/reference-arguments-v006.json",
+      "call_arguments_sha256": "70ee41771bb79a5cbbf462ba4e5f96ad6befe16ffe1f45da1a531f8fd3f5fb6b",
+      "provenance": "artifacts/d056/s002/landscape/provenance-v006.json",
+      "provenance_sha256": "63099cd3da99899f4cd7d2595f2caa5b53f9b5c59a882e7e8baf75b662f25767",
+      "references": [
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/artifacts/d056/references/warm-brown/d049-s009-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/intake/D056/002.jpg",
+          "sha256": "ebf826d890c3de33e96aa4c2aa846eeb0e84cff3da804cf76407aea7c56c6a6b"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/artifacts/d056/s002/landscape/candidate-v005.png",
+          "sha256": "8f7c1d086c9a8cc98c50299accbf9e1e138f0d487ca741ea613464bbabaee7f6"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        }
+      ],
+      "disposition": "selected-for-comparison",
+      "producer_review_status": "Producer review needs-fix; see art/reviews/d056-s002-landscape-v006-producer-plan-v002.md SHA-256 8f38ba31b6ea743b0c90404d9a4a5f570b3c378c855a6cad9b9f40b0abbafa05. Fresh independent review pending; artwork remains unapproved."
+    },
+    {
+      "stanza": 6,
+      "concept_id": "d056-s006",
+      "version": "v006",
+      "file": "artifacts/d056/s006/landscape/candidate-v006.png",
+      "sha256": "0a14f512ded3e1ebfea65f651572482f42f9bec63ed107fe6485ed0bcf587bf0",
+      "native_dimensions": "1671x941",
+      "prompt": "artifacts/d056/s006/landscape/prompt-submitted-v006.txt",
+      "prompt_sha256": "30394074d876f27abf570aa202f506bb9722e69dc46edb6dab9099456d48181b",
+      "call_arguments": "artifacts/d056/s006/landscape/reference-arguments-v006.json",
+      "call_arguments_sha256": "c40e60a2e87b9a108baac525673eb833f34429449f1b45b6f7cdaaf0f87bc24e",
+      "provenance": "artifacts/d056/s006/landscape/provenance-v006.json",
+      "provenance_sha256": "d758e73b7c9bf54472d0adf51fcd954df4ca3a003eaeb7eb82a1180c94fa3cc7",
+      "references": [
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/artifacts/d056/references/warm-brown/d049-s009-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/intake/D056/006.jpg",
+          "sha256": "37dcc3df645770976cfb1bbd4bdb6e0dcf3cb8526bdaa2b61ec7676c896b103f"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/artifacts/d056/s006/landscape/candidate-v005.png",
+          "sha256": "d530df410a68970ca69b1575dadff80720bc22676cbe1fc142e6c84334834f48"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/11/narayaneeyam/artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        }
+      ],
+      "disposition": "selected-for-comparison",
+      "producer_review_status": "Producer review needs-fix; see art/reviews/d056-s006-landscape-v006-producer-plan-v002.md SHA-256 cf986f4c1098478655e4d976024466223fcd25fe99026b5fe85ba52834274165. Fresh independent review pending; artwork remains unapproved."
     }
   ]
 }
