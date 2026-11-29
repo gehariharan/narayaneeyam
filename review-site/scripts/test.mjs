@@ -35,6 +35,27 @@ import { verifyLivePages } from './verify-live-pages.mjs';
   assert.equal(reviewFor(exactD094,d094Image).label,"Historical review material — not cleared for final publication. Captain-accepted residual per decision d094-s4-captain-pick: Bhattathiri's skin reads copper-orange, Brahma wears tall jewel-set crowns with heavy ornaments and small U marks on his three foreheads, and Bhagwan's tiered crown is oversized.");
   const mismatchD094=structuredClone(d094);mismatchD094.rows[0].matte.sha256='6a7ada4a8b8d95cddb3d3475b28910647699b1edc7e70316230489fa2fe0ccd9';
   await assert.rejects(validateSelections(root,[mismatchD094]),/Missing or stale visual inspection: 94\/4\/matte\/v005/);
+  const orangeResiduals=[
+   [17,1,'artifacts/d017/s001/landscape/candidate-v006.png','v006','ec84bdf3a0292385e8927c2aaeb881cb8e26dca51d689f1297f814a9385d0fa9','923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807','d017-orange-stanzas-call',"Suruchi's skin reads orange/copper and Suniti's is above the warm-brown limit"],
+   [17,2,'artifacts/d017/s002/landscape/candidate-v006.png','v006','049220838ffe363dc4b54d95a79a557c8e4c51c56fb8e195e4ff88041797fa5e','923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807','d017-orange-stanzas-call',"Suruchi's and Uttanapada's skin reads orange/copper"],
+   [17,5,'artifacts/d017/s005/landscape/candidate-v005.png','v005','8c92196ac93a5d1565c079f8cc7a030f738ee199637cbbd0033c8fd9a3fe76d5','923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807','d017-orange-stanzas-call',"Dhruva's skin reads orange/copper and he has a white U-shaped forehead mark; raised-foot toe count is ambiguous"],
+   [17,6,'artifacts/d017/s006/landscape/candidate-v003.png','v003','4e7c74d0d24591cb83800be4866389a91d4031035ed7336e6b27342f0bc9c2fd','923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807','d017-orange-stanzas-call',"Dhruva's skin reads orange/copper"],
+   [17,7,'artifacts/d017/s007/landscape/candidate-v003.png','v003','bfd47bd5f3435feee99f301c3fa607b21057d45aa4d66394ee103bf0b81c7d82','923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807','d017-orange-stanzas-call','the planned Garuda is absent from the scene'],
+   [17,10,'artifacts/d017/s010/landscape/candidate-v003.png','v003','844c1342200f35fabddbbaeac1d6c07ff44399702f4b331637b7dc79ed39399a','923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807','d017-orange-stanzas-call',"Dhruva's skin reads orange/copper and Kubera has a red forehead mark"],
+   [16,1,'artifacts/d016/s001/landscape/candidate-v005.png','v005','3833e1ddc499f1d22e007b9c0a7ae4bcbec269e4acacdcbd97d4865d09729308','80bd702b43a31b67ecc9ea873c0c1cd606a1353c68e4c4789a6a7d41d67a980f','d016-orange-stanzas-call',"Daksha's and Prasuti's skin reads orange/copper; Daksha's open-hand digit count is uncertain"],
+   [16,8,'artifacts/d016/s008/landscape/candidate-v004.png','v004','86b536c324aca952c0f0e2e8a4fdb3692d1d4045ac140fd3cc87fbb55a8190ff','80bd702b43a31b67ecc9ea873c0c1cd606a1353c68e4c4789a6a7d41d67a980f','d016-orange-stanzas-call',"Indra's and Urvashi's skin reads orange/copper; the vision link to Krishna is less explicit than planned"],
+   [16,9,'artifacts/d016/s009/landscape/candidate-v005.png','v005','b65e9f036bc1392f791668050d2827c353caf3ee138c98d56db9209d1d18ead4','80bd702b43a31b67ecc9ea873c0c1cd606a1353c68e4c4789a6a7d41d67a980f','d016-orange-stanzas-call',"Sati's and Daksha's skin reads orange/copper, especially Sati's"],
+   [16,10,'artifacts/d016/s010/landscape/candidate-v003.png','v003','fafe7aced43f9e4045a2eb845de4cd366b293eb72bdc20c3803b880a3c9d70d7','80bd702b43a31b67ecc9ea873c0c1cd606a1353c68e4c4789a6a7d41d67a980f','d016-orange-stanzas-call',"the priest's skin reads orange/copper"]
+  ];
+  for(const [chapter,sloka,file,version,sha256,plan_sha256,decision_id,flaw] of orangeResiduals){
+   const fixture={daskam_id:chapter,plan_sha256,rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: ${chapter}\\/${sloka}\\/matte\\/${version}`));
+  }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
 // Test source import with the generated data replaced so Node requires no JSON import attribute.
