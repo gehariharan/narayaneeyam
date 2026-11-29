@@ -57,6 +57,7 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: ${chapter}\\/${sloka}\\/matte\\/${version}`));
   }
   const newlyAcceptedResiduals=[
+   [15,1,'artifacts/d015/s001/landscape/candidate-v010.png','v010','8102bec4089873b15966a8a7eb13292d756fec5ed0a4466ce730d50713fd604d','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','skin-forehead-standing-rule-20261129',"Devahuti's skin reads orange"],
    [15,2,'artifacts/d015/s002/landscape/candidate-v004.png','v004','9f7b579d5887f606886500d96fbd8b31b13243fb6013477d3a3436592f496b13','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call',"Devahuti's skin reads orange"],
    [15,3,'artifacts/d015/s003/landscape/candidate-v004.png','v004','60a0332aaaf3ce7f218e0c2839fe15ac60f48bd59d04c0f5ccb33639b9ce6801','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call',"Devahuti's skin reads orange"],
    [15,4,'artifacts/d015/s004/landscape/candidate-v004.png','v004','530f718d9fb5218c4fd87f899018a897b5c452b0f41560b9fc5488e7d1228858','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call',"Devahuti's skin reads copper; Vishnu wears a tall tiered crown and a white/red forehead mark; Devahuti's joined thumbs overlap"],
@@ -65,6 +66,7 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    [15,9,'artifacts/d015/s009/landscape/candidate-v003.png','v003','0b31b8021fb857775d816d14ec3d2636d16ca69078882e70ee0372abf2ffcfdb','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call',"Devahuti's skin reads orange/copper and she wears a bindi"],
    [15,10,'artifacts/d015/s010/landscape/candidate-v003.png','v003','88b793d4b0776d18e3389357100c4107669732d352fa64e5611a54457145af01','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call','Krishna has a small pale fleck below his U namam and wears a tall tiered crown'],
    [18,9,'artifacts/d018/s009/landscape/candidate-v004.png','v004','b73ee1c0b7b9a9acf4b3d22882848eff7db33c15029baa48ed92dc692e03d5e2','a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083','skin-forehead-standing-rule-20261129',"Prthu's bare upper arm reads red-copper"],
+   [18,8,'artifacts/d018/s008/landscape/candidate-v003.png','v003','2586270bae41a0b5ec1f4b6000f8149427447e381af3961db3dcda29f356ce5c','a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083','skin-forehead-standing-rule-20261129',"a pale vertical mark on Brahma's forehead"],
    [18,10,'artifacts/d018/s010/landscape/candidate-v004.png','v004','869c3667491400c8b2705ae8a57eab2321ef46763127111e629549573b61ba57','a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083','skin-forehead-standing-rule-20261129',"a pale-gold vertical stroke on Prthu's forehead"]
   ];
   for(const [chapter,sloka,file,version,sha256,plan_sha256,decision_id,flaw] of newlyAcceptedResiduals){
