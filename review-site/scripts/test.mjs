@@ -136,7 +136,7 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// D016 and D017, plus D030 S006 v015, D052, D055, and D094 S004 v005 include exact captain-accepted historical selections.
+// D015, D016 and D017, plus D030 S006 v015, D052, D055, and D094 S004 v005 include exact captain-accepted historical selections.
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,101);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-101);
 const d11=data.chapters.find(c=>c.id===11);
