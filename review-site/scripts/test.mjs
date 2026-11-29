@@ -28,6 +28,13 @@ import { verifyLivePages } from './verify-live-pages.mjs';
   assert.equal(reviewFor(exact,image).label,'Historical review material — not cleared for final publication. Captain-accepted residual per decision d052-s10-call: small orange fleck at Krishna\'s temple under the headband, and Brahma\'s complexion reads orange rather than rose-ochre.');
   const mismatch=structuredClone(batch);mismatch.rows[0].matte.sha256='c53dc52052dbfcfa22819ec236c2198a844ecb4cc33e3131ab5a5cdcaed6fc40';
   await assert.rejects(validateSelections(root,[mismatch]),/Missing or stale visual inspection: 52\/10\/matte\/v010/);
+  const d094={daskam_id:94,plan_sha256:'124a40cd8e415b2e672f894285d3a4ed89fffd212a815022fd53e1aef9cf7253',rows:[{n:4,matte:{role:'matte',file:'artifacts/d094/s004/landscape/candidate-v005.png',version:'v005',sha256:'5a7ada4a8b8d95cddb3d3475b28910647699b1edc7e70316230489fa2fe0ccd9'}}]};
+  const exactD094=await validateSelections(root,[d094]);
+  const d094Image=exactD094.images[0];
+  assert.equal(reviewFor(exactD094,d094Image).status,'historical');
+  assert.equal(reviewFor(exactD094,d094Image).label,"Historical review material — not cleared for final publication. Captain-accepted residual per decision d094-s4-captain-pick: Bhattathiri's skin reads copper-orange, Brahma wears tall jewel-set crowns with heavy ornaments and small U marks on his three foreheads, and Bhagwan's tiered crown is oversized.");
+  const mismatchD094=structuredClone(d094);mismatchD094.rows[0].matte.sha256='6a7ada4a8b8d95cddb3d3475b28910647699b1edc7e70316230489fa2fe0ccd9';
+  await assert.rejects(validateSelections(root,[mismatchD094]),/Missing or stale visual inspection: 94\/4\/matte\/v005/);
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
 // Test source import with the generated data replaced so Node requires no JSON import attribute.
