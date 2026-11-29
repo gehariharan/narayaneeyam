@@ -1,13 +1,35 @@
-import { validateBundle } from '../image-review.mjs';
+import { validateBundle, validateSelections, reviewFor } from '../image-review.mjs';
 import { validateAwaiting } from '../awaiting.mjs';
 import { loadSelections, selectedImages } from '../selections.mjs';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
 import { renderChapter, renderIndex, chapterSlug } from '../views.mjs';
 import { createServer } from 'node:http';
 import { verifyLivePages } from './verify-live-pages.mjs';
+// Exact captain-accepted residual matching is exercised against an isolated fixture,
+// so this focused regression does not depend on gitignored candidate assets.
+{
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  const batch={daskam_id:52,plan_sha256:'0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0',rows:[{n:10,matte:{role:'matte',file:'artifacts/d052/s010/landscape/candidate-v010.png',version:'v010',sha256:'b53dc52052dbfcfa22819ec236c2198a844ecb4cc33e3131ab5a5cdcaed6fc40'}}]};
+  const exact=await validateSelections(root,[batch]);
+  const image=exact.images[0];
+  assert.equal(reviewFor(exact,image).status,'historical');
+  assert.equal(reviewFor(exact,image).label,'Historical review material — not cleared for final publication. Captain-accepted residual per decision d052-s10-call: small orange fleck at Krishna\'s temple under the headband, and Brahma\'s complexion reads orange rather than rose-ochre.');
+  const mismatch=structuredClone(batch);mismatch.rows[0].matte.sha256='c53dc52052dbfcfa22819ec236c2198a844ecb4cc33e3131ab5a5cdcaed6fc40';
+  await assert.rejects(validateSelections(root,[mismatch]),/Missing or stale visual inspection: 52\/10\/matte\/v010/);
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
 // Test source import with the generated data replaced so Node requires no JSON import attribute.
 await validateBundle(fileURLToPath(new URL('../..',import.meta.url)), fileURLToPath(new URL('../../artifacts/review-site',import.meta.url)));
 const data=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/data.json',import.meta.url)));
