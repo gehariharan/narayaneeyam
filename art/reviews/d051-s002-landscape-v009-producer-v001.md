@@ -1,0 +1,24 @@
+# D051 S002 landscape candidate v009 producer review
+
+- Review time: 2026-11-27T22:45:34Z.
+- Exact candidate: `artifacts/d051/s002/landscape/candidate-v009.png`.
+- SHA-256: `d67681f39b09760d88b850b7cde07c8e192b27c10ded3359aae2cce6098c4a5e`.
+- Native dimensions: 1670x942 PNG.
+- Reference: `intake/D051/002.jpg`, SHA-256 `ec98f65692f65621385eec8cef2e25399944dff3f43e77cda9384b61cb11f008`.
+- Method: full native-resolution inspection plus individual focused crops of Krishna's face and torso, both hands, feet, path footprints, sages' hands and feet, and the reference photo.
+- Plan and character contracts inspected: `art/plans/d051.json`, `art/bible/series.json`, `art/bible/characters/krishna-vrindavan-youth/character.json`, and `art/bible/characters/sages/character.json`.
+- Contract SHA-256 values: plan `6f4407e9b26f8a27cf6727bbe5c7172c73838ae86de524481bbaa0c2acae9796`; series `cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa`; Krishna `bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d`; sages `4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c`.
+- Full view shows one youthful Krishna walking with a herd, three distinct kneeling sages, and the planned dust-gathering, forehead-touching and rejoicing actions.
+- The captioned source photo shows Krishna with cattle but no sages; the planned canonical sages are added in the candidate as disclosed in the map.
+- Krishna has one head, two attached arms, two legs, a low gold band and one upright feather; no duplicated or fused person is visible.
+- Enlarged crops show four fingers and a thumb on each relaxed hand; both feet show five toes.
+- The sages' overlapping cupped hands, raised palms, forehead-touching hand and visible feet show no extra or malformed digits; perspective hides some fingers naturally.
+- The cattle are separate figures with coherent bodies and legs; no text, signature, logo, watermark, beam, ray or shaft is visible.
+- Krishna skin-only 32x32 sample at (980,180) has median RGB 59,81,129, B-R 70, consistent with deep indigo-blue.
+- Three sage skin-only 32x32 sample medians are RGB 180,112,60 (R-B 120), 183,116,64 (R-B 119), and 179,116,63 (R-B 116); they read as brown, with the left sample at the approximate guide boundary.
+- A faint narrow desaturated vertical stroke remains below the low band and above the brows; I cannot confidently distinguish a mark from mural texture or highlight, so the captain's existing rule question remains unresolved.
+- The five visible path footprints still appear to be the same foot, with the toe cluster on the same side in each print; they point up the path toward Krishna although he faces and walks toward the viewer. The attempted alternation did not appear in this version.
+- Krishna's orange shawl is more saturated than the contracted muted red-orange.
+- Outcome: uncertain.
+- Findings: forehead-stroke interpretation remains uncertain, and the footprints retain the same-foot orientation despite the single directed revision.
+- No more S002 generation is planned under the current direction; candidate remains unapproved and is pending targeted independent exact-checksum review.
