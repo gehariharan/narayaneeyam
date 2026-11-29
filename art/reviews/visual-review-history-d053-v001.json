@@ -1,0 +1,741 @@
+{
+  "schema_version": 1,
+  "chapter": 53,
+  "archive_reason": "Prior duplicate records for identical image identities are retained here because the active review validator requires one active record per exact image identity. No evidence is deleted.",
+  "records": [
+    {
+      "chapter": 53,
+      "sloka": 9,
+      "role": "producer",
+      "file": "artifacts/d053/s009/landscape/candidate-v002.png",
+      "version": "v002",
+      "sha256": "54b83f83ac7e4b2ab79b2c322f915b6e88d787f8b8baed2bb3656430fb9377a7",
+      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
+      "inspected_at": "2026-11-26T21:29:24Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Review against the final D053 stanza plan, series visual contract, and listed shared or scene-specific character sheets. Ordinary figures are checked for connected two-arm/two-leg anatomy; youthful Krishna follows the shared bare-forehead and deep indigo-blue contract.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "aa55dcb585e40c09d88e009d46afc7db829d46a06e3060c7c710a3397aae480d"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s009-landscape-v002-producer-review-v001.md",
+          "sha256": "cb27d980cc92eb8b4c7a3424f0803d8639e0f61e9704ea4a6c5481a9b8faf278"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Four boys carry fruit toward the village; their full bodies and feet remain in frame, with fruit loads visibly connected to hands and baskets. The enlarged foot crop shows toes without clipping. Compared with intake/D053/009.jpg."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Inspected full native image and focused details for connected limbs, object contact, proportions, and separated figures/animals."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Inspected visible faces individually at native resolution and in focused crops; no malformed face identified."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No unintended duplicate person or fused figure identified in the selected frame."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark identified in the selected candidate."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "boy 1 RGB 176,100,60 R-B 116; boy 2 RGB 179,104,61 R-B 118; boy 3 RGB 186,102,55 R-B 131; boy 4 RGB 182,101,54 R-B 128; Krishna RGB 70,80,159 B-R 89"
+        }
+      },
+      "findings": [],
+      "disclosed_deviations": [
+        "Skin-only face patch R-B readings for the four boys are 110, 122, 128 and 122; Krishna face B-R 89. Three boy samples exceed the approximate warm-skin target. Earlier v001 had clipped feet and stronger orange skin; selected v002 corrects the crop but retains the measured palette deviation."
+      ],
+      "notes": "Producer review only; candidate remains unapproved. Independent exact-checksum review is pending."
+    },
+    {
+      "chapter": 53,
+      "sloka": 10,
+      "role": "producer",
+      "file": "artifacts/d053/s010/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "c788e186dba7330079c8385f126b4ab15e6ef86e2aa91513dab713af958706af",
+      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
+      "inspected_at": "2026-11-26T21:29:54Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Review against the final D053 stanza plan, series visual contract, and listed shared or scene-specific character sheets. Ordinary figures are checked for connected two-arm/two-leg anatomy; youthful Krishna follows the shared bare-forehead and deep indigo-blue contract.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "aa55dcb585e40c09d88e009d46afc7db829d46a06e3060c7c710a3397aae480d"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s010-landscape-v003-producer-review-v001.md",
+          "sha256": "59e0b875c66210635f2dffa184c80b68b0d341516cb5db25e5a571f164aeb600"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Six distinct figures greet the brothers at the village threshold, with a fruit bowl carried between adults. The visible greeting hand shows a thumb and four fingers; the boy’s namaste and Balarama’s shoulder contact are connected. Bowl-support hands are partly occluded by the bowl, with no clear anatomy defect. Krishna’s forehead is bare. Compared with intake/D053/010.jpg."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Inspected full native image and focused details for connected limbs, object contact, proportions, and separated figures/animals."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Inspected visible faces individually at native resolution and in focused crops; no malformed face identified."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No unintended duplicate person or fused figure identified in the selected frame."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark identified in the selected candidate."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "left adult RGB 160,92,58 R-B 102; left boy RGB 148,83,53 R-B 95; Balarama RGB 161,92,59 R-B 102; Krishna RGB 61,80,164 B-R 103; right boy RGB 163,94,59 R-B 104; right adult RGB 162,91,59 R-B 103"
+        }
+      },
+      "findings": [],
+      "disclosed_deviations": [
+        "No feet are visible in the waist-up framing. The numbered reference painting depicts a mother offering butter indoors, unlike the #10 caption/canonical welcome and fruit-sharing scene; candidate follows the stanza and caption."
+      ],
+      "notes": "Producer review only; candidate remains unapproved. Independent exact-checksum review is pending."
+    },
+    {
+      "chapter": 53,
+      "sloka": 1,
+      "role": "producer",
+      "file": "artifacts/d053/s001/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "0d7f69c16492c4535fb437dc1ab6eaa794a5d131a3a21f9b7ce759c477429352",
+      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
+      "inspected_at": "2026-11-26T22:35:19Z",
+      "method": "individual-native-resolution plus focused detail crops",
+      "outcome": "pass",
+      "anatomy_basis": "Reviewed against the final D053 plan, series rules and shared or scene-specific character sheets; inspected visible anatomy and continuity against the mapped reference.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "2619ce48aa6bb4e359e2f4ffd6cf5f321871ea1663cde85b09cb363223f8f9e8"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s001-landscape-v008-producer-review-v002.md",
+          "sha256": "859929c318faa2789dbbb444ca52ff0eafd4243b5109564eaefe9aa2a658f605"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Visible open hands and represented limbs were checked in focused native detail crops; no unresolved hand/thumb or attached-limb defect was observed."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Full frame and focused details checked for connected limbs, object contact, proportions and separated figures/animals."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces inspected full-frame and in focused detail crops; no malformed face identified."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No unintended duplicate person or fused figure identified in the selected frame."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark identified."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "pass: Selected v008 was inspected full-frame at native resolution and in focused hand and face/torso crops against intake/D053/001.jpg. Krishna is deep indigo (skin-only 7×7 median RGB 72,86,122; B-R 50), forehead bare, jewelry limited to the simple low band and feather, and the visible open hand has a thumb plus four fingers. Cattle conceal the feet. Producer review only; unapproved; targeted independent exact-checksum review pending."
+        }
+      },
+      "findings": [],
+      "disclosed_deviations": [
+        "No feet are visible by design."
+      ],
+      "notes": "Producer review only; candidate remains unapproved. Targeted independent exact-checksum review is pending."
+    },
+    {
+      "chapter": 53,
+      "sloka": 2,
+      "role": "producer",
+      "file": "artifacts/d053/s002/landscape/candidate-v006.png",
+      "version": "v006",
+      "sha256": "8917c86e5dfd94b9201244d2725e8e59f90e41028368c0826a909fa5e12348c0",
+      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
+      "inspected_at": "2026-11-26T22:35:51Z",
+      "method": "individual-native-resolution plus focused detail crops",
+      "outcome": "pass",
+      "anatomy_basis": "Reviewed against the final D053 plan, series rules and shared or scene-specific character sheets; inspected visible anatomy and continuity against the mapped reference.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "2619ce48aa6bb4e359e2f4ffd6cf5f321871ea1663cde85b09cb363223f8f9e8"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s002-landscape-v006-producer-review-v002.md",
+          "sha256": "e0997d86e7b0752cca5ef72611450340cfe616b9106cec95196d99a998cea186"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Visible open hands and represented limbs were checked in focused native detail crops; no unresolved hand/thumb or attached-limb defect was observed."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Full frame and focused details checked for connected limbs, object contact, proportions and separated figures/animals."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces inspected full-frame and in focused detail crops; no malformed face identified."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No unintended duplicate person or fused figure identified in the selected frame."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark identified."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "pass: Selected v006 was inspected full-frame at native resolution and in focused hand and face/torso crops against intake/D053/002.jpg. Krishna is deep indigo (skin-only 7×7 median RGB 68,80,118; B-R 50), forehead bare, jewelry limited to the simple low band and feather, and the visible open hand has a thumb plus four fingers. Waist-up cattle framing hides lower body and feet. Producer review only; unapproved; targeted independent exact-checksum review pending."
+        }
+      },
+      "findings": [],
+      "disclosed_deviations": [
+        "No feet are visible by design."
+      ],
+      "notes": "Producer review only; candidate remains unapproved. Targeted independent exact-checksum review is pending."
+    },
+    {
+      "chapter": 53,
+      "sloka": 1,
+      "role": "producer",
+      "file": "artifacts/d053/s001/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "0d7f69c16492c4535fb437dc1ab6eaa794a5d131a3a21f9b7ce759c477429352",
+      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
+      "inspected_at": "2026-11-27T21:05:40Z",
+      "method": "full native frame plus focused detail crops at useful magnification",
+      "outcome": "pass",
+      "anatomy_basis": "Reviewed against the final D053 plan, series rules and shared or scene-specific character sheets; inspected visible anatomy and continuity against the mapped reference.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "46422c66015ff0a325f0faf78d73f9aaeefe2f21c6397a2338e720dda64b450b"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s001-landscape-v008-producer-review-v001.md",
+          "sha256": "87ccb40a59767b1233c105608ece42aeabe6259ab7463f153e8a14793bdcdcf1"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Full native frame and focused open-hand crop reviewed against the #1 reference and final plan. Krishna is the sole person, deep indigo (skin-only sample RGB 72,86,122; B-R 50), with bare forehead and the simple low band plus peacock feather. His open hand shows one thumb and four fingers. Cattle hide his lower body and feet. No malformed face, duplicated person, or visible text artifact."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Full native frame and focused open-hand crop reviewed against the #1 reference and final plan. Krishna is the sole person, deep indigo (skin-only sample RGB 72,86,122; B-R 50), with bare forehead and the simple low band plus peacock feather. His open hand shows one thumb and four fingers. Cattle hide his lower body and feet. No malformed face, duplicated person, or visible text artifact."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Full native frame and focused open-hand crop reviewed against the #1 reference and final plan. Krishna is the sole person, deep indigo (skin-only sample RGB 72,86,122; B-R 50), with bare forehead and the simple low band plus peacock feather. His open hand shows one thumb and four fingers. Cattle hide his lower body and feet. No malformed face, duplicated person, or visible text artifact."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Full native frame and focused open-hand crop reviewed against the #1 reference and final plan. Krishna is the sole person, deep indigo (skin-only sample RGB 72,86,122; B-R 50), with bare forehead and the simple low band plus peacock feather. His open hand shows one thumb and four fingers. Cattle hide his lower body and feet. No malformed face, duplicated person, or visible text artifact."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "Full native frame was inspected. No readable text, signature, logo, or watermark was identified."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Full native frame and focused open-hand crop reviewed against the #1 reference and final plan. Krishna is the sole person, deep indigo (skin-only sample RGB 72,86,122; B-R 50), with bare forehead and the simple low band plus peacock feather. His open hand shows one thumb and four fingers. Cattle hide his lower body and feet. No malformed face, duplicated person, or visible text artifact."
+        }
+      },
+      "findings": [
+        "Full native frame and focused open-hand crop reviewed against the #1 reference and final plan. Krishna is the sole person, deep indigo (skin-only sample RGB 72,86,122; B-R 50), with bare forehead and the simple low band plus peacock feather. His open hand shows one thumb and four fingers. Cattle hide his lower body and feet. No malformed face, duplicated person, or visible text artifact."
+      ],
+      "disclosed_deviations": [
+        "Candidate remains unapproved."
+      ],
+      "notes": "Fresh producer review against the final D053 plan hash. Independent exact-checksum review is pending; no art approval."
+    },
+    {
+      "chapter": 53,
+      "sloka": 2,
+      "role": "producer",
+      "file": "artifacts/d053/s002/landscape/candidate-v006.png",
+      "version": "v006",
+      "sha256": "8917c86e5dfd94b9201244d2725e8e59f90e41028368c0826a909fa5e12348c0",
+      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
+      "inspected_at": "2026-11-27T21:06:18Z",
+      "method": "full native frame plus focused detail crops at useful magnification",
+      "outcome": "pass",
+      "anatomy_basis": "Reviewed against the final D053 plan, series rules and shared or scene-specific character sheets; inspected visible anatomy and continuity against the mapped reference.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "46422c66015ff0a325f0faf78d73f9aaeefe2f21c6397a2338e720dda64b450b"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s002-landscape-v006-producer-review-v001.md",
+          "sha256": "fa9f8083ed5d42a4f0ce9c20ccf32fda77bb9146c50acbf0d89090a7a15d6306"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Full native frame and focused open-hand crop reviewed against the #2 reference and final plan. Krishna is the only person; he has deep indigo skin (sample RGB 68,80,118; B-R 50), bare forehead, and the simple low band plus peacock feather. The visible open hand has one thumb and four fingers. Cattle conceal the lower body and feet. No face or limb defect was observed."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Full native frame and focused open-hand crop reviewed against the #2 reference and final plan. Krishna is the only person; he has deep indigo skin (sample RGB 68,80,118; B-R 50), bare forehead, and the simple low band plus peacock feather. The visible open hand has one thumb and four fingers. Cattle conceal the lower body and feet. No face or limb defect was observed."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Full native frame and focused open-hand crop reviewed against the #2 reference and final plan. Krishna is the only person; he has deep indigo skin (sample RGB 68,80,118; B-R 50), bare forehead, and the simple low band plus peacock feather. The visible open hand has one thumb and four fingers. Cattle conceal the lower body and feet. No face or limb defect was observed."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Full native frame and focused open-hand crop reviewed against the #2 reference and final plan. Krishna is the only person; he has deep indigo skin (sample RGB 68,80,118; B-R 50), bare forehead, and the simple low band plus peacock feather. The visible open hand has one thumb and four fingers. Cattle conceal the lower body and feet. No face or limb defect was observed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "Full native frame was inspected. No readable text, signature, logo, or watermark was identified."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Full native frame and focused open-hand crop reviewed against the #2 reference and final plan. Krishna is the only person; he has deep indigo skin (sample RGB 68,80,118; B-R 50), bare forehead, and the simple low band plus peacock feather. The visible open hand has one thumb and four fingers. Cattle conceal the lower body and feet. No face or limb defect was observed."
+        }
+      },
+      "findings": [
+        "Full native frame and focused open-hand crop reviewed against the #2 reference and final plan. Krishna is the only person; he has deep indigo skin (sample RGB 68,80,118; B-R 50), bare forehead, and the simple low band plus peacock feather. The visible open hand has one thumb and four fingers. Cattle conceal the lower body and feet. No face or limb defect was observed."
+      ],
+      "disclosed_deviations": [
+        "Candidate remains unapproved."
+      ],
+      "notes": "Fresh producer review against the final D053 plan hash. Independent exact-checksum review is pending; no art approval."
+    },
+    {
+      "chapter": 53,
+      "sloka": 6,
+      "role": "producer",
+      "file": "artifacts/d053/s006/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "4ac647df42451a948831b35db41d372e7ba8a9020a1363621b558afa542b4cb0",
+      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
+      "inspected_at": "2026-11-27T21:09:00Z",
+      "method": "full native frame plus focused detail crops at useful magnification",
+      "outcome": "uncertain",
+      "anatomy_basis": "Reviewed against the final D053 plan, series rules and shared or scene-specific character sheets; inspected visible anatomy and continuity against the mapped reference.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "46422c66015ff0a325f0faf78d73f9aaeefe2f21c6397a2338e720dda64b450b"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s006-landscape-v005-producer-review-v001.md",
+          "sha256": "22b9824d779c45457272a5c288c7bd88abfbc8f44eacb973d76147b65bd2dd66"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Full native frame and focused both-open-hands and jackal crops reviewed against #6 and the final plan. The two jackals are distinct quadrupeds; Krishna and Balarama each have a visible open hand with one thumb and four fingers; no feet appear. Balarama cheek sample RGB 144,77,37 (R-B 107) and torso RGB 165,87,41 (R-B 124); the torso sample is four above the approximate 120 target, while the full figure reads brown with a mild copper cast. Krishna sample RGB 67,77,155 (B-R 88). Outcome uncertain on the marginal torso sample."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Full native frame and focused both-open-hands and jackal crops reviewed against #6 and the final plan. The two jackals are distinct quadrupeds; Krishna and Balarama each have a visible open hand with one thumb and four fingers; no feet appear. Balarama cheek sample RGB 144,77,37 (R-B 107) and torso RGB 165,87,41 (R-B 124); the torso sample is four above the approximate 120 target, while the full figure reads brown with a mild copper cast. Krishna sample RGB 67,77,155 (B-R 88). Outcome uncertain on the marginal torso sample."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Full native frame and focused both-open-hands and jackal crops reviewed against #6 and the final plan. The two jackals are distinct quadrupeds; Krishna and Balarama each have a visible open hand with one thumb and four fingers; no feet appear. Balarama cheek sample RGB 144,77,37 (R-B 107) and torso RGB 165,87,41 (R-B 124); the torso sample is four above the approximate 120 target, while the full figure reads brown with a mild copper cast. Krishna sample RGB 67,77,155 (B-R 88). Outcome uncertain on the marginal torso sample."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Full native frame and focused both-open-hands and jackal crops reviewed against #6 and the final plan. The two jackals are distinct quadrupeds; Krishna and Balarama each have a visible open hand with one thumb and four fingers; no feet appear. Balarama cheek sample RGB 144,77,37 (R-B 107) and torso RGB 165,87,41 (R-B 124); the torso sample is four above the approximate 120 target, while the full figure reads brown with a mild copper cast. Krishna sample RGB 67,77,155 (B-R 88). Outcome uncertain on the marginal torso sample."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "Full native frame was inspected. No readable text, signature, logo, or watermark was identified."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Full native frame and focused both-open-hands and jackal crops reviewed against #6 and the final plan. The two jackals are distinct quadrupeds; Krishna and Balarama each have a visible open hand with one thumb and four fingers; no feet appear. Balarama cheek sample RGB 144,77,37 (R-B 107) and torso RGB 165,87,41 (R-B 124); the torso sample is four above the approximate 120 target, while the full figure reads brown with a mild copper cast. Krishna sample RGB 67,77,155 (B-R 88). Outcome uncertain on the marginal torso sample."
+        }
+      },
+      "findings": [
+        "Full native frame and focused both-open-hands and jackal crops reviewed against #6 and the final plan. The two jackals are distinct quadrupeds; Krishna and Balarama each have a visible open hand with one thumb and four fingers; no feet appear. Balarama cheek sample RGB 144,77,37 (R-B 107) and torso RGB 165,87,41 (R-B 124); the torso sample is four above the approximate 120 target, while the full figure reads brown with a mild copper cast. Krishna sample RGB 67,77,155 (B-R 88). Outcome uncertain on the marginal torso sample."
+      ],
+      "disclosed_deviations": [
+        "Measured skin patches slightly exceed the approximate R-B 120 target.",
+        "Candidate remains unapproved."
+      ],
+      "notes": "Fresh producer review against the final D053 plan hash. Independent exact-checksum review is pending; no art approval."
+    },
+    {
+      "chapter": 53,
+      "sloka": 7,
+      "role": "producer",
+      "file": "artifacts/d053/s007/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "77a5c04553d16f2d4ca5fb350ae51cba3debd7c4299aa572fa19e8fe2d1b779d",
+      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
+      "inspected_at": "2026-11-27T21:09:26Z",
+      "method": "full native frame plus focused detail crops at useful magnification",
+      "outcome": "uncertain",
+      "anatomy_basis": "Reviewed against the final D053 plan, series rules and shared or scene-specific character sheets; inspected visible anatomy and continuity against the mapped reference.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "46422c66015ff0a325f0faf78d73f9aaeefe2f21c6397a2338e720dda64b450b"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s007-landscape-v005-producer-review-v001.md",
+          "sha256": "74c215b7e66bbe59455bdc982356f546599ee2d0054d8de1d8e695752598f630"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Full native frame and focused Krishna-hand, Varuna face/clothing, and 3× barefoot details reviewed against #7 and the final plan. Varuna has one head, two arms, and a single-tier crown; the two jackals are distinct quadrupeds; Krishna’s open hand shows a thumb and four fingers. Varuna cheek sample RGB 166,93,43 (R-B 123), torso RGB 161,91,44 (R-B 117). The stylized outlines of Varuna’s two visible bare feet overlap the toe forms; I cannot certify five toes on each foot from the focused crop. Outcome uncertain on the marginal cheek sample and toe count."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Full native frame and focused Krishna-hand, Varuna face/clothing, and 3× barefoot details reviewed against #7 and the final plan. Varuna has one head, two arms, and a single-tier crown; the two jackals are distinct quadrupeds; Krishna’s open hand shows a thumb and four fingers. Varuna cheek sample RGB 166,93,43 (R-B 123), torso RGB 161,91,44 (R-B 117). The stylized outlines of Varuna’s two visible bare feet overlap the toe forms; I cannot certify five toes on each foot from the focused crop. Outcome uncertain on the marginal cheek sample and toe count."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Full native frame and focused Krishna-hand, Varuna face/clothing, and 3× barefoot details reviewed against #7 and the final plan. Varuna has one head, two arms, and a single-tier crown; the two jackals are distinct quadrupeds; Krishna’s open hand shows a thumb and four fingers. Varuna cheek sample RGB 166,93,43 (R-B 123), torso RGB 161,91,44 (R-B 117). The stylized outlines of Varuna’s two visible bare feet overlap the toe forms; I cannot certify five toes on each foot from the focused crop. Outcome uncertain on the marginal cheek sample and toe count."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Full native frame and focused Krishna-hand, Varuna face/clothing, and 3× barefoot details reviewed against #7 and the final plan. Varuna has one head, two arms, and a single-tier crown; the two jackals are distinct quadrupeds; Krishna’s open hand shows a thumb and four fingers. Varuna cheek sample RGB 166,93,43 (R-B 123), torso RGB 161,91,44 (R-B 117). The stylized outlines of Varuna’s two visible bare feet overlap the toe forms; I cannot certify five toes on each foot from the focused crop. Outcome uncertain on the marginal cheek sample and toe count."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "Full native frame was inspected. No readable text, signature, logo, or watermark was identified."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Full native frame and focused Krishna-hand, Varuna face/clothing, and 3× barefoot details reviewed against #7 and the final plan. Varuna has one head, two arms, and a single-tier crown; the two jackals are distinct quadrupeds; Krishna’s open hand shows a thumb and four fingers. Varuna cheek sample RGB 166,93,43 (R-B 123), torso RGB 161,91,44 (R-B 117). The stylized outlines of Varuna’s two visible bare feet overlap the toe forms; I cannot certify five toes on each foot from the focused crop. Outcome uncertain on the marginal cheek sample and toe count."
+        }
+      },
+      "findings": [
+        "Full native frame and focused Krishna-hand, Varuna face/clothing, and 3× barefoot details reviewed against #7 and the final plan. Varuna has one head, two arms, and a single-tier crown; the two jackals are distinct quadrupeds; Krishna’s open hand shows a thumb and four fingers. Varuna cheek sample RGB 166,93,43 (R-B 123), torso RGB 161,91,44 (R-B 117). The stylized outlines of Varuna’s two visible bare feet overlap the toe forms; I cannot certify five toes on each foot from the focused crop. Outcome uncertain on the marginal cheek sample and toe count."
+      ],
+      "disclosed_deviations": [
+        "Measured skin patches slightly exceed the approximate R-B 120 target.",
+        "Five-toe count on Varuna’s visible stylized feet is uncertain.",
+        "Candidate remains unapproved."
+      ],
+      "notes": "Fresh producer review against the final D053 plan hash. Independent exact-checksum review is pending; no art approval."
+    },
+    {
+      "chapter": 53,
+      "sloka": 9,
+      "role": "producer",
+      "file": "artifacts/d053/s009/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "7f4e74a96567520b26543bcf34d8738a45e8528d4ed1532b3c640855d92ae635",
+      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
+      "inspected_at": "2026-11-27T21:11:04Z",
+      "method": "full native frame plus focused detail crops at useful magnification",
+      "outcome": "uncertain",
+      "anatomy_basis": "Reviewed against final D053 plan and shared character continuity; visible costume and jewelry were checked against the Krishna contract.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "46422c66015ff0a325f0faf78d73f9aaeefe2f21c6397a2338e720dda64b450b"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s009-landscape-v003-producer-review-v001.md",
+          "sha256": "c21f1b628b79390d26172c405eea845b74e6545924cfeed366dec0c3f44a5846"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Full native frame and focused visible-feet, Krishna-costume, and basket-hand crops reviewed against the corrected #9 reference mapping and final plan. Four boys remain distinct; Krishna has a bare forehead and feather/headband, with no necklace, earrings, or arm bands. Visible feet show five toe shapes. Four boy skin-only 7×7 R-B samples are 126, 122, 124, and 124; each is slightly above the approximate 120 target, though the skin reads brown rather than saturated orange. The numbered picture depicts Krishna among cattle rather than the #9 caption/canonical fruit procession; that mismatch is disclosed, and the candidate follows the caption and canonical text. Outcome uncertain on marginal palette readings."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Full native frame and focused visible-feet, Krishna-costume, and basket-hand crops reviewed against the corrected #9 reference mapping and final plan. Four boys remain distinct; Krishna has a bare forehead and feather/headband, with no necklace, earrings, or arm bands. Visible feet show five toe shapes. Four boy skin-only 7×7 R-B samples are 126, 122, 124, and 124; each is slightly above the approximate 120 target, though the skin reads brown rather than saturated orange. The numbered picture depicts Krishna among cattle rather than the #9 caption/canonical fruit procession; that mismatch is disclosed, and the candidate follows the caption and canonical text. Outcome uncertain on marginal palette readings."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Full native frame and focused visible-feet, Krishna-costume, and basket-hand crops reviewed against the corrected #9 reference mapping and final plan. Four boys remain distinct; Krishna has a bare forehead and feather/headband, with no necklace, earrings, or arm bands. Visible feet show five toe shapes. Four boy skin-only 7×7 R-B samples are 126, 122, 124, and 124; each is slightly above the approximate 120 target, though the skin reads brown rather than saturated orange. The numbered picture depicts Krishna among cattle rather than the #9 caption/canonical fruit procession; that mismatch is disclosed, and the candidate follows the caption and canonical text. Outcome uncertain on marginal palette readings."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Full native frame and focused visible-feet, Krishna-costume, and basket-hand crops reviewed against the corrected #9 reference mapping and final plan. Four boys remain distinct; Krishna has a bare forehead and feather/headband, with no necklace, earrings, or arm bands. Visible feet show five toe shapes. Four boy skin-only 7×7 R-B samples are 126, 122, 124, and 124; each is slightly above the approximate 120 target, though the skin reads brown rather than saturated orange. The numbered picture depicts Krishna among cattle rather than the #9 caption/canonical fruit procession; that mismatch is disclosed, and the candidate follows the caption and canonical text. Outcome uncertain on marginal palette readings."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "Full native frame was inspected. No readable text, signature, logo, or watermark was identified."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Full native frame and focused visible-feet, Krishna-costume, and basket-hand crops reviewed against the corrected #9 reference mapping and final plan. Four boys remain distinct; Krishna has a bare forehead and feather/headband, with no necklace, earrings, or arm bands. Visible feet show five toe shapes. Four boy skin-only 7×7 R-B samples are 126, 122, 124, and 124; each is slightly above the approximate 120 target, though the skin reads brown rather than saturated orange. The numbered picture depicts Krishna among cattle rather than the #9 caption/canonical fruit procession; that mismatch is disclosed, and the candidate follows the caption and canonical text. Outcome uncertain on marginal palette readings."
+        }
+      },
+      "findings": [
+        "Full native frame and focused visible-feet, Krishna-costume, and basket-hand crops reviewed against the corrected #9 reference mapping and final plan. Four boys remain distinct; Krishna has a bare forehead and feather/headband, with no necklace, earrings, or arm bands. Visible feet show five toe shapes. Four boy skin-only 7×7 R-B samples are 126, 122, 124, and 124; each is slightly above the approximate 120 target, though the skin reads brown rather than saturated orange. The numbered picture depicts Krishna among cattle rather than the #9 caption/canonical fruit procession; that mismatch is disclosed, and the candidate follows the caption and canonical text. Outcome uncertain on marginal palette readings."
+      ],
+      "disclosed_deviations": [
+        "Measured skin patches slightly exceed the approximate R-B 120 target.",
+        "The numbered #9 painting depicts cattle herding, while its caption and canonical stanza describe fruit procession.",
+        "Candidate remains unapproved."
+      ],
+      "notes": "Fresh producer review against the final D053 plan hash. Independent exact-checksum review is pending; no art approval."
+    },
+    {
+      "chapter": 53,
+      "sloka": 10,
+      "role": "producer",
+      "file": "artifacts/d053/s010/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "e80ab69fbca28936157c85f2fe0056d8432b40e54602e73ff2274274dcb1a63b",
+      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
+      "inspected_at": "2026-11-27T21:12:12Z",
+      "method": "full native frame plus focused detail crops at useful magnification",
+      "outcome": "pass",
+      "anatomy_basis": "Reviewed against final D053 plan and shared character continuity; visible costume and jewelry were checked against the Krishna contract.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "46422c66015ff0a325f0faf78d73f9aaeefe2f21c6397a2338e720dda64b450b"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s010-landscape-v004-producer-review-v001.md",
+          "sha256": "174ea35c6dafe85bbefef5da8da509e93e8522a164b0a5821ea8bd13da31de68"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Full native frame and focused waving-hand, Krishna-costume, and fruit-platter crops reviewed against #10 and the final plan. Krishna has bare forehead and matches the shared feather/simple-band appearance; sample blue is deep indigo (B-R 82). Warm-brown human skin-only 7×7 R-B samples range 99–120. The waving adult’s open hand has one thumb and four fingers. The platter occludes some supporting fingertips, so no count claim is made for them. Faces and limbs are distinct and connected; no visible feet appear."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Full native frame and focused waving-hand, Krishna-costume, and fruit-platter crops reviewed against #10 and the final plan. Krishna has bare forehead and matches the shared feather/simple-band appearance; sample blue is deep indigo (B-R 82). Warm-brown human skin-only 7×7 R-B samples range 99–120. The waving adult’s open hand has one thumb and four fingers. The platter occludes some supporting fingertips, so no count claim is made for them. Faces and limbs are distinct and connected; no visible feet appear."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Full native frame and focused waving-hand, Krishna-costume, and fruit-platter crops reviewed against #10 and the final plan. Krishna has bare forehead and matches the shared feather/simple-band appearance; sample blue is deep indigo (B-R 82). Warm-brown human skin-only 7×7 R-B samples range 99–120. The waving adult’s open hand has one thumb and four fingers. The platter occludes some supporting fingertips, so no count claim is made for them. Faces and limbs are distinct and connected; no visible feet appear."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Full native frame and focused waving-hand, Krishna-costume, and fruit-platter crops reviewed against #10 and the final plan. Krishna has bare forehead and matches the shared feather/simple-band appearance; sample blue is deep indigo (B-R 82). Warm-brown human skin-only 7×7 R-B samples range 99–120. The waving adult’s open hand has one thumb and four fingers. The platter occludes some supporting fingertips, so no count claim is made for them. Faces and limbs are distinct and connected; no visible feet appear."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "Full native frame was inspected. No readable text, signature, logo, or watermark was identified."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Full native frame and focused waving-hand, Krishna-costume, and fruit-platter crops reviewed against #10 and the final plan. Krishna has bare forehead and matches the shared feather/simple-band appearance; sample blue is deep indigo (B-R 82). Warm-brown human skin-only 7×7 R-B samples range 99–120. The waving adult’s open hand has one thumb and four fingers. The platter occludes some supporting fingertips, so no count claim is made for them. Faces and limbs are distinct and connected; no visible feet appear."
+        }
+      },
+      "findings": [
+        "Full native frame and focused waving-hand, Krishna-costume, and fruit-platter crops reviewed against #10 and the final plan. Krishna has bare forehead and matches the shared feather/simple-band appearance; sample blue is deep indigo (B-R 82). Warm-brown human skin-only 7×7 R-B samples range 99–120. The waving adult’s open hand has one thumb and four fingers. The platter occludes some supporting fingertips, so no count claim is made for them. Faces and limbs are distinct and connected; no visible feet appear."
+      ],
+      "disclosed_deviations": [
+        "Some platter-support fingertips are partly occluded; no count claim is made.",
+        "Candidate remains unapproved."
+      ],
+      "notes": "Fresh producer review against the final D053 plan hash. Independent exact-checksum review is pending; no art approval."
+    }
+  ]
+}

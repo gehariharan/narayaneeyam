@@ -285,7 +285,7 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(labels.length - historicalLabels.length, 510);
+  assert.equal(labels.length - historicalLabels.length, 536);
   const d097 = selectedImages(batches).filter(image => image.chapter === 97).map(image => reviewFor(validation, image));
   assert.equal(d097.length, 10);
   assert.ok(d097.every(item => item.status === 'inspected' && item.label.includes('not art approval')));
@@ -382,7 +382,8 @@ const captainAcceptedResidualFixtures = [
   { chapter: 52, sloka: 3, version: 'v006', file: 'artifacts/d052/s003/landscape/candidate-v006.png', sha256: '0664a92e3d2bf21392563a03dd9881ec5866af023a4d7bdae596929a243f75fc', plan_sha256: '0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0', decision_id: 'd052-final-call', flaw: 'faint forehead mark on Krishna' },
   { chapter: 52, sloka: 7, version: 'v004', file: 'artifacts/d052/s007/landscape/candidate-v004.png', sha256: 'fe77f96f800dd833645043af00a5ae1ee3cf6c4a7015a0e4fd7751d347c929b1', plan_sha256: '0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0', decision_id: 'd052-final-call', flaw: 'richer ornament on the divine form' },
   { chapter: 52, sloka: 1, version: 'v017', file: 'artifacts/d052/s001/landscape/candidate-v017.png', sha256: '45d8b96419bac085120aeb0f2fdd2331fd2727f68e139d409e4489298f0aa763', plan_sha256: '0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0', decision_id: 'd052-s001-call', flaw: 'Brahma skin tone too orange for his rose-ochre contract' },
-  { chapter: 53, sloka: 10, version: 'v013', file: 'artifacts/d053/s010/landscape/candidate-v013.png', sha256: 'ad79c45f307de44af872cc661a4243bce5cb1e4ef009bd7a84a83cbc8580e90c', plan_sha256: '1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f', decision_id: 'd053-s10-last-call', flaw: 'four-toed feet on Balarama and Krishna, warm-orange skin' }
+  { chapter: 53, sloka: 10, version: 'v013', file: 'artifacts/d053/s010/landscape/candidate-v013.png', sha256: 'ad79c45f307de44af872cc661a4243bce5cb1e4ef009bd7a84a83cbc8580e90c', plan_sha256: '1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f', decision_id: 'd053-s10-last-call', flaw: 'four-toed feet on Balarama and Krishna, warm-orange skin' },
+  { chapter: 55, sloka: 10, version: 'v011', file: 'artifacts/d055/s010/landscape/candidate-v011.png', sha256: 'c243add38038aac9386b578e034462d4699998f6c64b193808d5b9d6918a681c', plan_sha256: '61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176', decision_id: 'd055-s10-final-call', flaw: "witnesses' (sage, deva) skin reads orange-leaning above the warm-brown guide" }
 ];
 
 function residualBatch(residual) {
@@ -427,7 +428,7 @@ test('exact captain-accepted residual bindings publish as labelled historical ma
 });
 
 test('a one-field residual mismatch returns to strict independent review checks', async t => {
-  const acceptedFixtures = captainAcceptedResidualFixtures.filter(item => [52, 53].includes(item.chapter));
+  const acceptedFixtures = captainAcceptedResidualFixtures.filter(item => [52, 53, 55].includes(item.chapter));
   for (const accepted of acceptedFixtures) {
     for (const field of ['sha256', 'version', 'plan_sha256', 'chapter', 'sloka', 'file']) {
       const f = await fixture(t);
@@ -821,7 +822,7 @@ test('D063 comparison binds ten numbered captions, frozen native landscapes, and
   }
 });
 
-test('release union with main retains expected review dataset counts with D030, D039, D041, D045, D046, D047, D048, D049, D056, D057, D062, D063, D064, D094, D095, D097, D100, Dasakam 65, D072 and other production chapters', async () => {
+test('release union with main retains expected review dataset counts with D030, D039, D041, D045, D046, D047, D048, D049, D050, D053, D055, D056, D057, D062, D063, D064, D094, D095, D097, D100, Dasakam 65, D072 and other production chapters', async () => {
   const root = fileURLToPath(new URL('..', import.meta.url));
   const batches = await loadSelections(root);
   const rowCount = batches.reduce((count, batch) => count + batch.rows.length, 0);
@@ -834,6 +835,7 @@ test('release union with main retains expected review dataset counts with D030, 
   assert.equal(batches.find(batch => batch.daskam_id === 39)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 46)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 49)?.rows.length, 10);
+  assert.equal(batches.find(batch => batch.daskam_id === 53)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 56)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 63)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 64)?.rows.length, 10);
@@ -843,12 +845,14 @@ test('release union with main retains expected review dataset counts with D030, 
   assert.equal(batches.find(batch => batch.daskam_id === 95)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 99)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 97)?.rows.length, 10);
-  assert.equal(batches.length, 56);
+  assert.equal(batches.find(batch => batch.daskam_id === 50)?.rows.length, 10);
+  assert.equal(batches.find(batch => batch.daskam_id === 55)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 98)?.rows.length, 11);
-  assert.equal(rowCount, 577);
-  assert.equal(mediaInputCount, 1173);
-  assert.equal(selectedImages(batches).length, 583);
-  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 51, 54, 56, 57, 58, 62, 63, 64, 65, 66, 67, 72, 94, 95, 96, 97, 98, 99, 100]));
+  assert.equal(batches.length, 59);
+  assert.equal(rowCount, 607);
+  assert.equal(mediaInputCount, 1232);
+  assert.equal(selectedImages(batches).length, 613);
+  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 53, 54, 55, 56, 57, 58, 62, 63, 64, 65, 66, 67, 72, 94, 95, 96, 97, 98, 99, 100]));
 });
 
 test('art approval accepts a passing exact review recorded for a visible alternate, and any failing exact review blocks', async t => {
