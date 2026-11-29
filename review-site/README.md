@@ -78,9 +78,13 @@ collection remains visible as historical review material, including unresolved
 defects and uncertainties; it is not a cleared final set. All new/revised
 selections must have passing inspection evidence, except the exact-checksum
 captain exceptions bound in `image-review.mjs` (the D030 S006 exception below and
-ten captain-accepted residuals: D051 S006 v016, D052 S003 v006 and S007 v004,
-D053 S003 v020, D054 S007 v018, D055 S003 v005 and S010 v011, D056 S002 v012,
-plus D052 S001 v017 and D053 S010 v013. Each pins
+thirty-four captain-accepted residuals: D016 S001 v005, S008 v004, S009 v005,
+S010 v003; D017 S001 v006, S002 v006, S005 v005, S006 v003, S007 v003,
+S008 v005 and S010 v003; D051 S006 v016; D052 S001 v017, S003 v006, S007 v004 and S010 v010;
+D053 S003 v020 and S010 v013; D054 S007 v018; D055 S003 v005 and S010 v011;
+D056 S002 v012; D094 S004 v005; D015 S002 v004, S003 v004, S004 v004,
+S005 v003, S008 v003, S009 v003 and S010 v003; and D018 S009 v004 and
+S010 v004; D015 S001 v010 and D018 S008 v003. Each pins
 file, version, SHA-256 and plan SHA-256; a match is labelled historical with its
 decision id and disclosed flaw, never a clean pass or final approval, and any
 mismatch falls back to the normal checks. Run `npm test`,
@@ -580,6 +584,24 @@ translations are absent, and portrait compositions are paused. Upload only
 D014's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=14`
 before any serialized Worker deployment.
 
+## Dasakam 16
+
+D016 contains ten landscape comparison rows mapped to the ten numbered Facebook
+reference photos and unpadded caption keys. The selected versions are pinned in
+`art/batches/d016-comparison-v005.json`; independent review A passes S002–S007
+at their exact checksums. S001 v005, S008 v004, S009 v005 and S010 v003 are
+captain-accepted producer needs-fix residuals, labelled historical with their
+measured findings. S007 v004 remains in candidate history and is not shown as
+an alternate because it has no exact-checksum independent review. All candidates
+remain unapproved, portraits are paused, and publication is not art approval.
+Upload only D016's WebP derivatives with
+`node review-site/scripts/upload.mjs --daskam=16` before any serialized Worker
+deployment.
+
+## Dasakam 17
+
+D017 contains eleven landscape comparison rows, one per canonical stanza, in `art/batches/d017-comparison-v003.json`; candidate attempts and exact native checksums remain in `art/batches/d017-candidate-versions-v001.json`. The rows follow the caption map: `005-2.jpg` is shown for both S005 and S006, and `010-2.jpg` is included as S010's contextual second reference. The four `nostanza-*.jpg` pictures remain unmapped. S003 v004 and S004 v004 passed independent exact-checksum review C; S009 v007 passed review D, and S011 v005 passed review A. S008 v005 remains a captain-accepted forehead-stroke residual after its review found a non-U forehead mark; it is labelled historical. S001, S002, S005, S006, S007 and S010 remain selected under the captain's best-existing-version decision with exact residuals disclosed and shown as historical review material. The chapter remains unapproved; publishing is not art approval. Canonical Sanskrit and IAST come from Stotra Nidhi; the supplied captions remain attributed commentary, with no sourced English verse translation. Portraits are paused. Upload only D017's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=17` before any serialized Worker deployment.
+
 ## Dasakam 27
 
 D027 contains eleven caption-mapped landscape candidates in `art/batches/d027-comparison-v001.json`, linked to the eleven canonical stanzas and the selected lead reference for each. The eighteen supplied photos include alternates and text/UI extras, preserved in intake with their mapping and checksums; photo number is not stanza number. The comparison remains unapproved review material, and publication does not change the approval manifest. Upload only D027's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=27` before any serialized Worker deployment. With D027 added, the union holds 29 chapters, 300 stanza rows, 613 review media inputs and 306 selected generated images.
@@ -848,7 +870,7 @@ D072 contains twelve native landscape comparison candidates in `art/batches/d072
 
 ## Dasakam 94
 
-D094 contains ten native landscape comparison candidates in `art/batches/d094-comparison-v015.json`, matched by SHA-256 to numbered source photos and captions 1–10 and pinned to the final plan `art/plans/d094.json`. Photos 011–014 are unmapped extras. Selected versions are S001 v001, S002 v004, S003 v016, S004 v034, S005 v017, S006 v014, S007 v004, S008 v010, S009 v010 and S010 v006; full candidate history is in `art/batches/d094-candidate-versions-v015.json`. Fresh independent exact-checksum review of all ten selected images passed under request d094-independent-review-v022m; the versioned reports and per-image records are in `art/reviews/`. S004 v034 has disclosed minor generation drift outside the hand silhouettes, accepted by Firstmate after direct review; its blue deity palms measure B-R 180 and 186 and Bhattathiri samples R-B 102–122. S009 v010's compact medallion is approximately 16% of width by 42% of height; the independent reviewer could not confidently count every small deity toe tip at full size but observed no missing-toe defect and passed the candidate. Producer measurements and accepted deviations remain disclosed in candidate status, including S003 v016 samples up to R-B 120, S005 v017 up to R-B 138, S006 v014 and S008 v010 continuous blue deity palms, and S009 v010 Bhattathiri skin samples R-B 110–129. Art remains unapproved and portraits paused. Upload only D094's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=94` before a serialized Worker deployment.
+D094 contains ten native landscape comparison candidates in `art/batches/d094-comparison-v016.json`, matched by SHA-256 to numbered source photos and captions 1–10 and pinned to the final plan `art/plans/d094.json`. Photos 011–014 are unmapped extras. Selected versions are S001 v001, S002 v004, S003 v016, S004 v005, S005 v017, S006 v014, S007 v004, S008 v010, S009 v010 and S010 v006; full candidate history is in `art/batches/d094-candidate-versions-v016.json`. S004 v005 is the captain's pick (decision `d094-s4-captain-pick`); its independent exact-checksum review (`art/reviews/d094-s004-landscape-v005-independent-review-v001.md`) is needs-fix for copper-orange Bhattathiri skin, Brahma's jewel-set crowns, heavy ornaments and forehead marks, and Bhagwan's oversized crown, so it is published as a captain-accepted residual and labelled historical, not a clean pass. Unselected S004 v034 and its reviews stay as history. The other nine selected images passed fresh independent exact-checksum review under request d094-independent-review-v022m; the versioned reports and per-image records are in `art/reviews/`. S009 v010's compact medallion is approximately 16% of width by 42% of height; the independent reviewer could not confidently count every small deity toe tip at full size but observed no missing-toe defect and passed the candidate. Producer measurements and accepted deviations remain disclosed in candidate status, including S003 v016 samples up to R-B 120, S005 v017 up to R-B 138, S006 v014 and S008 v010 continuous blue deity palms, and S009 v010 Bhattathiri skin samples R-B 110–129. Art remains unapproved and portraits paused. Upload only D094's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=94` before a serialized Worker deployment.
 
 ## Dasakam 95
 

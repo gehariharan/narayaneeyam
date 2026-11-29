@@ -80,6 +80,9 @@ jobs:
       - name: Upload D014 review candidates to R2
         run: node review-site/scripts/upload.mjs --daskam=14
 
+      - name: Upload D017 review candidates to R2
+        run: node review-site/scripts/upload.mjs --daskam=17
+
       - name: Upload D027 review candidates to R2
         run: node review-site/scripts/upload.mjs --daskam=27
 
@@ -155,6 +158,9 @@ jobs:
       - name: Upload D058 review candidates to R2
         run: node review-site/scripts/upload.mjs --daskam=58
 
+      - name: Upload D052 review candidates to R2
+        run: node review-site/scripts/upload.mjs --daskam=52
+
       - name: Upload D049 review candidates to R2
         run: node review-site/scripts/upload.mjs --daskam=49
 
@@ -214,6 +220,9 @@ jobs:
 
       - name: Upload awaiting-painting reference photos to R2
         run: node review-site/scripts/upload.mjs --awaiting
+
+      - name: Upload D016 review candidates to R2
+        run: node review-site/scripts/upload.mjs --daskam=16
 
       - name: Apply review D1 migrations
         run: npx wrangler d1 migrations apply narayaneeyam-feedback --remote --config review-site/wrangler.jsonc
