@@ -1,0 +1,105 @@
+{
+  "request_id": "d002-independent-review-v001",
+  "purpose": "One independent exact-checksum visual review of the ten selected D002 landscape candidates. Review all listed files individually, assess scene content, series matte style, anatomy, face/forehead, skin, text and continuity, and return one report tied to the plan SHA-256. Candidates remain unapproved.",
+  "batch": "art/batches/d002-comparison-v005.json",
+  "batch_sha256": "a79961e96805a55e9139db255d44148001ef1e39e35b1709847032649f1c2094",
+  "plan": "art/plans/d002.json",
+  "plan_sha256": "707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2",
+  "review_status": "needs-review",
+  "candidates": [
+    {
+      "sloka": 1,
+      "reference": "intake/D002/001.jpg",
+      "version": "v008",
+      "file": "artifacts/d002/s001/landscape/candidate-v008.png",
+      "sha256": "6d521fd2514d2241215b145cdb1a6c41c70d2fa146a7b186fb06f9083c1cf78d",
+      "dimensions_px": "1672x941"
+    },
+    {
+      "sloka": 2,
+      "reference": "intake/D002/002.jpg",
+      "version": "v003",
+      "file": "artifacts/d002/s002/landscape/candidate-v003.png",
+      "sha256": "e166a3e75708fd07d7335a0797528c36987866090acb51ceddc24c9bc7f6a7c3",
+      "dimensions_px": "1672x941"
+    },
+    {
+      "sloka": 3,
+      "reference": "intake/D002/003.jpg",
+      "version": "v003",
+      "file": "artifacts/d002/s003/landscape/candidate-v003.png",
+      "sha256": "ac14fe089b0d2fceadf9ede9c667b570fb2b638540368243f135e6df3ed2649c",
+      "dimensions_px": "1672x941"
+    },
+    {
+      "sloka": 4,
+      "reference": "intake/D002/004.jpg",
+      "version": "v004",
+      "file": "artifacts/d002/s004/landscape/candidate-v004.png",
+      "sha256": "a2dfaf2a8a1ee066b3b099b895e68f99e3239c40a4719a694a36ff7566da28d2",
+      "dimensions_px": "1672x941"
+    },
+    {
+      "sloka": 5,
+      "reference": "intake/D002/005.jpg",
+      "version": "v004",
+      "file": "artifacts/d002/s005/landscape/candidate-v004.png",
+      "sha256": "95942a1e7035c4a8bfe73245ecf20013d93669177972053652ce6112f6ea1136",
+      "dimensions_px": "1672x941"
+    },
+    {
+      "sloka": 6,
+      "reference": "intake/D002/006.jpg",
+      "version": "v006",
+      "file": "artifacts/d002/s006/landscape/candidate-v006.png",
+      "sha256": "729a44c06860b228814d43d9d7692fd78d6197cc11b4d440f981e5b6b78d531a",
+      "dimensions_px": "1671x941"
+    },
+    {
+      "sloka": 7,
+      "reference": "intake/D002/007.jpg",
+      "version": "v005",
+      "file": "artifacts/d002/s007/landscape/candidate-v005.png",
+      "sha256": "4d2b3b0041dae0a01f9ba0713c03a8e3c9a1ea58be3e003efb1101308fee4b52",
+      "dimensions_px": "1672x941"
+    },
+    {
+      "sloka": 8,
+      "reference": "intake/D002/008.jpg",
+      "version": "v005",
+      "file": "artifacts/d002/s008/landscape/candidate-v005.png",
+      "sha256": "d433c87890c345b9c72464803649853674997270b2cb7f394e6ef6feb6d36138",
+      "dimensions_px": "1671x941"
+    },
+    {
+      "sloka": 9,
+      "reference": "intake/D002/009.jpg",
+      "version": "v005",
+      "file": "artifacts/d002/s009/landscape/candidate-v005.png",
+      "sha256": "952ffcf8a5d41f75ceca3e3de110a0bfe5437861577a1594d0a990ed9ffbe8e1",
+      "dimensions_px": "1672x941"
+    },
+    {
+      "sloka": 10,
+      "reference": "intake/D002/010.jpg",
+      "version": "v005",
+      "file": "artifacts/d002/s010/landscape/candidate-v005.png",
+      "sha256": "ead942b95a694ce3049b25f4865f29f7db7f4fa470eb93b71c3bc3f4d53735f6",
+      "dimensions_px": "1671x941"
+    }
+  ],
+  "producer_residuals_to_adjudicate": [
+    {
+      "sloka": 1,
+      "file": "artifacts/d002/s001/landscape/candidate-v008.png",
+      "sha256": "6d521fd2514d2241215b145cdb1a6c41c70d2fa146a7b186fb06f9083c1cf78d",
+      "finding": "A small pale-gold vertical fleck remains below the permitted U-shaped namam after the localized edit budget."
+    },
+    {
+      "sloka": 6,
+      "file": "artifacts/d002/s006/landscape/candidate-v006.png",
+      "sha256": "729a44c06860b228814d43d9d7692fd78d6197cc11b4d440f981e5b6b78d531a",
+      "finding": "Singer upper-arm 16x16 median RGB (189,102,37), R-B 152, visibly orange/copper and over the 145 cap; singer face R-B 143. Faces and cloth remain more modeled/grained than the flat D002 S001 reference; request style judgment."
+    }
+  ]
+}
