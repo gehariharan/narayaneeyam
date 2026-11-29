@@ -224,6 +224,9 @@ jobs:
       - name: Upload D016 review candidates to R2
         run: node review-site/scripts/upload.mjs --daskam=16
 
+      - name: Upload D021 review candidates to R2
+        run: node review-site/scripts/upload.mjs --daskam=21
+
       - name: Apply review D1 migrations
         run: npx wrangler d1 migrations apply narayaneeyam-feedback --remote --config review-site/wrangler.jsonc
 
