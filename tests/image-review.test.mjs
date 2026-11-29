@@ -285,7 +285,7 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(labels.length - historicalLabels.length, 541);
+  assert.equal(labels.length - historicalLabels.length, 547);
   const d097 = selectedImages(batches).filter(image => image.chapter === 97).map(image => reviewFor(validation, image));
   assert.equal(d097.length, 10);
   assert.ok(d097.every(item => item.status === 'inspected' && item.label.includes('not art approval')));
@@ -374,6 +374,9 @@ test('D030 publication exception is limited to the exact live S006 selection and
 });
 
 const captainAcceptedResidualFixtures = [
+  { chapter: 17, sloka: 8, version: 'v005', file: 'artifacts/d017/s008/landscape/candidate-v005.png', sha256: '231ae188ee83e0c686e9189830765d7238aa4028b3c1f2fd59098b3a9fcdd16c', plan_sha256: '923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807', decision_id: 'skin-forehead-standing-rule-20261129', flaw: 'a pale vertical stroke on Narayana\'s forehead' },
+  { chapter: 18, sloka: 9, version: 'v004', file: 'artifacts/d018/s009/landscape/candidate-v004.png', sha256: 'b73ee1c0b7b9a9acf4b3d22882848eff7db33c15029baa48ed92dc692e03d5e2', plan_sha256: 'a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083', decision_id: 'skin-forehead-standing-rule-20261129', flaw: "Prthu's bare upper arm reads red-copper" },
+  { chapter: 18, sloka: 10, version: 'v004', file: 'artifacts/d018/s010/landscape/candidate-v004.png', sha256: '869c3667491400c8b2705ae8a57eab2321ef46763127111e629549573b61ba57', plan_sha256: 'a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083', decision_id: 'skin-forehead-standing-rule-20261129', flaw: "a pale-gold vertical stroke on Prthu's forehead" },
   { chapter: 54, sloka: 7, version: 'v018', file: 'artifacts/d054/s007/landscape/candidate-v018.png', sha256: '6d9fe65bf87e8404910d1011fcaa10b5ba5887fde6aac37740ac240d85969fad', plan_sha256: '49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac', decision_id: 'forehead-marks-call', flaw: 'faint non-U forehead stroke on Krishna' },
   { chapter: 53, sloka: 3, version: 'v020', file: 'artifacts/d053/s003/landscape/candidate-v020.png', sha256: 'cee07c4d6c1c6e571addd70e4b2458f0b48d56a29568e61a4215e0c18cb8f929', plan_sha256: '1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f', decision_id: 'forehead-marks-call', flaw: 'faint U mark on a companion cowherd boy' },
   { chapter: 56, sloka: 2, version: 'v012', file: 'artifacts/d056/s002/landscape/candidate-v012.png', sha256: '34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037', plan_sha256: 'a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b', decision_id: 'd056-s2-call', flaw: 'clap shown with a gap between the palms' },
@@ -428,7 +431,7 @@ test('exact captain-accepted residual bindings publish as labelled historical ma
 });
 
 test('a one-field residual mismatch returns to strict independent review checks', async t => {
-  const acceptedFixtures = captainAcceptedResidualFixtures.filter(item => [52, 53, 55].includes(item.chapter));
+  const acceptedFixtures = captainAcceptedResidualFixtures.filter(item => [17, 18, 52, 53, 55].includes(item.chapter));
   for (const accepted of acceptedFixtures) {
     for (const field of ['sha256', 'version', 'plan_sha256', 'chapter', 'sloka', 'file']) {
       const f = await fixture(t);
@@ -438,7 +441,7 @@ test('a one-field residual mismatch returns to strict independent review checks'
       if (field === 'version') image.version = 'v019';
       if (field === 'plan_sha256') batch.plan_sha256 = '1'.repeat(64);
       if (field === 'chapter') batch.daskam_id = 999;
-      if (field === 'sloka') batch.rows[0].n = 8;
+      if (field === 'sloka') batch.rows[0].n = accepted.sloka === 8 ? 7 : 8;
       if (field === 'file') image.file = 'artifacts/d054/s007/landscape/candidate-v019.png';
       await f.save([]);
       await assert.rejects(validateSelections(f.root, [batch]), /Missing or stale visual inspection/ , `${accepted.chapter}/${accepted.sloka} ${field}`);
@@ -822,7 +825,7 @@ test('D063 comparison binds ten numbered captions, frozen native landscapes, and
   }
 });
 
-test('release union with main retains expected review dataset counts with D030, D039, D041, D045, D046, D047, D048, D049, D050, D052, D053, D055, D056, D057, D062, D063, D064, D094, D095, D097, D100, Dasakam 65, D072 and other production chapters', async () => {
+test('release union with main retains expected review dataset counts with D016, D030, D039, D041, D045, D046, D047, D048, D049, D050, D052, D053, D055, D056, D057, D062, D063, D064, D094, D095, D097, D100, Dasakam 65, D072 and other production chapters', async () => {
   const root = fileURLToPath(new URL('..', import.meta.url));
   const batches = await loadSelections(root);
   const rowCount = batches.reduce((count, batch) => count + batch.rows.length, 0);
@@ -849,11 +852,11 @@ test('release union with main retains expected review dataset counts with D030, 
   assert.equal(batches.find(batch => batch.daskam_id === 50)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 55)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 98)?.rows.length, 11);
-  assert.equal(batches.length, 60);
-  assert.equal(rowCount, 617);
-  assert.equal(mediaInputCount, 1252);
-  assert.equal(selectedImages(batches).length, 623);
-  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 62, 63, 64, 65, 66, 67, 72, 94, 95, 96, 97, 98, 99, 100]));
+  assert.equal(batches.length, 61);
+  assert.equal(rowCount, 627);
+  assert.equal(mediaInputCount, 1272);
+  assert.equal(selectedImages(batches).length, 633);
+  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 62, 63, 64, 65, 66, 67, 72, 94, 95, 96, 97, 98, 99, 100]));
 });
 
 test('art approval accepts a passing exact review recorded for a visible alternate, and any failing exact review blocks', async t => {

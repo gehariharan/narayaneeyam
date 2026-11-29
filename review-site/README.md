@@ -78,11 +78,13 @@ collection remains visible as historical review material, including unresolved
 defects and uncertainties; it is not a cleared final set. All new/revised
 selections must have passing inspection evidence, except the exact-checksum
 captain exceptions bound in `image-review.mjs` (the D030 S006 exception below and
-twenty-two captain-accepted residuals: D016 S001 v005, S008 v004, S009 v005 and
-S010 v003; D017 S001 v006, S002 v006, S005 v005, S006 v003, S007 v003 and
-S010 v003; D051 S006 v016; D052 S001 v017, S003 v006, S007 v004 and S010 v010;
+thirty-two captain-accepted residuals: D016 S001 v005, S008 v004, S009 v005,
+S010 v003; D017 S001 v006, S002 v006, S005 v005, S006 v003, S007 v003,
+S008 v005 and S010 v003; D051 S006 v016; D052 S001 v017, S003 v006, S007 v004 and S010 v010;
 D053 S003 v020 and S010 v013; D054 S007 v018; D055 S003 v005 and S010 v011;
-D056 S002 v012; and D094 S004 v005. Each pins
+D056 S002 v012; D094 S004 v005; D015 S002 v004, S003 v004, S004 v004,
+S005 v003, S008 v003, S009 v003 and S010 v003; and D018 S009 v004 and
+S010 v004. Each pins
 file, version, SHA-256 and plan SHA-256; a match is labelled historical with its
 decision id and disclosed flaw, never a clean pass or final approval, and any
 mismatch falls back to the normal checks. Run `npm test`,
@@ -582,9 +584,23 @@ translations are absent, and portrait compositions are paused. Upload only
 D014's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=14`
 before any serialized Worker deployment.
 
+## Dasakam 16
+
+D016 contains ten landscape comparison rows mapped to the ten numbered Facebook
+reference photos and unpadded caption keys. The selected versions are pinned in
+`art/batches/d016-comparison-v005.json`; independent review A passes S002–S007
+at their exact checksums. S001 v005, S008 v004, S009 v005 and S010 v003 are
+captain-accepted producer needs-fix residuals, labelled historical with their
+measured findings. S007 v004 remains in candidate history and is not shown as
+an alternate because it has no exact-checksum independent review. All candidates
+remain unapproved, portraits are paused, and publication is not art approval.
+Upload only D016's WebP derivatives with
+`node review-site/scripts/upload.mjs --daskam=16` before any serialized Worker
+deployment.
+
 ## Dasakam 17
 
-D017 contains eleven landscape comparison rows, one per canonical stanza, in `art/batches/d017-comparison-v001.json`; candidate attempts and exact native checksums remain in `art/batches/d017-candidate-versions-v001.json`. The rows follow the caption map: `005-2.jpg` is shown for both S005 and S006, and `010-2.jpg` is included as S010's contextual second reference. The four `nostanza-*.jpg` pictures remain unmapped. S003 v004 and S004 v004 passed independent review B, and S011 v005 passed review A. S008 v005 and S009 v005 await single-image tie-breaks because producer skin readings disagree with review A. S001, S002, S005, S006, S007 and S010 are selected under the captain's best-existing-version decision with exact residuals disclosed and shown as historical review material. The chapter remains unapproved; publishing is not art approval. Canonical Sanskrit and IAST come from Stotra Nidhi; the supplied captions remain attributed commentary, with no sourced English verse translation. Portraits are paused. Upload only D017's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=17` before any serialized Worker deployment.
+D017 contains eleven landscape comparison rows, one per canonical stanza, in `art/batches/d017-comparison-v001.json`; candidate attempts and exact native checksums remain in `art/batches/d017-candidate-versions-v001.json`. The rows follow the caption map: `005-2.jpg` is shown for both S005 and S006, and `010-2.jpg` is included as S010's contextual second reference. The four `nostanza-*.jpg` pictures remain unmapped. S003 v004 and S004 v004 passed independent exact-checksum review C; S009 v007 passed review D, and S011 v005 passed review A. S008 v005 remains a captain-accepted forehead-stroke residual after its review found a non-U forehead mark; it is labelled historical. S001, S002, S005, S006, S007 and S010 remain selected under the captain's best-existing-version decision with exact residuals disclosed and shown as historical review material. The chapter remains unapproved; publishing is not art approval. Canonical Sanskrit and IAST come from Stotra Nidhi; the supplied captions remain attributed commentary, with no sourced English verse translation. Portraits are paused. Upload only D017's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=17` before any serialized Worker deployment.
 
 ## Dasakam 27
 
