@@ -32,7 +32,35 @@
     "primary_sanskrit_source": "https://narayaneeyam-firststep.org/dashaka5",
     "published_romanization_crosscheck": "https://stotranidhi.com/en/narayaneeyam-dasakam-5-in-english/",
     "independent_sanskrit_crosscheck": "https://sanskritdocuments.org/doc_vishhnu/nArAyaNIyam_indexed.html",
-    "retrieval_note": "Existing Sanskrit from Narayaneeyam FirstStep was retained and cross-checked stanza by stanza against Stotra Nidhi and the independent Sanskritdocuments Narayaneeyam text. Missing IAST was generated from the retained Devanagari and checked against Stotra Nidhi’s published IAST rendering.",
-    "supplementary_source_checked": "https://narayaneeyam-firststep.org/dashaka5"
+    "retrieval_note": "Existing Sanskrit from Narayaneeyam FirstStep was retained and cross-checked stanza by stanza against Stotra Nidhi and the independent Sanskritdocuments Narayaneeyam text. Missing IAST was generated from the retained Devanagari and checked against Stotra Nidhi’s published IAST rendering; that earlier IAST check missed the S7 line 4 discrepancy (retained FirstStep तन्मात्रं / tanmātraṃ versus स्तन्मात्रं / stanmātraṃ), which a follow-up cross-check caught and corrected (see corrections).",
+    "supplementary_source_checked": "https://narayaneeyam-firststep.org/dashaka5",
+    "corrections": [
+      {
+        "stanza": 7,
+        "fields": [
+          "sanskrit",
+          "stanza_roman"
+        ],
+        "retrieved_at": "2026-11-29",
+        "change": "Line 4 opening corrected from तन्मात्रं / tanmātraṃ to स्तन्मात्रं / stanmātraṃ (line split पुन-\\nस्तन्मात्रं / puna-\\nstanmātraṃ); the retained FirstStep Devanagari dropped the visarga-sandhi स्.",
+        "sources": [
+          {
+            "role": "sanskrit",
+            "url": "https://stotranidhi.com/hi/narayaneeyam-dasakam-5-in-sanskrit/",
+            "location": "lines 40-41"
+          },
+          {
+            "role": "romanization",
+            "url": "https://stotranidhi.com/en/narayaneeyam-dasakam-5-in-english/",
+            "location": "lines 42-43"
+          },
+          {
+            "role": "independent_sanskrit",
+            "url": "https://sanskritdocuments.org/doc_vishhnu/nArAyaNIyam_indexed.html",
+            "location": "lines 642-645"
+          }
+        ]
+      }
+    ]
   }
 }
