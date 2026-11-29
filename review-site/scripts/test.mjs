@@ -608,7 +608,7 @@ for(const n of [3,10])assert.ok(full55.rows[n-1].images.find(i=>i.role==='matte'
 assert.ok(full55.reviewNotice.toLowerCase().includes('publishing is not art approval'));
 assert.equal((await feedback(req({...good,daskam:55,sloka:10}),env)).status,201);
 assert.equal((await feedback(req({...good,daskam:55,sloka:11}),env)).status,400);
-console.log('Passed: D055 has ten unpadded caption-keyed, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
+console.log('Passed: D055 has ten unpadded caption-keyed, exact-hash reference/candidate pairs with 8 inspected and 2 captain-accepted historical unapproved selections and stanza-bounded feedback.');
 
 
 const full58=data.chapters.find(c=>c.id===58);assert.ok(full58);assert.deepEqual(full58.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
