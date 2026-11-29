@@ -567,7 +567,7 @@ console.log('Passed: D051 has ten caption-mapped, exact-hash reference/candidate
 
 const full55=data.chapters.find(c=>c.id===55);assert.ok(full55);assert.deepEqual(full55.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content55=JSON.parse(await fs.readFile(new URL('../../content/daskams/d055.json',import.meta.url)));
-const selected55=JSON.parse(await fs.readFile(new URL('../../art/batches/d055-comparison-v014.json',import.meta.url)));
+const selected55=JSON.parse(await fs.readFile(new URL('../../art/batches/d055-comparison-v016.json',import.meta.url)));
 const provenance55=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected55.rows.length,10);assert.equal(selected55.review_status,'needs-review');assert.ok(full55.reviewNotice.toLowerCase().includes('unapproved'));
 for(const row of full55.rows){
@@ -576,8 +576,14 @@ for(const row of full55.rows){
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  const selected=selected55.rows.find(r=>r.n===row.n);assert.ok(selected);
  for(const role of ['reference','matte'])assert.equal(provenance55.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
- assert.equal(row.images.find(i=>i.role==='matte').inspectionStatus,'inspected');
+ const matte55=row.images.find(i=>i.role==='matte');
+ assert.equal(matte55.inspectionStatus,[3,10].includes(row.n)?'historical':'inspected');
 }
+assert.equal(selected55.rows[2].matte.version,'v005');
+assert.equal(selected55.rows[2].matte.sha256,'a2ebc835f4f223baf228956a89477c2926c91326da2589c6fa6248664e828c3e');
+assert.equal(selected55.rows[9].matte.version,'v011');
+assert.equal(selected55.rows[9].matte.sha256,'c243add38038aac9386b578e034462d4699998f6c64b193808d5b9d6918a681c');
+for(const n of [3,10])assert.ok(full55.rows[n-1].images.find(i=>i.role==='matte').inspectionLabel.toLowerCase().includes('captain-accepted residual'));
 assert.ok(full55.reviewNotice.toLowerCase().includes('publication is not art approval'));
 assert.equal((await feedback(req({...good,daskam:55,sloka:10}),env)).status,201);
 assert.equal((await feedback(req({...good,daskam:55,sloka:11}),env)).status,400);
