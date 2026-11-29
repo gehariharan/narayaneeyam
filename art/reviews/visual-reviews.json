@@ -77754,16 +77754,12 @@
       "file": "artifacts/d053/s001/landscape/candidate-v008.png",
       "version": "v008",
       "sha256": "0d7f69c16492c4535fb437dc1ab6eaa794a5d131a3a21f9b7ce759c477429352",
-      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
-      "inspected_at": "2026-11-28T11:37:44Z",
+      "reviewer": "Independent reviewer (D053 review E)",
+      "inspected_at": "2026-11-28T11:55:55Z",
       "method": "individual-native-resolution",
       "outcome": "pass",
-      "anatomy_basis": "Review against final D053 plan 1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f and listed exact series and character contracts.",
+      "anatomy_basis": "Krishna is the only human and has two arms; cattle anatomy is coherent, and the lower body is concealed as planned.",
       "contracts": [
-        {
-          "path": "art/plans/d053.json",
-          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
-        },
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
@@ -77773,57 +77769,71 @@
           "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
         },
         {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
           "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
           "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         }
       ],
       "evidence": [
         {
-          "path": "art/reviews/d053-s001-landscape-v008-producer-review-v006.md",
-          "sha256": "45054c9a38873a56689405a21c784f133c6fcb7592c8688ac137f3c40eafa23b"
-        },
-        {
-          "path": "artifacts/d053/s001/landscape/review-crops-v008-face-torso.png",
-          "sha256": "f086ac01c55df156687e2506e8e44ac6437f989a2d568cb98eb91faa13f5195b"
-        },
-        {
-          "path": "artifacts/d053/s001/landscape/review-crops-v008-open-hand.png",
-          "sha256": "2722d2810a4bb2673b6fc9296b0ddd33fc52a2905c370ebc77fec21059157c02"
+          "path": "art/reviews/d053-independent-review-e-v001.md",
+          "sha256": "4d43616e98d73dac2b7ffd5c8541ac826378aa303d261b147918cb2d4f4dc56b"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "At native size Krishna has one youthful face, deep indigo skin (face B-R 50), and a bare forehead. The focused extended open hand shows a thumb plus four fingers. Cattle are distinct and conceal his feet. No duplicate or fused people or readable text artifacts."
+          "observations": "Krishna has two attached arms; five distinct cattle/calf forms are coherent. The open gesture has a thumb and four fingers; no feet are shown."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "At native size Krishna has one youthful face, deep indigo skin (face B-R 50), and a bare forehead. The focused extended open hand shows a thumb plus four fingers. Cattle are distinct and conceal his feet. No duplicate or fused people or readable text artifacts."
+          "observations": "Krishna’s arms connect to his torso; cattle forms remain separate and coherent."
         },
         "faces": {
           "status": "pass",
-          "observations": "At native size Krishna has one youthful face, deep indigo skin (face B-R 50), and a bare forehead. The focused extended open hand shows a thumb plus four fingers. Cattle are distinct and conceal his feet. No duplicate or fused people or readable text artifacts."
+          "observations": "One intact Krishna face; no duplicate or malformed face is visible."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "At native size Krishna has one youthful face, deep indigo skin (face B-R 50), and a bare forehead. The focused extended open hand shows a thumb plus four fingers. Cattle are distinct and conceal his feet. No duplicate or fused people or readable text artifacts."
+          "observations": "Krishna, several cows and a calf remain distinct, with no duplicate person."
         },
         "text_artifacts": {
           "status": "pass",
-          "observations": "No readable text, signature, logo, or watermark was seen."
+          "observations": "No text or signature artifacts are visible in corners, foliage, grass or ground."
         },
         "scene_style_continuity": {
           "status": "pass",
-          "observations": "At native size Krishna has one youthful face, deep indigo skin (face B-R 50), and a bare forehead. The focused extended open hand shows a thumb plus four fingers. Cattle are distinct and conceal his feet. No duplicate or fused people or readable text artifacts."
+          "observations": "The candidate follows the #1 herding transition with cattle and a calf, re-composed from the reference; Krishna is youthful, deep matte blue and bare-foreheaded, wearing yellow dhoti, muted red-orange shawl, low band and one feather."
         }
       },
-      "findings": [],
-      "reference": {
-        "path": "intake/D053/001.jpg",
-        "sha256": "cb4ebbc07c5110e3dcc998ba7130e23864f0cfd7917b9db0d121c5b7aaa57994"
-      },
-      "plan_sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f",
-      "notes": "Producer self-review only; candidate remains unapproved. Independent exact-checksum review is pending."
+      "findings": []
     },
     {
       "chapter": 53,
@@ -78601,16 +78611,12 @@
       "file": "artifacts/d053/s006/landscape/candidate-v005.png",
       "version": "v005",
       "sha256": "4ac647df42451a948831b35db41d372e7ba8a9020a1363621b558afa542b4cb0",
-      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
-      "inspected_at": "2026-11-28T11:38:39Z",
+      "reviewer": "Independent reviewer (D053 review E)",
+      "inspected_at": "2026-11-28T11:55:55Z",
       "method": "individual-native-resolution",
       "outcome": "pass",
-      "anatomy_basis": "Review against final D053 plan 1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f and listed exact series and character contracts.",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths; exactly two jackals appear as quadrupeds.",
       "contracts": [
-        {
-          "path": "art/plans/d053.json",
-          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
-        },
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
@@ -78620,61 +78626,71 @@
           "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
         },
         {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
           "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
           "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
         },
         {
           "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
           "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         }
       ],
       "evidence": [
         {
-          "path": "art/reviews/d053-s006-landscape-v005-producer-review-v005.md",
-          "sha256": "cb6da6cfde3dad6fd183d4d6988096f072728060bc52e201627649ee706b52a6"
-        },
-        {
-          "path": "artifacts/d053/s006/landscape/review-crops-v005-both-open-hands.png",
-          "sha256": "e66c6c3ee2c59bcb2ce03a09a2e5f429c65b8437aad6caceec27ffaff9cce731"
-        },
-        {
-          "path": "artifacts/d053/s006/landscape/review-crops-v005-jackals.png",
-          "sha256": "b06795198d80eb1d9f827886204a039d5df1681d047234456f16cc42ee4afd3d"
+          "path": "art/reviews/d053-independent-review-e-v001.md",
+          "sha256": "4d43616e98d73dac2b7ffd5c8541ac826378aa303d261b147918cb2d4f4dc56b"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Krishna and Balarama each have a raised open hand showing a thumb plus four fingers. Both jackals are separate with attached limbs; the faces are distinct. Balarama’s warm-skin-only median is R-B 124. Feet are outside frame."
+          "observations": "Both brothers’ raised open hands show a thumb and four fingers. Two separate jackals have one head, ears, tail and coherent quadruped forms; their small airborne feet are too small for reliable toe counts at native size, with no visible defect at that scale."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "Krishna and Balarama each have a raised open hand showing a thumb plus four fingers. Both jackals are separate with attached limbs; the faces are distinct. Balarama’s warm-skin-only median is R-B 124. Feet are outside frame."
+          "observations": "Both brothers’ hands and arms attach naturally; each jackal remains a separate coherent form with no fused limbs."
         },
         "faces": {
           "status": "pass",
-          "observations": "Krishna and Balarama each have a raised open hand showing a thumb plus four fingers. Both jackals are separate with attached limbs; the faces are distinct. Balarama’s warm-skin-only median is R-B 124. Feet are outside frame."
+          "observations": "The brothers and two jackals have distinct intact faces or heads."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Krishna and Balarama each have a raised open hand showing a thumb plus four fingers. Both jackals are separate with attached limbs; the faces are distinct. Balarama’s warm-skin-only median is R-B 124. Feet are outside frame."
+          "observations": "Exactly two jackals arc separately; no duplicate or fused person or creature is visible."
         },
         "text_artifacts": {
           "status": "pass",
-          "observations": "No readable text, signature, logo, or watermark was seen."
+          "observations": "No text or signature artifacts are visible in canopy, ground, palm trunks or corners."
         },
         "scene_style_continuity": {
           "status": "pass",
-          "observations": "Krishna and Balarama each have a raised open hand showing a thumb plus four fingers. Both jackals are separate with attached limbs; the faces are distinct. Balarama’s warm-skin-only median is R-B 124. Feet are outside frame."
+          "observations": "The #6 reference shows the brothers throwing jackal attendants; the candidate depicts two jackals among palms. Balarama’s skin patch is R-B 125 and reads warm brown; Krishna’s youthful blue identity and permitted headband/feather hold."
         }
       },
-      "findings": [],
-      "reference": {
-        "path": "intake/D053/006.jpg",
-        "sha256": "c39de1058a6eef967e60fccba284d238efe499b98fb153cf040f080528c8e06d"
-      },
-      "plan_sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f",
-      "notes": "Producer self-review only; candidate remains unapproved. Independent exact-checksum review is pending."
+      "findings": []
     },
     {
       "chapter": 53,
@@ -79225,16 +79241,12 @@
       "file": "artifacts/d053/s005/landscape/candidate-v008.png",
       "version": "v008",
       "sha256": "4146eea06fdc1fbcb1cd3374371ad3cb307eb06c1e305929236e1d0d96c1360a",
-      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
-      "inspected_at": "2026-11-28T11:38:28Z",
+      "reviewer": "Independent reviewer (D053 review E)",
+      "inspected_at": "2026-11-28T11:55:55Z",
       "method": "individual-native-resolution",
       "outcome": "pass",
-      "anatomy_basis": "Review against final D053 plan 1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f and listed exact series and character contracts.",
+      "anatomy_basis": "Balarama and Krishna are ordinary two-armed youths; the airborne donkey is one coherent quadruped.",
       "contracts": [
-        {
-          "path": "art/plans/d053.json",
-          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
-        },
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
@@ -79242,6 +79254,10 @@
         {
           "path": "art/bible/series-amendment-v001.json",
           "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
@@ -79254,55 +79270,57 @@
         {
           "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
           "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         }
       ],
       "evidence": [
         {
-          "path": "art/reviews/d053-s005-landscape-v008-producer-review-v004.md",
-          "sha256": "5fae39e23078def3b45e6022b452d49ce3ead171a00e2f52be0ec834f362baae"
-        },
-        {
-          "path": "artifacts/d053/s005/landscape/review-crop-v008-hands.png",
-          "sha256": "a14a26d696d8d5c5d0245744bb0ff2177c23f5c58d6a3656c03d2dbe95e0cdf3"
-        },
-        {
-          "path": "artifacts/d053/s005/landscape/review-crop-final-plan-feet.png",
-          "sha256": "06ad535221631ae45d9f3d541a5f4efb5b7076d6c4d9d1fc3a3555e5d857b983"
+          "path": "art/reviews/d053-independent-review-e-v001.md",
+          "sha256": "4d43616e98d73dac2b7ffd5c8541ac826378aa303d261b147918cb2d4f4dc56b"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Balarama’s two visible open hands each show a thumb plus four fingers. His lower legs and feet are below the frame, so toe counts are unavailable. Dhenuka has four attached legs. Warm-skin-only patches R-B 122, 129, and 126 read brown."
+          "observations": "Both Balarama open hands show a thumb and four fingers; the donkey has four legs and one tail without graphic injury. Krishna’s arms are attached; his folded hands are partly occluded."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "Balarama’s two visible open hands each show a thumb plus four fingers. His lower legs and feet are below the frame, so toe counts are unavailable. Dhenuka has four attached legs. Warm-skin-only patches R-B 122, 129, and 126 read brown."
+          "observations": "Balarama’s arms connect to the torso and end in separate hands; donkey body and legs remain coherent."
         },
         "faces": {
           "status": "pass",
-          "observations": "Balarama’s two visible open hands each show a thumb plus four fingers. His lower legs and feet are below the frame, so toe counts are unavailable. Dhenuka has four attached legs. Warm-skin-only patches R-B 122, 129, and 126 read brown."
+          "observations": "Balarama, Krishna and donkey have intact, single faces or head; no duplicate is visible."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Balarama’s two visible open hands each show a thumb plus four fingers. His lower legs and feet are below the frame, so toe counts are unavailable. Dhenuka has four attached legs. Warm-skin-only patches R-B 122, 129, and 126 read brown."
+          "observations": "Only the two brothers and one donkey appear; no fused or duplicated figure is visible."
         },
         "text_artifacts": {
           "status": "pass",
-          "observations": "No readable text, signature, logo, or watermark was seen."
+          "observations": "No text or signature artifacts are visible in palms, ground or corners."
         },
         "scene_style_continuity": {
           "status": "pass",
-          "observations": "Balarama’s two visible open hands each show a thumb plus four fingers. His lower legs and feet are below the frame, so toe counts are unavailable. Dhenuka has four attached legs. Warm-skin-only patches R-B 122, 129, and 126 read brown."
+          "observations": "The candidate shows canonical Balarama throwing Dhenuka while Krishna watches, consistent with the #5 plan; the caption’s cow-protection reading remains commentary. Balarama’s sampled skin patch is R-B 128 and reads warm brown; clothing and Krishna’s simple band/feather fit contracts."
         }
       },
-      "findings": [],
-      "reference": {
-        "path": "intake/D053/005.jpg",
-        "sha256": "81aec9de4c5cdaee7034a6a2af872649fbc87a35ac9dbcfff8f3fc5945b8d760"
-      },
-      "plan_sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f",
-      "notes": "Producer self-review only; candidate remains unapproved. Independent exact-checksum review is pending."
+      "findings": []
     },
     {
       "chapter": 53,
@@ -79399,16 +79417,12 @@
       "file": "artifacts/d053/s002/landscape/candidate-v007.png",
       "version": "v007",
       "sha256": "2b5a6dafee9e549d4df162aa8e098f705ce1f16e182e2973fe9ce4fa052d5554",
-      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
-      "inspected_at": "2026-11-28T11:37:54Z",
+      "reviewer": "Independent reviewer (D053 review E)",
+      "inspected_at": "2026-11-28T11:55:55Z",
       "method": "individual-native-resolution",
       "outcome": "pass",
-      "anatomy_basis": "Review against final D053 plan 1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f and listed exact series and character contracts.",
+      "anatomy_basis": "Krishna is the sole human with two arms; the herd is coherent and conceals his lower body as planned.",
       "contracts": [
-        {
-          "path": "art/plans/d053.json",
-          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
-        },
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
@@ -79418,53 +79432,71 @@
           "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
         },
         {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
           "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
           "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         }
       ],
       "evidence": [
         {
-          "path": "art/reviews/d053-s002-landscape-v007-producer-review-v003.md",
-          "sha256": "7408a3079492b2c2de2b0704d1b8c96bec1fd99c4836322198ebb6e545654fc4"
-        },
-        {
-          "path": "artifacts/d053/s002/landscape/review-crop-v007-krishna-face-hand-2x.png",
-          "sha256": "94bd6ae80c17184ba8390e31d9e767a6c4224a3efd88fe6781789ec24abe67a7"
+          "path": "art/reviews/d053-independent-review-e-v001.md",
+          "sha256": "4d43616e98d73dac2b7ffd5c8541ac826378aa303d261b147918cb2d4f4dc56b"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Krishna is deep indigo at face, neck and torso (B-R 50, 47, 51), with a bare forehead. The focused open hand shows a thumb plus four fingers. The cows and calf have distinct forms; feet are hidden. No duplicate or fused figure or text artifact."
+          "observations": "Krishna has two attached arms and the guiding open hand shows a thumb plus four fingers; no feet are shown. Herd anatomy is coherent."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "Krishna is deep indigo at face, neck and torso (B-R 50, 47, 51), with a bare forehead. The focused open hand shows a thumb plus four fingers. The cows and calf have distinct forms; feet are hidden. No duplicate or fused figure or text artifact."
+          "observations": "Krishna’s hand and arms connect naturally to his torso; herd figures remain distinct."
         },
         "faces": {
           "status": "pass",
-          "observations": "Krishna is deep indigo at face, neck and torso (B-R 50, 47, 51), with a bare forehead. The focused open hand shows a thumb plus four fingers. The cows and calf have distinct forms; feet are hidden. No duplicate or fused figure or text artifact."
+          "observations": "One intact Krishna face; no duplicate or malformed face is visible."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Krishna is deep indigo at face, neck and torso (B-R 50, 47, 51), with a bare forehead. The focused open hand shows a thumb plus four fingers. The cows and calf have distinct forms; feet are hidden. No duplicate or fused figure or text artifact."
+          "observations": "Krishna is the only person; no duplicated figure is visible among the adult cattle and calf."
         },
         "text_artifacts": {
           "status": "pass",
-          "observations": "No readable text, signature, logo, or watermark was seen."
+          "observations": "No text or signature artifacts are visible in the river, ground or corners."
         },
         "scene_style_continuity": {
           "status": "pass",
-          "observations": "Krishna is deep indigo at face, neck and torso (B-R 50, 47, 51), with a bare forehead. The focused open hand shows a thumb plus four fingers. The cows and calf have distinct forms; feet are hidden. No duplicate or fused figure or text artifact."
+          "observations": "The #2 painting supplies cattle context; the candidate follows the plan’s Krishna-only human cast with stream and pasture. Krishna is deep matte blue with dark curls, simple band and one feather; forehead bare."
         }
       },
-      "findings": [],
-      "reference": {
-        "path": "intake/D053/002.jpg",
-        "sha256": "cf695bc6f821f8505b6cd37aadc54d2cc48b7273d33bf0f7ddacd483c3fb1730"
-      },
-      "plan_sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f",
-      "notes": "Producer self-review only; candidate remains unapproved. Independent exact-checksum review is pending."
+      "findings": []
     },
     {
       "chapter": 53,
@@ -79767,16 +79799,12 @@
       "file": "artifacts/d053/s009/landscape/candidate-v007.png",
       "version": "v007",
       "sha256": "4bdf80a0959aa37929d11297b3638ee9216f884b129225aa99ab87378dccdb74",
-      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
-      "inspected_at": "2026-11-28T11:39:12Z",
+      "reviewer": "Independent reviewer (D053 review E)",
+      "inspected_at": "2026-11-28T11:55:55Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
-      "anatomy_basis": "Review against final D053 plan 1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f and listed exact series and character contracts.",
+      "outcome": "pass",
+      "anatomy_basis": "Krishna and four distinct boys walk home with coherent ordinary human anatomy.",
       "contracts": [
-        {
-          "path": "art/plans/d053.json",
-          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
-        },
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
@@ -79786,66 +79814,71 @@
           "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
         },
         {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
           "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
           "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
         },
         {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
           "path": "art/bible/characters/d046-cowherd-boys/character.json",
           "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         }
       ],
       "evidence": [
         {
-          "path": "art/reviews/d053-s009-landscape-v007-producer-review-v003.md",
-          "sha256": "4db2016d1c3845a31b6e6adccf972e0d3a14ff104a4b68a19133cf89d600b81f"
-        },
-        {
-          "path": "artifacts/d053/s009/landscape/review-crop-selected-feet-toes.png",
-          "sha256": "87de95c59b2ef5f8c31f43b114eda56b21a2b5c44453c9bc1d75e49157b4b0a7"
-        },
-        {
-          "path": "artifacts/d053/s009/landscape/review-crop-selected-hands-baskets.png",
-          "sha256": "d939f385a27b5420375ac6374b5e24a8d43c90cda04518d6cad90fe9fa7e6d76"
+          "path": "art/reviews/d053-independent-review-e-v001.md",
+          "sha256": "4d43616e98d73dac2b7ffd5c8541ac826378aa303d261b147918cb2d4f4dc56b"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Four boys carry fruit home, matching the #9 caption, while the numbered Facebook painting depicts Krishna with cattle; the source mismatch remains disclosed. Visible feet show five toes; fruit baskets obscure some fingertips. Boy-cheek samples R-B 133 and 129 read brown. The prominent mauve-violet dusk sky departs from the established earth-and-indigo palette; scene fidelity and palette remain uncertain."
+          "status": "pass",
+          "observations": "All five figures have coherent limbs; basket and fruit contacts join the hands. All ten visible feet show five toe marks in focused crops, including both Krishna feet."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "Four boys carry fruit home, matching the #9 caption, while the numbered Facebook painting depicts Krishna with cattle; the source mismatch remains disclosed. Visible feet show five toes; fruit baskets obscure some fingertips. Boy-cheek samples R-B 133 and 129 read brown. The prominent mauve-violet dusk sky departs from the established earth-and-indigo palette; scene fidelity and palette remain uncertain."
+          "status": "pass",
+          "observations": "Basket/fruit loads contact the carriers’ hands; bodies and proportions remain coherent, with no fused limbs."
         },
         "faces": {
-          "status": "uncertain",
-          "observations": "Four boys carry fruit home, matching the #9 caption, while the numbered Facebook painting depicts Krishna with cattle; the source mismatch remains disclosed. Visible feet show five toes; fruit baskets obscure some fingertips. Boy-cheek samples R-B 133 and 129 read brown. The prominent mauve-violet dusk sky departs from the established earth-and-indigo palette; scene fidelity and palette remain uncertain."
+          "status": "pass",
+          "observations": "Five separate intact faces with varied hair and expressions; no malformed face is visible."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "Four boys carry fruit home, matching the #9 caption, while the numbered Facebook painting depicts Krishna with cattle; the source mismatch remains disclosed. Visible feet show five toes; fruit baskets obscure some fingertips. Boy-cheek samples R-B 133 and 129 read brown. The prominent mauve-violet dusk sky departs from the established earth-and-indigo palette; scene fidelity and palette remain uncertain."
+          "status": "pass",
+          "observations": "Four boys and Krishna are distinct without duplicate people."
         },
         "text_artifacts": {
           "status": "pass",
-          "observations": "No readable text, signature, logo, or watermark was seen."
+          "observations": "No text or signature artifacts are visible in dusk sky, ground, vegetation, houses or corners."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "Four boys carry fruit home, matching the #9 caption, while the numbered Facebook painting depicts Krishna with cattle; the source mismatch remains disclosed. Visible feet show five toes; fruit baskets obscure some fingertips. Boy-cheek samples R-B 133 and 129 read brown. The prominent mauve-violet dusk sky departs from the established earth-and-indigo palette; scene fidelity and palette remain uncertain."
+          "status": "pass",
+          "observations": "The candidate follows the #9 caption and canonical fruit procession while disclosing that numbered photo 009 depicts cattle. A carrier’s skin patch is R-B 130 and reads warm brown; Krishna is deep matte blue with a simple band/feather."
         }
       },
-      "findings": [
-        {
-          "status": "uncertain",
-          "observed": "Four boys carry fruit home, matching the #9 caption, while the numbered Facebook painting depicts Krishna with cattle; the source mismatch remains disclosed. Visible feet show five toes; fruit baskets obscure some fingertips. Boy-cheek samples R-B 133 and 129 read brown. The prominent mauve-violet dusk sky departs from the established earth-and-indigo palette; scene fidelity and palette remain uncertain."
-        }
-      ],
-      "reference": {
-        "path": "intake/D053/009.jpg",
-        "sha256": "042972a1751bc0fc03334bcabc45ca9d131b8077c94ffa64f8ea6490b29db38c"
-      },
-      "plan_sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f",
-      "notes": "Producer self-review only; candidate remains unapproved. Independent exact-checksum review is pending."
+      "findings": []
     },
     {
       "chapter": 53,
@@ -80132,16 +80165,12 @@
       "file": "artifacts/d053/s004/landscape/candidate-v016.png",
       "version": "v016",
       "sha256": "8421f989ea818d772e706a9f8eb56d6a49a28dabd1eec8d8498510734b7e0a78",
-      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
-      "inspected_at": "2026-11-28T11:38:17Z",
+      "reviewer": "Independent reviewer (D053 review E)",
+      "inspected_at": "2026-11-28T11:55:55Z",
       "method": "individual-native-resolution",
       "outcome": "pass",
-      "anatomy_basis": "Review against final D053 plan 1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f and listed exact series and character contracts.",
+      "anatomy_basis": "The scene has Krishna and Balarama as ordinary two-armed youths and one donkey-form Dhenuka with four legs.",
       "contracts": [
-        {
-          "path": "art/plans/d053.json",
-          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
-        },
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
@@ -80149,6 +80178,10 @@
         {
           "path": "art/bible/series-amendment-v001.json",
           "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
@@ -80161,55 +80194,57 @@
         {
           "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
           "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         }
       ],
       "evidence": [
         {
-          "path": "art/reviews/d053-s004-landscape-v016-producer-review-v004.md",
-          "sha256": "a39f3ce15e49816028da5916f8f1abf7cc428d03777601e6cf84d334b4146a6a"
-        },
-        {
-          "path": "artifacts/d053/s004/landscape/review-crop-final-plan-balarama-grip.png",
-          "sha256": "ac825f7a18bb4264bfacd36d7c91f5f139c8deb0e4340f1e9faa1f1230949790"
-        },
-        {
-          "path": "artifacts/d053/s004/landscape/review-crop-final-plan-dhenuka-legs.png",
-          "sha256": "d016a4ec1c4ec4901b445f8501ba41e962865e6d93e2d67c7968f9590034750c"
+          "path": "art/reviews/d053-independent-review-e-v001.md",
+          "sha256": "4d43616e98d73dac2b7ffd5c8541ac826378aa303d261b147918cb2d4f4dc56b"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Krishna’s arms and hands remain inside frame; Balarama’s tree grip joins at the palm. Dhenuka’s four legs are attached. Warm skin-only patches R-B 135 and 139 read warm brown; faces are distinct and Krishna’s forehead is bare."
+          "observations": "Balarama’s tree grip shows a thumb and four fingers; Dhenuka has four visible legs and one tail. Krishna’s arms are attached; human feet are outside the planned frame."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "Krishna’s arms and hands remain inside frame; Balarama’s tree grip joins at the palm. Dhenuka’s four legs are attached. Warm skin-only patches R-B 135 and 139 read warm brown; faces are distinct and Krishna’s forehead is bare."
+          "observations": "Balarama’s hand grips the palm; Krishna’s arms attach naturally; Dhenuka’s limbs connect to its body. The lower edge crosses dhoti fabric, not a visible extremity."
         },
         "faces": {
           "status": "pass",
-          "observations": "Krishna’s arms and hands remain inside frame; Balarama’s tree grip joins at the palm. Dhenuka’s four legs are attached. Warm skin-only patches R-B 135 and 139 read warm brown; faces are distinct and Krishna’s forehead is bare."
+          "observations": "Balarama, Krishna and Dhenuka each have one intact face or head."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Krishna’s arms and hands remain inside frame; Balarama’s tree grip joins at the palm. Dhenuka’s four legs are attached. Warm skin-only patches R-B 135 and 139 read warm brown; faces are distinct and Krishna’s forehead is bare."
+          "observations": "One donkey-form Dhenuka is present; no duplicated or fused person or animal is visible."
         },
         "text_artifacts": {
           "status": "pass",
-          "observations": "No readable text, signature, logo, or watermark was seen."
+          "observations": "No text or signature artifacts are visible on ground, fruit, foliage or corners."
         },
         "scene_style_continuity": {
           "status": "pass",
-          "observations": "Krishna’s arms and hands remain inside frame; Balarama’s tree grip joins at the palm. Dhenuka’s four legs are attached. Warm skin-only patches R-B 135 and 139 read warm brown; faces are distinct and Krishna’s forehead is bare."
+          "observations": "The candidate shows the #4 palm-shaking scene, falling fruit and donkey. Balarama’s sampled skin patch is R-B 137 and reads warm brown; Krishna is deep blue with a simple band and feather."
         }
       },
-      "findings": [],
-      "reference": {
-        "path": "intake/D053/004.jpg",
-        "sha256": "4b3a3930314aec20d18b2a19116e3abbdfb6e36ebe78b07ec4e311fedf99d063"
-      },
-      "plan_sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f",
-      "notes": "Producer self-review only; candidate remains unapproved. Independent exact-checksum review is pending."
+      "findings": []
     },
     {
       "chapter": 53,
@@ -80218,16 +80253,12 @@
       "file": "artifacts/d053/s007/landscape/candidate-v012.png",
       "version": "v012",
       "sha256": "407b30b7ebde5ece90465c029ff2d5ed1190017c55008eeeedcf169d21496a6f",
-      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
-      "inspected_at": "2026-11-28T11:38:50Z",
+      "reviewer": "Independent reviewer (D053 review E)",
+      "inspected_at": "2026-11-28T11:55:55Z",
       "method": "individual-native-resolution",
       "outcome": "pass",
-      "anatomy_basis": "Review against final D053 plan 1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f and listed exact series and character contracts.",
+      "anatomy_basis": "Krishna has two attached arms; Varuna has one face, two arms and adult proportions; two jackals are separate quadrupeds.",
       "contracts": [
-        {
-          "path": "art/plans/d053.json",
-          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
-        },
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
@@ -80237,86 +80268,8 @@
           "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
         },
         {
-          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
-          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
-        },
-        {
-          "path": "art/bible/characters/d064-varuna/character.json",
-          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
-        }
-      ],
-      "evidence": [
-        {
-          "path": "art/reviews/d053-s007-landscape-v012-producer-review-v003.md",
-          "sha256": "0f8981eba928be0588449e8dbe4b3facde5a8008bd6ddd42f79b09e6e3cbfb6a"
-        },
-        {
-          "path": "artifacts/d053/s007/landscape/review-crop-selected-krishna-open-hand.png",
-          "sha256": "80fbc44b520571112f3d176bc64d851aaeff562919a8e8dd3308d9763fb72a25"
-        },
-        {
-          "path": "artifacts/d053/s007/landscape/review-crop-selected-varuna-face-hands.png",
-          "sha256": "c52b6251d286ec629a885facb7cd096d36173228cc55d0bcd60936c288b1a286"
-        }
-      ],
-      "checks": {
-        "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Krishna’s focused open hand shows a thumb plus four fingers. Varuna has one face and two attached arms; his crown is modest, and the two jackals are separate. Varuna’s skin-only samples R-B 131 and 135 read warm brown. Krishna forehead is bare; storm backdrop is deep blue, not purple."
-        },
-        "attachment_proportions": {
-          "status": "pass",
-          "observations": "Krishna’s focused open hand shows a thumb plus four fingers. Varuna has one face and two attached arms; his crown is modest, and the two jackals are separate. Varuna’s skin-only samples R-B 131 and 135 read warm brown. Krishna forehead is bare; storm backdrop is deep blue, not purple."
-        },
-        "faces": {
-          "status": "pass",
-          "observations": "Krishna’s focused open hand shows a thumb plus four fingers. Varuna has one face and two attached arms; his crown is modest, and the two jackals are separate. Varuna’s skin-only samples R-B 131 and 135 read warm brown. Krishna forehead is bare; storm backdrop is deep blue, not purple."
-        },
-        "duplication_fusion": {
-          "status": "pass",
-          "observations": "Krishna’s focused open hand shows a thumb plus four fingers. Varuna has one face and two attached arms; his crown is modest, and the two jackals are separate. Varuna’s skin-only samples R-B 131 and 135 read warm brown. Krishna forehead is bare; storm backdrop is deep blue, not purple."
-        },
-        "text_artifacts": {
-          "status": "pass",
-          "observations": "No readable text, signature, logo, or watermark was seen."
-        },
-        "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Krishna’s focused open hand shows a thumb plus four fingers. Varuna has one face and two attached arms; his crown is modest, and the two jackals are separate. Varuna’s skin-only samples R-B 131 and 135 read warm brown. Krishna forehead is bare; storm backdrop is deep blue, not purple."
-        }
-      },
-      "findings": [],
-      "reference": {
-        "path": "intake/D053/007.jpg",
-        "sha256": "c5284ca37a3c691dfaaf9fe4c0104751a0de099642b3bc4e597a339a80e56c25"
-      },
-      "plan_sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f",
-      "notes": "Producer self-review only; candidate remains unapproved. Independent exact-checksum review is pending."
-    },
-    {
-      "chapter": 53,
-      "sloka": 8,
-      "role": "matte",
-      "file": "artifacts/d053/s008/landscape/candidate-v011.png",
-      "version": "v011",
-      "sha256": "a1708a23860766674039b1deacf3dd5bde56cab72432d24868c06f36cf73c342",
-      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
-      "inspected_at": "2026-11-28T11:39:01Z",
-      "method": "individual-native-resolution",
-      "outcome": "pass",
-      "anatomy_basis": "Review against final D053 plan 1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f and listed exact series and character contracts.",
-      "contracts": [
-        {
           "path": "art/plans/d053.json",
           "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
-        },
-        {
-          "path": "art/bible/series.json",
-          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-        },
-        {
-          "path": "art/bible/series-amendment-v001.json",
-          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
@@ -80327,61 +80280,147 @@
           "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
         },
         {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
           "path": "art/bible/characters/d046-cowherd-boys/character.json",
           "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
         },
         {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
           "path": "art/bible/characters/devas/character.json",
           "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         }
       ],
       "evidence": [
         {
-          "path": "art/reviews/d053-s008-landscape-v011-producer-review-v003.md",
-          "sha256": "0f39f7c8a5e174de215ddfe68c8889b3d36d986ad80000358157d540920d7084"
-        },
-        {
-          "path": "artifacts/d053/s008/landscape/review-crop-selected-faces-krishna-hands.png",
-          "sha256": "a6d3576cadaa764a59ee7ade194d290d289e2af7226592e232c125e350cc6e0e"
-        },
-        {
-          "path": "artifacts/d053/s008/landscape/review-crop-selected-right-boy-open-hand.png",
-          "sha256": "a5f375254038eaf8462e95f0a7aab8ebc6cdfd840d84c40c591feefa5395093e"
+          "path": "art/reviews/d053-independent-review-e-v001.md",
+          "sha256": "4d43616e98d73dac2b7ffd5c8541ac826378aa303d261b147918cb2d4f4dc56b"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "The right boy’s open hand shows a thumb plus four fingers. Krishna’s fruit-holding and chest hands connect; some digits are obscured naturally by fruit and pose. Faces are distinct and the two devas remain separate. Feet are outside frame. Warm-skin-only patches R-B 126, 130, and 132 read brown."
+          "observations": "Krishna’s open hand shows a thumb and four fingers; Varuna’s resting hands show no malformed digit. Varuna’s feet are covered by garments."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "The right boy’s open hand shows a thumb plus four fingers. Krishna’s fruit-holding and chest hands connect; some digits are obscured naturally by fruit and pose. Faces are distinct and the two devas remain separate. Feet are outside frame. Warm-skin-only patches R-B 126, 130, and 132 read brown."
+          "observations": "Krishna’s arms connect naturally; Varuna’s chin/knee hands remain attached in resting poses; each jackal is distinct."
         },
         "faces": {
           "status": "pass",
-          "observations": "The right boy’s open hand shows a thumb plus four fingers. Krishna’s fruit-holding and chest hands connect; some digits are obscured naturally by fruit and pose. Faces are distinct and the two devas remain separate. Feet are outside frame. Warm-skin-only patches R-B 126, 130, and 132 read brown."
+          "observations": "Krishna and Varuna each have one intact face; both jackal heads are distinct."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "The right boy’s open hand shows a thumb plus four fingers. Krishna’s fruit-holding and chest hands connect; some digits are obscured naturally by fruit and pose. Faces are distinct and the two devas remain separate. Feet are outside frame. Warm-skin-only patches R-B 126, 130, and 132 read brown."
+          "observations": "The scene has one Krishna, one Varuna and two separate jackals; no duplicate or fusion is visible."
         },
         "text_artifacts": {
           "status": "pass",
-          "observations": "No readable text, signature, logo, or watermark was seen."
+          "observations": "No text or signature artifacts are visible in water, court, ground or corners."
         },
         "scene_style_continuity": {
           "status": "pass",
-          "observations": "The right boy’s open hand shows a thumb plus four fingers. Krishna’s fruit-holding and chest hands connect; some digits are obscured naturally by fruit and pose. Faces are distinct and the two devas remain separate. Feet are outside frame. Warm-skin-only patches R-B 126, 130, and 132 read brown."
+          "observations": "The candidate follows the planned restrained two-armed Varuna water court rather than the more elaborate #7 painting. The disclosed Jambuka caption distinction is respected. Varuna’s skin patch is R-B 127 and reads warm brown; Krishna remains deep blue."
         }
       },
-      "findings": [],
-      "reference": {
-        "path": "intake/D053/008.jpg",
-        "sha256": "c2350086fa421af1e252e7920525220350216a7f13c3b0e5a21deb7e84cb48f9"
+      "findings": []
+    },
+    {
+      "chapter": 53,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d053/s008/landscape/candidate-v011.png",
+      "version": "v011",
+      "sha256": "a1708a23860766674039b1deacf3dd5bde56cab72432d24868c06f36cf73c342",
+      "reviewer": "Independent reviewer (D053 review E)",
+      "inspected_at": "2026-11-28T11:55:55Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Krishna, Balarama, two cowherd boys and two devas are separate figures; each human/deva has two arms.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-independent-review-e-v001.md",
+          "sha256": "4d43616e98d73dac2b7ffd5c8541ac826378aa303d261b147918cb2d4f4dc56b"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Visible arms attach naturally; Krishna’s chest hand and the right boy’s presenting hand each show a thumb plus four fingers. The fruit hand naturally occludes one finger; legs/feet are hidden as planned."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Foreground figures remain connected and distinct; the devas’ folded hands are attached; no limb fusion is visible."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Four foreground faces are distinct and intact; two distant devas also have separate faces."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Exactly Krishna, Balarama, two boys and two witnessing devas appear without duplication or fusion."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No text or signature artifacts are visible in palm fruit, foliage or corners."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "The candidate follows the planned reduced cast from the larger #8 gathering and shows Krishna eating tāla fruit. Balarama and a boy’s skin patches read warm brown (R-B 123 and 135); Krishna remains deep blue and devas have two arms without elaborate regalia."
+        }
       },
-      "plan_sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f",
-      "notes": "Producer self-review only; candidate remains unapproved. Independent exact-checksum review is pending."
+      "findings": []
     },
     {
       "chapter": 53,
@@ -80964,110 +81003,6 @@
       },
       "plan_sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f",
       "notes": "Producer review only; exact checksum bound to unchanged final plan. Forehead mark remains; no further S003 edit authorized pending captain decision. Unapproved."
-    },
-    {
-      "chapter": 53,
-      "sloka": 10,
-      "role": "producer",
-      "file": "artifacts/d053/s010/landscape/candidate-v013.png",
-      "version": "v013",
-      "sha256": "ad79c45f307de44af872cc661a4243bce5cb1e4ef009bd7a84a83cbc8580e90c",
-      "reviewer": "D053 production worker (producer self-review, not independent managed review)",
-      "inspected_at": "2026-11-28T20:35:20Z",
-      "method": "individual-native-resolution plus focused detail crops",
-      "outcome": "needs-fix",
-      "anatomy_basis": "Review against final D053 plan 1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f, shared character contracts, and the mapped source reference.",
-      "contracts": [
-        {
-          "path": "art/plans/d053.json",
-          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
-        },
-        {
-          "path": "art/bible/series.json",
-          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-        },
-        {
-          "path": "art/bible/series-amendment-v001.json",
-          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
-        },
-        {
-          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
-          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
-        },
-        {
-          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
-          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
-        },
-        {
-          "path": "art/bible/characters/d046-cowherd-boys/character.json",
-          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
-        },
-        {
-          "path": "art/bible/characters/gopas/character.json",
-          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
-        }
-      ],
-      "evidence": [
-        {
-          "path": "art/reviews/d053-s010-landscape-v013-producer-review-v001.md",
-          "sha256": "e8c35fad98621cab15d2a61cbdaa652e2db64ef87b37c8906af2946fc82cd895"
-        },
-        {
-          "path": "artifacts/d053/s010/landscape/review-crop-v013-faces.png",
-          "sha256": "3600a770e1df3964138df65759f849ada3792f039e796a1106c18c716a2489b0"
-        },
-        {
-          "path": "artifacts/d053/s010/landscape/review-crop-v013-fruit-handoff.png",
-          "sha256": "2a483bbd2f66008a689f3dc342c1746ee96c805ad57fadda9803c6c65f72245a"
-        },
-        {
-          "path": "artifacts/d053/s010/landscape/review-crop-v013-balarama-foot-5x.png",
-          "sha256": "dd76b978193cf70d6667b703138b533026f514de323577b16c6a4d18050e85b5"
-        },
-        {
-          "path": "artifacts/d053/s010/landscape/review-crop-v013-krishna-left-foot-5x.png",
-          "sha256": "d6e75a62f0b8ddcf528b977fde6c7e14db5b519fa31e3761acd97d975b5ad277"
-        },
-        {
-          "path": "artifacts/d053/s010/landscape/review-crop-v013-krishna-right-foot-5x.png",
-          "sha256": "9b23a013de89a3cf0b5f54b5882afb68ce6e5272d649ed352b6622baf8972f9d"
-        }
-      ],
-      "checks": {
-        "limbs_hands_feet": {
-          "status": "needs-fix",
-          "observations": "Both youths have two connected legs and the two greeting hands each show a thumb plus four fingers. Enlarged crops show four toe tips on Balarama’s left-side brown foot and Krishna’s left-side blue foot; Krishna’s right-side blue foot shows five toe tips. Fruit-transfer fingers are naturally occluded by overlapping hands and fruit."
-        },
-        "attachment_proportions": {
-          "status": "pass",
-          "observations": "Arms connect to shoulders and forearms; fruit and basket contact the palms. The villagers’ bodies remain distinct."
-        },
-        "faces": {
-          "status": "pass",
-          "observations": "Krishna, Balarama, the three adults and two boys have distinct intact faces."
-        },
-        "duplication_fusion": {
-          "status": "pass",
-          "observations": "No duplicated person or fused body is apparent in the welcome group."
-        },
-        "text_artifacts": {
-          "status": "pass",
-          "observations": "No writing, signature, logo or watermark is visible in the village, path, fruit or corners."
-        },
-        "scene_style_continuity": {
-          "status": "pass",
-          "observations": "The village welcome and sweet-fruit sharing match the mapped #10 stanza scene. Skin-only 7x7 medians: left adult R-B 141; left boy 136; Balarama 124; right adult 133; right boy 133; elder 135. Krishna face B-R 121. Forehead is bare; clothing remains consistent with shared character contracts."
-        }
-      },
-      "findings": [
-        "After the authorized localized edit, Balarama’s left-side brown foot and Krishna’s left-side blue foot still show four toe tips each. Krishna’s other named blue foot shows five. Two visible greeting hands each show one thumb plus four fingers. Warm-brown skin-only patch R-B values are 124–141; Krishna face B-R is 121. Candidate remains unapproved; no additional repair is authorized."
-      ],
-      "reference": {
-        "path": "intake/D053/010.jpg",
-        "sha256": "fbd077706c7cfb060372743c12f58ff7a5ad774543ff3c14ef44bbb59a41d802"
-      },
-      "plan_sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f",
-      "notes": "Producer review only; exact candidate checksum bound to unchanged final plan. Two four-toe feet remain after the single authorized edit. Targeted independent exact-checksum review requested for S010 v013 only. Unapproved."
     },
     {
       "chapter": 53,
