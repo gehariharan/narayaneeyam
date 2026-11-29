@@ -22,5 +22,33 @@
       ],
       "note": "Links supplied in the Facebook post caption. Not yet imported as canonical Sanskrit or translation."
     }
-  ]
+  ],
+  "verse_text_retrieval": {
+    "retrieved_at": "2026-11-29",
+    "primary_sanskrit_source": "https://stotranidhi.com/hi/narayaneeyam-dasakam-3-in-sanskrit/",
+    "published_romanization_crosscheck": "https://stotranidhi.com/en/narayaneeyam-dasakam-3-in-english/",
+    "independent_sanskrit_crosscheck": "https://sanskritdocuments.org/doc_vishhnu/nArAyaNIyam_indexed.html",
+    "retrieval_note": "Verse text checked stanza by stanza against the independent Sanskritdocuments Narayaneeyam text. Missing IAST was generated from the verified Devanagari and checked against Stotra Nidhi’s published IAST rendering. Existing nonempty verse fields were retained.",
+    "provisional_selection": {
+      "stanza": 8,
+      "field": "sanskrit and stanza_roman",
+      "status": "provisional",
+      "selected_source": "https://vignanam.org/devanagari/narayaniyam-dashaka-3.html",
+      "selected_at": "2026-11-29",
+      "retrieved_at": "2026-11-29",
+      "selected_text": "प्रभूताधिव्याधिप्रसभचलिते मामकहृदि त्वदीयं तद्रूपं परमसुखचिद्रूपमुदियात् । उदञ्चद्रोमाञ्चो गलितबहुहर्षाश्रुनिवहो यथा विस्मर्यासं दुरुपशमपीडापरिभवान्",
+      "romanization_note": "Stanza 8 IAST was generated from the selected Devanagari and was not checked against Stotra Nidhi’s IAST, which follows the परमरस reading.",
+      "reason": "The captain chose this source for now because the two published Sanskrit sources differ: Sanskritdocuments has परमसुखचिद्रूपम् while Stotra Nidhi has परमरसचिद्रूपम्.",
+      "readings": [
+        {
+          "source": "https://sanskritdocuments.org/doc_vishhnu/nArAyaNIyam_indexed.html",
+          "text": "प्रभूताधिव्याधिप्रसभचलिते मामकहृदि त्वदीयं तद्रूपं परमसुखचिद्रूपमुदियात् । उदञ्चद्रोमाञ्चो गलितबहुहर्षाश्रुनिवहो यथा विस्मर्यासं दुरुपशमपीडापरिभवान्"
+        },
+        {
+          "source": "https://stotranidhi.com/hi/narayaneeyam-dasakam-3-in-sanskrit/",
+          "text": "प्रभूताधिव्याधिप्रसभचलिते मामकहृदि  त्वदीयं तद्रूपं परमरसचिद्रूपमुदियात् ।  उदञ्चद्रोमाञ्चो गलितबहुहर्षाश्रुनिवहो  यथा विस्मर्यासं दुरुपशमपीडापरिभवान्"
+        }
+      ]
+    }
+  }
 }

@@ -67,7 +67,13 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    [15,10,'artifacts/d015/s010/landscape/candidate-v003.png','v003','88b793d4b0776d18e3389357100c4107669732d352fa64e5611a54457145af01','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call','Krishna has a small pale fleck below his U namam and wears a tall tiered crown'],
    [18,9,'artifacts/d018/s009/landscape/candidate-v004.png','v004','b73ee1c0b7b9a9acf4b3d22882848eff7db33c15029baa48ed92dc692e03d5e2','a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083','skin-forehead-standing-rule-20261129',"Prthu's bare upper arm reads red-copper"],
    [18,8,'artifacts/d018/s008/landscape/candidate-v003.png','v003','2586270bae41a0b5ec1f4b6000f8149427447e381af3961db3dcda29f356ce5c','a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083','skin-forehead-standing-rule-20261129',"a pale vertical mark on Brahma's forehead"],
-   [18,10,'artifacts/d018/s010/landscape/candidate-v004.png','v004','869c3667491400c8b2705ae8a57eab2321ef46763127111e629549573b61ba57','a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083','skin-forehead-standing-rule-20261129',"a pale-gold vertical stroke on Prthu's forehead"]
+   [18,10,'artifacts/d018/s010/landscape/candidate-v004.png','v004','869c3667491400c8b2705ae8a57eab2321ef46763127111e629549573b61ba57','a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083','skin-forehead-standing-rule-20261129',"a pale-gold vertical stroke on Prthu's forehead"],
+   [18,5,'artifacts/d018/s005/landscape/candidate-v006.png','v006','45178092cb474f997217f681bd93abc7c5ac8dcecb6f643f5aea22adc08ef997','a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083','content-touchup-standing-rule-20261129',"Prithu's far foot shows four toes; skin reads slightly warm"],
+   [19,7,'artifacts/d019/s007/landscape/candidate-v004.png','v004','eb3f73100a10f231a723ac123e17cf004417683cdf3a34269c3757d613ba5e13','63ec5ff0632705851f044f19bef91717fce0a480a706a8c69cb6f3de992643e7','skin-forehead-standing-rule-20261129',"a small mark on Vishnu's forehead"],
+   [19,10,'artifacts/d019/s010/landscape/candidate-v004.png','v004','fed17655080329b455f2797a5443711ca24a43d3271247c79b2c89a5f7166ff3','63ec5ff0632705851f044f19bef91717fce0a480a706a8c69cb6f3de992643e7','skin-forehead-standing-rule-20261129','skin reads orange on the Prachetas, infant Daksha and Narada; a small forehead mark'],
+   [20,1,'artifacts/d020/s001/landscape/candidate-v005.png','v005','7d6a2d2d67fdf93a06b18007deabb22056cc3cb32f4b420517eeb7224aeb69ec','52744e444ae4cf1debd0e8f10e85cc0751b12996e382d1445c208b13988bbc41','skin-forehead-standing-rule-20261129','skin reads orange'],
+   [21,5,'artifacts/d021/s005/landscape/candidate-v004.png','v004','0d7bb8d415f158995a92f70940084046f40b19d2ac0896c40cc7e661cb66b096','cfde5f611ae1de18d40f765ef8b7792e7580cb9f7f05494abef1ff19f062ad7c','skin-forehead-standing-rule-20261129',"Manu's skin reads orange"],
+   [21,12,'artifacts/d021/s012/landscape/candidate-v004.png','v004','a85ef0b380e11655ae1f3df6ddca945214a4b7f998777b92b1e601e21cad1b6b','cfde5f611ae1de18d40f765ef8b7792e7580cb9f7f05494abef1ff19f062ad7c','skin-forehead-standing-rule-20261129',"skin reads orange on Bhattathiri and the naga women; an orange U-shaped mark on the Lord's forehead"]
   ];
   for(const [chapter,sloka,file,version,sha256,plan_sha256,decision_id,flaw] of newlyAcceptedResiduals){
    const fixture={daskam_id:chapter,plan_sha256,rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
@@ -136,9 +142,9 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// D015, D016 and D017, plus D030 S006 v015, D052, D055, and D094 S004 v005 include exact captain-accepted historical selections.
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,101);
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-101);
+// D015, D016, D017, D018 S005/S008/S009, plus D021 S005/S012, D030 S006 v015, D052, D055, and D094 S004 v005 include exact captain-accepted historical selections.
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,106);
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-106);
 const d11=data.chapters.find(c=>c.id===11);
 assert.deepEqual(d11.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 assert.ok(d11.rows.every(r=>r.images.filter(i=>i.role==='reference').length===1&&r.images.filter(i=>i.role==='matte').length===1));
@@ -194,7 +200,7 @@ const selected42=JSON.parse(await fs.readFile(new URL('../../art/batches/d042-co
 const provenance42=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 for(const row of d42.rows){const selected=selected42.rows.find(r=>r.n===row.n);assert.equal(row.commentarySource,`intake/D042/photo-captions.txt#${String(row.n).padStart(3,'0')}`);for(const role of ['reference','matte'])assert.equal(provenance42.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);}
 assert.equal((await feedback(req({...good,daskam:42,sloka:11}),env)).status,201);
-console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (101 historical, ${expectedGenerated-101} inspected), including Dasakam 17, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 65, 94, 97, 100, D041, D042, D048, D062, D064, D072 and all ten D011, D012, D013, D014, D029, D031, D034, D040, D043, D044 and D067 leads.`);
+console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (106 historical, ${expectedGenerated-106} inspected), including Dasakam 17, 18, 21, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 65, 94, 97, 100, D041, D042, D048, D062, D064, D072 and all ten D011, D012, D013, D014, D029, D031, D034, D040, D043, D044 and D067 leads.`);
 const pages=[...data.chapters,...(data.awaiting||[])].sort((a,b)=>a.id-b.id);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
 assert.match(indexHtml,/<header><a href="\/narayaneeyam\/">Narayaneeyam<\/a><\/header>/);
@@ -539,8 +545,7 @@ for(const row of full66.rows){
  const stanza=content66.stanzas.find(s=>s.n===row.n);assert.equal(row.commentarySource,stanza.commentary_source);assert.equal(row.commentary,stanza.commentary_en);
  const selected=selected66.rows.find(r=>r.n===row.n);assert.ok(selected);assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  for(const role of ['reference','matte'])assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
- const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.ok(['inspected','historical'].includes(matte.inspectionStatus));
- assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval')||matte.inspectionLabel.toLowerCase().includes('not cleared'));
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.equal(matte.inspectionStatus,'inspected');
 }
 assert.equal((await feedback(req({...good,daskam:66,sloka:6}),env)).status,201);
 assert.deepEqual(JSON.parse(written.args[8]),[{role:'matte',key:full66.rows.find(r=>r.n===6).images.find(i=>i.role==='matte').key,version:'v004'}]);
@@ -631,6 +636,29 @@ for(const row of full62.rows){
 assert.ok(full62.rows[5].images.find(i=>i.role==='matte').inspectionLabel.includes('not art approval'));
 assert.equal((await feedback(req({...good,daskam:62,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400);
+const full21=data.chapters.find(c=>c.id===21);assert.ok(full21);assert.deepEqual(full21.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11,12]);
+const content21=JSON.parse(await fs.readFile(new URL('../../content/daskams/d021.json',import.meta.url)));
+const selected21=JSON.parse(await fs.readFile(new URL('../../art/batches/d021-comparison-v006.json',import.meta.url)));
+const provenance21=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+assert.equal(selected21.rows.length,12);assert.equal(selected21.review_status,'needs-review');assert.ok(full21.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full21.reviewNotice.toLowerCase().includes('not art approval'));
+for(const row of full21.rows){
+ const selected=selected21.rows.find(r=>r.n===row.n);assert.ok(selected);
+ const stanza=content21.stanzas.find(s=>s.n===row.n);
+ assert.equal(row.commentary,stanza.commentary_en);
+ assert.equal(row.commentarySource,`intake/D021/photo-captions.txt#${row.n}`);assert.equal(stanza.commentary_source,`intake/D021/photo-captions.txt#${row.n}`);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ for(const role of ['reference','matte'])assert.equal(provenance21.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);
+ const residual=[5,12].includes(row.n);
+ assert.equal(selected.independent_review.outcome,residual?'needs-fix':'pass');
+ assert.equal(matte.inspectionStatus,residual?'historical':'inspected');
+ assert.ok(matte.inspectionLabel.toLowerCase().includes(residual?'captain-accepted residual':'not art approval'));
+ assert.deepEqual(selected.alternates,[]);
+}
+assert.equal(selected21.rows[9].matte.version,'v006');assert.equal(selected21.rows[9].matte.sha256,'7765981f40066e5b8108af6c5a00fb11f9bd694e2879cc7fcfd6a33f46f17506');
+assert.equal((await feedback(req({...good,daskam:21,sloka:12}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:21,sloka:13}),env)).status,400);
+console.log('Passed: D021 has twelve exact-hash, caption-mapped unapproved landscape comparisons with provenance-backed references, independent verdicts, disclosed captain-accepted residuals, no displayed alternates and stanza-bounded feedback.');
 const full2=data.chapters.find(c=>c.id===2);assert.ok(full2);assert.deepEqual(full2.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content2=JSON.parse(await fs.readFile(new URL('../../content/daskams/d002.json',import.meta.url)));
 const selected2=JSON.parse(await fs.readFile(new URL('../../art/batches/d002-comparison-v006.json',import.meta.url)));
@@ -736,6 +764,27 @@ assert.equal((await feedback(req({...good,daskam:17,sloka:11}),env)).status,201)
 assert.equal((await feedback(req({...good,daskam:17,sloka:12}),env)).status,400);
 console.log('Passed: D017 has eleven caption-mapped, exact-hash reference/candidate rows, including mapped second photos, exact captain-accepted historical labels, unapproved status, and stanza-bounded feedback.');
 
+const full18=data.chapters.find(c=>c.id===18);assert.ok(full18);assert.deepEqual(full18.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content18=JSON.parse(await fs.readFile(new URL('../../content/daskams/d018.json',import.meta.url)));
+const selected18=JSON.parse(await fs.readFile(new URL('../../art/batches/d018-comparison-v001.json',import.meta.url)));
+const provenance18=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+assert.equal(selected18.rows.length,10);assert.equal(selected18.review_status,'needs-review');assert.ok(full18.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full18.reviewNotice.toLowerCase().includes('not art approval'));
+for(const row of full18.rows){
+ assert.equal(row.commentarySource,`intake/D018/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,content18.stanzas.find(s=>s.n===row.n).commentary_en);
+ const selected=selected18.rows.find(r=>r.n===row.n);assert.ok(selected);
+ assert.deepEqual(row.images.map(i=>i.role),[...selected.references.map(()=> 'reference'),'matte']);
+ const references=row.images.filter(i=>i.role==='reference');assert.equal(references.length,selected.references.length);
+ for(const [index,reference] of selected.references.entries())assert.equal(provenance18.find(p=>p.key===references[index].key).sourceHash,reference.sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(provenance18.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);assert.equal(matte.version,selected.matte.version);
+ if(selected.acceptance_status==='captain-accepted'){
+  assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));
+  const residual=selected18.captain_accepted_residuals.find(item=>item.n===row.n);assert.ok(residual);assert.equal(residual.sha256,selected.matte.sha256);assert.equal(residual.decision_id,({5:'content-touchup-standing-rule-20261129',8:'skin-forehead-standing-rule-20261129',9:'skin-forehead-standing-rule-20261129'})[row.n]);assert.ok(residual.status.toLowerCase().includes('captain-accepted residual'));
+ }else assert.equal(matte.inspectionStatus,'inspected');
+}
+assert.equal((await feedback(req({...good,daskam:18,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:18,sloka:11}),env)).status,400);
+console.log('Passed: D018 has ten unpadded caption-keyed, provenance-backed landscape comparisons, seven inspected selections and three exact captain-accepted residuals, unapproved status, and stanza-bounded feedback.');
 const full51=data.chapters.find(c=>c.id===51);assert.ok(full51);assert.deepEqual(full51.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content51=JSON.parse(await fs.readFile(new URL('../../content/daskams/d051.json',import.meta.url)));
 const selected51=JSON.parse(await fs.readFile(new URL('../../art/batches/d051-comparison-v018.json',import.meta.url)));
