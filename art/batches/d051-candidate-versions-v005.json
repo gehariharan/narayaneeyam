@@ -1,0 +1,1749 @@
+{
+  "schema_version": 1,
+  "daskam_id": 51,
+  "selection_status": "32 native PNG candidates were actually generated; all candidate bytes, prompt, argument, preflight, reference and producer-report hashes are retained. Two older superseded S006 native return paths were absent from surviving task artifacts and are explicitly null. Six exact selected versions passed the dispatched independent reviews; S002 v003 is producer needs-fix for a missing band after the targeted skin edit and awaits targeted independent re-review; S004 v004, S006 v003 and S010 v003 independently need-fix. Three next-version prompts are prepared but not generated due Codex ImageGen usage_limit_reached; reported reset 2026-11-27T19:39Z. Nothing is approved.",
+  "plan_sha256": "6f4407e9b26f8a27cf6727bbe5c7172c73838ae86de524481bbaa0c2acae9796",
+  "source_mapping_sha256": "930f31bc3a4fc017156ee92c63e938a011a26adb27bc516c5ae1660e9f0ad282",
+  "candidate_versions": [
+    {
+      "stanza": 1,
+      "concept_id": "d051-s001",
+      "version": "v001",
+      "file": "artifacts/d051/s001/landscape/candidate-v001.png",
+      "sha256": "4122bb806aa76023837b8999af13d6ec2feace811b927f3be20ca0480dc9dbdd",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s001/landscape/prompts/prompt-submitted-v001.md",
+      "prompt_sha256": "42a41dc2f7a53384357231d6178610b90729d618c288a8e7ad7c43e2127a0915",
+      "call_arguments": "artifacts/d051/s001/landscape/prompts/reference-arguments-v001.json",
+      "call_arguments_sha256": "1e4868eca24302f2f5bf945d2ebfce6e9a6f83db5591b8e3d913a6cf874106da",
+      "preflight_file": "artifacts/d051/s001/landscape/prompts/preflight-v001.json",
+      "preflight_sha256": "482d30b0e72ab14e52031845ee73a2cefe49df15a1f1f6faefcdc7bba9776cf7",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png",
+          "sha256": "e39a40b594b26291fdff2638ebb70c4cb08a330573c0a20c9e775f48cd66c96f"
+        },
+        {
+          "path": "intake/D051/001.jpg",
+          "sha256": "ab7176263f0265a9b73fad25ec2ee3add376c4c821b41a1db456238dcc3af910"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-d93ffda6-85e0-49b7-9e91-a59eaf7f2e08.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s001-landscape-v001-producer-v001.md",
+          "sha256": "26e42b72aa5e462b5b14955d7fe6718ec589aca24433163de188f976eee044a1"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T19:44:58Z"
+    },
+    {
+      "stanza": 1,
+      "concept_id": "d051-s001",
+      "version": "v002",
+      "file": "artifacts/d051/s001/landscape/candidate-v002.png",
+      "sha256": "c45feb74106129a5bd2a76728db1c9f0e29c1e4d3663dc63ce85628c41b57c08",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s001/landscape/prompts/prompt-submitted-v002.md",
+      "prompt_sha256": "97d8d957621e99b87241714210a1167770fd2dd6204c051b28d0898dc50d5364",
+      "call_arguments": "artifacts/d051/s001/landscape/prompts/reference-arguments-v002.json",
+      "call_arguments_sha256": "c94dff5e5b271385b0f4a723512f4d7213197009a7a054193a8bde747bb3d546",
+      "preflight_file": "artifacts/d051/s001/landscape/prompts/preflight-v002.json",
+      "preflight_sha256": "a8314d8f39585c79c30858b2b12fb68d3858841ad11c3354053d861d0fe7a9b0",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/d051/s001/landscape/candidate-v001.png",
+          "sha256": "4122bb806aa76023837b8999af13d6ec2feace811b927f3be20ca0480dc9dbdd"
+        },
+        {
+          "path": "intake/D051/001.jpg",
+          "sha256": "ab7176263f0265a9b73fad25ec2ee3add376c4c821b41a1db456238dcc3af910"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-0cf6b6e2-a062-460c-aff7-f888bfc9e9a9.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s001-landscape-v002-producer-v001.md",
+          "sha256": "52fd832d7c94789c92812de0b2021079d60dcdbc2785a8aff3de9e6a8314f680"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T19:49:33Z"
+    },
+    {
+      "stanza": 1,
+      "concept_id": "d051-s001",
+      "version": "v003",
+      "file": "artifacts/d051/s001/landscape/candidate-v003.png",
+      "sha256": "a8ebd0796326c7a79f60056219a5403b46d984ba4dcc9ad67c1094cfb7f0f77b",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s001/landscape/prompts/prompt-submitted-v003.md",
+      "prompt_sha256": "163f916a74ca40aa199de3ca4c0ebb364805863c83890e5e272a6c0705da6340",
+      "call_arguments": "artifacts/d051/s001/landscape/prompts/reference-arguments-v003.json",
+      "call_arguments_sha256": "9c0a6702091e51d29823260a7a3feb5845e48b9fa994cb89fb78533d49940cdb",
+      "preflight_file": "artifacts/d051/s001/landscape/prompts/preflight-v003.json",
+      "preflight_sha256": "2f882d60137c50e56bd81c1930153e0cf0a255fa568a67d75e924e36ac443632",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/d051/s001/landscape/candidate-v001.png",
+          "sha256": "4122bb806aa76023837b8999af13d6ec2feace811b927f3be20ca0480dc9dbdd"
+        },
+        {
+          "path": "intake/D051/001.jpg",
+          "sha256": "ab7176263f0265a9b73fad25ec2ee3add376c4c821b41a1db456238dcc3af910"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-dee3bf12-fbfe-4d38-8d9e-2f9c94e51909.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s001-landscape-v003-producer-v001.md",
+          "sha256": "a8eae4622f6ef4f17838c9ba370c23afd049dec8eee4ea68c9d86c0dd60282d4"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T19:52:25Z"
+    },
+    {
+      "stanza": 1,
+      "concept_id": "d051-s001",
+      "version": "v004",
+      "file": "artifacts/d051/s001/landscape/candidate-v004.png",
+      "sha256": "6b9bde868ad21e89970cf59cfc40cb60261ab28be0de9f408559c2558c502d2d",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s001/landscape/prompts/prompt-submitted-v004.md",
+      "prompt_sha256": "2f6f03b987241f0e5e078197bd991ba7401a13c3a096239af57a836a91a2dcd6",
+      "call_arguments": "artifacts/d051/s001/landscape/prompts/reference-arguments-v004.json",
+      "call_arguments_sha256": "780e94f1e1913d07e32d25183ead0e9b463d3bb3be2ecc67ec434785f479ffae",
+      "preflight_file": "artifacts/d051/s001/landscape/prompts/preflight-v004.json",
+      "preflight_sha256": "e7958fd483c7dab1690f2ec02e9a9496a22534e97b09d9a07d95647547c46e26",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "intake/D051/001.jpg",
+          "sha256": "ab7176263f0265a9b73fad25ec2ee3add376c4c821b41a1db456238dcc3af910"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-85a12a8f-4e43-44f8-abf4-076f432ea014.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s001-landscape-v004-producer-v001.md",
+          "sha256": "7737ab669770a245e7d121c5df7340f84dfc2c74312db53a401e74bf1332bcf0"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T19:56:29Z"
+    },
+    {
+      "stanza": 1,
+      "concept_id": "d051-s001",
+      "version": "v005",
+      "file": "artifacts/d051/s001/landscape/candidate-v005.png",
+      "sha256": "8d7708e1308c76997bddc0e927f1b8699305e1564d2ce82b06a6334161f694dc",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s001/landscape/prompts/prompt-submitted-v005.md",
+      "prompt_sha256": "d6f03d05d949020014d2332a86c6cd585d3d993c597370b52889dd446a3f2fad",
+      "call_arguments": "artifacts/d051/s001/landscape/prompts/reference-arguments-v005.json",
+      "call_arguments_sha256": "1892e1bc05620dad811cb4b8d682436d96e3974ef8ad173e1f80fae9c7b0fb7f",
+      "preflight_file": "artifacts/d051/s001/landscape/prompts/preflight-v005.json",
+      "preflight_sha256": "7eaddd753825508da4225737d31192884ba7a2885d69067e4f9ec37f26d58fed",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "intake/D046/002.jpg",
+          "sha256": "7503d01e2003083ee7f3fb57b90e9b8efb69248ceee021ca5883b27e1b96eb71"
+        },
+        {
+          "path": "intake/D051/001.jpg",
+          "sha256": "ab7176263f0265a9b73fad25ec2ee3add376c4c821b41a1db456238dcc3af910"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-2e2e5214-c8a7-4620-a1b4-895064e2542a.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s001-landscape-v005-producer-v001.md",
+          "sha256": "76d7e9a5973a10293526c38b298c4ea9c4440742c78a376c2e1bde409a7fda8b"
+        },
+        {
+          "file": "art/reviews/d051-s001-landscape-v005-producer-v002.md",
+          "sha256": "b1b2e1a498d23a67f1d0bac974bce41af2f2a2543a2a3b97c9f9e7ee481b82ec"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "proposed-lead",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T22:10:11Z",
+      "selection_status": "Independent exact-checksum review passed this exact version. Skin sample R-B 119 reads warm tan/brown. Producer report retained; all art remains unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report aa)",
+        "inspected_at": "2026-11-26T22:36:02Z",
+        "report": "art/reviews/d051-independent-review-aa-v001.md",
+        "sha256": "e497d9fa70a43d197bc808d802fda726a1ac39faed0398356fd64d8a30bcbfcc"
+      }
+    },
+    {
+      "stanza": 2,
+      "concept_id": "d051-s002",
+      "version": "v001",
+      "file": "artifacts/d051/s002/landscape/candidate-v001.png",
+      "sha256": "6ce4668e4fc8ad76c7d61fb848af524271775442189b09799f98a0a4bd8bfaf3",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s002/landscape/prompts/prompt-submitted-v001.md",
+      "prompt_sha256": "cdd8f258f80a643d50f10148f66aef14d7ae3fcba1b11b3022e26dd59ca0cf67",
+      "call_arguments": "artifacts/d051/s002/landscape/prompts/reference-arguments-v001.json",
+      "call_arguments_sha256": "114e2f1c1bd2bfe2d9592fd8a9957593a2e3c3da2034b5edb0212181ff1433bb",
+      "preflight_file": "artifacts/d051/s002/landscape/prompts/preflight-v001.json",
+      "preflight_sha256": "5062b304679aea80bf9f10e55f89c2ef4531c1d3a41c3e591d8e1e45e46b019a",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png",
+          "sha256": "e39a40b594b26291fdff2638ebb70c4cb08a330573c0a20c9e775f48cd66c96f"
+        },
+        {
+          "path": "intake/D051/002.jpg",
+          "sha256": "ec98f65692f65621385eec8cef2e25399944dff3f43e77cda9384b61cb11f008"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-29a2de57-fabe-4494-aaf9-427542ab7bcf.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s002-landscape-v001-producer-v001.md",
+          "sha256": "3a5ba27c21485e4e47c6f1501c32ac1d720c4e9aef2447593d6619899567a295"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:01:46Z"
+    },
+    {
+      "stanza": 2,
+      "concept_id": "d051-s002",
+      "version": "v002",
+      "file": "artifacts/d051/s002/landscape/candidate-v002.png",
+      "sha256": "ad8daedf7db4580f5845e6427be7c2ed00cec7850b9480835ccb791df0e23f6f",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s002/landscape/prompts/prompt-submitted-v002.md",
+      "prompt_sha256": "ed701147c97de04e68ed76c387ff22eabd1128d268db59a7f4f35f02c24c9fa7",
+      "call_arguments": "artifacts/d051/s002/landscape/prompts/reference-arguments-v002.json",
+      "call_arguments_sha256": "1c087a84c289a258d05ca5aebe46ca65c471ae20ba794de6618d653b6cb9bacb",
+      "preflight_file": "artifacts/d051/s002/landscape/prompts/preflight-v002.json",
+      "preflight_sha256": "e193d976501173b2ba65bd209aac97f285f324a879a94af1292e4c12ce4bc948",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "intake/D051/002.jpg",
+          "sha256": "ec98f65692f65621385eec8cef2e25399944dff3f43e77cda9384b61cb11f008"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-243d4eca-44c5-490c-876e-08916a417995.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s002-landscape-v002-producer-v001.md",
+          "sha256": "1b2516c6bddb3782f593130fdf8d30299cc9240b63a5368dd31286e97a3e51a4"
+        },
+        {
+          "file": "art/reviews/d051-s002-landscape-v002-producer-v002.md",
+          "sha256": "9eb6ba9dc202cac53aadfc6a1753995f2af9f743980aa5bfb305d07c17629c1e"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T22:10:45Z",
+      "selection_status": "Producer needs-fix: required low gold band absent; Krishna far foot has only three clear toe divisions. Krishna cheek B-R 61; sage skin patches R-B 79, 90, 142; arm patch 137."
+    },
+    {
+      "stanza": 3,
+      "concept_id": "d051-s003",
+      "version": "v001",
+      "file": "artifacts/d051/s003/landscape/candidate-v001.png",
+      "sha256": "73ccd01564a578e4d312c6743974aab7b922fc38a384734e6562cba16c913366",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s003/landscape/prompts/prompt-submitted-v001.md",
+      "prompt_sha256": "5707854c0da208f538ee78bc2f83f9f24a6cad04323e9e064eecdc236d6b9763",
+      "call_arguments": "artifacts/d051/s003/landscape/prompts/reference-arguments-v001.json",
+      "call_arguments_sha256": "19ed78a8dee36a85b997282ef9e76cec6119b8f2161074e6a66e2c5a5662ae37",
+      "preflight_file": "artifacts/d051/s003/landscape/prompts/preflight-v001.json",
+      "preflight_sha256": "3d0794676d3a6afaad4247cc5fcfc5ac19ec891c23b1b2fe3e6d742f5c3de4fb",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png",
+          "sha256": "e39a40b594b26291fdff2638ebb70c4cb08a330573c0a20c9e775f48cd66c96f"
+        },
+        {
+          "path": "intake/D051/003.jpg",
+          "sha256": "a932e908c760c2add76fb6036eb44e96d315b1afab30aada9c928e1715a66318"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-c675b33a-8bca-4f86-be2f-a8e36046be4d.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s003-landscape-v001-producer-v001.md",
+          "sha256": "ae03a537560a742e0f10100396690efeda04ff471b5c222e6f8182d3d24b2d27"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:07:12Z"
+    },
+    {
+      "stanza": 3,
+      "concept_id": "d051-s003",
+      "version": "v002",
+      "file": "artifacts/d051/s003/landscape/candidate-v002.png",
+      "sha256": "6d6a57e52733cfd95a097b197b3b7fe9e016ed38fa0a5a969ac7c8fed855c9a8",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s003/landscape/prompts/prompt-submitted-v002.md",
+      "prompt_sha256": "caacd5973d7d75293914e63da4cb6ef12cc7bdfc4e113ac126665b48a9661b4d",
+      "call_arguments": "artifacts/d051/s003/landscape/prompts/reference-arguments-v002.json",
+      "call_arguments_sha256": "2fb6397224434e7c18d3f7d6304a1dea0e99dd7b4ac295d19a1d7c7ccf81a41c",
+      "preflight_file": "artifacts/d051/s003/landscape/prompts/preflight-v002.json",
+      "preflight_sha256": "7c04e92b79c47fdd13dccd7aeef9d09cdcc1c22ec8e7730d384a729bc1bc260e",
+      "references": [
+        {
+          "path": "intake/D051/003.jpg",
+          "sha256": "a932e908c760c2add76fb6036eb44e96d315b1afab30aada9c928e1715a66318"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-dcaf1285-32c2-4d88-80f3-38a2513ebb95.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s003-landscape-v002-producer-v001.md",
+          "sha256": "b1647c8cf95758795d8c84bdabf8ababbdfb566ce3c532cc58e17657003f5e14"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:10:36Z"
+    },
+    {
+      "stanza": 3,
+      "concept_id": "d051-s003",
+      "version": "v003",
+      "file": "artifacts/d051/s003/landscape/candidate-v003.png",
+      "sha256": "c5769c3846ad1aa3d43942c47ece535889e36b39b7eaf76d0d38552bc40a6aaa",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s003/landscape/prompts/prompt-submitted-v003.md",
+      "prompt_sha256": "89c866e8685687cd2836dc8e3454aebb59e2a0462b4c6a1e473a89645895b276",
+      "call_arguments": "artifacts/d051/s003/landscape/prompts/reference-arguments-v003.json",
+      "call_arguments_sha256": "6b7c737552d70f32e302759975cd15cd86b6e9af0d6c6c610ab96f95b9ad5f29",
+      "preflight_file": "artifacts/d051/s003/landscape/prompts/preflight-v003.json",
+      "preflight_sha256": "29dadc14dc61f3a1f035a859d683e71e3e288a2aca96014d21042b4c3dcc57a0",
+      "references": [
+        {
+          "path": "artifacts/d051/s003/landscape/candidate-v002.png",
+          "sha256": "6d6a57e52733cfd95a097b197b3b7fe9e016ed38fa0a5a969ac7c8fed855c9a8"
+        },
+        {
+          "path": "intake/D051/003.jpg",
+          "sha256": "a932e908c760c2add76fb6036eb44e96d315b1afab30aada9c928e1715a66318"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-605b3aea-0f82-4a5d-b16d-2d5d3bdda943.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s003-landscape-v003-producer-v001.md",
+          "sha256": "d5a534cc67bff1d0a99b9e752742b234b3ea72623201fc8e63ca8d43904bc1b5"
+        },
+        {
+          "file": "art/reviews/d051-s003-landscape-v003-producer-v002.md",
+          "sha256": "5c321ff41c70c022794dba35b49bde2bb0c9f8e98eb681418022cb3c245e2724"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "proposed-lead",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T22:11:28Z",
+      "selection_status": "Independent exact-checksum review passed this exact version. Krishna and four boys face one continuous python; boy sample R-B 127 reads natural warm tan/brown. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report aa)",
+        "inspected_at": "2026-11-26T22:36:02Z",
+        "report": "art/reviews/d051-independent-review-aa-v001.md",
+        "sha256": "e497d9fa70a43d197bc808d802fda726a1ac39faed0398356fd64d8a30bcbfcc"
+      }
+    },
+    {
+      "stanza": 4,
+      "concept_id": "d051-s004",
+      "version": "v002",
+      "file": "artifacts/d051/s004/landscape/candidate-v002.png",
+      "sha256": "4298843e262b325656773065353ca3662885d50b1df04bf7333bddf71bd2a466",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s004/landscape/prompts/prompt-submitted-v002.md",
+      "prompt_sha256": "d3cf4b4a30a60cd0f7367cb6042743f01a82ccda4d0d9fea3830ef1c4ea8491e",
+      "call_arguments": "artifacts/d051/s004/landscape/prompts/reference-arguments-v002.json",
+      "call_arguments_sha256": "1027ba118f332e1ecd712779887dcc4079c60a5500b9d3edde2b56b8ad359e6c",
+      "preflight_file": "artifacts/d051/s004/landscape/prompts/preflight-v002.json",
+      "preflight_sha256": "96c5230576872a11ddf57fd7789ec77f5a9eeb94d0823f73415b72a58c31dd26",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "intake/D051/004.jpg",
+          "sha256": "2c26dbe93c79c68cd85bced531db349e7c0765b0abfb785b3688728a52d1d4ed"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-c9dcefe3-5ac1-4ab5-908a-60778f805e80.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s004-landscape-v002-producer-v001.md",
+          "sha256": "2fb9e7b6d1796f889f6b0a2bb846aecc1a29c4675f09191001231863e7c44ce2"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:16:13Z"
+    },
+    {
+      "stanza": 4,
+      "concept_id": "d051-s004",
+      "version": "v003",
+      "file": "artifacts/d051/s004/landscape/candidate-v003.png",
+      "sha256": "71434682a6ff97d07197144da62f4e45806a6a43bbb5519012779fbfe05adecb",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s004/landscape/prompts/prompt-submitted-v003.md",
+      "prompt_sha256": "669ff8f974b98e5316a0e092e99e1a3788aa3c364bde338c10e59bee7b020503",
+      "call_arguments": "artifacts/d051/s004/landscape/prompts/reference-arguments-v003.json",
+      "call_arguments_sha256": "c4830a4e2dbd3a01a88466b7532857b2f8f0d137aeec855f62a72527ead21df6",
+      "preflight_file": "artifacts/d051/s004/landscape/prompts/preflight-v003.json",
+      "preflight_sha256": "35d1f4032a6ba5fcbd6f978abce31d8b358eaf0641a1024705448c67c36f62b2",
+      "references": [
+        {
+          "path": "intake/D051/004.jpg",
+          "sha256": "2c26dbe93c79c68cd85bced531db349e7c0765b0abfb785b3688728a52d1d4ed"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-647c3ea5-c0ee-41e6-bc5c-6cc653b5e7f4.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s004-landscape-v003-producer-v001.md",
+          "sha256": "6ab5e0b4710f9056fb97039d8deb70bb3ee28896d979b63c7c140351802d099b"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:19:34Z"
+    },
+    {
+      "stanza": 4,
+      "concept_id": "d051-s004",
+      "version": "v004",
+      "file": "artifacts/d051/s004/landscape/candidate-v004.png",
+      "sha256": "f73cf7bbc231afc4d605a42375b3ddf1732f4bcf8701bc44be337732a94c3671",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s004/landscape/prompts/prompt-submitted-v004.md",
+      "prompt_sha256": "4dec181bfddc91bbe3cb35bc52519af096f4139bd95e222b3914fae6b5c2f4ca",
+      "call_arguments": "artifacts/d051/s004/landscape/prompts/reference-arguments-v004.json",
+      "call_arguments_sha256": "4537aeb3d70deee45b5e47c035cbde12c2b466b1042b78e3478e1e7ab36bc9f1",
+      "preflight_file": "artifacts/d051/s004/landscape/prompts/preflight-v004.json",
+      "preflight_sha256": "29b57ea7fe5c57f64b9046be012ced58eb14ec34fbade3220ffde5a2a99fd3fc",
+      "references": [
+        {
+          "path": "artifacts/d051/s004/landscape/candidate-v003.png",
+          "sha256": "71434682a6ff97d07197144da62f4e45806a6a43bbb5519012779fbfe05adecb"
+        },
+        {
+          "path": "intake/D051/004.jpg",
+          "sha256": "2c26dbe93c79c68cd85bced531db349e7c0765b0abfb785b3688728a52d1d4ed"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-6260cf80-9d6e-4762-95bd-78ab7b8bf5eb.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s004-landscape-v004-producer-v001.md",
+          "sha256": "15ab8ce177e7de470973354e57c2f64b783e337383906cce9d72eea3b342bdb4"
+        },
+        {
+          "file": "art/reviews/d051-s004-landscape-v004-producer-v002.md",
+          "sha256": "4b8171d33bdc9c4a73d0a8f6bc452a4fdf8d1c06cd9eb5ae41ca2d6d0b8fa8b2"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "proposed-lead",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T22:03:55Z",
+      "selection_status": "Independent review needs-fix: candidate-v004 omits the plan-required calves from the serpent-mouth threshold; visible cattle remain far left. Repair not generated because ImageGen usage limit stopped the request. Candidate remains unapproved.",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Firstmate-dispatched independent reviewer (report aa)",
+        "inspected_at": "2026-11-26T22:36:02Z",
+        "report": "art/reviews/d051-independent-review-aa-v001.md",
+        "sha256": "e497d9fa70a43d197bc808d802fda726a1ac39faed0398356fd64d8a30bcbfcc",
+        "finding": "Plan-required calves are absent from the serpent entrance."
+      }
+    },
+    {
+      "stanza": 5,
+      "concept_id": "d051-s005",
+      "version": "v001",
+      "file": "artifacts/d051/s005/landscape/candidate-v001.png",
+      "sha256": "db3cd2d8bd107867b90fda82555ceba06c9b374da706b2543d68d5a942b79317",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s005/landscape/prompts/prompt-submitted-v001.md",
+      "prompt_sha256": "365bee148fe58ad612339ca00adc1e1472b71e027dc9e9ec8953c187dc809431",
+      "call_arguments": "artifacts/d051/s005/landscape/prompts/reference-arguments-v001.json",
+      "call_arguments_sha256": "46b294e0599619cb23bf284aa257f40180e351b53e9c4cc66d07c52aeb897705",
+      "preflight_file": "artifacts/d051/s005/landscape/prompts/preflight-v001.json",
+      "preflight_sha256": "05edbf6d48f9a7bb663185292100c94f6a34ecdf5a4483c6ac699c8857116198",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png",
+          "sha256": "e39a40b594b26291fdff2638ebb70c4cb08a330573c0a20c9e775f48cd66c96f"
+        },
+        {
+          "path": "intake/D051/005.jpg",
+          "sha256": "6feff0e97c3ea2b709ffb97f534bcc7950917492d742489def593950595052fc"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-1f43094a-8368-4702-9056-73d320228924.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s005-landscape-v001-producer-v001.md",
+          "sha256": "d6e3bd3a41f7adf991dbb4a2505f41fb4cd67b97827f2dc2763aa63c688d1b67"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:24:56Z"
+    },
+    {
+      "stanza": 5,
+      "concept_id": "d051-s005",
+      "version": "v002",
+      "file": "artifacts/d051/s005/landscape/candidate-v002.png",
+      "sha256": "757b007797ad71f57df473ae1c24bdef51fd9ea46bf92ad39b88b7875b8872ca",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s005/landscape/prompts/prompt-submitted-v002.md",
+      "prompt_sha256": "6aa618f2b2226301447a0a69cf28a9943301548c14cdc4bd8561ce36e3126466",
+      "call_arguments": "artifacts/d051/s005/landscape/prompts/reference-arguments-v002.json",
+      "call_arguments_sha256": "c070c2722792339992f5a0f589426f7a64cf0f497f8a0245bb879670c4eb1f8c",
+      "preflight_file": "artifacts/d051/s005/landscape/prompts/preflight-v002.json",
+      "preflight_sha256": "1938f22e17b12c4be4ff5dfec415e1c41d16db2ca8316a96f4fb779f6efce600",
+      "references": [
+        {
+          "path": "intake/D051/005.jpg",
+          "sha256": "6feff0e97c3ea2b709ffb97f534bcc7950917492d742489def593950595052fc"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-6d4e73d8-4390-4b16-b05d-5a0a3429a847.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s005-landscape-v002-producer-v001.md",
+          "sha256": "c5a1603576fd79e69a3f5c9a8ae7636e48ab67886ef25a2c2eddc72750c56d4a"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:29:13Z"
+    },
+    {
+      "stanza": 5,
+      "concept_id": "d051-s005",
+      "version": "v003",
+      "file": "artifacts/d051/s005/landscape/candidate-v003.png",
+      "sha256": "14b783645cc8a7da311ab21822848fa9898bdaa7553d349783176fb285c0ad16",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s005/landscape/prompts/prompt-submitted-v003.md",
+      "prompt_sha256": "91ba52bea5234cad4d7407651ef46f4d159307988020c2e9611349837cc876e7",
+      "call_arguments": "artifacts/d051/s005/landscape/prompts/reference-arguments-v003.json",
+      "call_arguments_sha256": "84875ee08013fd088d8aae5337e140f7a5927a6781aac8085350fd2615c91f37",
+      "preflight_file": "artifacts/d051/s005/landscape/prompts/preflight-v003.json",
+      "preflight_sha256": "86fce2ca6f20e029ca471e9e40f4c7bb03269821518ee89124fda59135b417eb",
+      "references": [
+        {
+          "path": "artifacts/d051/s005/landscape/candidate-v002.png",
+          "sha256": "757b007797ad71f57df473ae1c24bdef51fd9ea46bf92ad39b88b7875b8872ca"
+        },
+        {
+          "path": "intake/D051/005.jpg",
+          "sha256": "6feff0e97c3ea2b709ffb97f534bcc7950917492d742489def593950595052fc"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-1d924cc0-ecc4-4ac6-8eac-1a7a791015e0.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s005-landscape-v003-producer-v001.md",
+          "sha256": "e708518314ca54d7177d9105136ce354bd59851098e9d25b78b88481e43d920c"
+        },
+        {
+          "file": "art/reviews/d051-s005-landscape-v003-producer-v002.md",
+          "sha256": "fcb192987aeff2a0f131626af91e2aa84579a6f3c9ac05f9a5465a34a2ed14b0"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "proposed-lead",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:35:03Z",
+      "selection_status": "Independent exact-checksum review passed this exact version. Four boys and three calves are inside the serpent mouth, with Krishna entering; boy sample R-B 112 reads warm brown. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report aa)",
+        "inspected_at": "2026-11-26T22:36:02Z",
+        "report": "art/reviews/d051-independent-review-aa-v001.md",
+        "sha256": "e497d9fa70a43d197bc808d802fda726a1ac39faed0398356fd64d8a30bcbfcc"
+      }
+    },
+    {
+      "stanza": 6,
+      "concept_id": "d051-s006",
+      "version": "v001",
+      "file": "artifacts/d051/s006/landscape/candidate-v001.png",
+      "sha256": "6bcb3d4c2a3aac00edcf5955e625744bc02a01f308bbd4207660560012608610",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s006/landscape/prompts/prompt-submitted-v001.md",
+      "prompt_sha256": "78c667594e44a0ef5d1d7a172327de6b4d260f6a82cea118256d39a5a97752c3",
+      "call_arguments": "artifacts/d051/s006/landscape/prompts/reference-arguments-v001.json",
+      "call_arguments_sha256": "c4c82af7ea7e5e1b1a6bed061066c2819f48ec0336e07bb35a9f99765b4f46d6",
+      "preflight_file": "artifacts/d051/s006/landscape/prompts/preflight-v001.json",
+      "preflight_sha256": "c155d0ea8916ab8b804bb19ba1cc1d790db36586ca2fda2255d6709205c9cb80",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png",
+          "sha256": "e39a40b594b26291fdff2638ebb70c4cb08a330573c0a20c9e775f48cd66c96f"
+        },
+        {
+          "path": "intake/D051/006.jpg",
+          "sha256": "00831f67bdb1a61af004d937be630ea09f5364b588f46e6842b3b46d095655f6"
+        }
+      ],
+      "native_return_path": null,
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s006-landscape-v001-producer-v001.md",
+          "sha256": "7bb7ff625b5002c2c15dc0e7d5ac76286b375565cf4e290b58efe01db8d91b9a"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:40:51Z",
+      "native_return_path_note": "Exact returned path was not recorded in the surviving S006 v001/v002 task artifacts; candidate PNG bytes, prompt, arguments, references, hashes and producer reviews are preserved. The global generated-images store was not searched."
+    },
+    {
+      "stanza": 6,
+      "concept_id": "d051-s006",
+      "version": "v002",
+      "file": "artifacts/d051/s006/landscape/candidate-v002.png",
+      "sha256": "e805b989475ca61b040b6391745b0d492017abffe8f79a8ad94b6708203e7f38",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s006/landscape/prompts/prompt-submitted-v002.md",
+      "prompt_sha256": "033a1722d40ba5c24479b1167e97ace15cd5352040c6820d0aa7f6d413372c39",
+      "call_arguments": "artifacts/d051/s006/landscape/prompts/reference-arguments-v002.json",
+      "call_arguments_sha256": "fb6a18304863e6992a880af3d8d4d1f018fd1f65173e2da58abbd59f090efaf7",
+      "preflight_file": "artifacts/d051/s006/landscape/prompts/preflight-v002.json",
+      "preflight_sha256": "c5ac8c85c4b6afb7da56f0ede3ec9c75282a6b913acb64de89a93151e24ca8fc",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png",
+          "sha256": "e39a40b594b26291fdff2638ebb70c4cb08a330573c0a20c9e775f48cd66c96f"
+        },
+        {
+          "path": "intake/D051/006.jpg",
+          "sha256": "00831f67bdb1a61af004d937be630ea09f5364b588f46e6842b3b46d095655f6"
+        }
+      ],
+      "native_return_path": null,
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s006-landscape-v002-producer-v001.md",
+          "sha256": "4022df0c80ce0c39d3a399769a65631c2048eafc727040b482eabd13fdabd6a0"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:43:41Z",
+      "native_return_path_note": "Exact returned path was not recorded in the surviving S006 v001/v002 task artifacts; candidate PNG bytes, prompt, arguments, references, hashes and producer reviews are preserved. The global generated-images store was not searched."
+    },
+    {
+      "stanza": 6,
+      "concept_id": "d051-s006",
+      "version": "v003",
+      "file": "artifacts/d051/s006/landscape/candidate-v003.png",
+      "sha256": "c06a0f086574939ccfbf7d419ed8737e15d542fce390b2ff8abed0efb84e87eb",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s006/landscape/prompts/prompt-submitted-v003.md",
+      "prompt_sha256": "b04cb01a58c358747e6f286cf31d57165debc95773c8595f7bbc2f074cea0411",
+      "call_arguments": "artifacts/d051/s006/landscape/prompts/reference-arguments-v003.json",
+      "call_arguments_sha256": "ea2109d12a1f4713399df18b559be98929e64f3ef40502d5dbed19ae4fe57d73",
+      "preflight_file": "artifacts/d051/s006/landscape/prompts/preflight-v003.json",
+      "preflight_sha256": "d7b01e8e9630a2cd09da7b9e3852263958be99756fc2e9105541a17036c995c8",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "intake/D051/006.jpg",
+          "sha256": "00831f67bdb1a61af004d937be630ea09f5364b588f46e6842b3b46d095655f6"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-030a4c0c-b140-4075-b08d-cd6a47b73449.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s006-landscape-v003-producer-v001.md",
+          "sha256": "2f66079973da8dca169d4ecc3afc27d85b73e2e7eef1d1a62ae464b743f893dd"
+        },
+        {
+          "file": "art/reviews/d051-s006-landscape-v003-producer-v002.md",
+          "sha256": "601d4c8c7021f99cc483f94b793b0f29620603c424cefa907a6850fa3cb1a3b4"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "proposed-lead",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:47:53Z",
+      "selection_status": "Independent review needs-fix: selected v003 does not show the canonical expanded-throat/choking action. One repair was requested but not generated before the ImageGen usage limit. Candidate remains unapproved.",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462",
+        "finding": "Required throat-expansion/choking action is absent."
+      }
+    },
+    {
+      "stanza": 7,
+      "concept_id": "d051-s007",
+      "version": "v002",
+      "file": "artifacts/d051/s007/landscape/candidate-v002.png",
+      "sha256": "3dac86ed3a9a4a228f40419b87aa6f86dd42820fc14c41d3d5e1027b2a53b615",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s007/landscape/prompts/prompt-submitted-v002.md",
+      "prompt_sha256": "e10880494675a5e830bf51c8311e71fe43d9984a53b1ad42c8a9a3ba1e9f2e67",
+      "call_arguments": "artifacts/d051/s007/landscape/prompts/reference-arguments-v002.json",
+      "call_arguments_sha256": "5b40bbd6902efe4fc2959efeb5ef8c9f7a5b9dc09cb105f95a44254b0984167d",
+      "preflight_file": "artifacts/d051/s007/landscape/prompts/preflight-v002.json",
+      "preflight_sha256": "c5e98c9d090067966343621253bc0b523adc62a8d6c40c91c4cba8889e646ac2",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "intake/D051/007.jpg",
+          "sha256": "2c6a142b884857b1be5c2a825060efc6e06914f462c2058785a72f4130bbf012"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-66d0254c-0004-4f81-bba8-6dcfe5caef39.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s007-landscape-v002-producer-v001.md",
+          "sha256": "6eb420d26872b0ecd981f9f9102f70b750b977c4d09cb21f296a767aef75118d"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:53:10Z"
+    },
+    {
+      "stanza": 7,
+      "concept_id": "d051-s007",
+      "version": "v003",
+      "file": "artifacts/d051/s007/landscape/candidate-v003.png",
+      "sha256": "25d4259836c573b26fcecb16645e6febe00d555c072f35705d7128538c8e637f",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s007/landscape/prompts/prompt-submitted-v003.md",
+      "prompt_sha256": "a57acb9b0782177a87b3ded60f44355dbd768c773fce903997fc8fa8283e3656",
+      "call_arguments": "artifacts/d051/s007/landscape/prompts/reference-arguments-v003.json",
+      "call_arguments_sha256": "17325763be5aa4b21827cf4a3c968868e1b813b5a09624f52d09b147c582d075",
+      "preflight_file": "artifacts/d051/s007/landscape/prompts/preflight-v003.json",
+      "preflight_sha256": "5e69abc329cdcda38e578625b88aca1d59f2c41cc90968165ece99c9c392cfaf",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-fc899574-5d45-41e0-afd0-c0aab61c6989.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s007-landscape-v003-producer-v001.md",
+          "sha256": "870ef6cee82bc39d72da87d14eb0b38ad24728ef675fbca55439391a019c598c"
+        }
+      ],
+      "producer_review_outcome": "uncertain",
+      "producer_review_status": "producer-reviewed-uncertain",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T20:58:06Z"
+    },
+    {
+      "stanza": 7,
+      "concept_id": "d051-s007",
+      "version": "v004",
+      "file": "artifacts/d051/s007/landscape/candidate-v004.png",
+      "sha256": "5f3f199f6908ae38333faf36a191e7479f0c9ec7ffe49927a49ba1e1b959b0c2",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s007/landscape/prompts/prompt-submitted-v004.md",
+      "prompt_sha256": "a5be17c83643ce4b147febc8ec961658df638dd927b180a6e00cb0026ca05f43",
+      "call_arguments": "artifacts/d051/s007/landscape/prompts/reference-arguments-v004.json",
+      "call_arguments_sha256": "18897e0b6b5f859b69f6b3cb6c995b23d047836e98ad24dbe2835e83c4770fd6",
+      "preflight_file": "artifacts/d051/s007/landscape/prompts/preflight-v004.json",
+      "preflight_sha256": "7d50b4c699f5cc90f10dfa2cb7135f5bd1fe6572c707dd5db951352d1a138cdd",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d051/s007/landscape/candidate-v003.png",
+          "sha256": "25d4259836c573b26fcecb16645e6febe00d555c072f35705d7128538c8e637f"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-d9367894-9d21-4da7-af96-cf8a39970ae8.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s007-landscape-v004-producer-v001.md",
+          "sha256": "55750263d5781b5b1e5cf496dd04afc225c635d54f541ce3a4dca3e17c5218ae"
+        }
+      ],
+      "producer_review_outcome": "uncertain",
+      "producer_review_status": "producer-reviewed-uncertain",
+      "disposition": "proposed-lead",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T21:01:22Z",
+      "selection_status": "Independent exact-checksum review passed this exact version. Three gods dance around Krishna’s contained merging light; no rays or shafts. Skin samples read deep blue and warm brown/ochre. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462"
+      }
+    },
+    {
+      "stanza": 8,
+      "concept_id": "d051-s008",
+      "version": "v001",
+      "file": "artifacts/d051/s008/landscape/candidate-v001.png",
+      "sha256": "f7f5afbd5d078a25fe52469ed49e68c58b32cafe01ec4e8ee090ef53b68c087a",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s008/landscape/prompts/prompt-submitted-v001.md",
+      "prompt_sha256": "a43339bb0ee57800590321f53b21614dfceb67d20454b22ca7a6c514e1f2bb50",
+      "call_arguments": "artifacts/d051/s008/landscape/prompts/reference-arguments-v001.json",
+      "call_arguments_sha256": "e4891faca3b579b71f645eb51dfefabaed7f8fde52fc5920001a2973e4387738",
+      "preflight_file": "artifacts/d051/s008/landscape/prompts/preflight-v001.json",
+      "preflight_sha256": "147207010738995ef852d918b3efe49c3e30a4b02f7da89da7c7609be23579de",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/characters/brahma/character-sheet-candidate-v003.png",
+          "sha256": "8c320e04717f0552b6f223413b9c277a72c6543c63ff0525e0eef63815d93b3e"
+        },
+        {
+          "path": "intake/D051/008.jpg",
+          "sha256": "020cfb69c9f9c93ce795ca9489ac0fe6a91264d72e49445335ec95a16d35092b"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-3c77c46f-b2d4-41e9-b1b2-5e01427a84e3.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s008-landscape-v001-producer-v001.md",
+          "sha256": "6ea8f2c7e8ef4594c9d8cbeb04694476691c8ce5e08a46e2572d442c84b4d6a6"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T21:06:38Z"
+    },
+    {
+      "stanza": 8,
+      "concept_id": "d051-s008",
+      "version": "v002",
+      "file": "artifacts/d051/s008/landscape/candidate-v002.png",
+      "sha256": "eef80bc55b0217fc3bc39e81899a1f7cdcae5d48610ceb9ebef616bd91163573",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s008/landscape/prompts/prompt-submitted-v002.md",
+      "prompt_sha256": "ffbde52d6c871d4ca9f0bc20a1c39308e1724196f6f1d847fb98d4ddfa0f22ec",
+      "call_arguments": "artifacts/d051/s008/landscape/prompts/reference-arguments-v002.json",
+      "call_arguments_sha256": "1df92df663686810ff36b9b192dabec282a668b25bda785c5a8c34018a637704",
+      "preflight_file": "artifacts/d051/s008/landscape/prompts/preflight-v002.json",
+      "preflight_sha256": "ec3e3c46edad78d21d335289cc76da3e253ca61d35bc7c181dd8bc3e8cd3a12e",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "intake/D051/008.jpg",
+          "sha256": "020cfb69c9f9c93ce795ca9489ac0fe6a91264d72e49445335ec95a16d35092b"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-40d3d9b6-1414-4c91-820f-248f33b22049.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s008-landscape-v002-producer-v001.md",
+          "sha256": "bf534b5dfb5c164bffab235c686126921ffe65f7008289df1e051387d79e0e87"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T21:14:15Z"
+    },
+    {
+      "stanza": 8,
+      "concept_id": "d051-s008",
+      "version": "v003",
+      "file": "artifacts/d051/s008/landscape/candidate-v003.png",
+      "sha256": "999296662fef5f19902a06af462aa22ef476fb6bd3160b99b7c3ef62fc2e1a9d",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s008/landscape/prompts/prompt-submitted-v003.md",
+      "prompt_sha256": "565fb27bf1b60c278d410036c4744b66fbceccb8cb6c660a5269c46ae37a8248",
+      "call_arguments": "artifacts/d051/s008/landscape/prompts/reference-arguments-v003.json",
+      "call_arguments_sha256": "2609697db53d710e7b44f64b52547c35dbf93b6cac712f82b06d7080de9a58ce",
+      "preflight_file": "artifacts/d051/s008/landscape/prompts/preflight-v003.json",
+      "preflight_sha256": "6f51a43b14f54440a6786d10c9636c1c11d67003ef386b3603b71e5385aa5549",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d051/s008/landscape/candidate-v002.png",
+          "sha256": "eef80bc55b0217fc3bc39e81899a1f7cdcae5d48610ceb9ebef616bd91163573"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-643a81f5-a8fc-485a-b7d7-559b4147c4e3.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s008-landscape-v003-producer-v001.md",
+          "sha256": "ab0dbfa8fa4bfa5e6735d54376417465b95d8c8df48df647193f3b694f9b08a1"
+        }
+      ],
+      "producer_review_outcome": "uncertain",
+      "producer_review_status": "producer-reviewed-uncertain",
+      "disposition": "proposed-lead",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T21:21:06Z",
+      "selection_status": "Independent exact-checksum review passed this exact version. Krishna shares the leaf meal with three boys while Brahma (three visible heads/four arms) and two devas watch; sampled skin reads deep blue and warm brown/ochre. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462"
+      }
+    },
+    {
+      "stanza": 9,
+      "concept_id": "d051-s009",
+      "version": "v002",
+      "file": "artifacts/d051/s009/landscape/candidate-v002.png",
+      "sha256": "ea06a81913cc78b9f5f70a60c5db98adf4300ebe7a2b6f71a889aeeee15e8fa7",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s009/landscape/prompts/prompt-submitted-v002.md",
+      "prompt_sha256": "b2ea88f78477954ce01173fffaa0793131e3807f2120cde60b3519419c37f19a",
+      "call_arguments": "artifacts/d051/s009/landscape/prompts/reference-arguments-v002.json",
+      "call_arguments_sha256": "b1a275c52b0225b361b5471c6776b9e2615b8605cdfbde9316f9dd06db12e94c",
+      "preflight_file": "artifacts/d051/s009/landscape/prompts/preflight-v002.json",
+      "preflight_sha256": "c8031f5196a1d90417c372f044fc6943499f480c6c62e1106e89546f3082e43d",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "intake/D051/009.jpg",
+          "sha256": "2780de9acb83f5c97cfe33066ebd5f0304483b5fdaccab5f0c279bc75bb60da3"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-ffe05998-2941-4806-93c0-08a91c006b6e.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s009-landscape-v002-producer-v001.md",
+          "sha256": "22c901cbd97b8ce45d5554869634fa427a43a5c86c75659dd896e331c60e6e6e"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T21:29:08Z"
+    },
+    {
+      "stanza": 9,
+      "concept_id": "d051-s009",
+      "version": "v003",
+      "file": "artifacts/d051/s009/landscape/candidate-v003.png",
+      "sha256": "ffcaa2b142ab03a08ea317c1b820cd1aafac8199a0d448530026dd8a6063b50b",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s009/landscape/prompts/prompt-submitted-v003.md",
+      "prompt_sha256": "1e521ce2d64b49d14e4f05959df546ba751d75eda5681dcd4d6cb49e250c0a32",
+      "call_arguments": "artifacts/d051/s009/landscape/prompts/reference-arguments-v003.json",
+      "call_arguments_sha256": "3a29d1e9ac433b02b4438a3e6e28ec477aa9a0f22007b1b255797816a28ca7a6",
+      "preflight_file": "artifacts/d051/s009/landscape/prompts/preflight-v003.json",
+      "preflight_sha256": "75f50f404858e97a6c1598dd81ff94efb488ead48ee86c18b27e576d331d3e83",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "intake/D051/009.jpg",
+          "sha256": "2780de9acb83f5c97cfe33066ebd5f0304483b5fdaccab5f0c279bc75bb60da3"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-2ac4f482-1ba7-4fc0-b0b7-1ad52b55b9ee.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s009-landscape-v003-producer-v001.md",
+          "sha256": "dde2157ba61048f47dd8d78932e775fa435c93869aedc478939a9bf9d70483e3"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T21:33:34Z"
+    },
+    {
+      "stanza": 9,
+      "concept_id": "d051-s009",
+      "version": "v004",
+      "file": "artifacts/d051/s009/landscape/candidate-v004.png",
+      "sha256": "f7c8828ca5e4fbf7c7af2dc96c6f74eacd3b9fed374e18c19a460849dc8c68f3",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s009/landscape/prompts/prompt-submitted-v004.md",
+      "prompt_sha256": "c6722e8dc1bc79ae5c52bd346fba500e86a2221064a91d72727d27294d64a928",
+      "call_arguments": "artifacts/d051/s009/landscape/prompts/reference-arguments-v004.json",
+      "call_arguments_sha256": "c811bbcbd4d4f43d4529808214fe6bbf7ab87deb65c2e7ed03d717ee63515045",
+      "preflight_file": "artifacts/d051/s009/landscape/prompts/preflight-v004.json",
+      "preflight_sha256": "03520f2fec7a318f4328d844388cab788d1bb82e582beadc2b212e55230de15d",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "intake/D051/009.jpg",
+          "sha256": "2780de9acb83f5c97cfe33066ebd5f0304483b5fdaccab5f0c279bc75bb60da3"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-c7daf130-b0ac-4cc8-aa3e-b60c21c210aa.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s009-landscape-v004-producer-v001.md",
+          "sha256": "13cfdb7de6848a6ed9f0d5c99a9a73dc1a425dd4111fdc6102270acb13041757"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "proposed-lead",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T21:38:39Z",
+      "selection_status": "Independent exact-checksum review passed this exact version. One Krishna, three laughing boys, two devas and the planned morsel/flute/horn are visible; sampled skin reads deep blue and warm brown. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462"
+      }
+    },
+    {
+      "stanza": 10,
+      "concept_id": "d051-s010",
+      "version": "v002",
+      "file": "artifacts/d051/s010/landscape/candidate-v002.png",
+      "sha256": "b9c1709e6bb961c06a1dc3058376bfe4af7b541f8e263d23fd7d5cd8ac50ceec",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s010/landscape/prompts/prompt-submitted-v002.md",
+      "prompt_sha256": "526e4e4bee2bee1399884b0a0809e1dac86e7617f738891c2da9e3a53a180566",
+      "call_arguments": "artifacts/d051/s010/landscape/prompts/reference-arguments-v002.json",
+      "call_arguments_sha256": "4358e740c6617232d9b2865e6cf12762cd33c9940d302d1e7dfc10e78111a031",
+      "preflight_file": "artifacts/d051/s010/landscape/prompts/preflight-v002.json",
+      "preflight_sha256": "35e2fa3eae852872ca848d4694f107acafc78a7e5eaa32b81ccbc933231737a2",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png",
+          "sha256": "e39a40b594b26291fdff2638ebb70c4cb08a330573c0a20c9e775f48cd66c96f"
+        },
+        {
+          "path": "intake/D051/010.jpg",
+          "sha256": "7157d29a40cc23b18f79937d318a54696bac7532beca3e2418d8858ff8982a58"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-dbe885e8-dc99-4320-a038-a8a059b4067e.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s010-landscape-v002-producer-v001.md",
+          "sha256": "1211cc59c010dfed1fd8e305e7061ce950f5613f46a913bf954d12ced36395a6"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T21:43:16Z"
+    },
+    {
+      "stanza": 10,
+      "concept_id": "d051-s010",
+      "version": "v003",
+      "file": "artifacts/d051/s010/landscape/candidate-v003.png",
+      "sha256": "b74c5f020a50413bb5469d5d62131ab823abc5fbb3c35d4ecf2ecc2972b4105c",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s010/landscape/prompts/prompt-submitted-v003.md",
+      "prompt_sha256": "fb2329bda89af0fde2bc59737abb10c17632da07d63c6779d02d5ad82226f717",
+      "call_arguments": "artifacts/d051/s010/landscape/prompts/reference-arguments-v003.json",
+      "call_arguments_sha256": "8dd4ea91e8ff641fe71ea3dbabb0070658db7a5cbcd1fc2c4def68d05df394cf",
+      "preflight_file": "artifacts/d051/s010/landscape/prompts/preflight-v003.json",
+      "preflight_sha256": "3f68ea4268d6017bd7d2760cf441124aeba8a54e60d677e0bc7c48df1570cc18",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png",
+          "sha256": "e39a40b594b26291fdff2638ebb70c4cb08a330573c0a20c9e775f48cd66c96f"
+        },
+        {
+          "path": "intake/D051/010.jpg",
+          "sha256": "7157d29a40cc23b18f79937d318a54696bac7532beca3e2418d8858ff8982a58"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-73b4c5f1-3d48-4d4f-919a-1e92f90adef2.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s010-landscape-v003-producer-v001.md",
+          "sha256": "23eb808275dee23a6f43b0cc6410f5781a38680a60cfceaa9c9e40b5f5b4f319"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "proposed-lead",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T21:49:25Z",
+      "selection_status": "Independent review needs-fix: both background devas wear conspicuous high multi-tiered peaked crowns, exceeding the modest-crown contract. One repair prompt was prepared, but generation stopped at the usage limit. Candidate remains unapproved.",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462",
+        "finding": "Two high-tiered crowns exceed the modest deva contract."
+      }
+    },
+    {
+      "stanza": 10,
+      "concept_id": "d051-s010",
+      "version": "v004",
+      "file": "artifacts/d051/s010/landscape/candidate-v004.png",
+      "sha256": "0c0af3f020b106e37346c287c0b682ffd16d06ff9e29b7a86d020ed8899b6d91",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s010/landscape/prompts/prompt-submitted-v004.md",
+      "prompt_sha256": "47d7300d9502aaca86538f05a5e2a5a105d94f1a7868b4e6ad918ee9d1973637",
+      "call_arguments": "artifacts/d051/s010/landscape/prompts/reference-arguments-v004.json",
+      "call_arguments_sha256": "b59cf8e93aef3e87bb04e0c639fa9303b74211419f450dc0846ecb606ec253e6",
+      "preflight_file": "artifacts/d051/s010/landscape/prompts/preflight-v004.json",
+      "preflight_sha256": "f480fffa55a7cee144430d85d4824b87cb2d3ac4df05ddf3ffa33b9ebca4773a",
+      "references": [
+        {
+          "path": "artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "artifacts/d001/s008/landscape/master.png",
+          "sha256": "9ec5a6aee85086fbb4ea45c555b1a8c33fbb1624306cc6e77a2b48969043e995"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+          "sha256": "295c2fd87aabb9dfd655b69cdb2811d5b26da2483ea914cebeff11bc2a837068"
+        },
+        {
+          "path": "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png",
+          "sha256": "e39a40b594b26291fdff2638ebb70c4cb08a330573c0a20c9e775f48cd66c96f"
+        },
+        {
+          "path": "intake/D051/010.jpg",
+          "sha256": "7157d29a40cc23b18f79937d318a54696bac7532beca3e2418d8858ff8982a58"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-7f47c56c-1fe6-4adf-88cc-7600da12c8f2.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s010-landscape-v004-producer-v001.md",
+          "sha256": "91eefe5c6366f4ab2b81d4cf16654444accebd053bbfe85d3166a3ff55f33fd7"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "superseded-unselected",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T21:58:14Z"
+    },
+    {
+      "stanza": 2,
+      "concept_id": "d051-s002",
+      "version": "v003",
+      "file": "artifacts/d051/s002/landscape/candidate-v003.png",
+      "sha256": "2bda8c95f10c682f5afdd4a5e96aec5b1a3425ab9f0a6425cd06ebae0f51cc85",
+      "native_dimensions": "1672x941",
+      "prompt_file": "artifacts/d051/s002/landscape/prompts/prompt-submitted-v003.md",
+      "prompt_sha256": "6e8807810f237dea5fa625eb52ac94a52666ed61c62b7a38a0ef2ea20b8567f4",
+      "call_arguments": "artifacts/d051/s002/landscape/prompts/reference-arguments-v003.json",
+      "call_arguments_sha256": "451bead29c9276a862c0b25b0569dc03cdc74850a87fc1fe3099f5ac5648ed4a",
+      "preflight_file": "artifacts/d051/s002/landscape/prompts/preflight-v003.json",
+      "preflight_sha256": "d5a2432e5eec0191473a72024402d96acd54d8092a743262892b8943881bc8ed",
+      "references": [
+        {
+          "path": "artifacts/d051/s002/landscape/candidate-v002.png",
+          "sha256": "ad8daedf7db4580f5845e6427be7c2ed00cec7850b9480835ccb791df0e23f6f"
+        }
+      ],
+      "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e0-f2db-7ce3-b480-7055b8c87e5a/exec-10269f35-a52d-4fa5-bb57-678451c73438.png",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s002-landscape-v003-producer-v001.md",
+          "sha256": "73f82eec0ef968c7f403c7b4e3a12c0c1b5b021d0ca74fdbfc6f0cc79cd0f596"
+        },
+        {
+          "file": "art/reviews/d051-s002-landscape-v003-producer-v002.md",
+          "sha256": "fae1b9fd0b80cec11f050a0d8ebd14b8d5b7ebb32fc11cb2f7f50a8794ee6406"
+        }
+      ],
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "disposition": "proposed-lead",
+      "reviewer": "Codex producer review",
+      "inspected_at": "2026-11-26T22:58:43Z",
+      "selection_status": "S002 v003 is a targeted edit of v002. Sage 32x32 skin-only median samples R-B 118, 119 and 76 now read warm brown. Producer reinspection still finds Krishna’s required low gold band absent. Independent targeted re-review is requested; this image is not cleared."
+    }
+  ],
+  "selected_leads": [
+    {
+      "stanza": 1,
+      "concept_id": "d051-s001",
+      "version": "v005",
+      "file": "artifacts/d051/s001/landscape/candidate-v005.png",
+      "sha256": "8d7708e1308c76997bddc0e927f1b8699305e1564d2ce82b06a6334161f694dc",
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s001-landscape-v005-producer-v001.md",
+          "sha256": "76d7e9a5973a10293526c38b298c4ea9c4440742c78a376c2e1bde409a7fda8b"
+        },
+        {
+          "file": "art/reviews/d051-s001-landscape-v005-producer-v002.md",
+          "sha256": "b1b2e1a498d23a67f1d0bac974bce41af2f2a2543a2a3b97c9f9e7ee481b82ec"
+        }
+      ],
+      "status": "Independent exact-checksum review passed this exact version. Skin sample R-B 119 reads warm tan/brown. Producer report retained; all art remains unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report aa)",
+        "inspected_at": "2026-11-26T22:36:02Z",
+        "report": "art/reviews/d051-independent-review-aa-v001.md",
+        "sha256": "e497d9fa70a43d197bc808d802fda726a1ac39faed0398356fd64d8a30bcbfcc"
+      }
+    },
+    {
+      "stanza": 2,
+      "concept_id": "d051-s002",
+      "version": "v003",
+      "file": "artifacts/d051/s002/landscape/candidate-v003.png",
+      "sha256": "2bda8c95f10c682f5afdd4a5e96aec5b1a3425ab9f0a6425cd06ebae0f51cc85",
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s002-landscape-v003-producer-v001.md",
+          "sha256": "73f82eec0ef968c7f403c7b4e3a12c0c1b5b021d0ca74fdbfc6f0cc79cd0f596"
+        },
+        {
+          "file": "art/reviews/d051-s002-landscape-v003-producer-v002.md",
+          "sha256": "fae1b9fd0b80cec11f050a0d8ebd14b8d5b7ebb32fc11cb2f7f50a8794ee6406"
+        }
+      ],
+      "status": "S002 v003 is a targeted edit of v002. Sage 32x32 skin-only median samples R-B 118, 119 and 76 now read warm brown. Producer reinspection still finds Krishna’s required low gold band absent. Independent targeted re-review is requested; this image is not cleared."
+    },
+    {
+      "stanza": 3,
+      "concept_id": "d051-s003",
+      "version": "v003",
+      "file": "artifacts/d051/s003/landscape/candidate-v003.png",
+      "sha256": "c5769c3846ad1aa3d43942c47ece535889e36b39b7eaf76d0d38552bc40a6aaa",
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s003-landscape-v003-producer-v001.md",
+          "sha256": "d5a534cc67bff1d0a99b9e752742b234b3ea72623201fc8e63ca8d43904bc1b5"
+        },
+        {
+          "file": "art/reviews/d051-s003-landscape-v003-producer-v002.md",
+          "sha256": "5c321ff41c70c022794dba35b49bde2bb0c9f8e98eb681418022cb3c245e2724"
+        }
+      ],
+      "status": "Independent exact-checksum review passed this exact version. Krishna and four boys face one continuous python; boy sample R-B 127 reads natural warm tan/brown. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report aa)",
+        "inspected_at": "2026-11-26T22:36:02Z",
+        "report": "art/reviews/d051-independent-review-aa-v001.md",
+        "sha256": "e497d9fa70a43d197bc808d802fda726a1ac39faed0398356fd64d8a30bcbfcc"
+      }
+    },
+    {
+      "stanza": 4,
+      "concept_id": "d051-s004",
+      "version": "v004",
+      "file": "artifacts/d051/s004/landscape/candidate-v004.png",
+      "sha256": "f73cf7bbc231afc4d605a42375b3ddf1732f4bcf8701bc44be337732a94c3671",
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s004-landscape-v004-producer-v001.md",
+          "sha256": "15ab8ce177e7de470973354e57c2f64b783e337383906cce9d72eea3b342bdb4"
+        },
+        {
+          "file": "art/reviews/d051-s004-landscape-v004-producer-v002.md",
+          "sha256": "4b8171d33bdc9c4a73d0a8f6bc452a4fdf8d1c06cd9eb5ae41ca2d6d0b8fa8b2"
+        }
+      ],
+      "status": "Independent review needs-fix: candidate-v004 omits the plan-required calves from the serpent-mouth threshold; visible cattle remain far left. Repair not generated because ImageGen usage limit stopped the request. Candidate remains unapproved.",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Firstmate-dispatched independent reviewer (report aa)",
+        "inspected_at": "2026-11-26T22:36:02Z",
+        "report": "art/reviews/d051-independent-review-aa-v001.md",
+        "sha256": "e497d9fa70a43d197bc808d802fda726a1ac39faed0398356fd64d8a30bcbfcc",
+        "finding": "Plan-required calves are absent from the serpent entrance."
+      }
+    },
+    {
+      "stanza": 5,
+      "concept_id": "d051-s005",
+      "version": "v003",
+      "file": "artifacts/d051/s005/landscape/candidate-v003.png",
+      "sha256": "14b783645cc8a7da311ab21822848fa9898bdaa7553d349783176fb285c0ad16",
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s005-landscape-v003-producer-v001.md",
+          "sha256": "e708518314ca54d7177d9105136ce354bd59851098e9d25b78b88481e43d920c"
+        },
+        {
+          "file": "art/reviews/d051-s005-landscape-v003-producer-v002.md",
+          "sha256": "fcb192987aeff2a0f131626af91e2aa84579a6f3c9ac05f9a5465a34a2ed14b0"
+        }
+      ],
+      "status": "Independent exact-checksum review passed this exact version. Four boys and three calves are inside the serpent mouth, with Krishna entering; boy sample R-B 112 reads warm brown. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report aa)",
+        "inspected_at": "2026-11-26T22:36:02Z",
+        "report": "art/reviews/d051-independent-review-aa-v001.md",
+        "sha256": "e497d9fa70a43d197bc808d802fda726a1ac39faed0398356fd64d8a30bcbfcc"
+      }
+    },
+    {
+      "stanza": 6,
+      "concept_id": "d051-s006",
+      "version": "v003",
+      "file": "artifacts/d051/s006/landscape/candidate-v003.png",
+      "sha256": "c06a0f086574939ccfbf7d419ed8737e15d542fce390b2ff8abed0efb84e87eb",
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s006-landscape-v003-producer-v001.md",
+          "sha256": "2f66079973da8dca169d4ecc3afc27d85b73e2e7eef1d1a62ae464b743f893dd"
+        },
+        {
+          "file": "art/reviews/d051-s006-landscape-v003-producer-v002.md",
+          "sha256": "601d4c8c7021f99cc483f94b793b0f29620603c424cefa907a6850fa3cb1a3b4"
+        }
+      ],
+      "status": "Independent review needs-fix: selected v003 does not show the canonical expanded-throat/choking action. One repair was requested but not generated before the ImageGen usage limit. Candidate remains unapproved.",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462",
+        "finding": "Required throat-expansion/choking action is absent."
+      }
+    },
+    {
+      "stanza": 7,
+      "concept_id": "d051-s007",
+      "version": "v004",
+      "file": "artifacts/d051/s007/landscape/candidate-v004.png",
+      "sha256": "5f3f199f6908ae38333faf36a191e7479f0c9ec7ffe49927a49ba1e1b959b0c2",
+      "producer_review_outcome": "uncertain",
+      "producer_review_status": "producer-reviewed-uncertain",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s007-landscape-v004-producer-v001.md",
+          "sha256": "55750263d5781b5b1e5cf496dd04afc225c635d54f541ce3a4dca3e17c5218ae"
+        }
+      ],
+      "status": "Independent exact-checksum review passed this exact version. Three gods dance around Krishna’s contained merging light; no rays or shafts. Skin samples read deep blue and warm brown/ochre. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462"
+      }
+    },
+    {
+      "stanza": 8,
+      "concept_id": "d051-s008",
+      "version": "v003",
+      "file": "artifacts/d051/s008/landscape/candidate-v003.png",
+      "sha256": "999296662fef5f19902a06af462aa22ef476fb6bd3160b99b7c3ef62fc2e1a9d",
+      "producer_review_outcome": "uncertain",
+      "producer_review_status": "producer-reviewed-uncertain",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s008-landscape-v003-producer-v001.md",
+          "sha256": "ab0dbfa8fa4bfa5e6735d54376417465b95d8c8df48df647193f3b694f9b08a1"
+        }
+      ],
+      "status": "Independent exact-checksum review passed this exact version. Krishna shares the leaf meal with three boys while Brahma (three visible heads/four arms) and two devas watch; sampled skin reads deep blue and warm brown/ochre. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462"
+      }
+    },
+    {
+      "stanza": 9,
+      "concept_id": "d051-s009",
+      "version": "v004",
+      "file": "artifacts/d051/s009/landscape/candidate-v004.png",
+      "sha256": "f7c8828ca5e4fbf7c7af2dc96c6f74eacd3b9fed374e18c19a460849dc8c68f3",
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s009-landscape-v004-producer-v001.md",
+          "sha256": "13cfdb7de6848a6ed9f0d5c99a9a73dc1a425dd4111fdc6102270acb13041757"
+        }
+      ],
+      "status": "Independent exact-checksum review passed this exact version. One Krishna, three laughing boys, two devas and the planned morsel/flute/horn are visible; sampled skin reads deep blue and warm brown. Producer report retained; unapproved.",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462"
+      }
+    },
+    {
+      "stanza": 10,
+      "concept_id": "d051-s010",
+      "version": "v003",
+      "file": "artifacts/d051/s010/landscape/candidate-v003.png",
+      "sha256": "b74c5f020a50413bb5469d5d62131ab823abc5fbb3c35d4ecf2ecc2972b4105c",
+      "producer_review_outcome": "needs-fix",
+      "producer_review_status": "producer-reviewed-needs-fix",
+      "producer_review_reports": [
+        {
+          "file": "art/reviews/d051-s010-landscape-v003-producer-v001.md",
+          "sha256": "23eb808275dee23a6f43b0cc6410f5781a38680a60cfceaa9c9e40b5f5b4f319"
+        }
+      ],
+      "status": "Independent review needs-fix: both background devas wear conspicuous high multi-tiered peaked crowns, exceeding the modest-crown contract. One repair prompt was prepared, but generation stopped at the usage limit. Candidate remains unapproved.",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Firstmate-dispatched independent reviewer (report ab)",
+        "inspected_at": "2026-11-26T22:39:07Z",
+        "report": "art/reviews/d051-independent-review-ab-v001.md",
+        "sha256": "860f714a7872dafb74415d826a0b1ba794b387271bc6676559dc688c4b604462",
+        "finding": "Two high-tiered crowns exceed the modest deva contract."
+      }
+    }
+  ],
+  "pending_generation_attempts": [
+    {
+      "stanza": 4,
+      "version": "v005",
+      "expected_candidate_path": "artifacts/d051/s004/landscape/candidate-v005.png",
+      "prompt_file": "artifacts/d051/s004/landscape/prompts/prompt-submitted-v005.md",
+      "prompt_sha256": "b17673ec829162161d9f87977a4425a1fd522a25ef449b5cd3a06c7c0235cc51",
+      "call_arguments": "artifacts/d051/s004/landscape/prompts/reference-arguments-v005.json",
+      "call_arguments_sha256": "f65b332515688e9b1d0ea5d3b91ab696c5c11d2c6cf495425f05318dc71a60d4",
+      "preflight_file": "artifacts/d051/s004/landscape/prompts/preflight-v005.json",
+      "preflight_sha256": "85b172b7ff1bbff39b263b8ca1efec413c6a7c08accb99368f2a9d232248cf0f",
+      "status": "prepared-not-generated",
+      "reason": "ImageGen returned usage_limit_reached before an output was returned."
+    },
+    {
+      "stanza": 6,
+      "version": "v004",
+      "expected_candidate_path": "artifacts/d051/s006/landscape/candidate-v004.png",
+      "prompt_file": "artifacts/d051/s006/landscape/prompts/prompt-submitted-v004.md",
+      "prompt_sha256": "9dcc333424dc4f12c98f665c636546c299af9c89041c869a036d21060e8465f2",
+      "call_arguments": "artifacts/d051/s006/landscape/prompts/reference-arguments-v004.json",
+      "call_arguments_sha256": "3410ee285296cd737c7f39f55b479d5adfb05ecb4b0ed39c21e6cbc559fbc6ea",
+      "preflight_file": "artifacts/d051/s006/landscape/prompts/preflight-v004.json",
+      "preflight_sha256": "cd29479908d561c23b58cff55a5c013bc86689a1960bcf17382fe2fdb58cf0f9",
+      "status": "prepared-not-generated",
+      "reason": "Generation was stopped after the reported daily limit."
+    },
+    {
+      "stanza": 10,
+      "version": "v005",
+      "expected_candidate_path": "artifacts/d051/s010/landscape/candidate-v005.png",
+      "prompt_file": "artifacts/d051/s010/landscape/prompts/prompt-submitted-v005.md",
+      "prompt_sha256": "dad0766c91e4fbaef90325542aa526463e909a97081ffdd7edbcf943c322ab4a",
+      "call_arguments": "artifacts/d051/s010/landscape/prompts/reference-arguments-v005.json",
+      "call_arguments_sha256": "74c5177a9a260700e224fb185d38c8dd16e817157d2b031f41930338c6ed92d5",
+      "preflight_file": "artifacts/d051/s010/landscape/prompts/preflight-v005.json",
+      "preflight_sha256": "128591a03f7a0d81577956a1ce7764f299834bae63ced5f59d069b7a3bfa8738",
+      "status": "prepared-not-generated",
+      "reason": "Generation was stopped after the reported daily limit."
+    }
+  ]
+}

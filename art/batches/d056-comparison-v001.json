@@ -1,0 +1,941 @@
+{
+  "schema_version": 1,
+  "daskam_id": 56,
+  "review_status": "needs-review",
+  "visual_review_status": "Independent review G passed S001 v012, S005 v006 (accepted by Firstmate; no tiebreak), and S009 v008 under unchanged plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b. S002 v012 (SHA-256 34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037) has an independent needs-fix for a visible palm gap; captain decision d056-s2-call A accepts it as a clap in motion, with the gap disclosed. The independent finding and producer disagreement remain preserved. Independent reviews E and G and the captain decision settle all ten stanzas for unapproved comparison. Plan bytes remain unchanged; no approval manifest was changed.",
+  "description": "Ten D056 landscape candidates paired with their caption-mapped numbered Facebook group photos for unapproved reference-versus-candidate comparison.",
+  "review_notice": "This Dasakam 56 chapter is unapproved artwork review only. Publishing is not art approval. Independent review G passed exact candidates S001 v012, S005 v006 (accepted by Firstmate), and S009 v008. S002 v012 (SHA-256 34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037) has a visible gap between the palms; captain decision d056-s2-call A accepts it as a clap in motion, with the palm gap disclosed. The independent needs-fix and producer disagreement remain part of the record. Reviews E and G plus the captain decision settle all ten stanzas for comparison. No approval manifest was changed; portraits remain paused.",
+  "reference_map_sha256": "ac99f403b5dcdce2c3666aa59dedb12dcde6784dc26185d923464b5796e32daf",
+  "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+  "artwork_approval": "not-approved",
+  "approval_manifest_updated": false,
+  "portrait_status": "paused",
+  "rows": [
+    {
+      "n": 1,
+      "concept_id": "d056-s001",
+      "scene": "One dancing step on several clearly separate raised hoods; Krishna’s earrings visibly swing. Place a compact deva group high and distant, each with ordinary two-arm anatomy and small drums. One continuous serpent body remains below the hoods.",
+      "reference": {
+        "file": "intake/D056/001.jpg",
+        "sha256": "66f30b09d05b55f88caf8adb3444665bcc6b85de1f1499e7443385430fcf0e62",
+        "version": "source",
+        "label": "Numbered Facebook group reference photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d056/s001/landscape/candidate-v012.png",
+        "sha256": "5b85481bb75c0f22fff2b86770ef0467fc888a3c163fe6620f5c29885f0ec964",
+        "version": "v012",
+        "label": "Landscape candidate v012",
+        "displayLabel": "Landscape candidate v012",
+        "dimensions_px": "1671x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 56",
+      "candidate_status": "Independent review G pass for exact checksum 5b85481bb75c0f22fff2b86770ef0467fc888a3c163fe6620f5c29885f0ec964; report art/reviews/d056-independent-review-g.md SHA-256 22b5c0b4287762ac08f10e673e774cd5d0a369a6ae9db6e0a338cb7c3c1f32d5 under plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b. Both hands show five digits; both feet have five toes; face, devas, clothing and bare forehead comply. Artwork remains unapproved.",
+      "producer_review": {
+        "outcome": "pass",
+        "reviewer": "producer",
+        "inspected_at": "2026-11-28T20:03:24Z",
+        "report": "art/reviews/d056-repair-batch-producer-review-g.md",
+        "report_sha256": "e6626eea7fd16fc76638f13e405949a90812ff4b67d1f303fa6cdb1588a33216",
+        "candidate_sha256": "5b85481bb75c0f22fff2b86770ef0467fc888a3c163fe6620f5c29885f0ec964",
+        "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+        "scope": "Exact selected landscape candidate S001 v012 inspected native and focused details against plan, bound character contracts and mapped reference."
+      },
+      "notes": "Producer report `art/reviews/d056-s001-landscape-v007-producer.md` (SHA-256 `9332af21db235db401f21ee14d5ba93e8b6c605e3959dc758f2268f638dc9e9c`) records measured remaining deviations. Independent review A needs-fix applies to superseded S001 v005 and does not assess v007; fresh independent review is pending. No art approval.",
+      "independent_review_history": [
+        {
+          "reviewer": "d056-review-b",
+          "report": "art/reviews/d056-independent-review-b.md",
+          "report_sha256": "20a39a2f618c19fd5811c8822ac4d240c26aabdb239c7defda563bbf6da521df",
+          "plan_sha256": "73154481d593200d7cdc60ae20b2c049f96df618b054198afbb76752af11e351",
+          "outcome": "needs-fix",
+          "reinspection_required_after_plan_clarification": true
+        },
+        {
+          "reviewer": "d056-review-c",
+          "report": "art/reviews/d056-independent-review-c.md",
+          "report_sha256": "5b26f6a069d24c3ec3a521edca13d6015a9fd9891cfa6023693e3c4de4c8d210",
+          "plan_sha256": "6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460",
+          "outcome": "needs-fix"
+        },
+        {
+          "reviewer": "producer",
+          "report": "art/reviews/d056-final-round-producer.md",
+          "report_sha256": "b6d06d54e33eb557ba1a4ccce7336a2aac1f114b97c5c833723352fea03f78d0",
+          "plan_sha256": "6e1f6f5a2dc31be5c2c1d75e4235b90143f616523758686eda872ccbce1ef33b",
+          "outcome": "uncertain",
+          "scope": "Exact selected v010; final native and focused crops; producer review only"
+        },
+        {
+          "reviewer": "d056-review-d",
+          "report": "art/reviews/d056-independent-review-d.md",
+          "report_sha256": "db298b67b6161a27c22dc564a86355a76d1f519e056bf3429a5437b11563f87c",
+          "plan_sha256": "b8f3d7d539c342741c243d6ab5ccf30d7963efe848b226f5e1a40527b7d6815f",
+          "candidate_sha256": "06654c0fe8d275275e93742b3da72b09510c9910707ba545603885af13f45cc7",
+          "outcome": "needs-fix",
+          "scope": "Exact S001 v010; old bare-forehead contract; sole finding pale diagonal forehead mark"
+        },
+        {
+          "reviewer": "d056-review-e",
+          "report": "art/reviews/d056-independent-review-e.md",
+          "report_sha256": "04bc52a4f0bfae6ddb15807e4013888f14c4e7435c97d26c651b1b946c631b7e",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "candidate_sha256": "06654c0fe8d275275e93742b3da72b09510c9910707ba545603885af13f45cc7",
+          "outcome": "needs-fix",
+          "scope": "Exact selected S001 v010; native image and focused details; independent review E"
+        },
+        {
+          "reviewer": "d056-review-g",
+          "report": "art/reviews/d056-independent-review-g.md",
+          "report_sha256": "22b5c0b4287762ac08f10e673e774cd5d0a369a6ae9db6e0a338cb7c3c1f32d5",
+          "candidate_sha256": "5b85481bb75c0f22fff2b86770ef0467fc888a3c163fe6620f5c29885f0ec964",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "inspected_at": "2026-11-28T20:24:32Z",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "concept_id": "d056-s002",
+      "scene": "A single readable action: one foot presses a lowered hood while Krishna steps onto the next raised hood, with both hands meeting in a clear rhythmic clap. Show the palms and all ten digits with natural separation at useful size. Kaliya’s multiple hoods are distinct heads belonging to one connected serpent.",
+      "reference": {
+        "file": "intake/D056/002.jpg",
+        "sha256": "ebf826d890c3de33e96aa4c2aa846eeb0e84cff3da804cf76407aea7c56c6a6b",
+        "version": "source",
+        "label": "Numbered Facebook group reference photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d056/s002/landscape/candidate-v012.png",
+        "sha256": "34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037",
+        "version": "v012",
+        "label": "Landscape candidate v012",
+        "displayLabel": "Landscape candidate v012",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 56",
+      "candidate_status": "Current selected-for-comparison candidate S002 v012, exact SHA-256 34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037. Captain decision d056-s2-call A: \"Go with your recommendation and publish them\"; accepted as a clap in motion, with the visible gap between palms disclosed. Independent review J (report art/reviews/d056-independent-review-j.md, SHA-256 9653ebab3d6a94691fd5b21cfa028c70c84075ecfb80cbb633e83b61715f2f8e; inspected 2026-11-28T21:13:43Z under plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b) marked needs-fix because palms visibly do not meet; producer review J disagreed. Both hands have a thumb plus four distinct fingers; both feet show five toes and press separate lowered/raised hoods from above. Decision accepts the scene reading for comparison; artwork remains unapproved.",
+      "producer_review": {
+        "outcome": "needs-fix",
+        "reviewer": "producer",
+        "inspected_at": "2026-11-28T21:07:23Z",
+        "report": "art/reviews/d056-s002-v012-producer-review-j.md",
+        "report_sha256": "db81af8a33adadbab4be26aa2da640bea6405ea701f5abe1f197387fb41ae11b",
+        "candidate_sha256": "34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037",
+        "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+        "scope": "Exact S002 v012 native candidate and focused hands, face, and feet compared with mapped reference and unchanged plan; producer review only."
+      },
+      "notes": "Review H of superseded v010 found the palms apart; producer H also found the lower foot on a body coil. Fresh v011 puts both feet on distinct lowered and raised hoods and brings palms together, but the touching hands still read as prayer/anjali rather than rhythmic clap. Farther-hand digit count remains uncertain. Pale diagonal forehead stroke is recorded pending the captain call; no further attempt remains. All art remains unapproved. Independent review J of v012 found a visible palm gap, unlike producer J, and marked the clap needs-fix. The exact plan still points to v006; it was not edited to avoid invalidating all plan-bound reviews. Two localized generations are spent; awaiting captain decision on the S002 disposition. Captain decision d056-s2-call A: \"Go with your recommendation and publish them\" accepts S002 v012 as a clap in motion with the visible palm gap disclosed. Independent review J needs-fix and producer disagreement remain recorded; no further generation; art remains unapproved.",
+      "independent_review_history": [
+        {
+          "reviewer": "d056-review-b",
+          "report": "art/reviews/d056-independent-review-b.md",
+          "report_sha256": "20a39a2f618c19fd5811c8822ac4d240c26aabdb239c7defda563bbf6da521df",
+          "plan_sha256": "73154481d593200d7cdc60ae20b2c049f96df618b054198afbb76752af11e351",
+          "outcome": "needs-fix",
+          "reinspection_required_after_plan_clarification": true
+        },
+        {
+          "reviewer": "d056-review-c",
+          "report": "art/reviews/d056-independent-review-c.md",
+          "report_sha256": "5b26f6a069d24c3ec3a521edca13d6015a9fd9891cfa6023693e3c4de4c8d210",
+          "plan_sha256": "6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460",
+          "outcome": "needs-fix"
+        },
+        {
+          "reviewer": "producer",
+          "report": "art/reviews/d056-final-round-producer.md",
+          "report_sha256": "b6d06d54e33eb557ba1a4ccce7336a2aac1f114b97c5c833723352fea03f78d0",
+          "plan_sha256": "6e1f6f5a2dc31be5c2c1d75e4235b90143f616523758686eda872ccbce1ef33b",
+          "outcome": "needs-fix",
+          "scope": "Exact selected v007; final native and focused crops; producer review only"
+        },
+        {
+          "reviewer": "producer",
+          "report": "art/reviews/d056-selection-reconciliation.md",
+          "report_sha256": "3aa9f2c33e6e748142545be78baa49821241ef2cd34be2ecf123e9b163360c3f",
+          "plan_sha256": "b8f3d7d539c342741c243d6ab5ccf30d7963efe848b226f5e1a40527b7d6815f",
+          "candidate_sha256": "daae8955774bca09ed9e063a0d9e572b2e1086db5ffd0247423c1eb388b01474",
+          "outcome": "needs-fix",
+          "scope": "Final-plan reinspection of selected S002 v006 at native resolution and focused hands and feet crops; producer review only"
+        },
+        {
+          "reviewer": "d056-review-e",
+          "report": "art/reviews/d056-independent-review-e.md",
+          "report_sha256": "04bc52a4f0bfae6ddb15807e4013888f14c4e7435c97d26c651b1b946c631b7e",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "candidate_sha256": "daae8955774bca09ed9e063a0d9e572b2e1086db5ffd0247423c1eb388b01474",
+          "outcome": "needs-fix",
+          "scope": "Exact selected S002 v006; native image and focused details; independent review E"
+        },
+        {
+          "reviewer": "d056-review-g",
+          "report": "art/reviews/d056-independent-review-g.md",
+          "report_sha256": "22b5c0b4287762ac08f10e673e774cd5d0a369a6ae9db6e0a338cb7c3c1f32d5",
+          "candidate_sha256": "5678bce9a51b7c10b6ab50423c54988c0dd2289c6bdaf3a4e5dbb97ecc30ff3a",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "inspected_at": "2026-11-28T20:24:32Z",
+          "result": "needs-fix"
+        },
+        {
+          "reviewer": "d056-review-h",
+          "report": "art/reviews/d056-independent-review-h.md",
+          "report_sha256": "5e2064696f915850e0f1bd23c32c5684898a47ccb7ecbcf46154a69bef512d79",
+          "candidate_sha256": "3e42a6076bfab19dc8fd1c1c937ac831e2c10ef95aaf777d71f965315fa95d81",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "inspected_at": "2026-11-28T20:41:06Z",
+          "result": "needs-fix",
+          "finding": "visible orange gap between hands; applies to v010 only"
+        },
+        {
+          "reviewer": "d056-review-i",
+          "report": "art/reviews/d056-independent-review-i.md",
+          "report_sha256": "e1919ae5764bc805fa77274f97141be5217b463636049b98641d964bd5e84ebb",
+          "candidate_sha256": "7861b5c3d70ac146de13ad45358bf4340dc975fac9b987caafeaefffb7d5c5b2",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "inspected_at": "2026-11-28T20:58:11Z",
+          "result": "needs-fix",
+          "finding": "prayer-like palms; rear thumb obscured; pale non-U diagonal forehead stroke; applies to v011 only"
+        },
+        {
+          "reviewer": "d056-review-j",
+          "report": "art/reviews/d056-independent-review-j.md",
+          "report_sha256": "9653ebab3d6a94691fd5b21cfa028c70c84075ecfb80cbb633e83b61715f2f8e",
+          "candidate_sha256": "34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "inspected_at": "2026-11-28T21:13:43Z",
+          "result": "needs-fix",
+          "finding": "visible gap between palms; required clapping palms do not meet; applies to v012 only"
+        }
+      ],
+      "independent_review_status": "Independent review J needs-fix for exact candidate SHA-256 34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037; report art/reviews/d056-independent-review-j.md SHA-256 9653ebab3d6a94691fd5b21cfa028c70c84075ecfb80cbb633e83b61715f2f8e; inspected 2026-11-28T21:13:43Z under frozen plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b. Finding: visible palm gap; required clap is not met."
+    },
+    {
+      "n": 3,
+      "concept_id": "d056-s003",
+      "scene": "Kaliya’s distinct hoods are lowered and exhausted beneath Krishna’s final balanced stance; several separate naga wives bow with joined hands at Krishna’s feet. Show a subtle red-ochre current in otherwise dark river water. Maintain visible contact from Krishna’s feet down onto the hoods.",
+      "reference": {
+        "file": "intake/D056/003.jpg",
+        "sha256": "795ca395a5dbd2b6b139c1e40e60517f4d99b4fcc4062f9df5d95a94b9e7ab92",
+        "version": "source",
+        "label": "Numbered Facebook group reference photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d056/s003/landscape/candidate-v011.png",
+        "sha256": "cb80eeee78cdeac6d5c70f02cea410ae57d4b516cdd6ebba59848be376502c61",
+        "version": "v011",
+        "label": "Landscape candidate v011",
+        "displayLabel": "Landscape candidate v011",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 56",
+      "candidate_status": "Independent review E: PASS for exact v011 checksum cb80eeee78cdeac6d5c70f02cea410ae57d4b516cdd6ebba59848be376502c61, under plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b. Independent review found the surrendering naga wives, lowered hoods, intact anatomy and contract compliance; subtle red-ochre river streaks remain more conspicuous than “subtle” but are not a contract defect. Candidate remains unapproved.",
+      "producer_review": {
+        "outcome": "uncertain",
+        "reviewer": "producer",
+        "inspected_at": "2026-11-28T07:03:34Z",
+        "report": "art/reviews/d056-s003-landscape-v011-producer-plan-v002.md",
+        "report_sha256": "8050955d22c758fc7141deaa38bb77e8411e5c6e3e725dd29bc4fbae9ac76dbb"
+      },
+      "notes": "Producer review is recorded in `art/reviews/d056-s003-landscape-v008-producer.md` (SHA-256 `d24d3e6a9f81b359c7bb32cb916cad3ff20fee32cbbe1562d0a1dc3f12c68546`); candidate remains unapproved. Independent exact-checksum review is pending.",
+      "independent_review_history": [
+        {
+          "reviewer": "d056-review-b",
+          "report": "art/reviews/d056-independent-review-b.md",
+          "report_sha256": "20a39a2f618c19fd5811c8822ac4d240c26aabdb239c7defda563bbf6da521df",
+          "plan_sha256": "73154481d593200d7cdc60ae20b2c049f96df618b054198afbb76752af11e351",
+          "outcome": "pass",
+          "reinspection_required_after_plan_clarification": true
+        },
+        {
+          "reviewer": "d056-review-e",
+          "report": "art/reviews/d056-independent-review-e.md",
+          "report_sha256": "04bc52a4f0bfae6ddb15807e4013888f14c4e7435c97d26c651b1b946c631b7e",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "candidate_sha256": "cb80eeee78cdeac6d5c70f02cea410ae57d4b516cdd6ebba59848be376502c61",
+          "outcome": "pass",
+          "scope": "Exact selected S003 v011; native image and focused details; independent review E"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "concept_id": "d056-s004",
+      "scene": "A small group of distinct naga wives praise Krishna with joined hands and attentive faces beside the subdued serpent king. Krishna stands calmly nearby, listening; there are no sages or extra narrators. Keep each wife’s arms and serpent tail attached and separate.",
+      "reference": {
+        "file": "intake/D056/004.jpg",
+        "sha256": "bdb7fe23e589cc9ebb63f170a7b7485b7b6bd80b328c94097e95bfd6d34e1cce",
+        "version": "source",
+        "label": "Numbered Facebook group reference photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d056/s004/landscape/candidate-v005.png",
+        "sha256": "fe5ab2a870f81ca7407d22f3d66290fd03cdcc24d67bb95181d1010229831bf4",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 56",
+      "candidate_status": "Independent review E: PASS for exact v005 checksum fe5ab2a870f81ca7407d22f3d66290fd03cdcc24d67bb95181d1010229831bf4, under plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b. Independent review found the praise scene and compliant character forms; the source-photo flute is omitted as planned. Candidate remains unapproved.",
+      "producer_review": {
+        "outcome": "uncertain",
+        "reviewer": "producer",
+        "inspected_at": "2026-11-28T07:03:40Z",
+        "report": "art/reviews/d056-s004-landscape-v005-producer-plan-v002.md",
+        "report_sha256": "f39db6318822ad52ae75a5470c20029345ee938eaffa307fc867a8114344a9ea"
+      },
+      "notes": "Producer review is recorded in `art/reviews/d056-s004-landscape-v002-producer.md` (SHA-256 `0c0c8ccf79386d2b02de514ed6032356362253bdc5705c873bab053b3f88b1c8`); candidate remains unapproved. Independent exact-checksum review is pending.",
+      "independent_review_history": [
+        {
+          "reviewer": "d056-review-b",
+          "report": "art/reviews/d056-independent-review-b.md",
+          "report_sha256": "20a39a2f618c19fd5811c8822ac4d240c26aabdb239c7defda563bbf6da521df",
+          "plan_sha256": "73154481d593200d7cdc60ae20b2c049f96df618b054198afbb76752af11e351",
+          "outcome": "needs-fix",
+          "reinspection_required_after_plan_clarification": true
+        },
+        {
+          "reviewer": "d056-review-c",
+          "report": "art/reviews/d056-independent-review-c.md",
+          "report_sha256": "5b26f6a069d24c3ec3a521edca13d6015a9fd9891cfa6023693e3c4de4c8d210",
+          "plan_sha256": "6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460",
+          "outcome": "pass"
+        },
+        {
+          "reviewer": "d056-review-e",
+          "report": "art/reviews/d056-independent-review-e.md",
+          "report_sha256": "04bc52a4f0bfae6ddb15807e4013888f14c4e7435c97d26c651b1b946c631b7e",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "candidate_sha256": "fe5ab2a870f81ca7407d22f3d66290fd03cdcc24d67bb95181d1010229831bf4",
+          "outcome": "pass",
+          "scope": "Exact selected S004 v005; native image and focused details; independent review E"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "concept_id": "d056-s005",
+      "scene": "Show Krishna standing on the riverbank after lifting both feet clear of the serpent. Kaliya bows his single coherent hooded head toward Krishna; the naga wives remain beside him in prayer. Make clear space between Krishna’s feet and every hood.",
+      "reference": {
+        "file": "intake/D056/005.jpg",
+        "sha256": "aecf0ddb28d78bb714c364f1ff091109c160d68a0f5540d6cd989fc22295500b",
+        "version": "source",
+        "label": "Numbered Facebook group reference photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d056/s005/landscape/candidate-v006.png",
+        "sha256": "1ef70de7792c686fb28c805570bd35070a083c154aed884361ce542685f6e426",
+        "version": "v006",
+        "label": "Landscape candidate v006",
+        "displayLabel": "Landscape candidate v006",
+        "dimensions_px": "1670x942"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 56",
+      "candidate_status": "Independent review G pass for exact selected checksum 1ef70de7792c686fb28c805570bd35070a083c154aed884361ce542685f6e426. Firstmate accepted this pass and cleared the proposed tiebreak. Producer G had reported a far/right toe and outward-hand digit-count concern; retain that disagreement as producer evidence, not as an independent-review failure. Artwork remains unapproved.",
+      "producer_review": {
+        "outcome": "needs-fix",
+        "reviewer": "producer",
+        "inspected_at": "2026-11-28T20:05:52Z",
+        "report": "art/reviews/d056-repair-batch-producer-review-g.md",
+        "report_sha256": "e6626eea7fd16fc76638f13e405949a90812ff4b67d1f303fa6cdb1588a33216",
+        "candidate_sha256": "1ef70de7792c686fb28c805570bd35070a083c154aed884361ce542685f6e426",
+        "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+        "scope": "Exact selected landscape candidate S005 v006 inspected native and focused details against plan, bound character contracts and mapped reference."
+      },
+      "notes": "Producer review is recorded in `art/reviews/d056-s005-landscape-v002-producer.md` (SHA-256 `7bf60625d379d1a48b705f3b12d2de4fe3f44539cc46e3371d962009e4109572`); candidate remains unapproved. Independent exact-checksum review is pending. Independent review E needs-fix says the wives are absent, but producer recheck of the exact image shows three praying naga wives; pending single-image tiebreak. Tie-break review F confirmed three praying naga wives are present/readable, reversing only review E’s wives-absent finding; S005 remains needs-fix for the far/right foot’s three distinct toe ends.",
+      "independent_review_history": [
+        {
+          "reviewer": "d056-review-b",
+          "report": "art/reviews/d056-independent-review-b.md",
+          "report_sha256": "20a39a2f618c19fd5811c8822ac4d240c26aabdb239c7defda563bbf6da521df",
+          "plan_sha256": "73154481d593200d7cdc60ae20b2c049f96df618b054198afbb76752af11e351",
+          "outcome": "needs-fix",
+          "reinspection_required_after_plan_clarification": true
+        },
+        {
+          "reviewer": "d056-review-c",
+          "report": "art/reviews/d056-independent-review-c.md",
+          "report_sha256": "5b26f6a069d24c3ec3a521edca13d6015a9fd9891cfa6023693e3c4de4c8d210",
+          "plan_sha256": "6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460",
+          "outcome": "pass"
+        },
+        {
+          "reviewer": "d056-review-e",
+          "report": "art/reviews/d056-independent-review-e.md",
+          "report_sha256": "04bc52a4f0bfae6ddb15807e4013888f14c4e7435c97d26c651b1b946c631b7e",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "candidate_sha256": "a9042410e0dcd016a690dc7c389a37e2bc4f3cfab94a6e154a8d3b451d677afa",
+          "outcome": "needs-fix",
+          "scope": "Exact selected S005 v004; native image and focused details; independent review E"
+        },
+        {
+          "reviewer": "d056-review-f",
+          "report": "art/reviews/d056-independent-review-f.md",
+          "report_sha256": "4b8d8bf7a536001be06926ff7a470b261de6a5cc53e1b2f9714e400d81d263fe",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "candidate_sha256": "a9042410e0dcd016a690dc7c389a37e2bc4f3cfab94a6e154a8d3b451d677afa",
+          "outcome": "needs-fix",
+          "scope": "Exact S005 v004, full native image and focused crops; tie-break on naga wives plus complete anatomy and scene review. Three praying wives are present and readable; needs-fix only because the far/right foot has three separately readable toe ends."
+        },
+        {
+          "reviewer": "d056-review-g",
+          "report": "art/reviews/d056-independent-review-g.md",
+          "report_sha256": "22b5c0b4287762ac08f10e673e774cd5d0a369a6ae9db6e0a338cb7c3c1f32d5",
+          "candidate_sha256": "1ef70de7792c686fb28c805570bd35070a083c154aed884361ce542685f6e426",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "inspected_at": "2026-11-28T20:24:32Z",
+          "result": "tiebreak-requested"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "concept_id": "d056-s006",
+      "scene": "At the Yamuna shore, Krishna gestures calmly toward a distant ocean island while Kaliya and a small group of distinct naga wives begin to depart together. The island is a restrained destination cue; Garuda is not shown as a present combatant.",
+      "reference": {
+        "file": "intake/D056/006.jpg",
+        "sha256": "37dcc3df645770976cfb1bbd4bdb6e0dcf3cb8526bdaa2b61ec7676c896b103f",
+        "version": "source",
+        "label": "Numbered Facebook group reference photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d056/s006/landscape/candidate-v007.png",
+        "sha256": "5d09e0415deb59a31ea7d0cca71b426d8021086768496cbeb6aeca96f5dd358e",
+        "version": "v007",
+        "label": "Landscape candidate v007",
+        "displayLabel": "Landscape candidate v007",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 56",
+      "candidate_status": "Independent review E: PASS for exact v007 checksum 5d09e0415deb59a31ea7d0cca71b426d8021086768496cbeb6aeca96f5dd358e, under plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b. Independent review found coherent serpent-family departure and attached anatomy; sampled wife skin is warm brown at R-B 128. Candidate remains unapproved.",
+      "producer_review": {
+        "outcome": "uncertain",
+        "reviewer": "producer",
+        "inspected_at": "2026-11-28T11:13:03Z",
+        "report": "art/reviews/d056-s006-landscape-v007-producer-rebind.md",
+        "report_sha256": "f007caa9614e4effda0916809792844107468f1452f9bb70e106edb433935e97",
+        "candidate_sha256": "5d09e0415deb59a31ea7d0cca71b426d8021086768496cbeb6aeca96f5dd358e",
+        "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b"
+      },
+      "notes": "v007 was the single fresh generation after localized skin corrections v005 and v006. It corrects the warm-brown skin issue; no further generation is planned. Producer review is uncertain on the frame-right foot toe count. Review C needs-fix for v006 only (old contract / exact v006 SHA); it does not review this version. Full independent exact-checksum review pending under plan a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b.",
+      "independent_review_history": [
+        {
+          "reviewer": "d056-review-b",
+          "report": "art/reviews/d056-independent-review-b.md",
+          "report_sha256": "20a39a2f618c19fd5811c8822ac4d240c26aabdb239c7defda563bbf6da521df",
+          "plan_sha256": "73154481d593200d7cdc60ae20b2c049f96df618b054198afbb76752af11e351",
+          "outcome": "needs-fix",
+          "reinspection_required_after_plan_clarification": true
+        },
+        {
+          "reviewer": "d056-review-c",
+          "report": "art/reviews/d056-independent-review-c.md",
+          "report_sha256": "5b26f6a069d24c3ec3a521edca13d6015a9fd9891cfa6023693e3c4de4c8d210",
+          "plan_sha256": "6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460",
+          "outcome": "needs-fix"
+        },
+        {
+          "reviewer": "d056-review-e",
+          "report": "art/reviews/d056-independent-review-e.md",
+          "report_sha256": "04bc52a4f0bfae6ddb15807e4013888f14c4e7435c97d26c651b1b946c631b7e",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "candidate_sha256": "5d09e0415deb59a31ea7d0cca71b426d8021086768496cbeb6aeca96f5dd358e",
+          "outcome": "pass",
+          "scope": "Exact selected S006 v007; native image and focused details; independent review E"
+        }
+      ],
+      "producer_review_history": [
+        {
+          "reviewer": "producer",
+          "report": "art/reviews/d056-s006-landscape-v006-producer-plan-v002.md",
+          "report_sha256": "cf986f4c1098478655e4d976024466223fcd25fe99026b5fe85ba52834274165",
+          "candidate_sha256": "0a14f512ded3e1ebfea65f651572482f42f9bec63ed107fe6485ed0bcf587bf0",
+          "outcome": "needs-fix",
+          "scope": "Prior selected v006; high orange wife-skin patches under old <120 guide; localized edits v005 and v006."
+        },
+        {
+          "reviewer": "producer",
+          "report": "art/reviews/d056-s006-landscape-v007-producer-rebind.md",
+          "report_sha256": "f007caa9614e4effda0916809792844107468f1452f9bb70e106edb433935e97",
+          "candidate_sha256": "5d09e0415deb59a31ea7d0cca71b426d8021086768496cbeb6aeca96f5dd358e",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "outcome": "uncertain",
+          "scope": "Exact S006 v007 native image and focused face/hand/foot/tail crops against rebound contracts."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "concept_id": "d056-s007",
+      "scene": "Show Krishna on the riverbank at dusk, wearing a few restrained painted gem ornaments and a simple gifted cloth. A small group of distinct gopas greets him with relieved, tearful joy. Give each figure a different face and connected two-arm anatomy.",
+      "reference": {
+        "file": "intake/D056/007.jpg",
+        "sha256": "f575a931673bc8018c0b6a2034e4849d16bae6d1768a32ede2aecad610b136d1",
+        "version": "source",
+        "label": "Numbered Facebook group reference photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d056/s007/landscape/candidate-v003.png",
+        "sha256": "53ae37e9083fb69f92960336aa6aadc5e70dd50c66a8511672b19429df90c1b9",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1670x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 56",
+      "candidate_status": "Independent review E: PASS for exact v003 checksum 53ae37e9083fb69f92960336aa6aadc5e70dd50c66a8511672b19429df90c1b9, under plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b. Independent review found the tearfully joyful reunion, coherent figures and compliant youthful Krishna; no screenshot text or interface artifacts. Candidate remains unapproved.",
+      "producer_review": {
+        "outcome": "pass",
+        "reviewer": "producer",
+        "inspected_at": "2026-11-28T07:03:51Z",
+        "report": "art/reviews/d056-s007-landscape-v003-producer-plan-v002.md",
+        "report_sha256": "a156b3a447294b001a6021a38498c5dcb054234fbdf36b2094b9ebd92197aff4"
+      },
+      "notes": "Producer review is recorded in `art/reviews/d056-s007-landscape-v003-producer.md` (SHA-256 `be1c5102102c12e192798499279554f73df9c1bdc561f6ea91f0a38db6804fc8`); candidate remains unapproved. Independent exact-checksum review is pending.",
+      "independent_review_history": [
+        {
+          "reviewer": "d056-review-b",
+          "report": "art/reviews/d056-independent-review-b.md",
+          "report_sha256": "20a39a2f618c19fd5811c8822ac4d240c26aabdb239c7defda563bbf6da521df",
+          "plan_sha256": "73154481d593200d7cdc60ae20b2c049f96df618b054198afbb76752af11e351",
+          "outcome": "pass",
+          "reinspection_required_after_plan_clarification": true
+        },
+        {
+          "reviewer": "d056-review-e",
+          "report": "art/reviews/d056-independent-review-e.md",
+          "report_sha256": "04bc52a4f0bfae6ddb15807e4013888f14c4e7435c97d26c651b1b946c631b7e",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "candidate_sha256": "53ae37e9083fb69f92960336aa6aadc5e70dd50c66a8511672b19429df90c1b9",
+          "outcome": "pass",
+          "scope": "Exact selected S007 v003; native image and focused details; independent review E"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "concept_id": "d056-s008",
+      "scene": "In deep indigo night, a few distinct gopas sleep safely on the riverbank near Krishna, one or two gently holding his feet as refuge. A line of forest fire surrounds the clearing at the far perimeter. Keep the fire contained to the outer edge, the sky indigo rather than purple, and avoid rays or shafts.",
+      "reference": {
+        "file": "intake/D056/008.jpg",
+        "sha256": "63692407ac26577799e66e4bbc6e91e00c9ecf5271efa6d2e9f811eef7dae98d",
+        "version": "source",
+        "label": "Numbered Facebook group reference photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d056/s008/landscape/candidate-v003.png",
+        "sha256": "af5d290cf70d1ce4fb980170c6c8b803db4ce957d1a678d01557308419933e08",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 56",
+      "candidate_status": "Independent review E: PASS for exact v003 checksum af5d290cf70d1ce4fb980170c6c8b803db4ce957d1a678d01557308419933e08, under plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b. Independent review found deep indigo night, sleeping gopas, refuge and a narrow peripheral fire line without rays or shafts. Candidate remains unapproved.",
+      "producer_review": {
+        "outcome": "uncertain",
+        "reviewer": "producer",
+        "inspected_at": "2026-11-28T07:03:56Z",
+        "report": "art/reviews/d056-s008-landscape-v003-producer-plan-v002.md",
+        "report_sha256": "cf65ac22ed302af3909bb014e3a230e6c59c644448e039799bfb5b65f0f10c79"
+      },
+      "notes": "Producer review is recorded in `art/reviews/d056-s008-landscape-v003-producer.md` (SHA-256 `6dac11a7def87786d421e87e2897c1d9ce49e1254afb8e595c4c4c7e133779b0`); candidate remains unapproved. Independent exact-checksum review is pending.",
+      "independent_review_history": [
+        {
+          "reviewer": "d056-review-b",
+          "report": "art/reviews/d056-independent-review-b.md",
+          "report_sha256": "20a39a2f618c19fd5811c8822ac4d240c26aabdb239c7defda563bbf6da521df",
+          "plan_sha256": "73154481d593200d7cdc60ae20b2c049f96df618b054198afbb76752af11e351",
+          "outcome": "needs-fix",
+          "reinspection_required_after_plan_clarification": true
+        },
+        {
+          "reviewer": "d056-review-c",
+          "report": "art/reviews/d056-independent-review-c.md",
+          "report_sha256": "5b26f6a069d24c3ec3a521edca13d6015a9fd9891cfa6023693e3c4de4c8d210",
+          "plan_sha256": "6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460",
+          "outcome": "pass"
+        },
+        {
+          "reviewer": "d056-review-e",
+          "report": "art/reviews/d056-independent-review-e.md",
+          "report_sha256": "04bc52a4f0bfae6ddb15807e4013888f14c4e7435c97d26c651b1b946c631b7e",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "candidate_sha256": "af5d290cf70d1ce4fb980170c6c8b803db4ce957d1a678d01557308419933e08",
+          "outcome": "pass",
+          "scope": "Exact selected S008 v003; native image and focused details; independent review E"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "concept_id": "d056-s009",
+      "scene": "Show a few awakened, frightened gopas calling to Krishna while one continuous curling stream of fire visibly enters his open mouth. Krishna remains composed, with one face and ordinary two-arm anatomy. Use dark indigo night and restrained painted ochre flames; no light rays or shafts.",
+      "reference": {
+        "file": "intake/D056/009.jpg",
+        "sha256": "dd5af22527ea4253a2f50df80def1d3175db10e38057684338dbf6880e71a2fe",
+        "version": "source",
+        "label": "Numbered Facebook group reference photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d056/s009/landscape/candidate-v008.png",
+        "sha256": "ed049f4d77fb5d9a111eee3f10cddd60a6cbb4431989cb226e033e6e92fee524",
+        "version": "v008",
+        "label": "Landscape candidate v008",
+        "displayLabel": "Landscape candidate v008",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 56",
+      "candidate_status": "Independent review G pass for exact checksum ed049f4d77fb5d9a111eee3f10cddd60a6cbb4431989cb226e033e6e92fee524; report art/reviews/d056-independent-review-g.md SHA-256 22b5c0b4287762ac08f10e673e774cd5d0a369a6ae9db6e0a338cb7c3c1f32d5 under plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b. Three distinct gopas, compliant youthful Krishna, thin continuous fire stream into the mouth, no visible text or rays. One foot is concealed by the seated pose. Artwork remains unapproved.",
+      "producer_review": {
+        "outcome": "pass",
+        "reviewer": "producer",
+        "inspected_at": "2026-11-28T20:05:59Z",
+        "report": "art/reviews/d056-repair-batch-producer-review-g.md",
+        "report_sha256": "e6626eea7fd16fc76638f13e405949a90812ff4b67d1f303fa6cdb1588a33216",
+        "candidate_sha256": "ed049f4d77fb5d9a111eee3f10cddd60a6cbb4431989cb226e033e6e92fee524",
+        "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+        "scope": "Exact selected landscape candidate S009 v008 inspected native and focused details against plan, bound character contracts and mapped reference."
+      },
+      "notes": "Producer review is recorded in `art/reviews/d056-s009-landscape-v007-producer.md` (SHA-256 `0c3d8e07d329377ffd77ac84d90813c7ee0cdd118608610c28e1d11b822b4a7f`); candidate remains unapproved. Independent exact-checksum review is pending.",
+      "independent_review_history": [
+        {
+          "reviewer": "d056-review-b",
+          "report": "art/reviews/d056-independent-review-b.md",
+          "report_sha256": "20a39a2f618c19fd5811c8822ac4d240c26aabdb239c7defda563bbf6da521df",
+          "plan_sha256": "73154481d593200d7cdc60ae20b2c049f96df618b054198afbb76752af11e351",
+          "outcome": "needs-fix",
+          "reinspection_required_after_plan_clarification": true
+        },
+        {
+          "reviewer": "d056-review-c",
+          "report": "art/reviews/d056-independent-review-c.md",
+          "report_sha256": "5b26f6a069d24c3ec3a521edca13d6015a9fd9891cfa6023693e3c4de4c8d210",
+          "plan_sha256": "6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460",
+          "outcome": "pass"
+        },
+        {
+          "reviewer": "d056-review-e",
+          "report": "art/reviews/d056-independent-review-e.md",
+          "report_sha256": "04bc52a4f0bfae6ddb15807e4013888f14c4e7435c97d26c651b1b946c631b7e",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "candidate_sha256": "10fa83940c234482cfbf8e4a668d0476b1f5af0333bff85ae1a499cb72004812",
+          "outcome": "needs-fix",
+          "scope": "Exact selected S009 v007; native image and focused details; independent review E"
+        },
+        {
+          "reviewer": "d056-review-g",
+          "report": "art/reviews/d056-independent-review-g.md",
+          "report_sha256": "22b5c0b4287762ac08f10e673e774cd5d0a369a6ae9db6e0a338cb7c3c1f32d5",
+          "candidate_sha256": "ed049f4d77fb5d9a111eee3f10cddd60a6cbb4431989cb226e033e6e92fee524",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "inspected_at": "2026-11-28T20:24:32Z",
+          "result": "pass"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "concept_id": "d056-s010",
+      "scene": "After the forest fire is gone, show one youthful Krishna on the quiet riverbank, listening to a few relieved, distinct gopas praise him. Suggest the stanza’s yellow-fire wordplay with a small ochre-gold remnant of flame painted on the ground, not as a glow or light beam. Close with a calm devotional tone; do not add another Krishna or an unrelated second scene.",
+      "reference": {
+        "file": "intake/D056/010.jpg",
+        "sha256": "275c9dc9dfa2abdd7cc18ba11a7e2a50b3210e1dc046c1ccbe56bc225ee06837",
+        "version": "source",
+        "label": "Numbered Facebook group reference photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d056/s010/landscape/candidate-v002.png",
+        "sha256": "0acc98152e46b62e934115aa6f52874cc9aa75b085e429f7e261ecd37e75f84e",
+        "version": "v002",
+        "label": "Landscape candidate v002",
+        "displayLabel": "Landscape candidate v002",
+        "dimensions_px": "1671x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 56",
+      "candidate_status": "Independent review E: PASS for exact v002 checksum 0acc98152e46b62e934115aa6f52874cc9aa75b085e429f7e261ecd37e75f84e, under plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b. Independent review found the quiet aftermath and praise scene, natural warm-brown gopa skin and compliant youthful Krishna. Candidate remains unapproved.",
+      "producer_review": {
+        "outcome": "uncertain",
+        "reviewer": "producer",
+        "inspected_at": "2026-11-28T07:04:14Z",
+        "report": "art/reviews/d056-s010-landscape-v002-producer-plan-v002.md",
+        "report_sha256": "a5f99afadcd0eeeec60fd09033008fbc9c0adac8e4bc7348699c4615f86a081c"
+      },
+      "notes": "Producer review is recorded in `art/reviews/d056-s010-landscape-v002-producer.md` (SHA-256 `6b9caa69b011b0cb32551eb66c82d9064ee2036b429c26829597d2dd92b69f1e`); candidate remains unapproved. Independent exact-checksum review is pending.",
+      "independent_review_history": [
+        {
+          "reviewer": "d056-review-b",
+          "report": "art/reviews/d056-independent-review-b.md",
+          "report_sha256": "20a39a2f618c19fd5811c8822ac4d240c26aabdb239c7defda563bbf6da521df",
+          "plan_sha256": "73154481d593200d7cdc60ae20b2c049f96df618b054198afbb76752af11e351",
+          "outcome": "needs-fix",
+          "reinspection_required_after_plan_clarification": true
+        },
+        {
+          "reviewer": "d056-review-c",
+          "report": "art/reviews/d056-independent-review-c.md",
+          "report_sha256": "5b26f6a069d24c3ec3a521edca13d6015a9fd9891cfa6023693e3c4de4c8d210",
+          "plan_sha256": "6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460",
+          "outcome": "pass"
+        },
+        {
+          "reviewer": "d056-review-e",
+          "report": "art/reviews/d056-independent-review-e.md",
+          "report_sha256": "04bc52a4f0bfae6ddb15807e4013888f14c4e7435c97d26c651b1b946c631b7e",
+          "plan_sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b",
+          "candidate_sha256": "0acc98152e46b62e934115aa6f52874cc9aa75b085e429f7e261ecd37e75f84e",
+          "outcome": "pass",
+          "scope": "Exact selected S010 v002; native image and focused details; independent review E"
+        }
+      ]
+    }
+  ],
+  "candidate_status": "S001 v012 independent pass; S002 v012 selected by captain decision d056-s2-call A: \"Go with your recommendation and publish them\"; S005 v006 independent pass accepted by Firstmate; S009 v008 independent pass. S002 v012 exact SHA-256 34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037; independent review J report art/reviews/d056-independent-review-j.md SHA-256 9653ebab3d6a94691fd5b21cfa028c70c84075ecfb80cbb633e83b61715f2f8e, inspected 2026-11-28T21:13:43Z under unchanged plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b, found a visible palm gap and marked needs-fix. The captain accepts v012 as a clap in motion, with the gap disclosed. Independent reviews E and G and this captain decision settle all ten stanzas for unapproved comparison. All art remains unapproved; no further generation.",
+  "review_history": [
+    {
+      "reviewer": "d056-review-a",
+      "report": "art/reviews/d056-independent-review-a.md",
+      "report_sha256": "4fe4c1e5881e6dfc1d33997f1fb7252bdcdb99025333d7650a3275ea3ac1532f",
+      "scope": "Original selection before repairs: S001 v005, S002 v005, S003 v008, S004 v002, S005 v002, S006 v002, S007 v003, S008 v003, S009 v007, S010 v002.",
+      "result": "pass: S002,S007,S008,S009,S010; needs-fix: S001,S003,S004,S005,S006. Report binds exact hashes and does not review S001 v007."
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s001-landscape-v008-producer.md",
+      "report_sha256": "eb94f249e8e23ee5fdaaeddc3742cb547208d82b79793362e8a73f6b6893b79e",
+      "scope": "S001 v008 exact selected lead; native frame and focused anatomy/skin crops.",
+      "result": "needs-fix; artwork remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s003-landscape-v011-producer.md",
+      "report_sha256": "31acd413331ae0c5f80cf5ce2fbc4fbcfb853b02157fa2525776de3997db2971",
+      "scope": "S003 selected exact lead, native frame and focused detail crops.",
+      "result": "needs-fix; artwork remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s004-landscape-v005-producer.md",
+      "report_sha256": "f4f1cb0a93fc2bcdbb401f3276c9dd9c0d01a130b912c1d18322f3e9df733026",
+      "scope": "S004 selected exact lead, native frame and focused detail crops.",
+      "result": "needs-fix; artwork remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s005-landscape-v004-producer.md",
+      "report_sha256": "953636926de455972ceac1d2680a5e0a1e44e8064a4d47e672c8a42695ac6fe4",
+      "scope": "S005 selected exact lead, native frame and focused detail crops.",
+      "result": "uncertain; artwork remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s006-landscape-v005-producer.md",
+      "report_sha256": "c62105dd4338bcffddb8161e11075a1b5f112b4f9278036cf55165af77c56cc5",
+      "scope": "S006 selected exact lead, native frame and focused detail crops.",
+      "result": "needs-fix; artwork remains unapproved"
+    },
+    {
+      "reviewer": "d056-review-b",
+      "report": "art/reviews/d056-independent-review-b.md",
+      "report_sha256": "20a39a2f618c19fd5811c8822ac4d240c26aabdb239c7defda563bbf6da521df",
+      "scope": "All ten exact selected candidates before the Firstmate ornament clarification: S001 v008, S002 v005, S003 v011, S004 v005, S005 v004, S006 v005, S007 v003, S008 v003, S009 v007, S010 v002. Frozen plan SHA-256 73154481d593200d7cdc60ae20b2c049f96df618b054198afbb76752af11e351.",
+      "result": "pass: S003 v011 and S007 v003; needs-fix under the frozen plan: S001 v008, S002 v005, S004 v005, S005 v004, S006 v005, S008 v003, S009 v007, S010 v002. Ornament findings are resolved by the subsequent Firstmate clarification; other findings and exact checksums remain recorded in the report."
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s001-landscape-v009-producer-plan-v002.md",
+      "report_sha256": "eb9b103da90f6872ab23d664ee39b6ccea49fed5315a2b35619d97484942a26b",
+      "scope": "S001 exact selected candidate v009 reopened at native resolution with focused detail against updated plan SHA-256 6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460.",
+      "result": "needs-fix; art remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s002-landscape-v006-producer-plan-v002.md",
+      "report_sha256": "8f38ba31b6ea743b0c90404d9a4a5f570b3c378c855a6cad9b9f40b0abbafa05",
+      "scope": "S002 exact selected candidate v006 reopened at native resolution with focused detail against updated plan SHA-256 6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460.",
+      "result": "needs-fix; art remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s003-landscape-v011-producer-plan-v002.md",
+      "report_sha256": "8050955d22c758fc7141deaa38bb77e8411e5c6e3e725dd29bc4fbae9ac76dbb",
+      "scope": "S003 exact selected candidate v011 reopened at native resolution with focused detail against updated plan SHA-256 6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460.",
+      "result": "uncertain; art remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s004-landscape-v005-producer-plan-v002.md",
+      "report_sha256": "f39db6318822ad52ae75a5470c20029345ee938eaffa307fc867a8114344a9ea",
+      "scope": "S004 exact selected candidate v005 reopened at native resolution with focused detail against updated plan SHA-256 6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460.",
+      "result": "uncertain; art remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s005-landscape-v004-producer-plan-v002.md",
+      "report_sha256": "19b194ac9f2d8f413110f337f0813460c66da1aab9387c90d9e21336652ddea4",
+      "scope": "S005 exact selected candidate v004 reopened at native resolution with focused detail against updated plan SHA-256 6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460.",
+      "result": "uncertain; art remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s006-landscape-v006-producer-plan-v002.md",
+      "report_sha256": "cf986f4c1098478655e4d976024466223fcd25fe99026b5fe85ba52834274165",
+      "scope": "S006 exact selected candidate v006 reopened at native resolution with focused detail against updated plan SHA-256 6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460.",
+      "result": "needs-fix; art remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s007-landscape-v003-producer-plan-v002.md",
+      "report_sha256": "a156b3a447294b001a6021a38498c5dcb054234fbdf36b2094b9ebd92197aff4",
+      "scope": "S007 exact selected candidate v003 reopened at native resolution with focused detail against updated plan SHA-256 6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460.",
+      "result": "pass; art remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s008-landscape-v003-producer-plan-v002.md",
+      "report_sha256": "cf65ac22ed302af3909bb014e3a230e6c59c644448e039799bfb5b65f0f10c79",
+      "scope": "S008 exact selected candidate v003 reopened at native resolution with focused detail against updated plan SHA-256 6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460.",
+      "result": "uncertain; art remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s009-landscape-v007-producer-plan-v002.md",
+      "report_sha256": "519858954975ba3853dd0f3ccc7092441eea97a66cb893a9452c3364c0fb9cad",
+      "scope": "S009 exact selected candidate v007 reopened at native resolution with focused detail against updated plan SHA-256 6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460.",
+      "result": "uncertain; art remains unapproved"
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s010-landscape-v002-producer-plan-v002.md",
+      "report_sha256": "a5f99afadcd0eeeec60fd09033008fbc9c0adac8e4bc7348699c4615f86a081c",
+      "scope": "S010 exact selected candidate v002 reopened at native resolution with focused detail against updated plan SHA-256 6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460.",
+      "result": "uncertain; art remains unapproved"
+    },
+    {
+      "reviewer": "d056-review-c",
+      "report": "art/reviews/d056-independent-review-c.md",
+      "report_sha256": "5b26f6a069d24c3ec3a521edca13d6015a9fd9891cfa6023693e3c4de4c8d210",
+      "scope": "Exact current candidates S001 v009, S002 v006, S004 v005, S005 v004, S006 v006, S008 v003, S009 v007, S010 v002 against frozen plan SHA-256 6fce97bb87f7a8140a82fab347194a4a0c6432507228e3662dad987e51508460.",
+      "result": "pass: S004, S005, S008, S009, S010; needs-fix: S001 (two four-toe feet), S002 (prayer-like joined hands), S006 (forehead mark only). S003 and S007 retained their prior independent B passes. All art remains unapproved."
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-final-round-producer.md",
+      "report_sha256": "b6d06d54e33eb557ba1a4ccce7336a2aac1f114b97c5c833723352fea03f78d0",
+      "scope": "Final authorized repair round: exact S001 v010 and S002 v007 native candidates and focused crops. Plan SHA-256 6e1f6f5a2dc31be5c2c1d75e4235b90143f616523758686eda872ccbce1ef33b.",
+      "result": "S001 v010 uncertain for two of four sampled deva skin patches above the ~120 R-B guide; both feet show five toes. S002 v007 needs-fix for prayer-like hands, ray-like marks and raised-foot toe count not established. All artwork remains unapproved."
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-selection-reconciliation.md",
+      "report_sha256": "3aa9f2c33e6e748142545be78baa49821241ef2cd34be2ecf123e9b163360c3f",
+      "scope": "Selection reconciliation and final-plan producer reinspection of exact S002 v006; plan SHA-256 b8f3d7d539c342741c243d6ab5ccf30d7963efe848b226f5e1a40527b7d6815f.",
+      "result": "S002 v006 selected over v007 as fewer visible defects; prayer-like hands remain a needs-fix. Toe counts differ: review C saw five tips on both feet; producer saw five lower-foot and four distinct raised-foot tips. No ray-like marks. S001 v010 one-image targeted independent review requested; S006 held."
+    },
+    {
+      "reviewer": "request",
+      "report": "art/reviews/d056-independent-review-request-d.md",
+      "report_sha256": "80d623b2e24d18b1aa55ca800d4b04df520b63101063cd94ebaddee26ffe4acb",
+      "scope": "One targeted independent review request, exact S001 v010 only, candidate SHA-256 06654c0fe8d275275e93742b3da72b09510c9910707ba545603885af13f45cc7; final plan SHA-256 b8f3d7d539c342741c243d6ab5ccf30d7963efe848b226f5e1a40527b7d6815f.",
+      "result": "Awaiting Firstmate dispatch; producer review is uncertain, not an independent pass."
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-contract-rebind.md",
+      "report_sha256": "88a86ea60e63c3c1b986f8819e08f0a2a1bc39bf4467c3819039cec11862bc9f",
+      "scope": "Contract opt-in review and exact-image reinspection of S001 v010 and S006 v006 against final plan SHA-256 0f1b97964d5f240cc5b20e6302df4e6ee2b0b2a94fa4bf5dc9e56d916e6c18ed; all new contract hashes in the report.",
+      "result": "S001 skin within Captain tolerance; pale diagonal mark deferred for independent classification under Krishna v002. S006 retains two orange wife skin patches R-B 154.5 and 150 after the two-edit limit; needs Firstmate decision. Prior independent outcomes stale under the new plan."
+    },
+    {
+      "reviewer": "d056-review-d",
+      "report": "art/reviews/d056-independent-review-d.md",
+      "report_sha256": "db298b67b6161a27c22dc564a86355a76d1f519e056bf3429a5437b11563f87c",
+      "scope": "Exact S001 v010 under prior frozen plan SHA-256 b8f3d7d539c342741c243d6ab5ccf30d7963efe848b226f5e1a40527b7d6815f and old Krishna contract.",
+      "result": "Needs-fix only for a pale diagonal forehead mark; skin samples 126, 122.5, 123, 126 visually warm brown. Captain subsequently allowed small traditional U-shaped namam and skin through about 145; current plan requires full independent review."
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s006-landscape-v007-producer-rebind.md",
+      "report_sha256": "f007caa9614e4effda0916809792844107468f1452f9bb70e106edb433935e97",
+      "scope": "Exact S006 v007 producer review after the one fresh generation, bound plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b.",
+      "result": "Wife skin is visually warm brown, sampled R-B 126,124,127 on faces and 128 on an arm; Krishna arm B-R 85. Frame-left foot shows five tips; frame-right foot shows four distinct tips and a fifth is not separated. Producer outcome uncertain on toe count; v007 selected over orange-skin v006 and included in the full independent review."
+    },
+    {
+      "reviewer": "request",
+      "report": "art/reviews/d056-independent-review-request-e.md",
+      "report_sha256": "79dd483b640cd1755c0f4f1cb026176634f5a59b89a8e5f4c1b4deeabcdfd6a5",
+      "scope": "One full independent exact-checksum review request for all ten current selected landscape candidates under final plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b.",
+      "result": "Awaiting Firstmate dispatch; no earlier independent pass is treated as current under the rebound plan."
+    },
+    {
+      "reviewer": "d056-review-e",
+      "report": "art/reviews/d056-independent-review-e.md",
+      "report_sha256": "04bc52a4f0bfae6ddb15807e4013888f14c4e7435c97d26c651b1b946c631b7e",
+      "scope": "All ten selected exact landscape candidates under frozen plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b.",
+      "result": "PASS: S003 v011, S004 v005, S006 v007, S007 v003, S008 v003, S010 v002. NEEDS-FIX: S001 v010 (pale diagonal forehead mark is not U-shaped), S002 v006 (prayer gesture instead of required clap), S005 v004 (praying naga wives absent), S009 v007 (broad saturated fire outside restrained ochre palette)."
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-s005-landscape-v004-producer-review-e-recheck.md",
+      "report_sha256": "0903b18273302720e5bac5d293639234f6152b15b0383beca312ae7b9b43967a",
+      "scope": "S005 v004 exact checksum rechecked at native resolution and focused wives crop against plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b.",
+      "result": "Uncertain pending a single-image independent tiebreak: producer sees three praying naga wives with connected tails, conflicting with review E needs-fix finding. No regeneration pending resolution."
+    },
+    {
+      "reviewer": "d056-review-f",
+      "report": "art/reviews/d056-independent-review-f.md",
+      "report_sha256": "4b8d8bf7a536001be06926ff7a470b261de6a5cc53e1b2f9714e400d81d263fe",
+      "scope": "Single-image S005 v004 tie-break and full exact-checksum review under frozen plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b.",
+      "result": "Three praying naga wives are present and readable, contrary to review E’s stated absence. Verdict needs-fix solely because Krishna’s far/right foot has three separately readable toe ends; near foot has five. Localized edit directed; artwork remains unapproved."
+    },
+    {
+      "reviewer": "producer",
+      "report": "art/reviews/d056-repair-batch-producer-review-g.md",
+      "report_sha256": "e6626eea7fd16fc76638f13e405949a90812ff4b67d1f303fa6cdb1588a33216",
+      "scope": "Exact resumed candidates S001 v012, S002 v009, S005 v006 and S009 v008 inspected individually at native resolution and focused crops against plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b.",
+      "result": "Producer pass: S001 v012, S009 v008. Producer needs-fix: S002 v009 (raised foot has four separate toe ends; hands remain about 8 px apart), S005 v006 (far foot has three separate toe ends; extended open hand fourth finger not separately countable). Two repair attempts exhausted for S002 and S005."
+    },
+    {
+      "reviewer": "request",
+      "report": "art/reviews/d056-independent-review-request-g.md",
+      "report_sha256": "1e1902c9f22ef7c4e322ce0ffa1b87b52b7b6cdc2e55ae572992bf934e98756f",
+      "scope": "One targeted independent exact-checksum review request for S001 v012, S002 v009, S005 v006 and S009 v008 under unchanged plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b.",
+      "result": "Awaiting Firstmate dispatch. Producer G: PASS S001 and S009; NEEDS-FIX S002 and S005. All artwork remains unapproved."
+    },
+    {
+      "reviewer": "d056-review-g",
+      "report": "art/reviews/d056-independent-review-g.md",
+      "report_sha256": "22b5c0b4287762ac08f10e673e774cd5d0a369a6ae9db6e0a338cb7c3c1f32d5",
+      "scope": "Four exact candidates S001 v012, S002 v009, S005 v006, S009 v008 under frozen plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b.",
+      "result": "PASS S001 v012, NEEDS-FIX S002 v009 (four-digit rear hand and lower foot on body coil), PASS S005 v006, PASS S009 v008. Producer G and independent G disagree on S005 v006's far/right toes and outward hand; one-image tiebreak requested. The S002 reviewers also differ on the raised-foot toe count, but both find the candidate needs-fix for separate scene/anatomy defects."
+    },
+    {
+      "reviewer": "d056-review-j",
+      "report": "art/reviews/d056-independent-review-j.md",
+      "report_sha256": "9653ebab3d6a94691fd5b21cfa028c70c84075ecfb80cbb633e83b61715f2f8e",
+      "scope": "Exact S002 v012 checksum 34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037; native and focused review under frozen plan SHA-256 a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b.",
+      "result": "NEEDS-FIX: visible gap between palms; required clap is not met. Producer J disagrees. Two localized generations are spent; no further generation authorized."
+    }
+  ]
+}
