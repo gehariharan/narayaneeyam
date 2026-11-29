@@ -42,7 +42,7 @@ const expectedGenerated=selectedImages(selectionBatches).length;
 const expectedRows=selectionBatches.reduce((sum,b)=>sum+b.rows.length,0);
 const expectedMedia=expectedGenerated+selectionBatches.reduce((sum,b)=>sum+b.rows.reduce((n,r)=>n+(r.references||(r.reference?[r.reference]:[])).length,0),0);
 // These painted dasakams stay painted; a newly added one needs only its selection (review:add-dasakam).
-for(const id of [1,2,3,4,5,6,7,8,9,10,11,12,13,14,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,57,62,63,64,65,66,67,72,94,95,96,97,98,99,100])assert.ok(data.chapters.some(c=>c.id===id),`Dasakam ${id} is no longer painted`);
+for(const id of [1,2,3,4,5,6,7,8,9,10,11,12,13,14,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,56,57,62,63,64,65,66,67,72,94,95,96,97,98,99,100])assert.ok(data.chapters.some(c=>c.id===id),`Dasakam ${id} is no longer painted`);
 assert.deepEqual(data.chapters.map(c=>c.id),selectionBatches.map(b=>b.daskam_id).sort((a,b)=>a-b));
 assert.equal(data.chapters.reduce((sum,c)=>sum+c.rows.length,0),expectedRows);
 // Dasakams with content but no selected batch are awaiting-painting cards: reference photos (checked
@@ -65,8 +65,8 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
 // D030 S006 v015 is historical under the captain-directed publication exception.
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,70);
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-70);
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,71);
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-71);
 const d11=data.chapters.find(c=>c.id===11);
 assert.deepEqual(d11.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 assert.ok(d11.rows.every(r=>r.images.filter(i=>i.role==='reference').length===1&&r.images.filter(i=>i.role==='matte').length===1));
@@ -122,7 +122,7 @@ const selected42=JSON.parse(await fs.readFile(new URL('../../art/batches/d042-co
 const provenance42=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 for(const row of d42.rows){const selected=selected42.rows.find(r=>r.n===row.n);assert.equal(row.commentarySource,`intake/D042/photo-captions.txt#${String(row.n).padStart(3,'0')}`);for(const role of ['reference','matte'])assert.equal(provenance42.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);}
 assert.equal((await feedback(req({...good,daskam:42,sloka:11}),env)).status,201);
-console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (70 historical, ${expectedGenerated-70} inspected), including Dasakam 30, 45, 46, 47, 49, 57, 58, 65, 94, 97, 100, D041, D042, D048, D062, D064, D072 and all ten D011, D012, D013, D014, D029, D031, D034, D040, D043, D044 and D067 leads.`);
+console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (71 historical, ${expectedGenerated-71} inspected), including Dasakam 30, 45, 46, 47, 49, 56, 57, 58, 65, 94, 97, 100, D041, D042, D048, D062, D064, D072 and all ten D011, D012, D013, D014, D029, D031, D034, D040, D043, D044 and D067 leads.`);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
 for(const c of [...data.chapters,...(data.awaiting||[])]){
  const response=await worker.fetch(unlocked('https://gehariharan.com/narayaneeyam/'+chapterSlug(c.id)),env);
@@ -511,6 +511,25 @@ assert.ok(full58.reviewNotice.toLowerCase().includes('publication is not art app
 assert.equal((await feedback(req({...good,daskam:58,sloka:10}),env)).status,201);
 assert.equal((await feedback(req({...good,daskam:58,sloka:11}),env)).status,400);
 console.log('Passed: D058 has ten caption-keyed, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
+
+const full56=data.chapters.find(c=>c.id===56);assert.ok(full56);assert.deepEqual(full56.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content56=JSON.parse(await fs.readFile(new URL('../../content/daskams/d056.json',import.meta.url)));
+const selected56=JSON.parse(await fs.readFile(new URL('../../art/batches/d056-comparison-v001.json',import.meta.url)));
+const provenance56=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+assert.equal(selected56.rows.length,10);assert.equal(selected56.review_status,'needs-review');assert.ok(full56.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full56.reviewNotice.toLowerCase().includes('publishing is not art approval'));assert.equal(selected56.artwork_approval,'not-approved');assert.equal(selected56.approval_manifest_updated,false);assert.equal(selected56.portrait_status,'paused');
+for(const row of full56.rows){
+ assert.equal(row.commentarySource,`intake/D056/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,content56.stanzas.find(s=>s.n===row.n).commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected56.rows.find(r=>r.n===row.n);
+ for(const role of ['reference','matte'])assert.equal(provenance56.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ const matte=row.images.find(i=>i.role==='matte');
+ if(row.n===2){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual per decision d056-s2-call'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));}
+ else {assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
+}
+assert.equal((await feedback(req({...good,daskam:56,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:56,sloka:11}),env)).status,400);
+console.log('Passed: D056 has ten caption-mapped, provenance-backed reference/candidate pairs with exact versions, unapproved status, tracked commentary, and stanza-bounded feedback.');
 
 const full57=data.chapters.find(c=>c.id===57);assert.ok(full57);assert.deepEqual(full57.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 const content57=JSON.parse(await fs.readFile(new URL('../../content/daskams/d057.json',import.meta.url)));
