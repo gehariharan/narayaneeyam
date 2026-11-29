@@ -380,7 +380,9 @@ const captainAcceptedResidualFixtures = [
   { chapter: 51, sloka: 6, version: 'v016', file: 'artifacts/d051/s006/landscape/candidate-v016.png', sha256: 'e81aa739eb8f117a3fd350e5b5bab391a016a2f3555ce00e9362bdf0ce41a84b', plan_sha256: 'da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca', decision_id: 'd051-s6-call', flaw: 'small ochre forehead stroke on Krishna' },
   { chapter: 55, sloka: 3, version: 'v005', file: 'artifacts/d055/s003/landscape/candidate-v005.png', sha256: 'a2ebc835f4f223baf228956a89477c2926c91326da2589c6fa6248664e828c3e', plan_sha256: '61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176', decision_id: 'd055-final-call', flaw: 'side-view foot, fifth toe not visible' },
   { chapter: 52, sloka: 3, version: 'v006', file: 'artifacts/d052/s003/landscape/candidate-v006.png', sha256: '0664a92e3d2bf21392563a03dd9881ec5866af023a4d7bdae596929a243f75fc', plan_sha256: '0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0', decision_id: 'd052-final-call', flaw: 'faint forehead mark on Krishna' },
-  { chapter: 52, sloka: 7, version: 'v004', file: 'artifacts/d052/s007/landscape/candidate-v004.png', sha256: 'fe77f96f800dd833645043af00a5ae1ee3cf6c4a7015a0e4fd7751d347c929b1', plan_sha256: '0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0', decision_id: 'd052-final-call', flaw: 'richer ornament on the divine form' }
+  { chapter: 52, sloka: 7, version: 'v004', file: 'artifacts/d052/s007/landscape/candidate-v004.png', sha256: 'fe77f96f800dd833645043af00a5ae1ee3cf6c4a7015a0e4fd7751d347c929b1', plan_sha256: '0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0', decision_id: 'd052-final-call', flaw: 'richer ornament on the divine form' },
+  { chapter: 52, sloka: 1, version: 'v017', file: 'artifacts/d052/s001/landscape/candidate-v017.png', sha256: '45d8b96419bac085120aeb0f2fdd2331fd2727f68e139d409e4489298f0aa763', plan_sha256: '0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0', decision_id: 'd052-s001-call', flaw: 'Brahma skin tone too orange for his rose-ochre contract' },
+  { chapter: 53, sloka: 10, version: 'v013', file: 'artifacts/d053/s010/landscape/candidate-v013.png', sha256: 'ad79c45f307de44af872cc661a4243bce5cb1e4ef009bd7a84a83cbc8580e90c', plan_sha256: '1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f', decision_id: 'd053-s10-last-call', flaw: 'four-toed feet on Balarama and Krishna, warm-orange skin' }
 ];
 
 function residualBatch(residual) {
@@ -403,23 +405,43 @@ test('exact captain-accepted residual bindings publish as labelled historical ma
     assert.match(state.label, new RegExp(`Captain-accepted residual per decision ${residual.decision_id.replaceAll('-', '\\-')}`));
     assert.ok(state.label.includes(residual.flaw));
     assert.doesNotMatch(state.label, /clean pass|visually inspected candidate/i);
+
+    if (residual.chapter === 52 && residual.sloka === 1 || residual.chapter === 53 && residual.sloka === 10) {
+      f.data.chapters[0].id = residual.chapter;
+      f.data.chapters[0].rows[0].n = residual.sloka;
+      Object.assign(f.data.chapters[0].rows[0].images[0], {
+        version: residual.version,
+        inspectionStatus: state.status,
+        inspectionLabel: state.label
+      });
+      f.provenance[0].source = residual.file;
+      f.provenance[0].sourceHash = residual.sha256;
+      for (const [i, file] of selectionFiles.entries()) {
+        await f.write(`art/batches/${file}`, i === 0 ? batch : { daskam_id: i + 2, rows: [] });
+      }
+      await f.bundle();
+      const published = await validateBundle(f.root, f.directory);
+      assert.equal(reviewFor(published, image).label, state.label);
+    }
   }
 });
 
 test('a one-field residual mismatch returns to strict independent review checks', async t => {
-  const accepted = captainAcceptedResidualFixtures[0];
-  for (const field of ['sha256', 'version', 'plan_sha256', 'chapter', 'sloka', 'file']) {
-    const f = await fixture(t);
-    const batch = residualBatch(accepted);
-    const image = batch.rows[0].matte;
-    if (field === 'sha256') image.sha256 = '0'.repeat(64);
-    if (field === 'version') image.version = 'v019';
-    if (field === 'plan_sha256') batch.plan_sha256 = '1'.repeat(64);
-    if (field === 'chapter') batch.daskam_id = 999;
-    if (field === 'sloka') batch.rows[0].n = 8;
-    if (field === 'file') image.file = 'artifacts/d054/s007/landscape/candidate-v019.png';
-    await f.save([]);
-    await assert.rejects(validateSelections(f.root, [batch]), /Missing or stale visual inspection/ , field);
+  const acceptedFixtures = captainAcceptedResidualFixtures.filter(item => [52, 53].includes(item.chapter));
+  for (const accepted of acceptedFixtures) {
+    for (const field of ['sha256', 'version', 'plan_sha256', 'chapter', 'sloka', 'file']) {
+      const f = await fixture(t);
+      const batch = residualBatch(accepted);
+      const image = batch.rows[0].matte;
+      if (field === 'sha256') image.sha256 = '0'.repeat(64);
+      if (field === 'version') image.version = 'v019';
+      if (field === 'plan_sha256') batch.plan_sha256 = '1'.repeat(64);
+      if (field === 'chapter') batch.daskam_id = 999;
+      if (field === 'sloka') batch.rows[0].n = 8;
+      if (field === 'file') image.file = 'artifacts/d054/s007/landscape/candidate-v019.png';
+      await f.save([]);
+      await assert.rejects(validateSelections(f.root, [batch]), /Missing or stale visual inspection/ , `${accepted.chapter}/${accepted.sloka} ${field}`);
+    }
   }
 });
 
