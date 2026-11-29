@@ -2,12 +2,12 @@
   "schema_version": 1,
   "daskam_id": 17,
   "description": "Eleven caption-mapped D017 landscape candidates pinned to exact native versions and checksums for unapproved review.",
-  "review_notice": "S003 v004 and S004 v004 passed independent exact-checksum review. S001, S002, S005, S006, S007 and S010 are selected under the captain's best-existing-version decision with disclosed residuals; all candidates remain unapproved. Publishing does not approve artwork.",
+  "review_notice": "D017 is an unapproved reference-versus-candidate comparison. Publishing is not art approval. Captain-accepted residuals are identified on the six selected historical candidates; the remaining candidates have checksum-bound visual reviews.",
   "review_status": "needs-review",
   "visual_review_status": "needs-review",
   "source_mapping_sha256": "1203bac865fa7e08721c4b7f5f717d6283b486941d609364425d0205966d3a21",
   "candidate_history": "art/batches/d017-candidate-versions-v001.json",
-  "candidate_status": "Captain decision d017-orange-stanzas-call selects the best existing versions S001 v006, S002 v006, S005 v005, S006 v003, S007 v003, and S010 v003, each as captain-accepted with exact residuals disclosed in its row. No further generation. S003 v004 and S004 v004 passed independent exact-checksum review; S008, S009 and S011 passed review A. All images remain unapproved. Frozen plan SHA-256 remains 923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807.",
+  "candidate_status": "Captain decision d017-orange-stanzas-call selects best existing versions S001 v006, S002 v006, S005 v005, S006 v003, S007 v003, and S010 v003 with exact residuals disclosed. Review B reported exact S003 v004 and S004 v004 passes, but those reports omit some global plan-level character references and need renewed exact reports before bundle validation; the frozen plan stays unchanged. S011 v005 passed review A. S008 v005 and S009 v005 retain conflicting producer and review A skin findings and await exact-checksum tie-breaks. All images remain unapproved. Frozen plan SHA-256 remains 923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807.",
   "artwork_approval": "not-approved",
   "plan_sha256": "923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807",
   "rows": [
@@ -119,14 +119,14 @@
         "dimensions_px": "1672x941"
       },
       "alternates": [],
-      "candidate_status": "Independent review B passed exact v004 checksum; selected and still unapproved. Plan remains frozen at 923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807; plan path text names v003, so any validator mismatch must be escalated without editing the plan or validator.",
+      "candidate_status": "Independent review B reported pass on the exact v004 checksum, but the report binds only scene-relevant contracts and omits other plan-level character references required by bundle validation. Request a renewed exact-checksum report with the complete frozen plan reference set; do not edit the plan. Candidate remains unapproved.",
       "producer_review": {
         "role": "producer",
         "outcome": "pass",
         "path": "art/reviews/d017-s003-landscape-v004-producer-review-v001.md",
         "sha256": "7f40c6a998579be79e4c6c6c8eb0f1334939bc6d63c468340b4ea9db7a634856"
       },
-      "independent_review_status": "passed exact checksum; no art approval",
+      "independent_review_status": "Review B reported exact-checksum pass; its contract list omits global plan references required by bundle validation; renewed exact review/report is required.",
       "independent_review_request_id": "d017-review-b",
       "independent_review": {
         "type": "independent exact-checksum review",
@@ -175,14 +175,14 @@
         "dimensions_px": "1671x941"
       },
       "alternates": [],
-      "candidate_status": "Independent review B passed exact v004 checksum; selected and still unapproved. Plan remains frozen at 923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807; plan path text names v003, so any validator mismatch must be escalated without editing the plan or validator.",
+      "candidate_status": "Independent review B reported pass on the exact v004 checksum, but the report binds only scene-relevant contracts and omits other plan-level character references required by bundle validation. Request a renewed exact-checksum report with the complete frozen plan reference set; do not edit the plan. Candidate remains unapproved.",
       "producer_review": {
         "role": "producer",
         "outcome": "pass",
         "path": "art/reviews/d017-s004-landscape-v004-producer-review-v001.md",
         "sha256": "f44f35a68f6e7d0c5ae3a275d669d8bb25b7c089c1e26ad1422ae720ab3a2166"
       },
-      "independent_review_status": "passed exact checksum; no art approval",
+      "independent_review_status": "Review B reported exact-checksum pass; its contract list omits global plan references required by bundle validation; renewed exact review/report is required.",
       "independent_review_request_id": "d017-review-b",
       "independent_review": {
         "type": "independent exact-checksum review",
@@ -267,7 +267,23 @@
           "Accept and disclose these remaining findings: Dhruva skin reads orange/copper (R-B 165); prohibited white U forehead mark. Raised-foot toe reading is disputed: producer saw four distinct tips, independent reviewer saw five.",
           "Do not generate another candidate for this stanza; preserve all earlier candidates and review outcomes. No art approval."
         ]
-      }
+      },
+      "references": [
+        {
+          "file": "intake/D017/005.jpg",
+          "sha256": "dc619c7af9aaec22252c17884b06c81103a8ecd894270aa2a096822545409a5a",
+          "version": "source",
+          "label": "Caption-mapped Facebook reference",
+          "displayLabel": "Caption-mapped Facebook reference"
+        },
+        {
+          "file": "intake/D017/005-2.jpg",
+          "sha256": "1544b9b9046c8e1556dec31b3969c875f4e6f6d52f4a90e1a73d3857a0c8c3a9",
+          "version": "source",
+          "label": "Second caption-mapped Facebook reference",
+          "displayLabel": "Second caption-mapped Facebook reference"
+        }
+      ]
     },
     {
       "n": 6,
@@ -325,7 +341,23 @@
           "Accept and disclose these remaining findings: Dhruva skin reads orange/copper (R-B 158); Narayana and Garuda anatomy are coherent.",
           "Do not generate another candidate for this stanza; preserve all earlier candidates and review outcomes. No art approval."
         ]
-      }
+      },
+      "references": [
+        {
+          "file": "intake/D017/005-2.jpg",
+          "sha256": "1544b9b9046c8e1556dec31b3969c875f4e6f6d52f4a90e1a73d3857a0c8c3a9",
+          "version": "source",
+          "label": "Shared #5 and #6 caption-mapped reference",
+          "displayLabel": "Shared #5 and #6 caption-mapped reference"
+        },
+        {
+          "file": "intake/D017/006.jpg",
+          "sha256": "3f9f7b519b2434324def3e9c55d636820c5648aaf69209fdf8a7407c5844e42b",
+          "version": "source",
+          "label": "Caption-mapped Facebook reference",
+          "displayLabel": "Caption-mapped Facebook reference"
+        }
+      ]
     },
     {
       "n": 7,
@@ -386,7 +418,7 @@
         "generation_correction": "artifacts/d017/s008/landscape/generation-v005-correction.json"
       },
       "alternates": [],
-      "candidate_status": "Producer review needs-fix after two localized edits: Dhruva cheek R−B 130 but still reads orange/copper in the enlarged crop; Narayana remains deep indigo with four arms.",
+      "candidate_status": "Selected v005 remains unapproved. Producer review reads Dhruva's enlarged face as orange/copper (cheek R-B 130); independent review A reported a cheek patch R-B 140 reading warm brown. Because the visual and measurements disagree, request a single-image exact-checksum tie-break; no regeneration.",
       "producer_review": {
         "role": "producer",
         "outcome": "needs-fix",
@@ -414,7 +446,7 @@
         "dimensions_px": "1672x941"
       },
       "alternates": [],
-      "candidate_status": "Producer review needs-fix: Dhruva patch R−B 158 and reads orange/copper after available attempts; crowd is distinct at review size, though some faces are similar.",
+      "candidate_status": "Selected v005 remains unapproved. Producer review reads Dhruva's skin as orange/copper (R-B 158); independent review A reported a cheek patch R-B 133 reading warm brown. Because the visual and measurements disagree, request a single-image exact-checksum tie-break; no regeneration.",
       "producer_review": {
         "role": "producer",
         "outcome": "needs-fix",
@@ -468,7 +500,23 @@
           "Accept and disclose these remaining findings: Skin patches: Dhruva R-B 136 and Kubera R-B 137, both read brown; Kubera has an undisclosed red forehead dot.",
           "Do not generate another candidate for this stanza; preserve all earlier candidates and review outcomes. No art approval."
         ]
-      }
+      },
+      "references": [
+        {
+          "file": "intake/D017/010.jpg",
+          "sha256": "e4818f5b97eef4944201ab966330f53e57690028c85edf76c95dd0c3e0b0b862",
+          "version": "source",
+          "label": "Caption-mapped Facebook reference",
+          "displayLabel": "Caption-mapped Facebook reference"
+        },
+        {
+          "file": "intake/D017/010-2.jpg",
+          "sha256": "3d872138eaf578fedb395501f28f667b018166d098b97c658e2b8a6eb1f2bbbc",
+          "version": "source",
+          "label": "Additional contextual Facebook reference",
+          "displayLabel": "Additional contextual Facebook reference"
+        }
+      ]
     },
     {
       "n": 11,
@@ -490,12 +538,24 @@
         "dimensions_px": "1672x941"
       },
       "alternates": [],
-      "candidate_status": "Producer review pass after localized edit: face skin patches R−B 109, 112 and 115; crop reads warm brown; exactly two attendants fit the planned range.",
+      "candidate_status": "Producer review passed v005 with face skin patches R-B 109, 112 and 115 reading warm brown and two attendants. Independent review A passed the exact v005 checksum; all artwork remains unapproved.",
       "producer_review": {
         "role": "producer",
         "outcome": "pass",
         "path": "art/reviews/d017-s011-landscape-v005-producer-review-v001.md",
         "sha256": "3ff7acc60af621ecbd4a2a2fdae0f3a660efce411da54ada0c244426ceae7116"
+      },
+      "independent_review_status": "Review A passed exact v005 checksum; no art approval",
+      "independent_review_request_id": "d017-review-a",
+      "independent_review": {
+        "type": "independent exact-checksum review",
+        "reviewer": "Independent reviewer (D017 review A)",
+        "outcome": "pass",
+        "inspected_at": "2026-11-29T06:09:19Z",
+        "report": "art/reviews/d017-independent-review-a-v001.md",
+        "report_sha256": "7df947da65ea1fdc871c1b7601e1f988fbb61df50f61fe95a9e6ff85a3b07b88",
+        "candidate_sha256": "9c6bacc24d7b2a82d4b0d10b01078e6cd57fcac3258739a89eb2d5c00dd2cf89",
+        "plan_sha256": "923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807"
       }
     }
   ]

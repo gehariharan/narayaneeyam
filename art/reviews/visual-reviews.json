@@ -85389,6 +85389,82 @@
         }
       },
       "findings": []
+    },
+    {
+      "chapter": 17,
+      "sloka": 11,
+      "role": "matte",
+      "file": "artifacts/d017/s011/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "9c6bacc24d7b2a82d4b0d10b01078e6cd57fcac3258739a89eb2d5c00dd2cf89",
+      "reviewer": "Independent reviewer (D017 review A)",
+      "inspected_at": "2026-11-29T06:09:19Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Dhruva and Suniti are ordinary human travelers with two attached arms and legs; the distant deity is a distinct single-headed figure.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d017.json",
+          "sha256": "923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        },
+        {
+          "path": "art/bible/characters/d017/scene-contracts.json",
+          "sha256": "2a1d08e83cb97b2ab3c890a99ea075888ddeb8caa282db62b8bb273c76bbd878"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d017-independent-review-a-v001.md",
+          "sha256": "7df947da65ea1fdc871c1b7601e1f988fbb61df50f61fe95a9e6ff85a3b07b88"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Passenger feet are hidden by the vimana interior at native size, so no foot defect is exposed; distant deity hand details are miniature and show no visible defect."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Dhruva, Suniti and two attendants remain separate with coherent connected bodies; no malformed limb is visible."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "The foreground mother and son and two attendants have distinct faces; the distant deity is a distinct one-head figure."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Dhruva, Suniti and the two attendants remain distinct; no duplicate person or fused body is visible."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, watermark or stray forehead mark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "The candidate shows the planned vimana ascent with mother and son together, attendants and a calm star realm; the painted ochre vimana remains distinct from Garuda and has no metallic reflections. Suniti skin patch R-B 111 reads warm brown; the Lord reads deep blue."
+        }
+      },
+      "findings": []
     }
   ]
 }
