@@ -142,9 +142,9 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// D015, D016 and D017, plus D021 S005/S012, D030 S006 v015, D052, D055, and D094 S004 v005 include exact captain-accepted historical selections.
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,103);
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-103);
+// D015, D016, D017, D018 S005/S008/S009, plus D021 S005/S012, D030 S006 v015, D052, D055, and D094 S004 v005 include exact captain-accepted historical selections.
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,106);
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-106);
 const d11=data.chapters.find(c=>c.id===11);
 assert.deepEqual(d11.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 assert.ok(d11.rows.every(r=>r.images.filter(i=>i.role==='reference').length===1&&r.images.filter(i=>i.role==='matte').length===1));
@@ -200,7 +200,7 @@ const selected42=JSON.parse(await fs.readFile(new URL('../../art/batches/d042-co
 const provenance42=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 for(const row of d42.rows){const selected=selected42.rows.find(r=>r.n===row.n);assert.equal(row.commentarySource,`intake/D042/photo-captions.txt#${String(row.n).padStart(3,'0')}`);for(const role of ['reference','matte'])assert.equal(provenance42.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);}
 assert.equal((await feedback(req({...good,daskam:42,sloka:11}),env)).status,201);
-console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (103 historical, ${expectedGenerated-103} inspected), including Dasakam 17, 21, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 65, 94, 97, 100, D041, D042, D048, D062, D064, D072 and all ten D011, D012, D013, D014, D029, D031, D034, D040, D043, D044 and D067 leads.`);
+console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (106 historical, ${expectedGenerated-106} inspected), including Dasakam 17, 18, 21, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 65, 94, 97, 100, D041, D042, D048, D062, D064, D072 and all ten D011, D012, D013, D014, D029, D031, D034, D040, D043, D044 and D067 leads.`);
 const pages=[...data.chapters,...(data.awaiting||[])].sort((a,b)=>a.id-b.id);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
 assert.match(indexHtml,/<header><a href="\/narayaneeyam\/">Narayaneeyam<\/a><\/header>/);
@@ -746,6 +746,27 @@ assert.equal((await feedback(req({...good,daskam:17,sloka:11}),env)).status,201)
 assert.equal((await feedback(req({...good,daskam:17,sloka:12}),env)).status,400);
 console.log('Passed: D017 has eleven caption-mapped, exact-hash reference/candidate rows, including mapped second photos, exact captain-accepted historical labels, unapproved status, and stanza-bounded feedback.');
 
+const full18=data.chapters.find(c=>c.id===18);assert.ok(full18);assert.deepEqual(full18.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content18=JSON.parse(await fs.readFile(new URL('../../content/daskams/d018.json',import.meta.url)));
+const selected18=JSON.parse(await fs.readFile(new URL('../../art/batches/d018-comparison-v001.json',import.meta.url)));
+const provenance18=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+assert.equal(selected18.rows.length,10);assert.equal(selected18.review_status,'needs-review');assert.ok(full18.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full18.reviewNotice.toLowerCase().includes('not art approval'));
+for(const row of full18.rows){
+ assert.equal(row.commentarySource,`intake/D018/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,content18.stanzas.find(s=>s.n===row.n).commentary_en);
+ const selected=selected18.rows.find(r=>r.n===row.n);assert.ok(selected);
+ assert.deepEqual(row.images.map(i=>i.role),[...selected.references.map(()=> 'reference'),'matte']);
+ const references=row.images.filter(i=>i.role==='reference');assert.equal(references.length,selected.references.length);
+ for(const [index,reference] of selected.references.entries())assert.equal(provenance18.find(p=>p.key===references[index].key).sourceHash,reference.sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(provenance18.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);assert.equal(matte.version,selected.matte.version);
+ if(selected.acceptance_status==='captain-accepted'){
+  assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));
+  const residual=selected18.captain_accepted_residuals.find(item=>item.n===row.n);assert.ok(residual);assert.equal(residual.sha256,selected.matte.sha256);assert.equal(residual.decision_id,({5:'content-touchup-standing-rule-20261129',8:'skin-forehead-standing-rule-20261129',9:'skin-forehead-standing-rule-20261129'})[row.n]);assert.ok(residual.status.toLowerCase().includes('captain-accepted residual'));
+ }else assert.equal(matte.inspectionStatus,'inspected');
+}
+assert.equal((await feedback(req({...good,daskam:18,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:18,sloka:11}),env)).status,400);
+console.log('Passed: D018 has ten unpadded caption-keyed, provenance-backed landscape comparisons, seven inspected selections and three exact captain-accepted residuals, unapproved status, and stanza-bounded feedback.');
 const full51=data.chapters.find(c=>c.id===51);assert.ok(full51);assert.deepEqual(full51.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content51=JSON.parse(await fs.readFile(new URL('../../content/daskams/d051.json',import.meta.url)));
 const selected51=JSON.parse(await fs.readFile(new URL('../../art/batches/d051-comparison-v018.json',import.meta.url)));
