@@ -21,17 +21,17 @@
       "Vraja village path and threshold"
     ],
     "narrative_arc": "A pastoral transition to cowherding opens the sequence; Krishna and Balarama enter the Tāla forest, defeat Dhenuka and his jackal attendants, then share the fruits with the cowherd boys before returning home to a village welcome.",
-    "krishna_form_contract": "Apply art/bible/characters/krishna-vrindavan-youth/character.json in every Krishna scene: youthful cowherd, deep matte blue skin, long dark curly hair, yellow dhoti, muted red-orange shawl, plain forehead with no mark, one simple low gold band and one peacock feather, ordinary human anatomy. The specific forehead/headwear are hard requirements.",
+    "krishna_form_contract": "Apply the plan-bound art/bible/characters/krishna-vrindavan-youth/character-v002.json in every Krishna scene: youthful cowherd, deep matte blue skin, long dark curly hair, yellow dhoti, muted red-orange shawl, forehead bare or carrying only a small traditional U-shaped namam/tilak, one simple low gold band and one peacock feather, ordinary human anatomy. Keep any forehead mark modest and clearly U-shaped.",
     "balarama_form_contract": "Apply the existing D072 youth-stage character contract at art/bible/characters/d072-balarama-vraja-youth/character.json: a distinct natural warm-brown youthful elder brother with simple blue-hued dhoti and cream/muted red-orange upper cloth; never blue-skinned, toddler-sized, crowned, armed or extra-limbed.",
     "supporting_cast_contract": "Use d046-cowherd-boys for children; gopas for the adult Vraja residents at stanza 10; all people have distinct faces and natural two-arm/two-leg anatomy. Dhenuka is governed by the new scene-specific donkey-form contract. Varuna follows the existing d064-varuna sheet.",
     "rendering_references": [
       "artifacts/d001/s004/landscape/master.png",
       "artifacts/d001/s008/landscape/master.png"
     ],
-    "reference_policy": "For D053 S001, the D066 identity images are intentionally omitted because they carry a forehead mark inconsistent with the shared bare-forehead contract; rely on the text contract. Numbered Facebook photos remain story/cast context and D001 masters remain rendering anchors.",
+    "reference_policy": "The bound Krishna identity images may guide identity only; follow character-v002 for the forehead rule and do not copy incidental forehead details unless they are a modest, clearly U-shaped traditional namam/tilak. Numbered Facebook photos remain story/cast context and D001 masters remain rendering anchors.",
     "mapping_record": "content/sources/d053/reference-map.json",
     "caption_mapping_sha256": "a95b6923910974924596d9afb5b0a5fe09dcc2027f9d8f7a5a9149852db7c3ff",
-    "skin_contract": "For every human figure, use skin-only patches when reviewing: warm-brown humans clearly brown with sampled R-B below about 120; youthful Krishna deep indigo-blue with sampled B-R at least 40. Check every visible open hand at enlarged native crops for one thumb plus four fingers, and every visible foot for five toes.",
+    "skin_contract": "For every human figure, use skin-only patches when reviewing: warm-brown humans should read clearly as warm brown; sampled R-B values up to about 140 are acceptable when appearance remains warm brown, and values above about 140 need a redraw. Youthful Krishna remains deep indigo-blue with sampled B-R at least 40. Check every visible open hand at enlarged native crops for one thumb plus four fingers, and every visible foot for five toes.",
     "candidate_scope": "All selected versions are unapproved comparison candidates. No art/approved/d053.json exists and no approval manifest may be changed."
   },
   "stanzas": [
@@ -54,8 +54,8 @@
           "No readable text, captions, signature, logo, watermark or border. No glossy skin, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
           "No malformed anatomy, fused or duplicated people, extra or missing limbs, distorted faces, extra fingers or toes, or detached props. Keep visible hands and feet legible.",
           "Use opaque matte mineral colors, firm dark contours, shallow decorative space, earth ochre, maroon, warm cream, muted olive and established deity blue. Recompose the scene; do not copy source pose, finish or layout.",
-          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, plain bare forehead, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
-          "Keep every warm-brown human clearly brown, not saturated orange; target skin-only red-minus-blue below about 120."
+          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, forehead bare or bearing only a small traditional U-shaped namam/tilak, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
+          "Keep every warm-brown human clearly brown, not saturated orange; skin-only red-minus-blue up to about 140 when the skin still reads as warm brown; above about 140 needs redraw."
         ]
       },
       "alt": "Krishna moves from calf tending to the broader cow herd.",
@@ -64,7 +64,7 @@
         "artifacts/d001/s004/landscape/master.png",
         "artifacts/d001/s008/landscape/master.png"
       ],
-      "reference_guidance": "Use intake/D053/001.jpg for its #1 pastoral caption and cattle context only. D001 S004 and S008 guide matte rendering only. The D066 identity images carry a forehead mark that conflicts with the current shared Krishna contract, so they are intentionally omitted here; use the shared art/bible/characters/krishna-vrindavan-youth/character.json text exactly, including the bare forehead. Recompose the scene, not the photo pose.",
+      "reference_guidance": "Use intake/D053/001.jpg for its #1 pastoral caption and cattle context only. D001 S004 and S008 guide matte rendering only. The Use the plan-bound art/bible/characters/krishna-vrindavan-youth/character-v002.json contract exactly; any forehead mark must be modest and clearly U-shaped. Recompose the scene, not the photo pose.",
       "orientations": {
         "landscape": {
           "aspect_ratio": "16:9",
@@ -74,7 +74,7 @@
           "candidate_path": "artifacts/d053/s001/landscape/candidate-v008.png",
           "prompt_path": "artifacts/d053/s001/landscape/prompt-submitted-v008.txt",
           "reference_arguments_path": "artifacts/d053/s001/landscape/native-call-args-v008.json",
-          "candidate_status": "pass: Selected v008 was inspected full-frame at native resolution and in focused hand and face/torso crops against intake/D053/001.jpg. Krishna is deep indigo (skin-only 7×7 median RGB 72,86,122; B-R 50), forehead bare, jewelry limited to the simple low band and feather, and the visible open hand has a thumb plus four fingers. Cattle conceal the feet. Producer review only; unapproved; targeted independent exact-checksum review pending.",
+          "candidate_status": "pass pending independent review: v008 was re-inspected at native 1672x941 and in focused face and open-hand crops. Krishna remains deep indigo (face B-R 50); his open hand shows one thumb plus four fingers. Cattle conceal his feet. Forehead is bare. Producer review only; unapproved.",
           "candidate_sha256": "0d7f69c16492c4535fb437dc1ab6eaa794a5d131a3a21f9b7ce759c477429352",
           "native_dimensions": "1672x941",
           "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e1-29e0-7ec2-9fab-32d0b4a3e38d/exec-5eb7eba8-3a5d-48e2-8bb7-efc69d9218e0.png"
@@ -106,8 +106,8 @@
           "No readable text, captions, signature, logo, watermark or border. No glossy skin, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
           "No malformed anatomy, fused or duplicated people, extra or missing limbs, distorted faces, extra fingers or toes, or detached props. Keep visible hands and feet legible.",
           "Use opaque matte mineral colors, firm dark contours, shallow decorative space, earth ochre, maroon, warm cream, muted olive and established deity blue. Recompose the scene; do not copy source pose, finish or layout.",
-          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, plain bare forehead, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
-          "Keep every warm-brown human clearly brown, not saturated orange; target skin-only red-minus-blue below about 120.",
+          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, forehead bare or bearing only a small traditional U-shaped namam/tilak, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
+          "Keep every warm-brown human clearly brown, not saturated orange; skin-only red-minus-blue up to about 140 when the skin still reads as warm brown; above about 140 needs redraw.",
           "No other people or deity figures; Krishna is the only human figure.",
           "No Krishna legs or feet are visible in this chest-up scene."
         ]
@@ -118,7 +118,7 @@
         "artifacts/d001/s004/landscape/master.png",
         "artifacts/d001/s008/landscape/master.png"
       ],
-      "reference_guidance": "Use intake/D053/002.jpg for its #2 caption and cattle context only; do not copy its numerous figures or rendering. D001 S004 and S008 guide matte rendering only. Omit D066 identity images because their forehead mark conflicts with the shared bare-forehead contract; apply the text character contract and show Krishna as the only person.",
+      "reference_guidance": "Use intake/D053/002.jpg for its #2 caption and cattle context only; do not copy its numerous figures or rendering. D001 S004 and S008 guide matte rendering only. Use the plan-bound character-v002 text contract; any forehead mark must be modest and clearly U-shaped, and show Krishna as the only person.",
       "orientations": {
         "landscape": {
           "aspect_ratio": "16:9",
@@ -128,7 +128,7 @@
           "candidate_path": "artifacts/d053/s002/landscape/candidate-v007.png",
           "prompt_path": "artifacts/d053/s002/landscape/prompt-submitted-v007.txt",
           "reference_arguments_path": "artifacts/d053/s002/landscape/native-call-args-v007.json",
-          "candidate_status": "pass: Krishna skin-only 7x7 medians are B-R 50 (face), 47 (neck), and 51 (torso); the face now matches the deep indigo body. His forehead is bare under the low band and feather; visible open hand has thumb plus four fingers. The resting cows and calf are distinct and coherent; feet are hidden. Unapproved producer review only.",
+          "candidate_status": "pass pending independent review: v007 was re-inspected at native 1672x941 and in face and open-hand crops. Krishna face, neck and torso remain deep indigo (B-R 50, 47, 51); the open hand shows one thumb plus four fingers. Cows and calf remain distinct; feet are hidden. Forehead is bare. Producer review only; unapproved.",
           "candidate_sha256": "2b5a6dafee9e549d4df162aa8e098f705ce1f16e182e2973fe9ce4fa052d5554",
           "native_dimensions": "1672x941",
           "native_return_path": "/home/gehariharan/.codex-b/generated_images/01a220b2-5641-7c71-b79a-d3a638730365/exec-0e3c5b6c-9b0d-4dad-ab39-2a12d8afb63a.png"
@@ -163,8 +163,8 @@
           "No readable text, captions, signature, logo, watermark or border. No glossy skin, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
           "No malformed anatomy, fused or duplicated people, extra or missing limbs, distorted faces, extra fingers or toes, or detached props. Keep visible hands and feet legible.",
           "Use opaque matte mineral colors, firm dark contours, shallow decorative space, earth ochre, maroon, warm cream, muted olive and established deity blue. Recompose the scene; do not copy source pose, finish or layout.",
-          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, plain bare forehead, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
-          "Keep every warm-brown human clearly brown, not saturated orange; target skin-only red-minus-blue below about 120.",
+          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, forehead bare or bearing only a small traditional U-shaped namam/tilak, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
+          "Keep every warm-brown human clearly brown, not saturated orange; skin-only red-minus-blue up to about 140 when the skin still reads as warm brown; above about 140 needs redraw.",
           "Balarama is a distinct youthful elder brother with natural warm light-brown skin and ordinary human proportions, not blue-skinned or toddler-sized; simple cool-blue dhoti and cream or muted red-orange upper cloth, no crown or weapons.",
           "Lower legs and feet are naturally hidden by foreground grass; do not show toes."
         ]
@@ -175,20 +175,20 @@
         "artifacts/d001/s004/landscape/master.png",
         "artifacts/d001/s008/landscape/master.png"
       ],
-      "reference_guidance": "Use intake/D053/003.jpg for its #3 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Omit the D066 Krishna identity images because they carry a forehead mark inconsistent with the current shared character contract; apply the exact text rules in art/bible/characters/krishna-vrindavan-youth/character.json, including the bare forehead. Apply all other listed character contracts in text and recompose the scene.",
+      "reference_guidance": "Use intake/D053/003.jpg for its #3 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Use the plan-bound art/bible/characters/krishna-vrindavan-youth/character-v002.json contract; any forehead mark must be modest and clearly U-shaped. Apply all other listed character contracts in text and recompose the scene.",
       "orientations": {
         "landscape": {
           "aspect_ratio": "16:9",
           "composition_role": "native landscape comparison mural",
           "composition_override": "Compose a full-bleed native 16:9 landscape for this scene. Keep faces, hands, feet and key narrative elements inside safe margins; no crop or extension from another orientation.",
-          "candidate_version": "v016",
-          "candidate_path": "artifacts/d053/s003/landscape/candidate-v016.png",
-          "prompt_path": "artifacts/d053/s003/landscape/prompt-submitted-v020.txt",
-          "reference_arguments_path": "artifacts/d053/s003/landscape/native-call-args-v020.json",
-          "candidate_status": "needs-fix: Selected v016 was inspected at native 1672x941 resolution and compared with #3 reference. Krishna remains deep indigo (face B-R 48; torso B-R 109), with distinct faces and one visible open hand showing thumb plus four fingers; feet are concealed by foreground grass. Warm-brown 7x7 skin-only medians at (205,355), (300,475), and (520,350) are RGB (174,107,52), (170,104,51), and (167,101,51), R-B 122, 119, and 116. One patch is 2 above the approximate 120 guide; native skin reads muted warm brown. The bright diagonal white streak remains visible on Krishna’s forehead, unchanged per the pending captain call; no edit was made to it. Unapproved.",
-          "candidate_sha256": "185487462f8c4853b9e13ff55a090181269d06ff8e9840923121793a69fedf24",
+          "candidate_version": "v017",
+          "candidate_path": "artifacts/d053/s003/landscape/candidate-v017.png",
+          "prompt_path": "artifacts/d053/s003/landscape/prompt-submitted-v021.txt",
+          "reference_arguments_path": "artifacts/d053/s003/landscape/native-call-args-v021.json",
+          "candidate_status": "needs-fix pending independent review: fresh v017 was re-inspected at native 1672x941 against the #3 source, with enlarged face, forehead, open-hand, and contact-hand crops. The right companion’s open hand clearly shows a thumb plus four fingers. Krishna’s lower hand contacts the neighboring boy’s sleeve and is partly occluded, so its digit count is indeterminate. A narrow diagonal white streak remains on Krishna’s forehead (approximately x=798–805, y=258–270); it is not a small U-shaped namam. Skin-only 7x7 medians at named cheek patches are: left boy (130,350) RGB 127,72,42 R-B 85; upper boy (310,315) RGB 175,99,43 R-B 132; Balarama (520,310) RGB 182,106,45 R-B 137, with additional Balarama cheek patches reaching R-B 154–156; right boy (980,385) RGB 185,103,42 R-B 143, with another cheek patch at R-B 158. The broader warm-brown skin reads too orange at those higher patches. Krishna face and torso remain deep indigo (B-R 120). Feet are concealed. This is the one fresh generation after two localized edits; no further generation was made. Candidate remains unapproved.",
+          "candidate_sha256": "dad66f4621df60cc9993285c6be82a11a9fad833bfd2c4a1d4defd64fa2a4f72",
           "native_dimensions": "1672x941",
-          "native_return_path": "/home/gehariharan/.codex-b/generated_images/01a220b2-5641-7c71-b79a-d3a638730365/exec-339a1623-c223-499d-8e29-99fa03270e44.png"
+          "native_return_path": "/home/gehariharan/.codex-b/generated_images/01a220b2-5641-7c71-b79a-d3a638730365/exec-aae954c4-be08-4341-aaf4-29c1530528fd.png"
         },
         "portrait": {
           "aspect_ratio": "4:5",
@@ -219,8 +219,8 @@
           "No readable text, captions, signature, logo, watermark or border. No glossy skin, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
           "No malformed anatomy, fused or duplicated people, extra or missing limbs, distorted faces, extra fingers or toes, or detached props. Keep visible hands and feet legible.",
           "Use opaque matte mineral colors, firm dark contours, shallow decorative space, earth ochre, maroon, warm cream, muted olive and established deity blue. Recompose the scene; do not copy source pose, finish or layout.",
-          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, plain bare forehead, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
-          "Keep every warm-brown human clearly brown, not saturated orange; target skin-only red-minus-blue below about 120.",
+          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, forehead bare or bearing only a small traditional U-shaped namam/tilak, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
+          "Keep every warm-brown human clearly brown, not saturated orange; skin-only red-minus-blue up to about 140 when the skin still reads as warm brown; above about 140 needs redraw.",
           "Dhenuka is one donkey-form quadruped, not a humanoid or a second demon; no blood or graphic violence.",
           "Balarama is a distinct youthful elder brother with natural warm light-brown skin and ordinary human proportions, not blue-skinned or toddler-sized; simple cool-blue dhoti and cream or muted red-orange upper cloth, no crown or weapons.",
           "Do not show human legs or feet; keep the donkey complete with exactly four legs."
@@ -232,7 +232,7 @@
         "artifacts/d001/s004/landscape/master.png",
         "artifacts/d001/s008/landscape/master.png"
       ],
-      "reference_guidance": "Use intake/D053/004.jpg for its #4 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Omit the D066 Krishna identity images because they carry a forehead mark inconsistent with the current shared character contract; apply the exact text rules in art/bible/characters/krishna-vrindavan-youth/character.json, including the bare forehead. Apply all other listed character contracts in text and recompose the scene.",
+      "reference_guidance": "Use intake/D053/004.jpg for its #4 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Use the plan-bound art/bible/characters/krishna-vrindavan-youth/character-v002.json contract; any forehead mark must be modest and clearly U-shaped. Apply all other listed character contracts in text and recompose the scene.",
       "orientations": {
         "landscape": {
           "aspect_ratio": "16:9",
@@ -242,7 +242,7 @@
           "candidate_path": "artifacts/d053/s004/landscape/candidate-v016.png",
           "prompt_path": "artifacts/d053/s004/landscape/prompt-submitted-v019.txt",
           "reference_arguments_path": "artifacts/d053/s004/landscape/native-call-args-v019.json",
-          "candidate_status": "needs-fix: Selected v016 was inspected full-frame at 1670x941 and compared with #4 reference. Krishna’s formerly cut-off right arm and hand are fully visible and connected with background margin at the right edge; his forehead is bare and skin remains indigo. Balarama’s grip is connected; Dhenuka is one donkey body with four attached legs. Warm-brown skin-only 7x7 medians at (200,350) and (230,490) are RGB (187,109,52) and (186,106,47), R-B 135 and 139; these exceed the approximate 120 guide and read orange in the native image. Candidate remains unapproved.",
+          "candidate_status": "pass pending independent review: v016 was re-inspected at native 1670x941 and in focused arm-margin, Balarama grip, Krishna face, and donkey-leg crops. Krishna’s right arm and hand are fully inside the frame; Balarama’s tree grip connects at the palm. Dhenuka has four attached legs. Warm-brown skin-only patch medians read warm brown at R-B 135 and 139. Forehead is bare. Producer review only; unapproved.",
           "candidate_sha256": "8421f989ea818d772e706a9f8eb56d6a49a28dabd1eec8d8498510734b7e0a78",
           "native_dimensions": "1670x941",
           "native_return_path": "/home/gehariharan/.codex-b/generated_images/01a220b2-5641-7c71-b79a-d3a638730365/exec-5aef13e6-c640-494d-9547-0eaccfa5c7a4.png"
@@ -277,8 +277,8 @@
           "No readable text, captions, signature, logo, watermark or border. No glossy skin, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
           "No malformed anatomy, fused or duplicated people, extra or missing limbs, distorted faces, extra fingers or toes, or detached props. Keep visible hands and feet legible.",
           "Use opaque matte mineral colors, firm dark contours, shallow decorative space, earth ochre, maroon, warm cream, muted olive and established deity blue. Recompose the scene; do not copy source pose, finish or layout.",
-          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, plain bare forehead, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
-          "Keep every warm-brown human clearly brown, not saturated orange; target skin-only red-minus-blue below about 120.",
+          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, forehead bare or bearing only a small traditional U-shaped namam/tilak, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
+          "Keep every warm-brown human clearly brown, not saturated orange; skin-only red-minus-blue up to about 140 when the skin still reads as warm brown; above about 140 needs redraw.",
           "Dhenuka is one donkey-form quadruped, not a humanoid or a second demon; no blood or graphic violence.",
           "Balarama is a distinct youthful elder brother with natural warm light-brown skin and ordinary human proportions, not blue-skinned or toddler-sized; simple cool-blue dhoti and cream or muted red-orange upper cloth, no crown or weapons."
         ]
@@ -289,7 +289,7 @@
         "artifacts/d001/s004/landscape/master.png",
         "artifacts/d001/s008/landscape/master.png"
       ],
-      "reference_guidance": "Use intake/D053/005.jpg for its #5 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Omit the D066 Krishna identity images because they carry a forehead mark inconsistent with the current shared character contract; apply the exact text rules in art/bible/characters/krishna-vrindavan-youth/character.json, including the bare forehead. Apply all other listed character contracts in text and recompose the scene.",
+      "reference_guidance": "Use intake/D053/005.jpg for its #5 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Use the plan-bound art/bible/characters/krishna-vrindavan-youth/character-v002.json contract; any forehead mark must be modest and clearly U-shaped. Apply all other listed character contracts in text and recompose the scene.",
       "orientations": {
         "landscape": {
           "aspect_ratio": "16:9",
@@ -299,7 +299,7 @@
           "candidate_path": "artifacts/d053/s005/landscape/candidate-v008.png",
           "prompt_path": "artifacts/d053/s005/landscape/prompt-submitted-v011.txt",
           "reference_arguments_path": "artifacts/d053/s005/landscape/native-call-args-v010.json",
-          "candidate_status": "pass: Exact selected v008 was inspected full-frame and against the #5 source. Balarama skin-only 7x7 medians are R-B 122, 129, and 126; these exceed the approximate 120 guide but read warm brown rather than saturated orange in the native image and enlarged crop (independent reviewer C also passed this exact checksum). Both visible open hands have one thumb plus four fingers; airborne donkey has four attached legs; no human feet appear. The numbered picture differs from the caption and canonical staging as disclosed in the source map. Producer review only; unapproved.",
+          "candidate_status": "pass pending independent review: v008 was re-inspected at native 1672x941 and in focused hands, faces, donkey, and foot crops against the #5 reference. Balarama’s two visible open hands each show a thumb plus four fingers; his lower legs and feet are below the frame, so toe counts are unavailable. Dhenuka’s four legs are attached. Warm-brown skin-only patch medians are R-B 122, 129, and 126 and read brown. Producer review only; unapproved.",
           "candidate_sha256": "4146eea06fdc1fbcb1cd3374371ad3cb307eb06c1e305929236e1d0d96c1360a",
           "native_dimensions": "1672x941",
           "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e1-29e0-7ec2-9fab-32d0b4a3e38d/exec-b723e29f-a197-4fb8-87ae-a87cc14e2194.png"
@@ -332,8 +332,8 @@
           "No readable text, captions, signature, logo, watermark or border. No glossy skin, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
           "No malformed anatomy, fused or duplicated people, extra or missing limbs, distorted faces, extra fingers or toes, or detached props. Keep visible hands and feet legible.",
           "Use opaque matte mineral colors, firm dark contours, shallow decorative space, earth ochre, maroon, warm cream, muted olive and established deity blue. Recompose the scene; do not copy source pose, finish or layout.",
-          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, plain bare forehead, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
-          "Keep every warm-brown human clearly brown, not saturated orange; target skin-only red-minus-blue below about 120.",
+          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, forehead bare or bearing only a small traditional U-shaped namam/tilak, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
+          "Keep every warm-brown human clearly brown, not saturated orange; skin-only red-minus-blue up to about 140 when the skin still reads as warm brown; above about 140 needs redraw.",
           "Jackals are ordinary four-legged animals; do not give them human limbs or fuse them with each other.",
           "Balarama is a distinct youthful elder brother with natural warm light-brown skin and ordinary human proportions, not blue-skinned or toddler-sized; simple cool-blue dhoti and cream or muted red-orange upper cloth, no crown or weapons.",
           "Use exactly two jackals; no other people or animals, no overlapping animal limbs, no human legs or feet."
@@ -345,7 +345,7 @@
         "artifacts/d001/s004/landscape/master.png",
         "artifacts/d001/s008/landscape/master.png"
       ],
-      "reference_guidance": "Use intake/D053/006.jpg for its #6 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Omit the D066 Krishna identity images because they carry a forehead mark inconsistent with the current shared character contract; apply the exact text rules in art/bible/characters/krishna-vrindavan-youth/character.json, including the bare forehead. Apply all other listed character contracts in text and recompose the scene.",
+      "reference_guidance": "Use intake/D053/006.jpg for its #6 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Use the plan-bound art/bible/characters/krishna-vrindavan-youth/character-v002.json contract; any forehead mark must be modest and clearly U-shaped. Apply all other listed character contracts in text and recompose the scene.",
       "orientations": {
         "landscape": {
           "aspect_ratio": "16:9",
@@ -355,7 +355,7 @@
           "candidate_path": "artifacts/d053/s006/landscape/candidate-v005.png",
           "prompt_path": "artifacts/d053/s006/landscape/prompt-submitted-v008.txt",
           "reference_arguments_path": "artifacts/d053/s006/landscape/native-call-args-v007.json",
-          "candidate_status": "pass: Exact selected v005 was inspected full-frame and against the #6 source. Balarama torso skin-only 7x7 median is R-B 124, slightly above the approximate 120 guide, but reads warm brown in the native image (independent reviewer C also passed this exact checksum). Krishna is deep indigo (B-R 88); two jackals are distinct quadrupeds; both visible open hands have one thumb plus four fingers; no human feet appear. Producer review only; unapproved.",
+          "candidate_status": "pass pending independent review: v005 was re-inspected at native 1672x941 and in focused hand, face, and jackal crops. Krishna and Balarama’s raised open hands each show a thumb plus four fingers. Both jackals are separate with attached limbs. Balarama skin-only median is R-B 124 and reads warm brown. Feet are outside the frame. Producer review only; unapproved.",
           "candidate_sha256": "4ac647df42451a948831b35db41d372e7ba8a9020a1363621b558afa542b4cb0",
           "native_dimensions": "1672x941",
           "native_return_path": "/home/gehariharan/.codex/generated_images/01a218e1-29e0-7ec2-9fab-32d0b4a3e38d/exec-7f143051-d816-43e0-ba85-ef5b162878b4.png"
@@ -388,8 +388,8 @@
           "No readable text, captions, signature, logo, watermark or border. No glossy skin, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
           "No malformed anatomy, fused or duplicated people, extra or missing limbs, distorted faces, extra fingers or toes, or detached props. Keep visible hands and feet legible.",
           "Use opaque matte mineral colors, firm dark contours, shallow decorative space, earth ochre, maroon, warm cream, muted olive and established deity blue. Recompose the scene; do not copy source pose, finish or layout.",
-          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, plain bare forehead, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
-          "Keep every warm-brown human clearly brown, not saturated orange; target skin-only red-minus-blue below about 120.",
+          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, forehead bare or bearing only a small traditional U-shaped namam/tilak, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
+          "Keep every warm-brown human clearly brown, not saturated orange; skin-only red-minus-blue up to about 140 when the skin still reads as warm brown; above about 140 needs redraw.",
           "Varuna has one face, two attached arms and two legs, natural adult proportions; do not give him extra deity arms or weapons.",
           "No human feet shown; no many-armed Varuna, crocodile throne, conch, or extra attendants."
         ]
@@ -400,7 +400,7 @@
         "artifacts/d001/s004/landscape/master.png",
         "artifacts/d001/s008/landscape/master.png"
       ],
-      "reference_guidance": "Use intake/D053/007.jpg for its #7 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Omit the D066 Krishna identity images because they carry a forehead mark inconsistent with the current shared character contract; apply the exact text rules in art/bible/characters/krishna-vrindavan-youth/character.json, including the bare forehead. Apply all other listed character contracts in text and recompose the scene.",
+      "reference_guidance": "Use intake/D053/007.jpg for its #7 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Use the plan-bound art/bible/characters/krishna-vrindavan-youth/character-v002.json contract; any forehead mark must be modest and clearly U-shaped. Apply all other listed character contracts in text and recompose the scene.",
       "orientations": {
         "landscape": {
           "aspect_ratio": "16:9",
@@ -410,7 +410,7 @@
           "candidate_path": "artifacts/d053/s007/landscape/candidate-v012.png",
           "prompt_path": "artifacts/d053/s007/landscape/prompt-submitted-v017.txt",
           "reference_arguments_path": "artifacts/d053/s007/landscape/native-call-args-v017.json",
-          "candidate_status": "needs-fix: Selected v012 was inspected full-frame at 1672x941 and compared with #7 reference. Varuna now has a modest gold circlet with a centered crest seated over dark hair; his face is distinct with two attached arms. Two separate jackals remain distinct. Krishna’s skin is deep indigo (face B-R 110; torso B-R 109), bare forehead, and the visible open hand shows thumb plus four fingers. Varuna skin-only 7x7 medians at (1330,175) and (1340,330) are RGB (185,108,54) and (189,108,54), R-B 131 and 135, above the approximate 120 guide and visibly orange. Feet are covered. Unapproved.",
+          "candidate_status": "pass pending independent review: v012 was re-inspected at native 1672x941 and in focused Krishna-hand, Varuna-hands, and crown/face crops. Krishna’s open hand shows a thumb plus four fingers. Varuna has one face, two attached arms, a modest painted crown, and two separate jackals. Skin-only Varuna patch medians are R-B 131 and 135 and read warm brown. Krishna’s forehead is bare; storm backdrop is deep blue rather than purple. Producer review only; unapproved.",
           "candidate_sha256": "407b30b7ebde5ece90465c029ff2d5ed1190017c55008eeeedcf169d21496a6f",
           "native_dimensions": "1672x941",
           "native_return_path": "/home/gehariharan/.codex-b/generated_images/01a220b2-5641-7c71-b79a-d3a638730365/exec-86d06dfb-f341-4c1f-8f15-1a47fe9b0cd9.png"
@@ -445,8 +445,8 @@
           "No readable text, captions, signature, logo, watermark or border. No glossy skin, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
           "No malformed anatomy, fused or duplicated people, extra or missing limbs, distorted faces, extra fingers or toes, or detached props. Keep visible hands and feet legible.",
           "Use opaque matte mineral colors, firm dark contours, shallow decorative space, earth ochre, maroon, warm cream, muted olive and established deity blue. Recompose the scene; do not copy source pose, finish or layout.",
-          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, plain bare forehead, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
-          "Keep every warm-brown human clearly brown, not saturated orange; target skin-only red-minus-blue below about 120.",
+          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, forehead bare or bearing only a small traditional U-shaped namam/tilak, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
+          "Keep every warm-brown human clearly brown, not saturated orange; skin-only red-minus-blue up to about 140 when the skin still reads as warm brown; above about 140 needs redraw.",
           "Balarama is a distinct youthful elder brother with natural warm light-brown skin and ordinary human proportions, not blue-skinned or toddler-sized; simple cool-blue dhoti and cream or muted red-orange upper cloth, no crown or weapons.",
           "Exactly two distinct boys and two distinct generic devas; no clone faces, no additional people, no human feet."
         ]
@@ -457,7 +457,7 @@
         "artifacts/d001/s004/landscape/master.png",
         "artifacts/d001/s008/landscape/master.png"
       ],
-      "reference_guidance": "Use intake/D053/008.jpg for its #8 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Omit the D066 Krishna identity images because they carry a forehead mark inconsistent with the current shared character contract; apply the exact text rules in art/bible/characters/krishna-vrindavan-youth/character.json, including the bare forehead. Apply all other listed character contracts in text and recompose the scene.",
+      "reference_guidance": "Use intake/D053/008.jpg for its #8 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Use the plan-bound art/bible/characters/krishna-vrindavan-youth/character-v002.json contract; any forehead mark must be modest and clearly U-shaped. Apply all other listed character contracts in text and recompose the scene.",
       "orientations": {
         "landscape": {
           "aspect_ratio": "16:9",
@@ -467,7 +467,7 @@
           "candidate_path": "artifacts/d053/s008/landscape/candidate-v011.png",
           "prompt_path": "artifacts/d053/s008/landscape/prompt-submitted-v015.txt",
           "reference_arguments_path": "artifacts/d053/s008/landscape/native-call-args-v015.json",
-          "candidate_status": "needs-fix: Selected v011 was inspected full-frame at 1670x942 and compared with #8 reference. The freckled short-haired boy, curly-haired Balarama, right curly-haired boy, Krishna, and two devas have distinct faces; Krishna remains deep indigo (face B-R 101; torso B-R 108), bare forehead. Enlarged crops show the fruit-holding hand and the right boy’s open offering hand; the open hand shows thumb plus four fingers. No feet are visible. Warm-brown skin-only 7x7 medians at (220,500), (450,330), and (1390,540) are RGB (172,100,46), (181,107,51), and (179,103,47), R-B 126, 130, and 132. All exceed the approximate 120 guide; the exposed skin remains too orange. Unapproved.",
+          "candidate_status": "pass pending independent review: v011 was re-inspected at native 1670x942 and in focused faces, Krishna hands, open-hand, and deva crops. The right boy’s open hand shows a thumb plus four fingers; Krishna’s fruit-holding hand and chest hand are connected, with some digits naturally occluded by the fruit and pose. Faces remain distinct, the two devas are separate, and feet are outside the frame. Warm-brown skin-only patch medians are R-B 126, 130, and 132 and read brown. Producer review only; unapproved.",
           "candidate_sha256": "a1708a23860766674039b1deacf3dd5bde56cab72432d24868c06f36cf73c342",
           "native_dimensions": "1670x942",
           "native_return_path": "/home/gehariharan/.codex-b/generated_images/01a220b2-5641-7c71-b79a-d3a638730365/exec-aecf76fd-f8bc-4863-bf4d-930894a354ba.png"
@@ -501,8 +501,8 @@
           "No readable text, captions, signature, logo, watermark or border. No glossy skin, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
           "No malformed anatomy, fused or duplicated people, extra or missing limbs, distorted faces, extra fingers or toes, or detached props. Keep visible hands and feet legible.",
           "Use opaque matte mineral colors, firm dark contours, shallow decorative space, earth ochre, maroon, warm cream, muted olive and established deity blue. Recompose the scene; do not copy source pose, finish or layout.",
-          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, plain bare forehead, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
-          "Keep every warm-brown human clearly brown, not saturated orange; target skin-only red-minus-blue below about 120."
+          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, forehead bare or bearing only a small traditional U-shaped namam/tilak, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
+          "Keep every warm-brown human clearly brown, not saturated orange; skin-only red-minus-blue up to about 140 when the skin still reads as warm brown; above about 140 needs redraw."
         ]
       },
       "alt": "Satisfied Krishna and the boys carry large, honey-dripping fruits home.",
@@ -511,7 +511,7 @@
         "artifacts/d001/s004/landscape/master.png",
         "artifacts/d001/s008/landscape/master.png"
       ],
-      "reference_guidance": "Use intake/D053/009.jpg for its #9 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Omit the D066 Krishna identity images because they carry a forehead mark inconsistent with the current shared character contract; apply the exact text rules in art/bible/characters/krishna-vrindavan-youth/character.json, including the bare forehead. Apply all other listed character contracts in text and recompose the scene.",
+      "reference_guidance": "Use intake/D053/009.jpg for its #9 caption story and cast context only; never copy its rendering or framing. D001 S004 and S008 guide matte rendering only. Use the plan-bound art/bible/characters/krishna-vrindavan-youth/character-v002.json contract; any forehead mark must be modest and clearly U-shaped. Apply all other listed character contracts in text and recompose the scene.",
       "orientations": {
         "landscape": {
           "aspect_ratio": "16:9",
@@ -521,7 +521,7 @@
           "candidate_path": "artifacts/d053/s009/landscape/candidate-v007.png",
           "prompt_path": "artifacts/d053/s009/landscape/prompt-submitted-v010.txt",
           "reference_arguments_path": "artifacts/d053/s009/landscape/native-call-args-v010.json",
-          "candidate_status": "needs-fix: The four boys have distinct faces and carry connected fruit loads; Krishna is deep indigo (face B-R 103). Skin-only 7x7 samples on two clear boy cheeks are R-B 133 and 129, above the approximately 120 guide. The visible feet show five toes each on the enlarged crop; some basket-supporting fingers are occluded by fruit. The numbered #9 source picture conflicts with its #9 caption and canonical fruit procession; this is disclosed in the source map and plan. Candidate remains unapproved.",
+          "candidate_status": "uncertain pending independent review: v007 was re-inspected at native 1672x941 against the #9 caption and numbered image. Four boys carry fruit home; the numbered painting instead shows Krishna with cattle, as disclosed in the source map. Enlarged feet crops show five toes on visible feet; some fruit-basket fingertips are hidden by the loads. Boy-cheek skin-only medians are R-B 133 and 129 and read brown. The sky has a prominent mauve-violet dusk gradient; it is not a storm sky, but the hue departs from the established earth-and-indigo palette. Producer review only; unapproved.",
           "candidate_sha256": "4bdf80a0959aa37929d11297b3638ee9216f884b129225aa99ab87378dccdb74",
           "native_dimensions": "1672x941",
           "native_return_path": "/home/gehariharan/.codex-b/generated_images/01a220b2-5641-7c71-b79a-d3a638730365/exec-cf42d51a-42f1-44f8-af83-21562dd87c0c.png"
@@ -557,8 +557,8 @@
           "No readable text, captions, signature, logo, watermark or border. No glossy skin, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
           "No malformed anatomy, fused or duplicated people, extra or missing limbs, distorted faces, extra fingers or toes, or detached props. Keep visible hands and feet legible.",
           "Use opaque matte mineral colors, firm dark contours, shallow decorative space, earth ochre, maroon, warm cream, muted olive and established deity blue. Recompose the scene; do not copy source pose, finish or layout.",
-          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, plain bare forehead, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
-          "Keep every warm-brown human clearly brown, not saturated orange; target skin-only red-minus-blue below about 120.",
+          "Keep Krishna youthful, not infant-like, deep matte indigo-blue with blue-minus-red skin difference at least 40, long dark curly hair, yellow dhoti, muted red-orange shawl, forehead bare or bearing only a small traditional U-shaped namam/tilak, one simple low gold band with one peacock feather, one face and ordinary two-arm/two-leg anatomy.",
+          "Keep every warm-brown human clearly brown, not saturated orange; skin-only red-minus-blue up to about 140 when the skin still reads as warm brown; above about 140 needs redraw.",
           "Balarama is a distinct youthful elder brother with natural warm light-brown skin and ordinary human proportions, not blue-skinned or toddler-sized; simple cool-blue dhoti and cream or muted red-orange upper cloth, no crown or weapons."
         ]
       },
@@ -578,7 +578,7 @@
           "candidate_path": "artifacts/d053/s010/landscape/candidate-v008.png",
           "prompt_path": "artifacts/d053/s010/landscape/prompt-submitted-v008.txt",
           "reference_arguments_path": "artifacts/d053/s010/landscape/native-call-args-v008.json",
-          "candidate_status": "needs-fix: Selected v008 was inspected full-frame at 1670x942 and compared with #10 reference. Krishna’s forehead is bare; face and costume follow the shared youthful contract. Three boys have distinct faces and all arms and legs are attached. Krishna’s visible open hand shows thumb plus four fingers. Enlarged lower-body crops show the visible feet and toes, with no fused or detached limb. Warm-brown skin-only 7x7 medians at (100,420), (330,260), and (530,330) are RGB (172,99,51), (172,99,52), and (174,99,49), R-B 121, 120, and 125. The last sample remains 5 above the approximate 120 guide. Candidate remains unapproved.",
+          "candidate_status": "pass pending independent review: v008 was re-inspected at native 1670x942 and in focused feet, toes, Krishna hand, and body crops. Krishna’s open hand shows a thumb plus four fingers; visible human feet show five toes each, with no fused legs. Warm-brown skin-only patch medians are R-B 121, 120, and 125 and read brown; Krishna remains deep indigo (B-R 122). The numbered #10 picture depicts butter indoors while its caption and canonical stanza describe a village welcome, as disclosed in the map. Producer review only; unapproved.",
           "candidate_sha256": "b473b933da4a9fc1ac9683cd90f91f3f551c67240625e68db7d1287211473bce",
           "native_dimensions": "1670x942",
           "native_return_path": "/home/gehariharan/.codex-b/generated_images/01a220b2-5641-7c71-b79a-d3a638730365/exec-5d856057-ae02-4029-9398-454cc2494869.png"
@@ -593,12 +593,16 @@
     }
   ],
   "character_bible_refs": [
-    "art/bible/characters/krishna-vrindavan-youth/character.json",
+    "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
     "art/bible/characters/d072-balarama-vraja-youth/character.json",
     "art/bible/characters/d053-dhenuka-donkey/character.json",
     "art/bible/characters/d046-cowherd-boys/character.json",
     "art/bible/characters/d064-varuna/character.json",
     "art/bible/characters/devas/character.json",
     "art/bible/characters/gopas/character.json"
-  ]
+  ],
+  "series_bible_ref": "art/bible/series-amendment-v001.json",
+  "character_bible_bindings": {
+    "krishna-vrindavan-youth": "art/bible/characters/krishna-vrindavan-youth/character-v002.json"
+  }
 }

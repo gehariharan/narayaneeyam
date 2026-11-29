@@ -1,0 +1,23 @@
+# D053 S010 landscape v015 producer review
+
+- Inspection time: 2026-11-28T23:37:27Z. Inspected the exact saved 1672×941 candidate at native resolution, then inspected enlarged crops of both brothers’ faces and torsos, Krishna’s greeting hand, both Krishna feet, both Balarama feet, the left and right residents, and the fruit-holding hands. Compared with the numbered #10 reference, the D049 S009 v009 approved warm-brown skin reference, the plan and shared character contracts.
+- Candidate SHA-256: `d61caee92f053b51de50dc992d414f671f35cd10e690467edfd1ad63290c2f92`. Prompt SHA-256: `8ed9ac76c9be3f264ebb284eb64b5c8dcfd19277f7c6fe56a9cb028dc96349d1`. Native-call arguments SHA-256: `44819f36799b350d53c94eb2e5a82cecdc6601be898867001c063da0f1448961`. Plan SHA-256: `1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f`.
+- Outcome: **needs-fix**. The scene follows the #10 caption and canonical village welcome with sweet-fruit sharing, while the numbered image itself depicts an indoor butter offering. Krishna has a bare forehead, deep indigo-blue skin (cheek patch at (900,218), RGB `(77,109,184)`, B−R 107), dark curly hair, yellow dhoti, muted red-orange shawl, low gold band and one peacock feather. Balarama is distinct, warm-brown, youthful, and wears a blue dhoti with cream cloth. The figures have connected limbs and readable faces; no fused body or malformed face was apparent.
+- Hands: Krishna’s open greeting hand resolves at enlarged crop as one thumb plus four fingers. The mustached resident’s open hand likewise shows one thumb plus four fingers. The two joined prayer hands and fruit-holding hands are partly occluded by their poses/props, so hidden digits are not claimed as individually verified. No missing digit was visible on those hands.
+- Feet: Krishna’s two visible feet each show five toes; Balarama’s image-left foot shows five toes. Balarama’s image-right foot (detail crop `review-crop-v015-balarama-foot-right-7x.png`) shows only **four** toe tips. This is a clear anatomy defect.
+- Skin measurements: skin-only 7×7 median RGB patches on the native candidate: bearded adult arm at (40,430) `(207,124,59)`, R−B **148**; mustached adult chest at (255,430) `(197,116,52)`, **145**; front boy arm at (160,630) `(203,114,47)`, **156**; rear boy chest at (400,630) `(209,123,54)`, **155**; Balarama chest at (525,330) `(145,80,32)`, **113**; fruit-offering woman’s forearm at (1370,500) `(225,134,63)`, **162**; praying woman’s arm at (1570,450) `(219,131,59)`, **160**; right boy’s upper arm at (1455,700) `(209,122,51)`, **158**. Seven of eight warm-brown figures exceed the plan’s approximate R−B 140 redraw threshold; the adult, boy and women skin visibly reads orange/copper against the approved D049 anchor. This does not meet the requested warm-brown appearance/target. Balarama’s measured patch is within range. Krishna’s blue sample meets the B−R≥40 rule.
+- Duplication concern: the two women at image-right have highly similar facial features, dark hairstyle, cream headwrap and gold earrings, although their garments and gestures differ. I cannot conclude they are the same person, but the near-identical faces create a visible duplicate-person concern; this remains uncertain and should be independently checked.
+- No readable text, signature, logo, watermark or border was seen. Candidate remains unapproved. This is a producer review, not an independent review or art approval.
+
+Evidence crops (all beside the versioned candidate):
+
+- `review-crop-v015-brothers-faces-torsos-2_5x.png` SHA-256 `29cb3593551d13509460b6b80a37517416499cb429059c6f40f1b0a4cbdca886`
+- `review-crop-v015-krishna-open-hand-5x.png` SHA-256 `3b1a35ce3634473ab72248c5f841b2e820b5b36873e1d78439862545ebe525e4`
+- `review-crop-v015-krishna-foot-left-7x.png` SHA-256 `cd15d921d7aad033ad4ca3720b5cb77695091b3b653ba41ca8233da9e83d229b`
+- `review-crop-v015-krishna-foot-right-7x.png` SHA-256 `e5e233368e3b5abfb0739077b1ca46be2a61044ab37648d909639ba94442e5d4`
+- `review-crop-v015-balarama-foot-left-6x.png` SHA-256 `b6300cfd5e20adc6f70172b313c26f9d26af8994a57f05a06aa26d686f858467`
+- `review-crop-v015-balarama-foot-right-7x.png` SHA-256 `e1c07bcb03a04259931168f1825b8629507ff4b48aa796cf22e3d4173b747570`
+- `review-crop-v015-left-residents-2x.png` SHA-256 `1c2de9be64abcfadfdbfaeb4291e53bbef3fcd8db8c0c53f4a20773fd48d4330`
+- `review-crop-v015-right-residents-2x.png` SHA-256 `20cedd35e007e114b240a2d11879e368582114a17c9dddc60e821231e8a6be3a`
+- `review-crop-v015-balarama-fruit-hands-4_5x.png` SHA-256 `e3853e8afd05e836737c226ccb2c20521949c51fd05b50be120ff950ba451c2a`
+- `review-crop-v015-krishna-fruit-hand-5x.png` SHA-256 `305b7893746f6ef139ab745c173b9c4680c7c868268b65c0e61d47a9cf268893`
