@@ -123,11 +123,24 @@ const provenance42=JSON.parse(await fs.readFile(new URL('../../artifacts/review-
 for(const row of d42.rows){const selected=selected42.rows.find(r=>r.n===row.n);assert.equal(row.commentarySource,`intake/D042/photo-captions.txt#${String(row.n).padStart(3,'0')}`);for(const role of ['reference','matte'])assert.equal(provenance42.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);}
 assert.equal((await feedback(req({...good,daskam:42,sloka:11}),env)).status,201);
 console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (77 historical, ${expectedGenerated-77} inspected), including Dasakam 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 65, 94, 97, 100, D041, D042, D048, D062, D064, D072 and all ten D011, D012, D013, D014, D029, D031, D034, D040, D043, D044 and D067 leads.`);
+const pages=[...data.chapters,...(data.awaiting||[])].sort((a,b)=>a.id-b.id);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
-for(const c of [...data.chapters,...(data.awaiting||[])]){
+assert.match(indexHtml,/<header><a href="\/narayaneeyam\/">Narayaneeyam<\/a><\/header>/);
+assert.ok(!indexHtml.match(/<header>[\s\S]*?<\/header>/)[0].includes('Dasakam '),'the header keeps only the home link');
+const pagerLinks=html=>[...html.matchAll(/<nav class="pager">([\s\S]*?)<\/nav>/g)][0]?.[1].match(/<a href="([^"]+)">([^<]+)<\/a>/g)||[];
+const checkPager=(html,chapter,index,base,live)=>{
+ const expected=[{href:`${base}${live?'':'index.html'}`,label:'← All Dasakams'}];
+ if(index>0)expected.push({href:`${base}${chapterSlug(pages[index-1].id)}${live?'':'.html'}`,label:`← Dasakam ${pages[index-1].id}`});
+ if(index<pages.length-1)expected.push({href:`${base}${chapterSlug(pages[index+1].id)}${live?'':'.html'}`,label:`Dasakam ${pages[index+1].id} →`});
+ const actual=pagerLinks(html).map(anchor=>{const [,href,label]=/<a href="([^"]+)">([^<]+)<\/a>/.exec(anchor);return{href,label};});
+ assert.deepEqual(actual,expected,`pager for Dasakam ${chapter.id}`);
+ assert.ok(!html.match(/<header>[\s\S]*?<\/header>/)[0].includes('Dasakam '),'chapter header keeps only the home link');
+};
+for(const [index,chapter] of pages.entries())checkPager(renderChapter(chapter,chapter.revision,'./',false,pages),chapter,index,'./',false);
+for(const c of pages){
  const response=await worker.fetch(unlocked('https://gehariharan.com/narayaneeyam/'+chapterSlug(c.id)),env);
  assert.equal(response.status,200);const html=await response.text();
- for(const next of data.chapters)assert.ok(html.includes('/narayaneeyam/'+chapterSlug(next.id)));
+ checkPager(html,c,pages.findIndex(page=>page.id===c.id),'/narayaneeyam/',true);
 }
 assert.equal((await worker.fetch(unlocked('https://gehariharan.com/narayaneeyam/d0038'),env)).status,404);
 assert.equal((await feedback(req({...good,daskam:38}),env)).status,201);assert.equal(written.args[1],38);assert.equal(JSON.parse(written.args[8]).length,1);
