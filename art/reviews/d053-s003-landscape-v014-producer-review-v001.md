@@ -1,0 +1,27 @@
+# D053 S003 landscape v014 producer review
+
+- Candidate: `artifacts/d053/s003/landscape/candidate-v014.png`
+- Candidate SHA-256: `2c7c75b5ebc815659d6fe6cc32f8030b143854c75f2e1c0892ee1a810ba02710`
+- Native dimensions: 1672x941
+- Reviewer: D053 production worker, producer self-review (not independent or managed)
+- Inspected at: 2026-11-28T06:33:08Z
+- Method: full native-resolution image plus focused detail crop(s), compared with the mapped source photo and final plan
+- Outcome: needs-fix
+- Compared reference: `intake/D053/003.jpg`
+- Final plan SHA-256: `e3fa602d2d5d4fc84cb86eb4abd68ffc7602804a0e90fbfa2be36a4c2244f62a`
+- Contract SHA-256 values: `art/bible/series.json` `cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa`, `art/bible/characters/krishna-vrindavan-youth/character.json` `bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d`, `art/bible/characters/d072-balarama-vraja-youth/character.json` `d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc`, `art/bible/characters/d053-dhenuka-donkey/character.json` `21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd`, `art/bible/characters/d046-cowherd-boys/character.json` `72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496`, `art/bible/characters/d064-varuna/character.json` `86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e`, `art/bible/characters/devas/character.json` `e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138`, `art/bible/characters/gopas/character.json` `06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0`
+
+## Findings
+
+- Anatomy and digits: Krishna’s raised hand has one thumb and four fingers in the 3x crop; the other visible hands are connected to their arms. Grass conceals feet.
+- Attachment and proportions: Two boys, Balarama and Krishna remain separate figures with connected shoulders and arms.
+- Faces: The two boys have distinguishable faces and hair arrangements in the focused face crop; Krishna and Balarama are also distinct. Krishna face B-R 77 and torso B-R 66.
+- Duplication and fusion: No same-frame cloned boy faces remain in this version.
+- Text and artifacts: No readable text, signature, logo or watermark is visible.
+- Scene, continuity and palette: The group enters a tall tāla grove, consistent with the #3 caption and canonical scene. Krishna’s forehead is bare and his clothing follows the shared youth sheet. Warm-brown skin-only readings are R-B 143 (upper boy), 114 (lower boy), and 148 (Balarama cheek); two samples exceed the ~120 target and the upper boy/Balarama patches read strongly orange at native size. Feet are out of frame.
+
+## Open findings
+
+- Warm-brown skin patches remain above target: R-B 143 and 148 (one lower-boy sample is 114).
+
+Candidate remains unapproved. This is producer evidence only; independent exact-checksum review is pending.
