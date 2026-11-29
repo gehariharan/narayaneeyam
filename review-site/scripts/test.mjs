@@ -651,7 +651,7 @@ console.log('Passed: D016 has ten unpadded caption-keyed, provenance-backed land
 
 const full17=data.chapters.find(c=>c.id===17);assert.ok(full17);assert.deepEqual(full17.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 const content17=JSON.parse(await fs.readFile(new URL('../../content/daskams/d017.json',import.meta.url)));
-const selected17=JSON.parse(await fs.readFile(new URL('../../art/batches/d017-comparison-v001.json',import.meta.url)));
+const selected17=JSON.parse(await fs.readFile(new URL('../../art/batches/d017-comparison-v002.json',import.meta.url)));
 assert.equal(selected17.rows.length,11);assert.equal(selected17.review_status,'needs-review');assert.equal(selected17.artwork_approval,'not-approved');assert.equal(selected17.plan_sha256,'923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807');assert.ok(full17.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full17.reviewNotice.toLowerCase().includes('not art approval'));
 assert.deepEqual(selected17.rows[4].references.map(r=>r.file),['intake/D017/005.jpg','intake/D017/005-2.jpg']);
 assert.deepEqual(selected17.rows[5].references.map(r=>r.file),['intake/D017/005-2.jpg','intake/D017/006.jpg']);
@@ -661,6 +661,7 @@ for(const row of full17.rows){
  assert.equal(row.commentary,content17.stanzas.find(s=>s.n===row.n).commentary_en);
  const selected=selected17.rows.find(r=>r.n===row.n);assert.ok(selected);
  const references=selected.references||[selected.reference];
+ assert.equal(new Set(references.map(r=>r.version)).size,references.length);
  assert.deepEqual(row.images.map(i=>i.role),[...references.map(()=> 'reference'),'matte']);
  for(const [index,reference] of references.entries())assert.equal(provenance.find(p=>p.key===row.images.filter(i=>i.role==='reference')[index].key).sourceHash,reference.sha256);
  const matte=row.images.find(i=>i.role==='matte');assert.equal(provenance.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);assert.equal(matte.version,selected.matte.version);
