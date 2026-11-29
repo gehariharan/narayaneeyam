@@ -377,6 +377,9 @@ const captainAcceptedResidualFixtures = [
   { chapter: 17, sloka: 8, version: 'v005', file: 'artifacts/d017/s008/landscape/candidate-v005.png', sha256: '231ae188ee83e0c686e9189830765d7238aa4028b3c1f2fd59098b3a9fcdd16c', plan_sha256: '923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807', decision_id: 'skin-forehead-standing-rule-20261129', flaw: 'a pale vertical stroke on Narayana\'s forehead' },
   { chapter: 18, sloka: 9, version: 'v004', file: 'artifacts/d018/s009/landscape/candidate-v004.png', sha256: 'b73ee1c0b7b9a9acf4b3d22882848eff7db33c15029baa48ed92dc692e03d5e2', plan_sha256: 'a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083', decision_id: 'skin-forehead-standing-rule-20261129', flaw: "Prthu's bare upper arm reads red-copper" },
   { chapter: 18, sloka: 10, version: 'v004', file: 'artifacts/d018/s010/landscape/candidate-v004.png', sha256: '869c3667491400c8b2705ae8a57eab2321ef46763127111e629549573b61ba57', plan_sha256: 'a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083', decision_id: 'skin-forehead-standing-rule-20261129', flaw: "a pale-gold vertical stroke on Prthu's forehead" },
+  { chapter: 19, sloka: 5, version: 'v006', file: 'artifacts/d019/s005/landscape/candidate-v006.png', sha256: '53689dcc0801e023037926b510f7b606e71fbace56ebb3f39c8e756b4b028997', plan_sha256: '63ec5ff0632705851f044f19bef91717fce0a480a706a8c69cb6f3de992643e7', decision_id: 'content-touchup-standing-rule-20261129', flaw: 'Narada\'s open teaching hand shows three fingers and a thumb; skin reads warm' },
+  { chapter: 19, sloka: 9, version: 'v005', file: 'artifacts/d019/s009/landscape/candidate-v005.png', sha256: '0217f14179acd513b6a0ede6d6e0db51a3d916533f320e4c32a459bbcf459d47', plan_sha256: '63ec5ff0632705851f044f19bef91717fce0a480a706a8c69cb6f3de992643e7', decision_id: 'content-touchup-standing-rule-20261129', flaw: 'the fire burns on open ground apart from the obstructing trees; Marisha\'s skin reads orange' },
+  { chapter: 20, sloka: 4, version: 'v006', file: 'artifacts/d020/s004/landscape/candidate-v006.png', sha256: 'f08a51b85fc7801e172e6da922da52056a3e24182be5022065d687fc9d48915e', plan_sha256: '52744e444ae4cf1debd0e8f10e85cc0751b12996e382d1445c208b13988bbc41', decision_id: 'content-touchup-standing-rule-20261129', flaw: 'Nabhi and Merudevi\'s departure toward the hermitage is not clearly shown; skin reads orange' },
   { chapter: 54, sloka: 7, version: 'v018', file: 'artifacts/d054/s007/landscape/candidate-v018.png', sha256: '6d9fe65bf87e8404910d1011fcaa10b5ba5887fde6aac37740ac240d85969fad', plan_sha256: '49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac', decision_id: 'forehead-marks-call', flaw: 'faint non-U forehead stroke on Krishna' },
   { chapter: 53, sloka: 3, version: 'v020', file: 'artifacts/d053/s003/landscape/candidate-v020.png', sha256: 'cee07c4d6c1c6e571addd70e4b2458f0b48d56a29568e61a4215e0c18cb8f929', plan_sha256: '1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f', decision_id: 'forehead-marks-call', flaw: 'faint U mark on a companion cowherd boy' },
   { chapter: 56, sloka: 2, version: 'v012', file: 'artifacts/d056/s002/landscape/candidate-v012.png', sha256: '34e81e135b1dd5ef5aba72ba28e98fa012aaf1962bd77d421280c382997d2037', plan_sha256: 'a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b', decision_id: 'd056-s2-call', flaw: 'clap shown with a gap between the palms' },
@@ -410,7 +413,7 @@ test('exact captain-accepted residual bindings publish as labelled historical ma
     assert.ok(state.label.includes(residual.flaw));
     assert.doesNotMatch(state.label, /clean pass|visually inspected candidate/i);
 
-    if (residual.chapter === 52 && residual.sloka === 1 || residual.chapter === 53 && residual.sloka === 10) {
+    if (residual.chapter === 52 && residual.sloka === 1 || residual.chapter === 53 && residual.sloka === 10 || residual.chapter === 19 || residual.chapter === 20) {
       f.data.chapters[0].id = residual.chapter;
       f.data.chapters[0].rows[0].n = residual.sloka;
       Object.assign(f.data.chapters[0].rows[0].images[0], {
@@ -431,7 +434,7 @@ test('exact captain-accepted residual bindings publish as labelled historical ma
 });
 
 test('a one-field residual mismatch returns to strict independent review checks', async t => {
-  const acceptedFixtures = captainAcceptedResidualFixtures.filter(item => [17, 18, 52, 53, 55].includes(item.chapter));
+  const acceptedFixtures = captainAcceptedResidualFixtures.filter(item => [17, 18, 19, 20, 52, 53, 55].includes(item.chapter));
   for (const accepted of acceptedFixtures) {
     for (const field of ['sha256', 'version', 'plan_sha256', 'chapter', 'sloka', 'file']) {
       const f = await fixture(t);
