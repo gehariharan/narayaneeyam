@@ -4,7 +4,7 @@
 - Method: individual native-resolution openings of selected landscape images; focused enlarged crops for faces, Krishna foreheads, hands and feet; ImageMagick/Sharp skin-only patch medians.
 - Inspected at UTC: 2026-11-29T22:00Z
 - Plan SHA-256: 707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2
-- Batch: `art/batches/d002-comparison-v006.json` (SHA-256 1554c786f076327fb818fd438a3e92a06d368d19880d4d249086bc6307a4f048)
+- Batch: `art/batches/d002-comparison-v006.json` (SHA-256 26136b01f10822533de9b5c7bf9fdbef605861aae043ffca7744c1416e3bc96c)
 - Status: candidates remain unapproved; portraits remain paused.
 - S001 v008 was independently reviewed in report A and is retained unchanged.
 
