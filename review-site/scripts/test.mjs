@@ -115,7 +115,7 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
 // D017, D030 S006 v015, D052, D055, and D094 S004 v005 include exact captain-accepted historical selections.
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,88);
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,89);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-88);
 const d11=data.chapters.find(c=>c.id===11);
 assert.deepEqual(d11.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
@@ -645,8 +645,8 @@ for(const row of full17.rows){
  assert.deepEqual(row.images.map(i=>i.role),[...references.map(()=> 'reference'),'matte']);
  for(const [index,reference] of references.entries())assert.equal(provenance.find(p=>p.key===row.images.filter(i=>i.role==='reference')[index].key).sourceHash,reference.sha256);
  const matte=row.images.find(i=>i.role==='matte');assert.equal(provenance.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);assert.equal(matte.version,selected.matte.version);
- assert.equal(matte.inspectionStatus,[1,2,5,6,7,10].includes(row.n)?'historical':'inspected');
- if([1,2,5,6,7,10].includes(row.n))assert.ok(matte.inspectionLabel.toLowerCase().includes('historical review material'));
+ assert.equal(matte.inspectionStatus,[1,2,5,6,7,8,10].includes(row.n)?'historical':'inspected');
+ if([1,2,5,6,7,8,10].includes(row.n))assert.ok(matte.inspectionLabel.toLowerCase().includes('historical review material'));
  else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
 }
 assert.equal((await feedback(req({...good,daskam:17,sloka:11}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
