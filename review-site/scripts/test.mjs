@@ -509,6 +509,27 @@ assert.equal((await feedback(req({...good,daskam:54,sloka:10}),env)).status,201)
 assert.equal((await feedback(req({...good,daskam:54,sloka:11}),env)).status,400);
 console.log('Passed: D054 has ten caption-mapped exact-hash comparisons, nine independent exact-checksum passes, one disclosed captain-accepted residual, and stanza-bounded feedback.');
 
+const full50=data.chapters.find(c=>c.id===50);assert.ok(full50);assert.deepEqual(full50.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content50=JSON.parse(await fs.readFile(new URL('../../content/daskams/d050.json',import.meta.url)));
+const selected50=JSON.parse(await fs.readFile(new URL('../../art/batches/d050-comparison-v001.json',import.meta.url)));
+const provenance50=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+assert.equal(selected50.rows.length,10);assert.equal(selected50.review_status,'needs-review');assert.ok(full50.reviewNotice.toLowerCase().includes('unapproved'));
+for(const row of full50.rows){
+ const selected=selected50.rows.find(r=>r.n===row.n);assert.ok(selected);
+ const stanza=content50.stanzas.find(s=>s.n===row.n);
+ assert.equal(row.commentary,stanza.commentary_en);
+ if(selected.references.length){assert.equal(row.commentarySource,`intake/D050/photo-captions.txt#${row.n}`);assert.equal(stanza.commentary_source,`intake/D050/photo-captions.txt#${row.n}`);}
+ else{assert.equal(row.commentarySource,'');assert.ok(row.commentaryPending);assert.equal(stanza.commentary_en,'');}
+ assert.deepEqual(row.images.map(i=>i.role),[...selected.references.map(()=> 'reference'),'matte']);
+ const references=row.images.filter(i=>i.role==='reference');assert.equal(references.length,selected.references.length);
+ for(const [index,reference] of selected.references.entries())assert.equal(provenance50.find(p=>p.key===references[index].key).sourceHash,reference.sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(provenance50.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);assert.equal(matte.version,selected.matte.version);assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
+ assert.equal(selected.independent_review.outcome,'pass');assert.equal(selected.independent_review.candidate_sha256,selected.matte.sha256);
+}
+assert.ok(full50.rows[4].commentaryPending&&full50.rows[9].commentaryPending);
+assert.equal((await feedback(req({...good,daskam:50,sloka:10}),env)).status,201);assert.equal((await feedback(req({...good,daskam:50,sloka:11}),env)).status,400);
+console.log('Passed: D050 has ten unapproved, exact-hash landscape candidates; mapped Facebook captions use unpadded #N sources, and S005/S010 show commentary unavailable.');
+
 const full62=data.chapters.find(c=>c.id===62);assert.ok(full62);assert.deepEqual(full62.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content62=JSON.parse(await fs.readFile(new URL('../../content/daskams/d062.json',import.meta.url)));
 const selected62=JSON.parse(await fs.readFile(new URL('../../art/batches/d062-comparison-v001.json',import.meta.url)));
