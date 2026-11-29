@@ -391,6 +391,15 @@ and are shown on the public review page without approval. The batch manifest can
 be repointed to the preserved legacy masters for a later rollback; content-addressed
 R2 objects are not deleted. Portraits remain paused.
 
+## Dasakam 2
+
+D002 uses the corrected English commentary stored in `content/daskams/d002.json`
+with source pointers to `content/sources/d002/COMMENTRY.txt#N`. The ten selected
+landscape comparisons are pinned in `art/batches/d002-comparison-v006.json` and
+remain unapproved; portrait production is paused. Publish only after the exact
+selected versions have independent visual inspection. Publishing the review page
+does not approve artwork.
+
 ## Dasakam 3
 
 D003 contains exactly ten cleaned Facebook photo-caption rows and ten new
