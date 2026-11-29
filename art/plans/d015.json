@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "daskam_id": 15,
+  "slug": "d015",
+  "chapter_label": "Dasakam 15 — Kapilopadeśam",
+  "review_status": "needs-review",
+  "continuity": {
+    "anchor_character": "d015-kapila",
+    "recurring_characters": [
+      "Kapila",
+      "Devahuti"
+    ],
+    "locations": [
+      "Kapila and Devahuti's hermitage",
+      "symbolic Sankhya teaching space",
+      "Guruvayur sanctum"
+    ],
+    "narrative_arc": "Kapila teaches the distinction between attachment and liberation, the categories of nature and consciousness, meditation and devotion, then explains worldly entanglement, the life cycle and the paths of action. Devahuti becomes liberated as Kapila departs; Bhattathiri closes with a prayer for devotion to Guruvayurappan.",
+    "rendering_references": [
+      "artifacts/d001/s004/landscape/master.png",
+      "artifacts/d001/s008/landscape/master.png"
+    ],
+    "palette_arc": "Flat matte mineral fields of warm cream, earth ochre, deep maroon, muted olive and dark contour brown; divine blue is deep indigo. Human skin is warm brown with measured red-minus-blue below 145 and an intended range of 110–130. No gloss, metallic shine, outer border or light rays.",
+    "reference_mapping": "Canonical source: Stotra Nidhi lists ten numbered Sanskrit and IAST stanzas (15-1 through 15-10) and the completion marker. Numbered Facebook pictures: 001→1, 002→2, 003→3, 004→4, 005→5, 006→6/7/8 (caption '#6 #7 #8'), 009→9, 010→10. No numbered second picture (NNN-2.jpg) was supplied. Caption/photo mismatches or partial matches: 004 names the eight limbs but does not show the stanza's meditated Vishnu on Garuda; 006 is a broad life/death collage and only partially fits 6–8; 009 shows Kapila teaching Devahuti rather than his departure and her liberation; 010 shows a seated Kapila portrait whereas stanza 10 is Bhattathiri praying to Guruvayurappan. Prompts follow canonical Sanskrit. Unnumbered pictures nostanza-01.jpg through nostanza-05.jpg are all visually inspected, retained unmapped, and unused because every canonical stanza already has a numbered reference; they depict a guna tree, a Purusha/Prakriti graphic, a life-and-death collage, a bhakti diagram, and a Tamil-script stanza page respectively. Caption text stays verbatim in intake and is used only as attributed commentary/context."
+  },
+  "character_bible_refs": [
+    "art/bible/characters/d015-kapila/character.json",
+    "art/bible/characters/d015-devahuti/character.json",
+    "art/bible/characters/d027-vishnu/character.json",
+    "art/bible/characters/garuda/character.json",
+    "art/bible/characters/sages/character.json",
+    "art/bible/characters/bhattathiri/character.json",
+    "art/bible/characters/guruvayurappan/character.json"
+  ],
+  "stanzas": [
+    {
+      "n": 1,
+      "concept_id": "d015-s001",
+      "characters": [
+        "d015-kapila",
+        "d015-devahuti"
+      ],
+      "reference_paths": [
+        "intake/D015/001.jpg"
+      ],
+      "reference_guidance": "The picture renders the three gunas as a rooted tree with sattva, rajas and tamas. It fits the stanza's gunas and attachment theme; its labels and depiction are source context only. Follow Sanskrit and render no text.",
+      "caption_anchor": "photo-captions.txt#1",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural teaching scene",
+        "must_show": [
+          "Kapila calmly teaches Devahuti in a hermitage. A single clear symbolic choice contrasts sense-object attachment and bondage with attentive devotion and release; use an uncluttered lotus-root or path motif, not a literal labeled diagram.",
+          "Devahuti is an adult woman with warm brown skin; Kapila has deep indigo-blue skin. Preserve their contracts and ordinary connected anatomy."
+        ],
+        "composition": "Wide quiet composition with Kapila and Devahuti seated opposite one another and a simple symbolic path between them; keep each face, hand and foot distinct.",
+        "tone": "Calm, reflective, devotional, legible.",
+        "avoid": [
+          "No readable text or labels.",
+          "No orange or copper human skin; no rays, beams or shafts.",
+          "No extra or malformed limbs, duplicate people, glossy shading or metallic gold."
+        ]
+      },
+      "alt": "Kapila explains how devotion loosens attachment",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose an independent full-bleed 16:9 scene; do not crop or extend another image.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d015/s001/landscape/candidate-v004.png",
+          "candidate_sha256": "bfe0e33aed6bba5da334f2006cc3bd97d6b25104dbca87343da50efb6fe3837a",
+          "prompt_path": "artifacts/d015/s001/prompts/landscape-v002.md",
+          "candidate_status": "Devahuti face cheek sample median RGB (178, 99, 47), R−B 131. The full native image and close crop still read orange rather than warm brown. Producer needs-fix; scene and Kapila open-hand anatomy are otherwise legible.",
+          "native_dimensions": "1672x941"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion."
+        }
+      }
+    },
+    {
+      "n": 2,
+      "concept_id": "d015-s002",
+      "characters": [
+        "d015-kapila",
+        "d015-devahuti"
+      ],
+      "reference_paths": [
+        "intake/D015/002.jpg"
+      ],
+      "reference_guidance": "The caption names the twenty-five principles and the image is a text-based Sankhya chart. Preserve the mapping, but render a wordless symbolic teaching rather than copying its labels or layout.",
+      "caption_anchor": "photo-captions.txt#2",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural symbolic teaching",
+        "must_show": [
+          "Kapila explains the distinction between prakriti and purusha to Devahuti. Show nested natural categories as a few legible mineral-color layers and five elemental motifs, while a quiet unbound point of consciousness remains distinct; imply the teaching without text or counting symbols.",
+          "Keep Kapila's and Devahuti's skin and clothing within their contracts."
+        ],
+        "composition": "Kapila and Devahuti occupy one side of the landscape; a balanced, wordless field of earth, water, flame, air and open sky forms the other, with a distinct still center.",
+        "tone": "Clear, contemplative, not technical or diagrammatic.",
+        "avoid": [
+          "No letters, labels, numerals, flow-chart arrows or copied source text.",
+          "No orange or copper human skin; no rays, beams or shafts.",
+          "No extra limbs, fusion, gloss or metallic highlights."
+        ]
+      },
+      "alt": "Kapila distinguishes the categories of nature from conscious purusha",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose an independent full-bleed 16:9 scene; do not crop or extend another image.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d015/s002/landscape/candidate-v004.png",
+          "candidate_sha256": "9f7b579d5887f606886500d96fbd8b31b13243fb6013477d3a3436592f496b13",
+          "prompt_path": "artifacts/d015/s002/prompts/landscape-v003.md",
+          "candidate_status": "Devahuti cheek sample median RGB (203, 112, 42), R−B 161, above the 145 ceiling and visibly orange. Producer needs-fix.",
+          "native_dimensions": "1672x941"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion."
+        }
+      }
+    },
+    {
+      "n": 3,
+      "concept_id": "d015-s003",
+      "characters": [
+        "d015-kapila",
+        "d015-devahuti",
+        "guruvayurappan"
+      ],
+      "reference_paths": [
+        "intake/D015/003.jpg"
+      ],
+      "reference_guidance": "The photo directly labels Purusha and Prakriti and shows their relation. It is low-resolution graphic reference; use it only for theme, not color, text, or composition.",
+      "caption_anchor": "photo-captions.txt#3",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural symbolic teaching",
+        "must_show": [
+          "Show the purusha as a still, untroubled presence distinct from the changing qualities of prakriti. One symbolic Devahuti turns toward devotional contemplation; surrounding color-fields loosen and fall away rather than binding her.",
+          "Kapila teaches Devahuti beside a restrained deep-blue Guruvayurappan divine presence. Show exactly one Devahuti in this continuous scene; all figures remain distinct and connected."
+        ],
+        "composition": "An uncluttered three-part visual flow across the landscape: Kapila teaches one Devahuti, still consciousness is distinct from nearby shifting nature-fields, and one restrained devotional focus releases the entanglement.",
+        "tone": "Philosophical but human, calm and devotional.",
+        "avoid": [
+          "No labels, lettering, graphic panels or photographic rendering.",
+          "No orange/copper skin or dramatic light rays.",
+          "No duplicate bodies, extra digits, glossy surfaces or metallic shine."
+        ]
+      },
+      "alt": "Devotion lets the changing qualities of nature release their hold",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose an independent full-bleed 16:9 scene; do not crop or extend another image.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d015/s003/landscape/candidate-v004.png",
+          "candidate_sha256": "60a0332aaaf3ce7f218e0c2839fe15ac60f48bd59d04c0f5ccb33639b9ce6801",
+          "prompt_path": "artifacts/d015/s003/prompts/landscape-v003.md",
+          "candidate_status": "Devahuti cheek sample median R−B 141. It falls below 145 but reads orange/copper in the native image and enlarged face crop. Producer needs-fix.",
+          "native_dimensions": "1672x941"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion."
+        }
+      }
+    },
+    {
+      "n": 4,
+      "concept_id": "d015-s004",
+      "characters": [
+        "d015-devahuti",
+        "d027-vishnu",
+        "garuda"
+      ],
+      "reference_paths": [
+        "intake/D015/004.jpg"
+      ],
+      "reference_guidance": "The picture caption describes eight limbs of yoga and aligns only with the stanza's opening mention of postures. It does not show the central meditated image of Vishnu on Garuda; canonical Sanskrit controls the scene.",
+      "caption_anchor": "photo-captions.txt#4",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural contemplative vision",
+        "must_show": [
+          "A purified devotee meditates on Vishnu seated securely on one coherent Garuda. Vishnu has exactly one face, four attached arms, two legs; upper hands hold conch and discus, lower hands hold mace and lotus. Each visible hand has one thumb and four fingers. Garuda has one head, two attached wings and two legs. Keep all limbs and feet fully inside the frame.",
+          "Vishnu's skin is deep indigo-blue; any human devotee skin is warm brown with measured red-minus-blue below 145."
+        ],
+        "composition": "A seated devotee in the foreground sees a clearly separated, compact divine vision of Vishnu on Garuda; avoid overlapping hands, wings and attributes.",
+        "tone": "Still, sacred, clear iconography with matte painting.",
+        "avoid": [
+          "No copied yoga labels or readable text.",
+          "No extra arms, hands, wings, fingers or toes; no fused rider and mount.",
+          "No light rays, shafts, gloss, metallic gold or orange human skin."
+        ]
+      },
+      "alt": "A devotee meditates on Vishnu seated upon Garuda",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose an independent full-bleed 16:9 scene; do not crop or extend another image.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d015/s004/landscape/candidate-v004.png",
+          "candidate_sha256": "530f718d9fb5218c4fd87f899018a897b5c452b0f41560b9fc5488e7d1228858",
+          "prompt_path": "artifacts/d015/s004/prompts/landscape-v003.md",
+          "candidate_status": "Devahuti cheek sample median R−B 143 and reads orange/copper. Vishnu is one figure with four attached arms; Garuda has one head, two wings and two legs; Vishnu hand and both five-toe feet crops were inspected. Devahuti joined-hand thumbs overlap and are not independently countable. Producer needs-fix.",
+          "native_dimensions": "1672x941"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion."
+        }
+      }
+    },
+    {
+      "n": 5,
+      "concept_id": "d015-s005",
+      "characters": [
+        "d015-kapila",
+        "d015-devahuti",
+        "guruvayurappan"
+      ],
+      "reference_paths": [
+        "intake/D015/005.jpg"
+      ],
+      "reference_guidance": "The numbered image lists nine modes of bhakti. The stanza specifically speaks of listening, kirtana and a mind flowing like a river; treat the list as context, not as a demand to show all nine modes.",
+      "caption_anchor": "photo-captions.txt#5",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural devotional teaching",
+        "must_show": [
+          "Kapila teaches Devahuti while devotional listening and kirtana are suggested by attentive posture and a small group singing without instruments with visible text. A continuous river winds toward a serene deep-blue divine form, expressing the stanza's river-like steady devotion.",
+          "Human skin remains warm brown, visibly brown, with skin-only patch medians targeting red-minus-blue 110–130 and below 145."
+        ],
+        "composition": "Devahuti and Kapila sit at one riverbank; a broad, clear river moves across the frame toward a restrained divine figure, without waves of lettering or visual clutter.",
+        "tone": "Joyful but quiet, devotional and matte.",
+        "avoid": [
+          "No text, music notation, captions or labels.",
+          "No orange/copper skin, rays, beams or shafts.",
+          "No extra limbs or digits, duplicated singer, gloss or metallic gold."
+        ]
+      },
+      "alt": "Devotional listening and song flow like a river toward the Lord",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose an independent full-bleed 16:9 scene; do not crop or extend another image.",
+          "candidate_version": "v003",
+          "candidate_path": "artifacts/d015/s005/landscape/candidate-v003.png",
+          "candidate_sha256": "ba418b044289095405e31ae080b3c882079f3883737dfe9cacd66129dea470ff",
+          "prompt_path": "artifacts/d015/s005/prompts/landscape-edit-v002.md",
+          "candidate_status": "Devahuti cheek sample median R−B 120; sampled singer cheeks are R−B 117 and 108; all sampled skin reads warm brown. The three sages remain distinct, but their joined and gesturing hand crops do not make every digit independently countable. Producer outcome uncertain; do not call this a clean pass.",
+          "native_dimensions": "1670x941"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion."
+        }
+      }
+    },
+    {
+      "n": 6,
+      "concept_id": "d015-s006",
+      "characters": [
+        "d015-kapila",
+        "d015-devahuti"
+      ],
+      "reference_paths": [
+        "intake/D015/006.jpg"
+      ],
+      "reference_guidance": "The source caption explicitly lists #6, #7 and #8 and its collage broadly shows life and death. For stanza 6 it is only a partial thematic reference; canonical teaching about violent accumulation, household attachment and suffering controls the scene.",
+      "caption_anchor": "photo-captions.txt#6",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural moral teaching",
+        "must_show": [
+          "Kapila teaches Devahuti as one adult householder sits burdened by a small household group and a few accumulated goods. A dark, restrained lower path hints at suffering without depicting violence or hell; an open devotional path remains visible.",
+          "All human figures have warm brown skin, measured red-minus-blue below 145; keep the group small with fully connected anatomy."
+        ],
+        "composition": "Three human figures at most in one quiet hermitage teaching scene; no collage panels. Kapila and Devahuti remain distinct from the illustrative householder.",
+        "tone": "Compassionate warning, never punitive or graphic.",
+        "avoid": [
+          "No violence, torture, hell creatures or readable text.",
+          "No fused family members, duplicate figures, extra digits, orange skin or cinematic effects.",
+          "No gloss, metallic shine, rays, beams or shafts."
+        ]
+      },
+      "alt": "Kapila warns against wealth gathered through harm and household attachment",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose an independent full-bleed 16:9 scene; do not crop or extend another image.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d015/s006/landscape/candidate-v004.png",
+          "candidate_sha256": "b2ee96cbb4df4db5414fdecde7efcbf933f0fc34f27583927c0793f2e299431c",
+          "prompt_path": "artifacts/d015/s006/prompts/landscape-v003.md",
+          "candidate_status": "Devahuti cheek sample median R−B 143 and reads orange. The householder lower-foot crop shows four discernible toe tips. Producer needs-fix.",
+          "native_dimensions": "1672x941"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion."
+        }
+      }
+    },
+    {
+      "n": 7,
+      "concept_id": "d015-s007",
+      "characters": [
+        "d015-kapila",
+        "d015-devahuti"
+      ],
+      "reference_paths": [
+        "intake/D015/006.jpg"
+      ],
+      "reference_guidance": "The same picture is caption-mapped to 6, 7 and 8. It contains a broad life-cycle collage, partially relevant to childhood and youth, but does not depict womb-born recollection or the loss of awareness; canonical Sanskrit controls.",
+      "caption_anchor": "photo-captions.txt#7",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural life-course allegory",
+        "must_show": [
+          "A non-graphic symbolic sequence follows one soul from a small lotus-like point within a soft oval suggesting the womb, through a wrapped newborn, a child at play and one young adult turning toward worldly distraction. Keep the stages visibly separated along one path so they read as successive ages, not accidental duplicate people.",
+          "Kapila explains the sequence to Devahuti at the side. Human skin is warm brown, visually brown, red-minus-blue below 145."
+        ],
+        "composition": "Four small life-stage vignettes flow left to right within one coherent landscape and shallow matte mural space; no exposed fetus or medical detail.",
+        "tone": "Reflective and humane, not frightening.",
+        "avoid": [
+          "No nudity, anatomy, distress, childbirth or medical imagery.",
+          "No extra limbs or digits, fused stages, duplicate same-age people, orange skin or readable text.",
+          "No rays, beams, gloss or metallic shine."
+        ]
+      },
+      "alt": "Awareness fades as the soul passes from birth through childhood into youth",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose an independent full-bleed 16:9 scene; do not crop or extend another image.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d015/s007/landscape/candidate-v004.png",
+          "candidate_sha256": "479d64031726483d271c00197107b6018365bef3a76b24413a8e77e1e4c62bf5",
+          "prompt_path": "artifacts/d015/s007/prompts/landscape-v004.md",
+          "candidate_status": "Devahuti cheek sample median R−B 145; it reads warm brown at the boundary. The child hand digits are not all countable, and the crouched pose and scene details obscure the child’s feet so toe count is unverified. Producer needs-fix.",
+          "native_dimensions": "1671x941"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion."
+        }
+      }
+    },
+    {
+      "n": 8,
+      "concept_id": "d015-s008",
+      "characters": [
+        "d015-kapila",
+        "d015-devahuti",
+        "guruvayurappan"
+      ],
+      "reference_paths": [
+        "intake/D015/006.jpg"
+      ],
+      "reference_guidance": "The #6/#7/#8 picture is a broad life-and-afterlife collage, not a depiction of the stanza's two types of householder action. Recompose the canonical contrast without copying the collage.",
+      "caption_anchor": "photo-captions.txt#8",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural symbolic teaching",
+        "must_show": [
+          "Kapila explains two outcomes of ritual action to Devahuti. One modest ritual offering rises to a serene celestial resting place and curls back toward earthly life; a second offering is made without attachment toward the deep indigo Lord and follows a clear open path toward liberation.",
+          "The pathways are visual metaphors, not labeled diagrams. Human skin remains visibly warm brown with measured red-minus-blue below 145."
+        ],
+        "composition": "One householder performs a single simple offering at a quiet junction; two distinct, uncluttered pathways diverge, one returning and one ending at the divine presence.",
+        "tone": "Contemplative, balanced, nonjudgmental.",
+        "avoid": [
+          "No directional arrows, text, numbers or captions.",
+          "No duplicated householder within one continuous scene, extra limbs/digits, orange skin or gloss.",
+          "No rays, beams, shafts or metallic gold."
+        ]
+      },
+      "alt": "Action with attachment returns while surrendered action leads toward the Lord",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose an independent full-bleed 16:9 scene; do not crop or extend another image.",
+          "candidate_version": "v003",
+          "candidate_path": "artifacts/d015/s008/landscape/candidate-v003.png",
+          "candidate_sha256": "bff34bcda31df56c64f577c6cd6e732aea5d8b71ef8de77f83868db5bf80e6f2",
+          "prompt_path": "artifacts/d015/s008/prompts/landscape-edit-v002.md",
+          "candidate_status": "Devahuti cheek sample median R−B 135 and reads warm brown. The scene shows one devotional offering and a path to the murti, but does not show the planned contrasting return path for attached action. Producer needs-fix for scene coverage.",
+          "native_dimensions": "1670x941"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion."
+        }
+      }
+    },
+    {
+      "n": 9,
+      "concept_id": "d015-s009",
+      "characters": [
+        "d015-kapila",
+        "d015-devahuti",
+        "sages"
+      ],
+      "reference_paths": [
+        "intake/D015/009.jpg"
+      ],
+      "reference_guidance": "The book-cover image identifies Kapila and Devahuti but depicts the teaching rather than the stanza's departure and Devahuti's liberation. Use only as cast context; follow canonical Sanskrit.",
+      "caption_anchor": "photo-captions.txt#9",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural departure and liberation",
+        "must_show": [
+          "Devahuti sits in peaceful meditation at the hermitage, visibly composed and free of worldly possessions. Kapila departs toward the north-east with a small group of distinct yogis; show their direction through the path and landscape, not rays or arrows.",
+          "Kapila has deep indigo-blue skin; Devahuti and sages have warm brown skin, red-minus-blue below 145. No two figures share fused contours."
+        ],
+        "composition": "Devahuti remains in the quiet foreground while Kapila and at most three separate ascetics recede along a path to the upper-right; leave clear space between every figure.",
+        "tone": "Liberating, peaceful, gently conclusive.",
+        "avoid": [
+          "No text or book-cover lettering.",
+          "No duplicate Kapila, fused ascetics, extra limbs/digits, orange skin, beams or shafts.",
+          "No glossy finish, metallic gold or outer border."
+        ]
+      },
+      "alt": "Devahuti attains freedom as Kapila departs with yogis",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose an independent full-bleed 16:9 scene; do not crop or extend another image.",
+          "candidate_version": "v003",
+          "candidate_path": "artifacts/d015/s009/landscape/candidate-v003.png",
+          "candidate_sha256": "0b31b8021fb857775d816d14ec3d2636d16ca69078882e70ee0372abf2ffcfdb",
+          "prompt_path": "artifacts/d015/s009/prompts/landscape-edit-v002.md",
+          "candidate_status": "Devahuti cheek sample median R−B 148, above the 145 ceiling and visibly orange. Her visible foot detail does not clearly show a fifth toe tip. Producer needs-fix.",
+          "native_dimensions": "1671x941"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion."
+        }
+      }
+    },
+    {
+      "n": 10,
+      "concept_id": "d015-s010",
+      "characters": [
+        "bhattathiri",
+        "guruvayurappan"
+      ],
+      "reference_paths": [
+        "intake/D015/010.jpg"
+      ],
+      "reference_guidance": "Caption #10 says devotion removes fear and suffering, matching the prayer's sense. The photo is a Kapila portrait and does not show Bhattathiri or Guruvayurappan; it is intentionally excluded from the ordered ImageGen references. Follow canonical Sanskrit and the shared Bhattathiri and Guruvayurappan contracts.",
+      "caption_anchor": "photo-captions.txt#10",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural prayer",
+        "must_show": [
+          "Older, clean-shaven Bhattathiri kneels or sits in prayer before Guruvayurappan, asking for firm devotion and relief from affliction. Keep Bhattathiri's shared cream Kerala dhoti, sacred thread, small dark tuft, age lines and sacred-ash forehead mark. Guruvayurappan follows the approved shared character identity with deep blue skin, yellow dhoti, red-orange shawl and restrained painted ochre ornaments. If shown in the contract's four-armed form, render exactly four attached arms and anatomically correct hands; otherwise a single two-armed murti is acceptable. Every visible open hand has a thumb plus four fingers.",
+          "Human skin remains warm brown and visibly brown, with skin-only patch median red-minus-blue 110–130 and below 145; divine skin is deep indigo-blue with blue-minus-red at least 40."
+        ],
+        "composition": "A clear landscape temple sanctum with full figures of the seated devotee and deity, no cropped feet or hands; an unadorned prayer lamp and simple flowers frame the devotional exchange.",
+        "tone": "Intimate, grateful prayer, peaceful and restrained.",
+        "avoid": [
+          "No Kapila figure, text, captions, signatures or logo.",
+          "No orange human skin, rays, beams or shafts.",
+          "No malformed or extra limbs/digits, fused bodies, heavy metallic shine or glossy skin."
+        ]
+      },
+      "alt": "Bhattathiri asks Guruvayurappan for steadfast devotion and relief",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose an independent full-bleed 16:9 scene; do not crop or extend another image.",
+          "candidate_version": "v003",
+          "candidate_path": "artifacts/d015/s010/landscape/candidate-v003.png",
+          "candidate_sha256": "88b793d4b0776d18e3389357100c4107669732d352fa64e5611a54457145af01",
+          "prompt_path": "artifacts/d015/s010/prompts/landscape-edit-v002.md",
+          "candidate_status": "Bhattathiri cheek patch median R−B 138 and upper-arm patch R−B 126; both read warm brown. In the enlarged anjali crop the thumbs overlap and are not independently countable. The visible foot has four discernible toe tips; the second foot is hidden under the dhoti. Producer needs-fix.",
+          "native_dimensions": "1672x941"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion."
+        }
+      }
+    }
+  ]
+}

@@ -558,6 +558,23 @@ for(const row of full62.rows){
 assert.ok(full62.rows[5].images.find(i=>i.role==='matte').inspectionLabel.includes('not art approval'));
 assert.equal((await feedback(req({...good,daskam:62,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400);
+const full15=data.chapters.find(c=>c.id===15);assert.ok(full15);assert.deepEqual(full15.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content15=JSON.parse(await fs.readFile(new URL('../../content/daskams/d015.json',import.meta.url)));
+const selected15=JSON.parse(await fs.readFile(new URL('../../art/batches/d015-comparison-v001.json',import.meta.url)));
+assert.equal(selected15.rows.length,10);assert.equal(selected15.review_status,'needs-review');assert.ok(full15.reviewNotice.toLowerCase().includes('unapproved'));
+for(const row of full15.rows){
+ assert.equal(row.commentarySource,`intake/D015/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,content15.stanzas.find(s=>s.n===row.n).commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected15.rows.find(r=>r.n===row.n);
+ for(const role of ['reference','matte'])assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ assert.equal(row.images.find(i=>i.role==='matte').inspectionStatus,'inspected');
+}
+assert.ok(full15.rows[4].images.find(i=>i.role==='matte').inspectionLabel.toLowerCase().includes('not art approval'));
+assert.equal((await feedback(req({...good,daskam:15,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:15,sloka:11}),env)).status,400);
+console.log('Passed: D015 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
+
 const full53=data.chapters.find(c=>c.id===53);assert.ok(full53);assert.deepEqual(full53.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content53=JSON.parse(await fs.readFile(new URL('../../content/daskams/d053.json',import.meta.url)));
 const selected53=JSON.parse(await fs.readFile(new URL('../../art/batches/d053-comparison-v015.json',import.meta.url)));
