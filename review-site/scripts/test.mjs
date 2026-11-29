@@ -500,7 +500,7 @@ for(const row of full54.rows){
   assert.equal(matte.inspectionStatus,'inspected');
   assert.equal(selected.independent_review.outcome,'pass');
   assert.equal(selected.independent_review.candidate_sha256,selected.matte.sha256);
-  assert.match(selected.independent_review.report,/^art\/reviews\/d054-targeted-independent-review-[a-z]+-v001\.md$/);
+  assert.match(selected.independent_review.report,/^art\/reviews\/(?:d054-targeted-independent-review-[a-z]+-v001|d054-independent-review-[ij]-v001)\.md$/);
  }
 }
 assert.equal(selected54.rows[6].matte.version,'v018');
