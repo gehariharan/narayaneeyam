@@ -584,6 +584,22 @@ translations are absent, and portrait compositions are paused. Upload only
 D014's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=14`
 before any serialized Worker deployment.
 
+## Dasakam 15
+
+D015 contains ten native landscape comparison rows, one per canonical stanza,
+each paired with its Facebook group reference picture and the unpadded caption
+key in `intake/D015/photo-captions.txt`; photo `006.jpg` is shared by S006–S008.
+The selected versions are pinned in `art/batches/d015-comparison-v005.json`, with
+attempt history in `art/batches/d015-candidate-versions-v006.json`. Independent
+review A (`art/reviews/d015-independent-review-a.md`) passes S006 v004 and S007
+v004 at their exact checksums. S002–S005 and S008–S010 are captain-accepted
+residuals with independent needs-fix findings, and S001 v010 is captain-accepted
+after review D found orange/copper Devahuti skin; all eight are labelled
+historical with their disclosed flaws. All candidates remain unapproved,
+portraits are paused, and publishing is not art approval. Upload only D015's
+WebP derivatives with `node review-site/scripts/upload.mjs --daskam=15` before
+any serialized Worker deployment.
+
 ## Dasakam 16
 
 D016 contains ten landscape comparison rows mapped to the ten numbered Facebook
