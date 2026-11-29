@@ -78,9 +78,9 @@ collection remains visible as historical review material, including unresolved
 defects and uncertainties; it is not a cleared final set. All new/revised
 selections must have passing inspection evidence, except the exact-checksum
 captain exceptions bound in `image-review.mjs` (the D030 S006 exception below and
-ten captain-accepted residuals: D051 S006 v016, D052 S003 v006 and S007 v004,
-D053 S003 v020, D054 S007 v018, D055 S003 v005 and S010 v011, D056 S002 v012,
-plus D052 S001 v017 and D053 S010 v013. Each pins
+eleven captain-accepted residuals: D051 S006 v016; D052 S001 v017, S003 v006,
+S007 v004 and S010 v010; D053 S003 v020 and S010 v013; D054 S007 v018;
+D055 S003 v005 and S010 v011; and D056 S002 v012. Each pins
 file, version, SHA-256 and plan SHA-256; a match is labelled historical with its
 decision id and disclosed flaw, never a clean pass or final approval, and any
 mismatch falls back to the normal checks. Run `npm test`,
