@@ -1,0 +1,22 @@
+# D051 S006 landscape candidate v010 producer review
+
+- Review time: 2026-11-27T22:46:26Z.
+- Exact candidate: `artifacts/d051/s006/landscape/candidate-v010.png`.
+- SHA-256: `d0f32086ebf4b10908f207a84962c77cdf659167672ab1a6aea45616f7bb8a44`.
+- Native dimensions: 1670x942 PNG.
+- Reference: `intake/D051/006.jpg`, SHA-256 `00831f67bdb1a61af004d937be630ea09f5364b588f46e6842b3b46d095655f6`.
+- Method: full native-resolution inspection plus focused crops of the serpent head and neck, Krishna's face and body, both open hands, boys' faces and limbs, Krishna's feet, cattle and the original photo.
+- Plan and character contracts inspected: `art/plans/d051.json`, `art/bible/series.json`, `art/bible/characters/krishna-vrindavan-youth/character.json`, `art/bible/characters/d046-cowherd-boys/character.json`, and `art/bible/characters/d051-aghasura/character.json`.
+- Contract SHA-256 values: plan `6f4407e9b26f8a27cf6727bbe5c7172c73838ae86de524481bbaa0c2acae9796`; series `cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa`; Krishna `bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d`; cowherd boys `72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496`; Aghasura `82803d614431d3ee0abba43124e81f4ed030fc3b0881a55847339a33eb8b9f0f`.
+- The full view shows one coherent serpent head, open mouth, neck and continuous body, with a cracked strain mark just behind the head; the neck is attached behind the head rather than beside the snout.
+- Krishna braces within the enlarged throat, while four distinct boys and two calves stand safely outside; the canonical action is clearer than in v009 and there is no gore.
+- Krishna now has a serene youthful face and ordinary lean youth proportions rather than the former grimace and bodybuilder build.
+- Krishna's two visible open hands each show four fingers and a thumb in enlarged crops; both feet show five toes. The boys have distinct faces, connected arms and legs, and visible separated toes; no duplicate or fused person is apparent.
+- Krishna skin-only 32x32 sample at (400,400) has median RGB 74,96,166, B-R 92, deep indigo-blue.
+- Four boy skin-only 32x32 sample medians are RGB 183,105,50 (R-B 133), 183,106,51 (R-B 132), 183,105,50 (R-B 133), and 181,103,48 (R-B 133).
+- The boy samples exceed the approximate R-B 120 guide and the exposed skin looks orange-copper rather than clearly brown; this is a contract deviation after the first directed repair.
+- The serpent palette remains orange-leaning ochre with dark-brown blotches and a cream belly, matte and without reflective highlights.
+- No text, signature, logo, watermark, beam, ray or shaft is visible.
+- Outcome: needs-fix on boy skin color; throat, neck and youthful-Krishna repairs are visible.
+- This is retained as the better of two directed S006 edits because its maximum boy-skin R-B sample is 133 versus 134 in v011; no more S006 generation is planned under the current two-edit cap.
+- Candidate remains unapproved and is pending targeted independent exact-checksum review of the disclosed skin deviation and repaired anatomy.

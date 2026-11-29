@@ -78,8 +78,9 @@ collection remains visible as historical review material, including unresolved
 defects and uncertainties; it is not a cleared final set. All new/revised
 selections must have passing inspection evidence, except the exact-checksum
 captain exceptions bound in `image-review.mjs` (the D030 S006 exception below and
-seven captain-accepted residuals: D051 S006 v016, D052 S003 v006 and S007 v004,
-D053 S003 v020, D054 S007 v018, D055 S003 v005 and D056 S002 v012). Each pins
+ten captain-accepted residuals: D051 S006 v016, D052 S003 v006 and S007 v004,
+D053 S003 v020, D054 S007 v018, D055 S003 v005 and S010 v011, D056 S002 v012,
+plus D052 S001 v017 and D053 S010 v013. Each pins
 file, version, SHA-256 and plan SHA-256; a match is labelled historical with its
 decision id and disclosed flaw, never a clean pass or final approval, and any
 mismatch falls back to the normal checks. Run `npm test`,
@@ -666,6 +667,10 @@ D049 contains ten stanza-mapped, checksum-pinned native landscape comparisons in
 
 With D049 added to current main alongside D030, D045, and D097, the selection union contains 51 chapters, 526 stanza rows, 1,071 review media inputs, and 532 generated selections (69 historical and 463 individually inspected).
 
+## Dasakam 54
+
+D054 contains ten native landscape comparison candidates in `art/batches/d054-comparison-v017.json`, one per canonical stanza, each paired with numbered intake photo 001–010 and its caption from `intake/D054/photo-captions.txt` and pinned by SHA-256 to the plan `art/plans/d054.json`. Selected versions are S001 v008, S002 v013, S003 v005, S004 v010, S005 v004, S006 v012, S007 v018, S008 v009, S009 v008 and S010 v012; the full candidate history is in `art/batches/d054-candidate-versions-v018.json`. Producer inspections are in `art/reviews/d054-s*-producer-review-*.md`. Independent review I (`art/reviews/d054-independent-review-i-v001.md`) passed S003, S004, S005, S006 and S009, review H (`art/reviews/d054-targeted-independent-review-h-v001.md`) passed S008, and review J (`art/reviews/d054-independent-review-j-v001.md`) passed S001, S002 and S010, each as an exact-checksum pass recorded in `art/reviews/visual-reviews.json`. S007 v018 is published as the captain-accepted exact-image exception `forehead-marks-call` (`art/reviews/d054-forehead-marks-call-a-v001.md`) with its residual faint orange forehead stroke disclosed; it has no independent exact-checksum pass and is labelled historical, not a clean pass. Other disclosed observations are kept in the batch review notice. Candidates remain unapproved and portraits are paused. Upload only D054 review derivatives with `node review-site/scripts/upload.mjs --daskam=54` before the serialized Worker deployment.
+
 ## Dasakam 44
 
 D044 contains ten landscape comparison rows matched to its ten numbered source
@@ -800,6 +805,22 @@ D046 has ten landscape candidates mapped sequentially to captioned photos 001–
 ## Dasakam 62
 
 D062 contains ten stanza-specific landscape comparisons mapped to the accepted captioned references. Selected candidate versions are checksum-pinned in `art/batches/d062-comparison-v001.json`; superseded candidates and native provenance remain in the local version inventory. Fresh independent exact-checksum reviews of all ten selected candidates are recorded in `art/reviews/visual-reviews.json` against the frozen plan and character contracts; producer reviews remain separate. S005 scout a raised an extra-elder concern, and scout c’s tie-break review confirmed exactly two seated Brahmin elders. S006 v003 visibly retains a pale orange U-shaped forehead mark on youthful Krishna; this known deviation is disclosed in the frozen plan and candidate notice. S005’s mountain visage is a symbolic face integrated into Govardhana, not a second bodily Krishna. Canonical Sanskrit and IAST are sourced from Stotra Nidhi. The supplied numbered captions are attributed commentary, and no sourced English verse translation was supplied. Candidates remain unapproved; portrait production is paused. Upload only D062 review derivatives with `node review-site/scripts/upload.mjs --daskam=62` before serialized Worker deployment.
+
+## Dasakam 56
+
+D056 contains ten native landscape comparison candidates in `art/batches/d056-comparison-v001.json`, one per canonical stanza, each paired with its caption-mapped numbered Facebook group photo from `intake/D056/` and pinned by SHA-256 to the plan `art/plans/d056.json`. Selected versions are S001 v012, S002 v012, S003 v011, S004 v005, S005 v006, S006 v007, S007 v003, S008 v003, S009 v008 and S010 v002; candidate history is in `art/batches/d056-candidate-versions-v001.json`. Independent reviews E and G (`art/reviews/d056-independent-review-e.md`, `art/reviews/d056-independent-review-g.md`) passed nine selected exact checksums, with per-image records in `art/reviews/visual-reviews.json`. S002 v012 has an independent needs-fix for a visible palm gap (`art/reviews/d056-independent-review-j.md`); captain decision d056-s2-call A publishes it as a clap in motion with the gap disclosed in the batch `review_notice`. Publishing is not art approval: candidates remain unapproved and portraits are paused. Upload only D056 review derivatives with `node review-site/scripts/upload.mjs --daskam=56` before serialized Worker deployment.
+
+## Dasakam 57
+
+D057 replaces its awaiting-painting card with eleven stanza-mapped landscape comparisons in `art/batches/d057-comparison-v005.json`; selected versions and exact hashes are pinned there, with attempt history in `art/batches/d057-candidate-versions-v005.json`. Fresh independent Review E passed all eleven selected exact checksums against the final frozen plan; the report and per-image records are `art/reviews/d057-independent-review-e-v001.md` and `art/reviews/visual-reviews.json`. Producer measurements and candidate histories remain versioned in `art/batches/` and `art/reviews/`. Photo #4 depicts tug-of-war while S004 uses paired carries within the same playful game episode; photo #6 is ambiguous about the back-carry and S006 follows the verse-led plan. The staged caption file is `intake/D057/photo-captions-2026-11-27.txt`; its #4 and #6 entries agree with the reference map. Photo/stanza mismatches for #2, #6, #7, #10 and #11 remain disclosed. S009’s fist contacts the crown/top of Pralamba’s head, while the Sanskrit-led plan leaves the impact location open; this non-gory choice is disclosed. Canonical Sanskrit and IAST remain separate from the verbatim numbered Facebook captions. Candidates remain unapproved and portraits are paused. Upload only D057 review derivatives after exact-byte release-bundle validation.
+
+## Dasakam 51
+
+D051 contains ten native landscape comparison candidates in `art/batches/d051-comparison-v018.json`, one per canonical stanza, each paired with its numbered Facebook group reference picture and caption from `intake/D051/photo-captions.txt` and pinned by SHA-256 to the plan `art/plans/d051.json`. Selected versions are S001 v006, S002 v009, S003 v003, S004 v014, S005 v004, S006 v016, S007 v005, S008 v003, S009 v004 and S010 v007; attempt history is in `art/batches/d051-candidate-versions-v023.json`. Independent review G (`art/reviews/d051-independent-review-g-v001.md`) passed S001–S004 and S007–S010, and review H (`art/reviews/d051-independent-review-h-v001.md`) passed S005 v004. S006 v016 is published as the captain-accepted residual `d051-s6-call` (a small ochre forehead stroke on Krishna) and is labelled historical, not a clean pass. Candidates remain unapproved and portraits are paused. Upload only D051 review derivatives with `node review-site/scripts/upload.mjs --daskam=51` before the Worker deployment.
+
+## Dasakam 53
+
+D053 contains ten native landscape comparison candidates in `art/batches/d053-comparison-v015.json`, one per canonical stanza, each paired with its numbered Facebook group reference picture and caption from `intake/D053/photo-captions.txt` and pinned by SHA-256 to the plan `art/plans/d053.json`. Selected versions are S001 v008, S002 v007, S003 v020, S004 v016, S005 v008, S006 v005, S007 v012, S008 v011, S009 v007 and S010 v013; attempt history is in `art/batches/d053-candidate-versions-v015.json`. Independent review E (`art/reviews/d053-independent-review-e-v001.md`) passed S001, S002 and S004–S009 as exact-checksum passes recorded in `art/reviews/visual-reviews.json`. S003 v020 (captain decision `forehead-marks-call`, faint companion forehead mark) and S010 v013 (captain decision `d053-s10-last-call`, one four-toed foot on each brother and warm-orange skin, needs-fix in independent review G) are published as captain-accepted residuals and labelled historical, not clean passes. Unselected S010 v015 and its review H findings stay as history. Other disclosed observations are kept in the batch review notice. Candidates remain unapproved and portraits are paused. Upload only D053 review derivatives with `node review-site/scripts/upload.mjs --daskam=53` before the Worker deployment.
 
 ## Dasakam 63
 
