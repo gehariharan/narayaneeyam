@@ -582,6 +582,20 @@ translations are absent, and portrait compositions are paused. Upload only
 D014's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=14`
 before any serialized Worker deployment.
 
+## Dasakam 16
+
+D016 contains ten landscape comparison rows mapped to the ten numbered Facebook
+reference photos and unpadded caption keys. The selected versions are pinned in
+`art/batches/d016-comparison-v005.json`; independent review A passes S002–S007
+at their exact checksums. S001 v005, S008 v004, S009 v005 and S010 v003 are
+captain-accepted producer needs-fix residuals, labelled historical with their
+measured findings. S007 v004 remains in candidate history and is not shown as
+an alternate because it has no exact-checksum independent review. All candidates
+remain unapproved, portraits are paused, and publication is not art approval.
+Upload only D016's WebP derivatives with
+`node review-site/scripts/upload.mjs --daskam=16` before any serialized Worker
+deployment.
+
 ## Dasakam 27
 
 D027 contains eleven caption-mapped landscape candidates in `art/batches/d027-comparison-v001.json`, linked to the eleven canonical stanzas and the selected lead reference for each. The eighteen supplied photos include alternates and text/UI extras, preserved in intake with their mapping and checksums; photo number is not stanza number. The comparison remains unapproved review material, and publication does not change the approval manifest. Upload only D027's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=27` before any serialized Worker deployment. With D027 added, the union holds 29 chapters, 300 stanza rows, 613 review media inputs and 306 selected generated images.

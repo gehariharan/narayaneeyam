@@ -285,7 +285,7 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(labels.length - historicalLabels.length, 541);
+  assert.equal(labels.length - historicalLabels.length, 547);
   const d097 = selectedImages(batches).filter(image => image.chapter === 97).map(image => reviewFor(validation, image));
   assert.equal(d097.length, 10);
   assert.ok(d097.every(item => item.status === 'inspected' && item.label.includes('not art approval')));
@@ -822,7 +822,7 @@ test('D063 comparison binds ten numbered captions, frozen native landscapes, and
   }
 });
 
-test('release union with main retains expected review dataset counts with D030, D039, D041, D045, D046, D047, D048, D049, D050, D052, D053, D055, D056, D057, D062, D063, D064, D094, D095, D097, D100, Dasakam 65, D072 and other production chapters', async () => {
+test('release union with main retains expected review dataset counts with D016, D030, D039, D041, D045, D046, D047, D048, D049, D050, D052, D053, D055, D056, D057, D062, D063, D064, D094, D095, D097, D100, Dasakam 65, D072 and other production chapters', async () => {
   const root = fileURLToPath(new URL('..', import.meta.url));
   const batches = await loadSelections(root);
   const rowCount = batches.reduce((count, batch) => count + batch.rows.length, 0);
@@ -849,11 +849,11 @@ test('release union with main retains expected review dataset counts with D030, 
   assert.equal(batches.find(batch => batch.daskam_id === 50)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 55)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 98)?.rows.length, 11);
-  assert.equal(batches.length, 60);
-  assert.equal(rowCount, 617);
-  assert.equal(mediaInputCount, 1252);
-  assert.equal(selectedImages(batches).length, 623);
-  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 62, 63, 64, 65, 66, 67, 72, 94, 95, 96, 97, 98, 99, 100]));
+  assert.equal(batches.length, 61);
+  assert.equal(rowCount, 627);
+  assert.equal(mediaInputCount, 1272);
+  assert.equal(selectedImages(batches).length, 633);
+  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 62, 63, 64, 65, 66, 67, 72, 94, 95, 96, 97, 98, 99, 100]));
 });
 
 test('art approval accepts a passing exact review recorded for a visible alternate, and any failing exact review blocks', async t => {
