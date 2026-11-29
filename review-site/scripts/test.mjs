@@ -56,6 +56,26 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: ${chapter}\\/${sloka}\\/matte\\/${version}`));
   }
+  const newlyAcceptedResiduals=[
+   [15,2,'artifacts/d015/s002/landscape/candidate-v004.png','v004','9f7b579d5887f606886500d96fbd8b31b13243fb6013477d3a3436592f496b13','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call',"Devahuti's skin reads orange"],
+   [15,3,'artifacts/d015/s003/landscape/candidate-v004.png','v004','60a0332aaaf3ce7f218e0c2839fe15ac60f48bd59d04c0f5ccb33639b9ce6801','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call',"Devahuti's skin reads orange"],
+   [15,4,'artifacts/d015/s004/landscape/candidate-v004.png','v004','530f718d9fb5218c4fd87f899018a897b5c452b0f41560b9fc5488e7d1228858','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call',"Devahuti's skin reads copper; Vishnu wears a tall tiered crown and a white/red forehead mark; Devahuti's joined thumbs overlap"],
+   [15,5,'artifacts/d015/s005/landscape/candidate-v003.png','v003','ba418b044289095405e31ae080b3c882079f3883737dfe9cacd66129dea470ff','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call','Krishna wears a tall tiered crown'],
+   [15,8,'artifacts/d015/s008/landscape/candidate-v003.png','v003','bff34bcda31df56c64f577c6cd6e732aea5d8b71ef8de77f83868db5bf80e6f2','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call','the planned return path is missing and Krishna wears a tall tiered crown'],
+   [15,9,'artifacts/d015/s009/landscape/candidate-v003.png','v003','0b31b8021fb857775d816d14ec3d2636d16ca69078882e70ee0372abf2ffcfdb','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call',"Devahuti's skin reads orange/copper and she wears a bindi"],
+   [15,10,'artifacts/d015/s010/landscape/candidate-v003.png','v003','88b793d4b0776d18e3389357100c4107669732d352fa64e5611a54457145af01','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call','Krishna has a small pale fleck below his U namam and wears a tall tiered crown'],
+   [18,9,'artifacts/d018/s009/landscape/candidate-v004.png','v004','b73ee1c0b7b9a9acf4b3d22882848eff7db33c15029baa48ed92dc692e03d5e2','1832aedf45a96666a3657a55b71c9646b382636b724827a5b364b064bd5b959a','skin-forehead-standing-rule-20261129',"Prthu's bare upper arm reads red-copper"],
+   [18,10,'artifacts/d018/s010/landscape/candidate-v004.png','v004','869c3667491400c8b2705ae8a57eab2321ef46763127111e629549573b61ba57','1832aedf45a96666a3657a55b71c9646b382636b724827a5b364b064bd5b959a','skin-forehead-standing-rule-20261129',"a pale-gold vertical stroke on Prthu's forehead"]
+  ];
+  for(const [chapter,sloka,file,version,sha256,plan_sha256,decision_id,flaw] of newlyAcceptedResiduals){
+   const fixture={daskam_id:chapter,plan_sha256,rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: ${chapter}\\/${sloka}\\/matte\\/${version}`));
+  }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
 // Test source import with the generated data replaced so Node requires no JSON import attribute.
