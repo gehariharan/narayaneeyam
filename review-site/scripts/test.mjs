@@ -657,7 +657,7 @@ assert.deepEqual(selected17.rows[4].references.map(r=>r.file),['intake/D017/005.
 assert.deepEqual(selected17.rows[5].references.map(r=>r.file),['intake/D017/005-2.jpg','intake/D017/006.jpg']);
 assert.deepEqual(selected17.rows[9].references.map(r=>r.file),['intake/D017/010.jpg','intake/D017/010-2.jpg']);
 for(const row of full17.rows){
- assert.equal(row.commentarySource,`intake/D017/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentarySource,`content/sources/d017/photo-captions.txt#${row.n}`);
  assert.equal(row.commentary,content17.stanzas.find(s=>s.n===row.n).commentary_en);
  const selected=selected17.rows.find(r=>r.n===row.n);assert.ok(selected);
  const references=selected.references||[selected.reference];
