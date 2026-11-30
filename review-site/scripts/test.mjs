@@ -721,7 +721,7 @@ console.log('Passed: D062 has ten caption-mapped, exact-hash reference/candidate
 
 const full22=data.chapters.find(c=>c.id===22);assert.ok(full22);assert.deepEqual(full22.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 const content22=JSON.parse(await fs.readFile(new URL('../../content/daskams/d022.json',import.meta.url)));
-const selected22=JSON.parse(await fs.readFile(new URL('../../art/batches/d022-comparison-v003.json',import.meta.url)));
+const selected22=JSON.parse(await fs.readFile(new URL('../../art/batches/d022-comparison-v004.json',import.meta.url)));
 const provenance22=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected22.rows.length,11);assert.equal(selected22.review_status,'needs-review');assert.ok(full22.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full22.reviewNotice.toLowerCase().includes('publishing does not approve artwork'));
 for(const row of full22.rows){
@@ -730,7 +730,7 @@ for(const row of full22.rows){
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  for(const role of ['reference','matte'])assert.equal(provenance22.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
  const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);
- if([2,6,7,9].includes(row.n)){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));}
+ if([2,4,6,7,9].includes(row.n)){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));}
  else assert.equal(matte.inspectionStatus,'inspected');
 }
 for(const n of [6,7,9])assert.equal(selected22.rows.find(r=>r.n===n).reference.label,'No applicable photo reference');
