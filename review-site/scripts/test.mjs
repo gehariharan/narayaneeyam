@@ -719,6 +719,26 @@ console.log('Passed: D053 has ten caption-mapped, exact-hash reference/candidate
 
 console.log('Passed: D062 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
 
+const full22=data.chapters.find(c=>c.id===22);assert.ok(full22);assert.deepEqual(full22.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
+const content22=JSON.parse(await fs.readFile(new URL('../../content/daskams/d022.json',import.meta.url)));
+const selected22=JSON.parse(await fs.readFile(new URL('../../art/batches/d022-comparison-v002.json',import.meta.url)));
+const provenance22=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+assert.equal(selected22.rows.length,11);assert.equal(selected22.review_status,'needs-review');assert.ok(full22.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full22.reviewNotice.toLowerCase().includes('publishing does not approve artwork'));
+for(const row of full22.rows){
+ const stanza=content22.stanzas.find(s=>s.n===row.n);const selected=selected22.rows.find(r=>r.n===row.n);assert.ok(selected);
+ assert.equal(row.commentarySource,`intake/D022/photo-captions.txt#${row.n}`);assert.equal(row.commentary,stanza.commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ for(const role of ['reference','matte'])assert.equal(provenance22.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);
+ if([2,7,9].includes(row.n)){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));}
+ else assert.equal(matte.inspectionStatus,'inspected');
+}
+for(const n of [6,7,9])assert.equal(selected22.rows.find(r=>r.n===n).reference.label,'No applicable photo reference');
+for(const n of [3,8,11])assert.ok(selected22.rows.find(r=>r.n===n).reference.label.toLowerCase().includes('mismatched context photo'));
+assert.equal((await feedback(req({...good,daskam:22,sloka:11}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:22,sloka:12}),env)).status,400);
+console.log('Passed: D022 has eleven caption-mapped, exact-hash unapproved landscape comparisons, provenance-backed references, disclosed residuals, and stanza-bounded feedback.');
+
 const full16=data.chapters.find(c=>c.id===16);assert.ok(full16);assert.deepEqual(full16.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content16=JSON.parse(await fs.readFile(new URL('../../content/daskams/d016.json',import.meta.url)));
 const selected16=JSON.parse(await fs.readFile(new URL('../../art/batches/d016-comparison-v005.json',import.meta.url)));
