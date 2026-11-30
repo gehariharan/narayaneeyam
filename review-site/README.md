@@ -78,7 +78,7 @@ collection remains visible as historical review material, including unresolved
 defects and uncertainties; it is not a cleared final set. All new/revised
 selections must have passing inspection evidence, except the exact-checksum
 captain exceptions bound in `image-review.mjs` (the D030 S006 exception below and
-forty-three captain-accepted residuals: D016 S001 v005, S008 v004, S009 v005,
+forty-eight captain-accepted residuals: D016 S001 v005, S008 v004, S009 v005,
 S010 v003; D017 S001 v006, S002 v006, S005 v005, S006 v003, S007 v003,
 S008 v005 and S010 v003; D051 S006 v016; D052 S001 v017, S003 v006, S007 v004 and S010 v010;
 D053 S003 v020 and S010 v013; D054 S007 v018; D055 S003 v005 and S010 v011;
@@ -86,7 +86,7 @@ D056 S002 v012; D094 S004 v005; D015 S002 v004, S003 v004, S004 v004,
 S005 v003, S008 v003, S009 v003 and S010 v003; and D018 S009 v004 and
 S010 v004; D015 S001 v010 and D018 S008 v003; D018 S005 v006; D019 S007 v004,
 S005 v006, S009 v005 and S010 v004; D020 S001 v005 and S004 v006; and D021 S005 v004
-and S012 v004. Each pins
+and S012 v004; D022 S002 v004, S004 v005, S006 v002, S007 v003 and S009 v004. Each pins
 file, version, SHA-256 and plan SHA-256; a match is labelled historical with its
 decision id and disclosed flaw, never a clean pass or final approval, and any
 mismatch falls back to the normal checks. Run `npm test`,
@@ -632,6 +632,14 @@ D017 contains eleven landscape comparison rows, one per canonical stanza, in `ar
 ## Dasakam 18
 
 D018 contains ten landscape comparison rows, one per canonical stanza, in `art/batches/d018-comparison-v001.json`, mapped to the numbered Facebook reference photos (with second photos `004-2`, `005-2`, `007-2` and `008-2`) and unpadded caption keys from `intake/D018/photo-captions.txt`. The batch owns the selected versions, exact checksums, review notice and disclosed residuals. Independent exact-checksum review B passed S001–S004, S006 and S007, and review C passed S010 v006. S005 v006, S008 v003 and S009 v004 are captain-accepted residuals, labelled historical with their disclosed flaws. The chapter remains unapproved; publishing is not art approval. Portraits are paused. Upload only D018's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=18` before any serialized Worker deployment.
+
+## Dasakam 19
+
+D019 contains ten native landscape comparison rows, one per canonical stanza, in `art/batches/d019-comparison-v003.json`, mapped to the numbered Facebook reference photos (with second photos `003-2` and `009-2`) and unpadded caption keys from `intake/D019/photo-captions.txt` and pinned to the plan `art/plans/d019.json`. The batch owns the selected versions, exact checksums, review notice and disclosed residuals; independent exact-checksum reports are in `art/reviews/d019-independent-review-*-v001.md`. Review A passed S001–S004, review B passed S006 v005, and review C passed S008 v006. S005 v006, S007 v004, S009 v005 and S010 v004 are captain-accepted residuals, labelled historical with their disclosed flaws. The chapter remains unapproved; publishing is not art approval. Portraits are paused. Upload only D019's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=19` before any serialized Worker deployment.
+
+## Dasakam 20
+
+D020 contains ten native landscape comparison rows, one per canonical stanza, in `art/batches/d020-comparison-v006.json`, each paired by SHA-256 with numbered source photo 001–010 and its unpadded caption key from `intake/D020/photo-captions.txt` and pinned to the plan `art/plans/d020.json`. The batch owns the selected versions, exact checksums, review notice and disclosed residuals; independent exact-checksum reports are in `art/reviews/d020-review-*-independent-report-v001.md`. S001 v005 and S004 v006 are captain-accepted residuals, labelled historical with their disclosed flaws; the other eight pass. The chapter remains unapproved; publishing is not art approval. Portraits are paused. Upload only D020's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=20` before any serialized Worker deployment.
 
 ## Dasakam 21
 

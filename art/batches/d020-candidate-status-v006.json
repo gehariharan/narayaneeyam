@@ -1,0 +1,646 @@
+{
+  "schema_version": 1,
+  "daskam_id": 20,
+  "plan_sha256": "52744e444ae4cf1debd0e8f10e85cc0751b12996e382d1445c208b13988bbc41",
+  "reference_map_sha256": "ff091edf2621057d0d7b810622de6522b2b064a35f5de487ba6a49a83f989e21",
+  "approval_status": "unapproved",
+  "independent_review_status": "Independent review C exact-checksum verdict for S004 v006 is needs-fix: parents do not clearly depart toward the hermitage. Per Firstmate direction, v006 is selected for unapproved comparison with that flaw labelled; no further generation is authorized. S001 v005 remains selected with its accepted skin residual disclosed. S002, S005 and S007 v005 passed review B; five unchanged exact-checksum passes remain. All art remains unapproved.",
+  "stanzas": [
+    {
+      "n": 1,
+      "version": "v005",
+      "file": "artifacts/d020/s001/landscape/candidate-v005.png",
+      "sha256": "7d6a2d2d67fdf93a06b18007deabb22056cc3cb32f4b420517eeb7224aeb69ec",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "needs-fix",
+      "inspected_at": "2026-11-29T15:41:51Z",
+      "characters": [
+        "d020-nabhi",
+        "d027-vishnu",
+        "sages"
+      ],
+      "observation": "Independent review B identifies one remaining flaw: Nabhi skin crop x=380–394,y=535–549 median RGB (204,111,50), R−B 154, visibly orange/copper above the cap. The feather is gone. Standing rule accepts this skin-only residual for unapproved comparison. Producer notes had separately recorded a forehead mark; review B does not classify a forehead defect.",
+      "producer_report": "art/reviews/d020-s001-landscape-v005-producer-v002.md",
+      "producer_report_sha256": "5ab196dbdbbfe093f2ef0a597251a078ee3be41daadc9fd538fc187a5cf6777c",
+      "compared_reference_paths": [
+        "intake/D020/001.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "left sage",
+          "roi": "ROI 10x10+145+345",
+          "median_rgb": [
+            184,
+            102,
+            46
+          ],
+          "red_minus_blue": 138
+        },
+        {
+          "figure": "Nabhi cheek",
+          "roi": "ROI 10x10+390+365",
+          "median_rgb": [
+            196,
+            110,
+            50
+          ],
+          "red_minus_blue": 146
+        },
+        {
+          "figure": "center sage chest",
+          "roi": "ROI 10x10+540+500",
+          "median_rgb": [
+            175,
+            93,
+            41
+          ],
+          "red_minus_blue": 134
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d020.json",
+          "sha256": "52744e444ae4cf1debd0e8f10e85cc0751b12996e382d1445c208b13988bbc41"
+        },
+        {
+          "path": "art/bible/characters/d020-nabhi/character.json",
+          "sha256": "69ef7df0974cb9f103271a7600d82c3d34046c0131e8347983e4f67493f09f5e"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        }
+      ],
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Firstmate-dispatched independent reviewer (d020-review-b)",
+        "inspected_at": "2026-11-29T16:11:47Z",
+        "report": "art/reviews/d020-review-b-independent-report-v001.md",
+        "report_sha256": "753b05e31424cc74dd131a200878799cf6da35ccbf73890e01d8c8ee967b15d1",
+        "candidate_sha256": "7d6a2d2d67fdf93a06b18007deabb22056cc3cb32f4b420517eeb7224aeb69ec"
+      },
+      "selection_status": "Standing-rule accepted residual, selected for unapproved comparison",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison",
+        "plan_sha256": "52744e444ae4cf1debd0e8f10e85cc0751b12996e382d1445c208b13988bbc41",
+        "file": "artifacts/d020/s001/landscape/candidate-v005.png",
+        "sha256": "7d6a2d2d67fdf93a06b18007deabb22056cc3cb32f4b420517eeb7224aeb69ec",
+        "residual": "Nabhi skin crop R−B 154 visibly orange/copper"
+      }
+    },
+    {
+      "n": 2,
+      "version": "v005",
+      "file": "artifacts/d020/s002/landscape/candidate-v005.png",
+      "sha256": "d46d3f7e4bade4478c0e41c28b8c277e080eb2a4831776589b39caeb863e0ea3",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "pass",
+      "inspected_at": "2026-11-29T15:42:09Z",
+      "characters": [
+        "d020-nabhi",
+        "d020-merudevi",
+        "d027-vishnu",
+        "sages"
+      ],
+      "observation": "Independent review B passes the exact v005 checksum. The forehead and previous orange-skin concerns are fixed; Merudevi cheek RGB (179,103,50), R−B 129 reads warm brown.",
+      "producer_report": "art/reviews/d020-s002-landscape-v005-producer-v002.md",
+      "producer_report_sha256": "0710ef783542b0d0d911298095c4979e403906285d04b3088411982e4f8dc08e",
+      "compared_reference_paths": [
+        "intake/D020/002.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Merudevi cheek",
+          "roi": "ROI 10x10+260+410",
+          "median_rgb": [
+            176,
+            101,
+            48
+          ],
+          "red_minus_blue": 128
+        },
+        {
+          "figure": "Nabhi cheek",
+          "roi": "ROI 10x10+450+400",
+          "median_rgb": [
+            178,
+            103,
+            50
+          ],
+          "red_minus_blue": 128
+        },
+        {
+          "figure": "right sage cheek",
+          "roi": "ROI 10x10+1510+420",
+          "median_rgb": [
+            169,
+            100,
+            49
+          ],
+          "red_minus_blue": 120
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d020.json",
+          "sha256": "52744e444ae4cf1debd0e8f10e85cc0751b12996e382d1445c208b13988bbc41"
+        },
+        {
+          "path": "art/bible/characters/d020-nabhi/character.json",
+          "sha256": "69ef7df0974cb9f103271a7600d82c3d34046c0131e8347983e4f67493f09f5e"
+        },
+        {
+          "path": "art/bible/characters/d020-merudevi/character.json",
+          "sha256": "da3e8efeb0c9108b52a567197035a6d9d22306f9b27542b5b7d3d0e5a77359ab"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        }
+      ],
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (d020-review-b)",
+        "inspected_at": "2026-11-29T16:11:47Z",
+        "report": "art/reviews/d020-review-b-independent-report-v001.md",
+        "report_sha256": "753b05e31424cc74dd131a200878799cf6da35ccbf73890e01d8c8ee967b15d1",
+        "candidate_sha256": "d46d3f7e4bade4478c0e41c28b8c277e080eb2a4831776589b39caeb863e0ea3"
+      },
+      "selection_status": "Selected for unapproved comparison"
+    },
+    {
+      "n": 3,
+      "version": "v004",
+      "file": "artifacts/d020/s003/landscape/candidate-v004.png",
+      "sha256": "114deb361791783b68e1bd0a1ff36c6548c456c8f34b42a29754632b06d1bc0b",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "pass",
+      "inspected_at": "2026-11-29T14:51:20Z",
+      "characters": [
+        "d020-rishabha",
+        "d020-nabhi",
+        "d020-merudevi"
+      ],
+      "observation": "Producer pass: Native and enlarged views show one fully swaddled newborn with only its deep-indigo face visible, held by Merudevi beside Nabhi. Parents are distinct; visible hands meet the swaddle without fused bodies. Infant feet/body are covered, so toe count is not applicable. Skin-only 10×10 face patches: Nabhi RGB (184,109,65), R−B 119; Merudevi (175,104,61), 114; both read warm brown. No duplicate infant, extra limb, text, logo, watermark, beam or ray.",
+      "producer_report": "art/reviews/d020-s003-landscape-v004-producer-v001.md",
+      "producer_report_sha256": "04d7a178f5ed9353802d7b64c436631e015ba63a090938588cefdb3ccd8fe3d7",
+      "compared_reference_paths": [
+        "intake/D020/003.jpg",
+        "intake/D020/003-2.jpg"
+      ],
+      "approval_status": "unapproved",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (d020-review-a)",
+        "inspected_at": "2026-11-29T15:09:28Z",
+        "report_sha256": null
+      }
+    },
+    {
+      "n": 4,
+      "version": "v006",
+      "file": "artifacts/d020/s004/landscape/candidate-v006.png",
+      "sha256": "f08a51b85fc7801e172e6da922da52056a3e24182be5022065d687fc9d48915e",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "needs-fix",
+      "inspected_at": "2026-11-29T19:29:12Z",
+      "characters": [
+        "d020-rishabha",
+        "d020-nabhi",
+        "d020-merudevi"
+      ],
+      "observation": "The native image shows Nabhi visibly passing a royal staff to a two-armed blue Rishabha; Merudevi stands beside Nabhi. A tree-lined path and hermitage are present at the right, and no one is duplicated. In the full image the couple still face Rishabha rather than clearly turning toward the forest, so their retirement cue is uncertain. Rishabha has a bare forehead, no peacock feather and cream/muted-saffron royal clothing. The open offering hand has a thumb plus four fingers; both staff-grip hands remain attached. The forward-facing Rishabha foot shows five clear toe forms; his side-on foot shows three distinct toe contours and remaining toes are not countable. The human feet are partly covered by cloth. Skin patches exceed the cap: Nabhi upper arm 15x15+390+290 RGB (213,118,51), R−B 162; Merudevi face 15x15+225+200 RGB (196,111,50), R−B 146; Merudevi upper arm 15x15+145+400 RGB (200,113,54), R−B 146. These read orange/copper. Rishabha face 15x15+890+170 RGB (83,112,169), B−R 86, deep indigo. No readable text, signature, logo, watermark, beams or rays.",
+      "producer_report": "art/reviews/d020-s004-landscape-v006-producer-v001.md",
+      "producer_report_sha256": "32966c1e6b9dffa6022fac5036f70984faa92a1deda7dc5927ce84a31b82765f",
+      "compared_reference_paths": [
+        "intake/D020/004.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Nabhi upper arm",
+          "roi": "15x15+390+290",
+          "median_rgb": [
+            213,
+            118,
+            51
+          ],
+          "red_minus_blue": 162
+        },
+        {
+          "figure": "Merudevi face",
+          "roi": "15x15+225+200",
+          "median_rgb": [
+            196,
+            111,
+            50
+          ],
+          "red_minus_blue": 146
+        },
+        {
+          "figure": "Merudevi upper arm",
+          "roi": "15x15+145+400",
+          "median_rgb": [
+            200,
+            113,
+            54
+          ],
+          "red_minus_blue": 146
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d020.json",
+          "sha256": "52744e444ae4cf1debd0e8f10e85cc0751b12996e382d1445c208b13988bbc41"
+        },
+        {
+          "path": "art/bible/characters/d020-rishabha/character.json",
+          "sha256": "aaba5abd885044afa45f517802f93b25100f95e07b1a7483fe057dfb51489e4f"
+        },
+        {
+          "path": "art/bible/characters/d020-nabhi/character.json",
+          "sha256": "69ef7df0974cb9f103271a7600d82c3d34046c0131e8347983e4f67493f09f5e"
+        },
+        {
+          "path": "art/bible/characters/d020-merudevi/character.json",
+          "sha256": "da3e8efeb0c9108b52a567197035a6d9d22306f9b27542b5b7d3d0e5a77359ab"
+        }
+      ],
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Firstmate-dispatched independent reviewer (d020-review-c)",
+        "inspected_at": "2026-11-29T19:38:04Z",
+        "report": "art/reviews/d020-review-c-independent-report-v001.md",
+        "report_sha256": "c9d303c20ffbdae9a35caf7c56d34093133fef47bf7eb78e78475f42c47ba921",
+        "candidate_sha256": "f08a51b85fc7801e172e6da922da52056a3e24182be5022065d687fc9d48915e"
+      },
+      "selection_status": "Selected for unapproved comparison by Firstmate direction with the departure flaw labelled; no further generation authorized",
+      "captain_decision_status": {
+        "status": "accepted for unapproved comparison with residual labelled",
+        "file": "artifacts/d020/s004/landscape/candidate-v006.png",
+        "sha256": "f08a51b85fc7801e172e6da922da52056a3e24182be5022065d687fc9d48915e",
+        "plan_sha256": "52744e444ae4cf1debd0e8f10e85cc0751b12996e382d1445c208b13988bbc41",
+        "residual": "The staff handover is clear, but Nabhi and Merudevi remain facing Rishabha and are not shown turning or stepping toward the forest hermitage. Independent report also records orange/copper cheek skin (Merudevi R−B 139; Nabhi R−B 153) and a pale vertical streak on Rishabha’s forehead; the standing rule accepts skin and forehead residuals for unapproved comparison."
+      }
+    },
+    {
+      "n": 5,
+      "version": "v005",
+      "file": "artifacts/d020/s005/landscape/candidate-v005.png",
+      "sha256": "b3015974c35af430a9cba9605c85552bd545bafecd77cff2e35816fc4d362169",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "needs-fix",
+      "inspected_at": "2026-11-29T15:42:47Z",
+      "characters": [
+        "d020-rishabha",
+        "indra"
+      ],
+      "observation": "Independent review B passes the exact v005 checksum. The target forward-facing foot has five clearly formed toes; the side-on foot has natural toe occlusion. Indra skin crop RGB (185,111,58), R−B 127 reads warm brown.",
+      "producer_report": "art/reviews/d020-s005-landscape-v005-producer-v002.md",
+      "producer_report_sha256": "5e9bcb9a8b6137a348209e3ef43a7a5e5d4fbbd20f250ba64b3c74934d4e5f9d",
+      "compared_reference_paths": [
+        "intake/D020/005.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Indra cheek",
+          "roi": "ROI 10x10+320+80",
+          "median_rgb": [
+            187,
+            112,
+            59
+          ],
+          "red_minus_blue": 128
+        },
+        {
+          "figure": "woman cheek",
+          "roi": "ROI 10x10+500+670",
+          "median_rgb": [
+            178,
+            106,
+            50
+          ],
+          "red_minus_blue": 128
+        },
+        {
+          "figure": "worshipper 1 chest",
+          "roi": "ROI 10x10+70+700",
+          "median_rgb": [
+            181,
+            104,
+            50
+          ],
+          "red_minus_blue": 131
+        },
+        {
+          "figure": "worshipper 2 chest",
+          "roi": "ROI 10x10+290+720",
+          "median_rgb": [
+            181,
+            107,
+            54
+          ],
+          "red_minus_blue": 127
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d020.json",
+          "sha256": "52744e444ae4cf1debd0e8f10e85cc0751b12996e382d1445c208b13988bbc41"
+        },
+        {
+          "path": "art/bible/characters/d020-rishabha/character.json",
+          "sha256": "aaba5abd885044afa45f517802f93b25100f95e07b1a7483fe057dfb51489e4f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        }
+      ],
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (d020-review-b)",
+        "inspected_at": "2026-11-29T16:11:47Z",
+        "report": "art/reviews/d020-review-b-independent-report-v001.md",
+        "report_sha256": "753b05e31424cc74dd131a200878799cf6da35ccbf73890e01d8c8ee967b15d1",
+        "candidate_sha256": "b3015974c35af430a9cba9605c85552bd545bafecd77cff2e35816fc4d362169"
+      },
+      "selection_status": "Selected for unapproved comparison"
+    },
+    {
+      "n": 6,
+      "version": "v004",
+      "file": "artifacts/d020/s006/landscape/candidate-v004.png",
+      "sha256": "a5256ba9640ba45f99fbb27b0747240d6fae56bbaf40ae9f6613ba42255c5633",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "needs-fix",
+      "inspected_at": "2026-11-29T14:51:23Z",
+      "characters": [
+        "d020-rishabha",
+        "d020-jayanti",
+        "d020-bharata",
+        "d020-rishabha-sons",
+        "indra"
+      ],
+      "observation": "Producer needs-fix: Native and close views show one couple, one infant and four distinguishable sons; Rishabha has two attached arms and the family remains separate. Indra’s hands/feet attach; infant hand and leg are connected. Skin-only 10×10 medians: Indra RGB (207,118,61), R−B 146; Jayanti (216,119,67), 149. Both read orange/copper and Jayanti exceeds the 145 ceiling, a residual after two localized edits and one fresh generation. No fused bodies, duplicate Jayanti, text, logo, watermark, beam or ray.",
+      "producer_report": "art/reviews/d020-s006-landscape-v004-producer-v001.md",
+      "producer_report_sha256": "871d4a8c6506465d14531a666fabc94e85984154faba4faa6cbe32e66b7c2ad5",
+      "compared_reference_paths": [
+        "intake/D020/006.jpg",
+        "intake/D020/006-2.jpg"
+      ],
+      "approval_status": "unapproved",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (d020-review-a)",
+        "inspected_at": "2026-11-29T15:09:45Z",
+        "report_sha256": null
+      }
+    },
+    {
+      "n": 7,
+      "version": "v005",
+      "file": "artifacts/d020/s007/landscape/candidate-v005.png",
+      "sha256": "8c4a7ee6f9f21907637ce58c4cfcab3e27ab4745bbb7e58833174634ed4a62ce",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "needs-fix",
+      "inspected_at": "2026-11-29T15:51:41Z",
+      "characters": [
+        "d020-bharata",
+        "d020-rishabha-sons",
+        "brahmins",
+        "sages"
+      ],
+      "observation": "Independent review B passes the exact v005 checksum under the directed skin-residual exception. Bharata crop RGB (215,129,66), R−B 149; son crop (217,127,60), R−B 157, both orange/copper and disclosed. Forehead is clear; no marks remain.",
+      "producer_report": "art/reviews/d020-s007-landscape-v005-producer-v003.md",
+      "producer_report_sha256": "2c6165b10d8cb4923c303af92199a3d63ccd8180362b781b2742f7d3fe6de8a0",
+      "compared_reference_paths": [
+        "intake/D020/007.jpg",
+        "intake/D020/007-2.jpg",
+        "intake/D020/007-3.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Bharata chest",
+          "roi": "10x10+95+490",
+          "median_rgb": [
+            213,
+            125,
+            59
+          ],
+          "red_minus_blue": 154
+        },
+        {
+          "figure": "dark-haired sage hand",
+          "roi": "10x10+360+450",
+          "median_rgb": [
+            215,
+            127,
+            62
+          ],
+          "red_minus_blue": 153
+        },
+        {
+          "figure": "white-haired sage chest",
+          "roi": "10x10+475+455",
+          "median_rgb": [
+            219,
+            126,
+            58
+          ],
+          "red_minus_blue": 161
+        },
+        {
+          "figure": "youth cheek",
+          "roi": "10x10+610+385",
+          "median_rgb": [
+            175,
+            103,
+            42
+          ],
+          "red_minus_blue": 133
+        },
+        {
+          "figure": "regional ruler 1 chest",
+          "roi": "10x10+825+430",
+          "median_rgb": [
+            218,
+            132,
+            64
+          ],
+          "red_minus_blue": 154
+        },
+        {
+          "figure": "regional ruler 2 chest",
+          "roi": "10x10+950+435",
+          "median_rgb": [
+            214,
+            125,
+            59
+          ],
+          "red_minus_blue": 155
+        },
+        {
+          "figure": "regional ruler 3 chest",
+          "roi": "10x10+1090+430",
+          "median_rgb": [
+            216,
+            126,
+            60
+          ],
+          "red_minus_blue": 156
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d020.json",
+          "sha256": "52744e444ae4cf1debd0e8f10e85cc0751b12996e382d1445c208b13988bbc41"
+        },
+        {
+          "path": "art/bible/characters/d020-bharata/character.json",
+          "sha256": "3fed617b1316ab10cb0d527f7b9ad2ea55e7b4a17aa53ac4e970d4abdd786b89"
+        },
+        {
+          "path": "art/bible/characters/d020-rishabha-sons/character.json",
+          "sha256": "770ed4f28ff0d5142d27d9d584a2d18dbc67c50a04d92b24b1f4807abce576be"
+        },
+        {
+          "path": "art/bible/characters/brahmins/character.json",
+          "sha256": "ee6f618e0dd1b82fae4f7ab0a37abdee5cf6edb7a0544410a55e5fbc996f7b07"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        }
+      ],
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (d020-review-b)",
+        "inspected_at": "2026-11-29T16:11:47Z",
+        "report": "art/reviews/d020-review-b-independent-report-v001.md",
+        "report_sha256": "753b05e31424cc74dd131a200878799cf6da35ccbf73890e01d8c8ee967b15d1",
+        "candidate_sha256": "8c4a7ee6f9f21907637ce58c4cfcab3e27ab4745bbb7e58833174634ed4a62ce"
+      },
+      "selection_status": "Standing-rule skin residual accepted; selected for unapproved comparison",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison",
+        "plan_sha256": "52744e444ae4cf1debd0e8f10e85cc0751b12996e382d1445c208b13988bbc41",
+        "file": "artifacts/d020/s007/landscape/candidate-v005.png",
+        "sha256": "8c4a7ee6f9f21907637ce58c4cfcab3e27ab4745bbb7e58833174634ed4a62ce",
+        "residual": "Bharata R−B 149 and son R−B 157 visibly orange/copper"
+      }
+    },
+    {
+      "n": 8,
+      "version": "v003",
+      "file": "artifacts/d020/s008/landscape/candidate-v003.png",
+      "sha256": "1276be3aeb15fd2b6fa82381ff51cd3ce2013cfd3cbae317f611bb856e41f0aa",
+      "dimensions_px": "1671x941",
+      "producer_verdict": "pass",
+      "inspected_at": "2026-11-29T14:51:25Z",
+      "characters": [
+        "d020-rishabha",
+        "d020-rishabha-sons",
+        "sages"
+      ],
+      "observation": "Producer pass: Native and enlarged views show one two-armed indigo Rishabha walking away from distinct seated listeners. Staff and bag hands attach; visible open hand has thumb plus four fingers. Enlarged crop shows five toes on each foot. Listeners are separate without fused bodies or a repeated Rishabha. Listener skin-only 10×10 median RGB (181,105,55), R−B 126, warm brown. No text, logo, watermark, beam or ray.",
+      "producer_report": "art/reviews/d020-s008-landscape-v003-producer-v001.md",
+      "producer_report_sha256": "f1e0c38d0d8ffb827586a7d2e2662102d949ba6f6875ab228e537d5bcaaa771f",
+      "compared_reference_paths": [
+        "intake/D020/008.jpg",
+        "intake/D020/008-2.jpg"
+      ],
+      "approval_status": "unapproved",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (d020-review-a)",
+        "inspected_at": "2026-11-29T15:10:07Z",
+        "report_sha256": null
+      }
+    },
+    {
+      "n": 9,
+      "version": "v004",
+      "file": "artifacts/d020/s009/landscape/candidate-v004.png",
+      "sha256": "0707648b89cf0494f4e70466bf5948ae8d66fa4e6466b2207c865edc2aad2d20",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "pass",
+      "inspected_at": "2026-11-29T14:51:26Z",
+      "characters": [
+        "d020-rishabha",
+        "d020-villagers"
+      ],
+      "observation": "Producer pass: Native and enlarged views show one fully clothed, two-armed Rishabha walking beside four distinct residents who turn away or close doors without violence or ridicule. His visible hand has thumb plus four fingers; both feet show five toes. Bodies attach cleanly, with no duplication or fusion. Foreground man/woman skin-only 10×10 face medians RGB (183,110,62), R−B 121 and (185,109,58), 127; both read warm brown. Rishabha has no forehead mark, feather or jewelry. No text, logo, watermark, beam or ray.",
+      "producer_report": "art/reviews/d020-s009-landscape-v004-producer-v001.md",
+      "producer_report_sha256": "2e97e79078c956a9d21bc721f3e25acd86d145851c67e5e331acec7ebe400d13",
+      "compared_reference_paths": [
+        "intake/D020/009.jpg"
+      ],
+      "approval_status": "unapproved",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (d020-review-a)",
+        "inspected_at": "2026-11-29T15:10:13Z",
+        "report_sha256": null
+      }
+    },
+    {
+      "n": 10,
+      "version": "v001",
+      "file": "artifacts/d020/s010/landscape/candidate-v001.png",
+      "sha256": "f6998162f79c0c8262652035f0219e8ebc908c611f6afab6496d652b64491a2c",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "pass",
+      "inspected_at": "2026-11-29T14:51:27Z",
+      "characters": [
+        "d020-rishabha"
+      ],
+      "observation": "Producer pass: Native and enlarged views show one fully clothed two-armed Rishabha with distinct cow, deer, crow and python. Each visible hand has thumb plus four fingers; both feet show five toes. Cow and deer each have four attached legs; python is limbless/coiled and crow distinct. Fire surrounds the scene without depicting injury or a burning body. No text, logo, watermark, beam or ray. Only deity skin appears, so ordinary human skin sampling does not apply.",
+      "producer_report": "art/reviews/d020-s010-landscape-v001-producer-v001.md",
+      "producer_report_sha256": "96e535b878c40bc0bf8f89f2e245d824f73b5495a9e60b2684fa27836748a7fd",
+      "compared_reference_paths": [
+        "intake/D020/010.jpg"
+      ],
+      "approval_status": "unapproved",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Firstmate-dispatched independent reviewer (d020-review-a)",
+        "inspected_at": "2026-11-29T15:10:19Z",
+        "report_sha256": null
+      }
+    }
+  ],
+  "delivery_status": "Complete for unapproved comparison; S004 v006 independent review C needs-fix verdict labelled by Firstmate direction, with residuals disclosed; no art approval."
+}
