@@ -799,7 +799,7 @@ const content24=JSON.parse(await fs.readFile(new URL('../../content/daskams/d024
 const selected24=JSON.parse(await fs.readFile(new URL('../../art/batches/d024-comparison-v001.json',import.meta.url)));
 const provenance24=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 const map24=JSON.parse(await fs.readFile(new URL('../../content/sources/d024/reference-map.json',import.meta.url)));
-assert.equal(selected24.rows.length,10);assert.equal(selected24.review_status,'needs-review');assert.ok(full24.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full24.reviewNotice.toLowerCase().includes('does not approve artwork'));
+assert.equal(selected24.rows.length,10);assert.equal(selected24.review_status,'needs-review');assert.ok(full24.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full24.reviewNotice.toLowerCase().includes('publishing is not art approval'));
 for(const row of full24.rows){
  const selected=selected24.rows.find(r=>r.n===row.n);assert.ok(selected);
  const stanza=content24.stanzas.find(s=>s.n===row.n);
