@@ -4,9 +4,9 @@
   "batch_version": "v001",
   "plan_sha256": "ed29834a86aa394756629920c3ab2bea251166c046d05dda7e7dc07ff4c1e3c1",
   "review_status": "needs-review",
-  "visual_review_status": "Producer exact-version inspection is recorded for all ten selected native landscape candidates. Independent exact-checksum review is pending for all ten; the report identifies S002’s five visible Brahmā faces and orange/copper skin, S004 and S009 skin deviations, and the remaining toe-count uncertainties. Portraits remain paused and no artwork is approved.",
+  "visual_review_status": "Five unchanged selected candidates (S003, S005, S006, S007, S010) passed independent exact-checksum review A. Four replacement selections (S001 v005, S002 v006, S004 v005, S008 v003) have producer reviews recorded and await fresh independent exact-checksum review. S001, S002, and S004 retain measured warm-brown skin deviations; S004 also has uncertain far-foot toe visibility. S009 v004 retains its independent skin-only needs-fix after exhausting its repair budget and is awaiting a captain-accepted residual decision. No art is approved; portraits remain paused.",
   "description": "Ten canonical D024 landscape comparisons, each pinned to its mapped Facebook source picture and exact native candidate. Same-stanza source extras remain source alternates only.",
-  "review_notice": "Unapproved reference-versus-candidate comparison. Ten selected native landscape candidates await independent exact-checksum review; producer observations and measured residuals are recorded separately. Facebook captions are attributed commentary, not English verse translations. Publishing this chapter does not approve artwork.",
+  "review_notice": "Unapproved reference-versus-candidate comparison. Five exact candidates passed independent review; four replacements await fresh exact-checksum review. S001, S002, S004, and S009 retain disclosed skin-tone deviations; S004 also has uncertain toe visibility. Facebook captions are attributed commentary, not English verse translations. Publishing this chapter does not approve artwork.",
   "reference_map_sha256": "fc6bd2523c874eb4c30abcc2fe1a5ff1a90376ca9fb94b76dd695342eed6448f",
   "rows": [
     {
@@ -21,16 +21,16 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d024/s001/landscape/candidate-v004.png",
-        "sha256": "7aa39778ba7d01050a0b699f3dfd89e5e50eb534b35f91600334b493e8a3b957",
-        "version": "v004",
-        "label": "Landscape candidate v004",
-        "displayLabel": "Landscape candidate v004",
-        "dimensions_px": "1671x941"
+        "file": "artifacts/d024/s001/landscape/candidate-v005.png",
+        "sha256": "654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
+        "dimensions_px": "1672x941"
       },
       "alternates": [],
       "source_alternates": [],
-      "notes": "Producer exact-version inspection: art/reviews/d024-s001-landscape-v004-producer-review-v001.md. Independent exact-checksum review is pending; publishing does not approve artwork. ",
+      "notes": "Producer exact-version inspection: art/reviews/d024-s001-landscape-v005-producer-review-v001.md. skin-only residual; 15x15 median at (800,220) RGB (194,86,29), R−B 165; standing vow and two witnesses corrected; needs fresh independent review. Publishing does not approve artwork.",
       "candidate_history": [
         {
           "version": "v001",
@@ -57,8 +57,15 @@
           "version": "v004",
           "file": "artifacts/d024/s001/landscape/candidate-v004.png",
           "sha256": "7aa39778ba7d01050a0b699f3dfd89e5e50eb534b35f91600334b493e8a3b957",
+          "selected": false,
+          "history_status": "independently-reviewed-needs-fix"
+        },
+        {
+          "version": "v005",
+          "file": "artifacts/d024/s001/landscape/candidate-v005.png",
+          "sha256": "654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083",
           "selected": true,
-          "history_status": "generated-needs-review"
+          "history_status": "producer-reviewed-awaiting-independent-review"
         }
       ]
     },
@@ -74,16 +81,16 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d024/s002/landscape/candidate-v005.png",
-        "sha256": "1bedeb9ef616155f3897a2ae1e3e69d08f37176181ab634fd83d6980a108082d",
-        "version": "v005",
-        "label": "Landscape candidate v005",
-        "displayLabel": "Landscape candidate v005",
-        "dimensions_px": "1671x941"
+        "file": "artifacts/d024/s002/landscape/candidate-v006.png",
+        "sha256": "c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668",
+        "version": "v006",
+        "label": "Landscape candidate v006",
+        "displayLabel": "Landscape candidate v006",
+        "dimensions_px": "1672x941"
       },
       "alternates": [],
       "source_alternates": [],
-      "notes": "Producer exact-version inspection: art/reviews/d024-s002-landscape-v005-producer-review-v001.md. Independent exact-checksum review is pending; publishing does not approve artwork. Remaining visible deviation: five Brahma faces and orange/copper skin.",
+      "notes": "Producer exact-version inspection: art/reviews/d024-s002-landscape-v006-producer-review-v001.md. skin-only residual; 15x15 median at (1290,530) RGB (202,106,39), R−B 163; four Brahmā faces and four arms; needs fresh independent review. Publishing does not approve artwork.",
       "candidate_history": [
         {
           "version": "v001",
@@ -117,8 +124,15 @@
           "version": "v005",
           "file": "artifacts/d024/s002/landscape/candidate-v005.png",
           "sha256": "1bedeb9ef616155f3897a2ae1e3e69d08f37176181ab634fd83d6980a108082d",
+          "selected": false,
+          "history_status": "independently-reviewed-needs-fix"
+        },
+        {
+          "version": "v006",
+          "file": "artifacts/d024/s002/landscape/candidate-v006.png",
+          "sha256": "c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668",
           "selected": true,
-          "history_status": "generated-needs-review"
+          "history_status": "producer-reviewed-awaiting-independent-review"
         }
       ]
     },
@@ -143,7 +157,7 @@
       },
       "alternates": [],
       "source_alternates": [],
-      "notes": "Producer exact-version inspection: art/reviews/d024-s003-landscape-v004-producer-review-v001.md. Independent exact-checksum review is pending; publishing does not approve artwork. ",
+      "notes": "Producer exact-version inspection: art/reviews/d024-s003-landscape-v004-producer-review-v001.md. Independent exact-checksum review passed for this exact candidate in d024-independent-review-a-v001.md; publishing does not approve artwork. ",
       "candidate_history": [
         {
           "version": "v001",
@@ -171,7 +185,7 @@
           "file": "artifacts/d024/s003/landscape/candidate-v004.png",
           "sha256": "18c183a382ef42dc1ff60e1bba1486321fdf2afb350515d1146f70b31937756d",
           "selected": true,
-          "history_status": "generated-needs-review"
+          "history_status": "independently-reviewed-pass"
         }
       ]
     },
@@ -187,11 +201,11 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d024/s004/landscape/candidate-v004.png",
-        "sha256": "0c2f9edcaf754dd78902e23f590010b440722de5e02f115a2579a456a9fc18c3",
-        "version": "v004",
-        "label": "Landscape candidate v004",
-        "displayLabel": "Landscape candidate v004",
+        "file": "artifacts/d024/s004/landscape/candidate-v005.png",
+        "sha256": "3e789ad909a61092472b13146515a840f6a686bc9875949663da5601c3647687",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
         "dimensions_px": "1672x941"
       },
       "alternates": [],
@@ -203,7 +217,7 @@
           "role": "same-stanza source alternate only; not an artwork alternate"
         }
       ],
-      "notes": "Producer exact-version inspection: art/reviews/d024-s004-landscape-v004-producer-review-v001.md. Independent exact-checksum review is pending; publishing does not approve artwork. Remaining measured color deviation disclosed in the stanza candidate_status.",
+      "notes": "Producer exact-version inspection: art/reviews/d024-s004-landscape-v005-producer-review-v001.md. skin residual: Kayādhu cheek RGB (211,114,47), R−B 164 and Nārada cheek RGB (206,109,36), R−B 170; Kayādhu five toes and Nārada near foot five visible, far foot only four confidently separable; needs fresh independent review. Publishing does not approve artwork.",
       "candidate_history": [
         {
           "version": "v001",
@@ -230,8 +244,15 @@
           "version": "v004",
           "file": "artifacts/d024/s004/landscape/candidate-v004.png",
           "sha256": "0c2f9edcaf754dd78902e23f590010b440722de5e02f115a2579a456a9fc18c3",
+          "selected": false,
+          "history_status": "independently-reviewed-needs-fix"
+        },
+        {
+          "version": "v005",
+          "file": "artifacts/d024/s004/landscape/candidate-v005.png",
+          "sha256": "3e789ad909a61092472b13146515a840f6a686bc9875949663da5601c3647687",
           "selected": true,
-          "history_status": "generated-needs-review"
+          "history_status": "producer-reviewed-awaiting-independent-review"
         }
       ]
     },
@@ -263,7 +284,7 @@
           "role": "same-stanza source alternate only; not an artwork alternate"
         }
       ],
-      "notes": "Producer exact-version inspection: art/reviews/d024-s005-landscape-v003-producer-review-v001.md. Independent exact-checksum review is pending; publishing does not approve artwork. ",
+      "notes": "Producer exact-version inspection: art/reviews/d024-s005-landscape-v003-producer-review-v001.md. Independent exact-checksum review passed for this exact candidate in d024-independent-review-a-v001.md; publishing does not approve artwork. ",
       "candidate_history": [
         {
           "version": "v001",
@@ -284,7 +305,7 @@
           "file": "artifacts/d024/s005/landscape/candidate-v003.png",
           "sha256": "c1b6fc0f737438da995f47d39a6119c74245bcbc530e5dbaad7473fde6805db9",
           "selected": true,
-          "history_status": "generated-needs-review"
+          "history_status": "independently-reviewed-pass"
         }
       ]
     },
@@ -309,7 +330,7 @@
       },
       "alternates": [],
       "source_alternates": [],
-      "notes": "Producer exact-version inspection: art/reviews/d024-s006-landscape-v002-producer-review-v001.md. Independent exact-checksum review is pending; publishing does not approve artwork. ",
+      "notes": "Producer exact-version inspection: art/reviews/d024-s006-landscape-v002-producer-review-v001.md. Independent exact-checksum review passed for this exact candidate in d024-independent-review-a-v001.md; publishing does not approve artwork. ",
       "candidate_history": [
         {
           "version": "v001",
@@ -323,7 +344,7 @@
           "file": "artifacts/d024/s006/landscape/candidate-v002.png",
           "sha256": "f5a6801ad9cbe3b163edfce8a78c4c21f5170544587a987d7a0ccb1606498849",
           "selected": true,
-          "history_status": "generated-needs-review"
+          "history_status": "independently-reviewed-pass"
         }
       ]
     },
@@ -367,7 +388,7 @@
           "role": "same-stanza source alternate only; not an artwork alternate"
         }
       ],
-      "notes": "Producer exact-version inspection: art/reviews/d024-s007-landscape-v002-producer-review-v001.md. Independent exact-checksum review is pending; publishing does not approve artwork. ",
+      "notes": "Producer exact-version inspection: art/reviews/d024-s007-landscape-v002-producer-review-v001.md. Independent exact-checksum review passed for this exact candidate in d024-independent-review-a-v001.md; publishing does not approve artwork. ",
       "candidate_history": [
         {
           "version": "v001",
@@ -381,7 +402,7 @@
           "file": "artifacts/d024/s007/landscape/candidate-v002.png",
           "sha256": "72e918b9b6da5a5bf3601ff9a87679cb95d5d09709cae0be16c096e93ae68c34",
           "selected": true,
-          "history_status": "generated-needs-review"
+          "history_status": "independently-reviewed-pass"
         }
       ]
     },
@@ -397,12 +418,12 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d024/s008/landscape/candidate-v002.png",
-        "sha256": "22511b7d9cc271530679bd3b34644f22aefc0962468b78c29cf868739f0194f3",
-        "version": "v002",
-        "label": "Landscape candidate v002",
-        "displayLabel": "Landscape candidate v002",
-        "dimensions_px": "1671x941"
+        "file": "artifacts/d024/s008/landscape/candidate-v003.png",
+        "sha256": "f2ce9e0734866bd88125a967f85c80d4c8cc738610c2013caf3c26dfc304db1e",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1670x941"
       },
       "alternates": [],
       "source_alternates": [
@@ -413,7 +434,7 @@
           "role": "same-stanza source alternate only; not an artwork alternate"
         }
       ],
-      "notes": "Producer exact-version inspection: art/reviews/d024-s008-landscape-v002-producer-review-v001.md. Independent exact-checksum review is pending; publishing does not approve artwork. ",
+      "notes": "Producer exact-version inspection: art/reviews/d024-s008-landscape-v003-producer-review-v001.md. producer pass: the previously visible white forehead marks are absent; Prahlāda open hand has thumb plus four fingers; warm-brown cheek R−B 134; needs fresh independent review. Publishing does not approve artwork.",
       "candidate_history": [
         {
           "version": "v001",
@@ -426,8 +447,15 @@
           "version": "v002",
           "file": "artifacts/d024/s008/landscape/candidate-v002.png",
           "sha256": "22511b7d9cc271530679bd3b34644f22aefc0962468b78c29cf868739f0194f3",
+          "selected": false,
+          "history_status": "independently-reviewed-needs-fix"
+        },
+        {
+          "version": "v003",
+          "file": "artifacts/d024/s008/landscape/candidate-v003.png",
+          "sha256": "f2ce9e0734866bd88125a967f85c80d4c8cc738610c2013caf3c26dfc304db1e",
           "selected": true,
-          "history_status": "generated-needs-review"
+          "history_status": "producer-reviewed-awaiting-independent-review"
         }
       ]
     },
@@ -452,7 +480,7 @@
       },
       "alternates": [],
       "source_alternates": [],
-      "notes": "Producer exact-version inspection: art/reviews/d024-s009-landscape-v004-producer-review-v001.md. Independent exact-checksum review is pending; publishing does not approve artwork. Remaining measured color deviation disclosed in the stanza candidate_status.",
+      "notes": "Independent exact-checksum review in d024-independent-review-a-v001.md found a skin-only defect. Candidate v004 has exhausted its repair budget: Prahlāda skin patch centered at (1030,345), RGB (203,114,53), R−B 150, reads orange/copper. Awaiting captain-accepted residual decision; no regeneration. Publishing does not approve artwork.",
       "candidate_history": [
         {
           "version": "v001",
@@ -480,7 +508,7 @@
           "file": "artifacts/d024/s009/landscape/candidate-v004.png",
           "sha256": "9f73fe06fea470e6edd5bf9f4ad7c7013643dfd59cdbc666abf8f3102f25aaa8",
           "selected": true,
-          "history_status": "generated-needs-review"
+          "history_status": "independently-reviewed-needs-fix"
         }
       ]
     },
@@ -505,7 +533,7 @@
       },
       "alternates": [],
       "source_alternates": [],
-      "notes": "Producer exact-version inspection: art/reviews/d024-s010-landscape-v002-producer-review-v001.md. Independent exact-checksum review is pending; publishing does not approve artwork. ",
+      "notes": "Producer exact-version inspection: art/reviews/d024-s010-landscape-v002-producer-review-v001.md. Independent exact-checksum review passed for this exact candidate in d024-independent-review-a-v001.md; publishing does not approve artwork. ",
       "candidate_history": [
         {
           "version": "v001",
@@ -519,7 +547,7 @@
           "file": "artifacts/d024/s010/landscape/candidate-v002.png",
           "sha256": "4023f1d514e21c63470143e2b479edb04a542afd9cb134b8247a9d6eef75092b",
           "selected": true,
-          "history_status": "generated-needs-review"
+          "history_status": "independently-reviewed-pass"
         }
       ]
     }
