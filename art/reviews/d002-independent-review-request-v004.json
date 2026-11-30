@@ -1,0 +1,158 @@
+{
+  "request_id": "d002-mural-independent-review-v002",
+  "purpose": "One independent exact-checksum review of all ten selected D002 landscape images below. Inspect each full image individually and use enlarged crops for hands, feet, faces and foreheads. Verify retained scene content, mural palette and rendering against original D002 and D001 S004/S008, brightness/high-key findings, warm-brown human skin, Guruvayurappan deep-blue skin, allowed/forbidden forehead marks, connected anatomy, every legible finger and toe, and text or generation artifacts. Do not infer counts for occluded or miniature digits. Record pass, needs-fix or uncertain per image with image-specific observations and exact-checksum binding. Candidates remain unapproved; review is not art approval.",
+  "batch": "art/batches/d002-comparison-v008.json",
+  "batch_sha256": "f097aaf79ddeaa1dc8d97eacce005c039c9292f58c8a64374ea24213e0c82a98",
+  "plan": "art/plans/d002.json",
+  "plan_sha256": "707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2",
+  "producer_report": "art/reviews/d002-mural-rework-producer-v002.md",
+  "producer_report_sha256": "3f788cb06682553ce8588179cbad4723afb40b075c20d18feda35a6c9d6eb2ee",
+  "measurements": "/home/gehariharan/firstmate-narayaneeyam-mate/data/d002-mural-rework/measurements-v003.json",
+  "measurement_method": "Sharp resize to 512px width; Rec.709 luminance; mean and histogram median on 0–255; mean per-pixel HSV saturation S=(max-min)/max on 0–100%; high-key share Y>=220. Full-image SHA-256 and native dimensions.",
+  "previous_live_batch": "art/batches/d002-comparison-v006.json",
+  "reference_batch": "art/batches/d002-comparison-v001.json",
+  "contracts": [
+    {
+      "file": "art/bible/series.json",
+      "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+    },
+    {
+      "file": "art/plans/d002.json",
+      "sha256": "707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2"
+    },
+    {
+      "file": "art/bible/characters/guruvayurappan/character.json",
+      "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+    },
+    {
+      "file": "art/bible/characters/lakshmi/character.json",
+      "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+    },
+    {
+      "file": "art/bible/characters/bhattathiri/character.json",
+      "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+    }
+  ],
+  "candidates": [
+    {
+      "sloka": 1,
+      "version": "v009",
+      "file": "artifacts/d002/s001/landscape/candidate-v009.png",
+      "sha256": "2a3eaa1e59401bf2fe3ac84f9654bf677379ed09fd1935d413abb1da37c3607d",
+      "dimensions_px": "1672x941",
+      "mean_luminance": 91.5,
+      "median_luminance": 88,
+      "mean_hsv_saturation_pct": 80.9,
+      "high_key_share_pct": 0.01,
+      "producer_candidate_status": "Producer audit: retained centered Guruvayurappan; open hands and both feet each show five digits, allowed U namam only. Exact independent review pending. Krishna cheek patch median RGB (90,103,114), B−R 24 (captain target B−R≥40): deep-blue tone residual after final touch-up. Exact independent review pending."
+    },
+    {
+      "sloka": 2,
+      "version": "v007",
+      "file": "artifacts/d002/s002/landscape/candidate-v007.png",
+      "sha256": "d910b2e92f8b583bb4128763b146507ed6b631e392a1dbe08883b19e8dc9e60b",
+      "dimensions_px": "1671x941",
+      "mean_luminance": 96.1,
+      "median_luminance": 91,
+      "mean_hsv_saturation_pct": 77.1,
+      "high_key_share_pct": 0,
+      "producer_candidate_status": "Producer audit: four arms retain separate conch, discus, mace and lotus; five toes visible on each divine foot, fingers partly hidden by attributes. Worshipper skin sample median RGB (196,101,33), R−B 163: orange-reading residual after final touch-up. Exact independent review pending. Krishna cheek patch median RGB (97,104,116), B−R 19 (captain target B−R≥40): deep-blue tone residual after final touch-up. Human worshipper patch RGB (196,101,33), R−B 163 Exact independent review pending."
+    },
+    {
+      "sloka": 3,
+      "version": "v007",
+      "file": "artifacts/d002/s003/landscape/candidate-v007.png",
+      "sha256": "7eb1cd41f49d1a692b8d1296f6ba41cabc8386c3ab9da484c9989d1f2cd2e37f",
+      "dimensions_px": "1671x941",
+      "mean_luminance": 101.9,
+      "median_luminance": 97,
+      "mean_hsv_saturation_pct": 66.9,
+      "high_key_share_pct": 0,
+      "producer_candidate_status": "Producer audit: central Krishna and three horizontal realms remain distinct; central open hands and feet each show five digits. Celestial/background digits are too small to count reliably. Exact independent review pending. Krishna cheek patch median RGB (89,92,97), B−R 8 (captain target B−R≥40): deep-blue tone residual after final touch-up. No human skin patch large enough for a reliable sample Exact independent review pending."
+    },
+    {
+      "sloka": 4,
+      "version": "v008",
+      "file": "artifacts/d002/s004/landscape/candidate-v008.png",
+      "sha256": "eae9a608e5436640d6d2c72ef677bcbf709875e265639b76e1cd7b89f81b780f",
+      "dimensions_px": "1671x941",
+      "mean_luminance": 96.6,
+      "median_luminance": 94,
+      "mean_hsv_saturation_pct": 75.7,
+      "high_key_share_pct": 0,
+      "producer_candidate_status": "Producer audit: Narayana and Lakshmi remain distinct; Krishna feet show five toes each, lotus grip partly obscures Lakshmi fingers. Lakshmi face patch median RGB (202,111,31), R−B 171: orange-reading residual after final touch-up. Exact independent review pending. Krishna cheek patch median RGB (76,80,95), B−R 19 (captain target B−R≥40): deep-blue tone residual after final touch-up. Lakshmi face patch RGB (202,111,31), R−B 171 Exact independent review pending."
+    },
+    {
+      "sloka": 5,
+      "version": "v009",
+      "file": "artifacts/d002/s005/landscape/candidate-v009.png",
+      "sha256": "deea7db651af5cb0feabc188346ccca52d9178b0333060a4c3e2108175832ad7",
+      "dimensions_px": "1671x941",
+      "mean_luminance": 101.5,
+      "median_luminance": 96,
+      "mean_hsv_saturation_pct": 72.8,
+      "high_key_share_pct": 0,
+      "producer_candidate_status": "Producer audit: devotional gathering and separate musicians remain; Krishna open hands and visible feet each show five digits, instrument grips obscure some performer fingers. Main singer face patch median RGB (192,105,40), R−B 152: orange-reading residual after final touch-up. Exact independent review pending. Krishna cheek patch median RGB (97,92,96), B−R −1 (captain target B−R≥40): deep-blue tone residual after final touch-up. Singer face patch RGB (192,105,40), R−B 152 Exact independent review pending."
+    },
+    {
+      "sloka": 6,
+      "version": "v012",
+      "file": "artifacts/d002/s006/landscape/candidate-v012.png",
+      "sha256": "b679525067bbf04c7af76afbf060529c544e3b264756be62c9caf635a192d5d3",
+      "dimensions_px": "1671x941",
+      "mean_luminance": 105.7,
+      "median_luminance": 103,
+      "mean_hsv_saturation_pct": 69.4,
+      "high_key_share_pct": 0.02,
+      "producer_candidate_status": "Producer audit: joyful singing and listeners remain clear; Krishna open hands and visible feet each show five digits. Some human hands are partly occluded by instruments or prayer gestures. Main singer face patch median RGB (198,105,36), R−B 162: orange-reading residual after final touch-up. Exact independent review pending. Krishna cheek patch median RGB (89,98,107), B−R 18 (captain target B−R≥40): deep-blue tone residual after final touch-up. Singer face patch RGB (198,105,36), R−B 162 Exact independent review pending."
+    },
+    {
+      "sloka": 7,
+      "version": "v011",
+      "file": "artifacts/d002/s007/landscape/candidate-v011.png",
+      "sha256": "d34855d46c4ff1fba64d94bedefc2cb1517f0ab4ea9c485c8e1f1e3028d35c30",
+      "dimensions_px": "1671x941",
+      "mean_luminance": 100.2,
+      "median_luminance": 97,
+      "mean_hsv_saturation_pct": 68.5,
+      "high_key_share_pct": 0,
+      "producer_candidate_status": "Producer audit: winding pilgrimage and shrine composition retained; Krishna open hands and visible feet each show five digits; roadside figures too small for reliable counts. Pilgrim face patch median RGB (141,77,28), R−B 113, reads warm brown. Exact independent review pending. Krishna cheek patch median RGB (74,80,80), B−R 6 (captain target B−R≥40): deep-blue tone residual after final touch-up. Pilgrim face patch RGB (141,77,28), R−B 113, reads warm brown Exact independent review pending."
+    },
+    {
+      "sloka": 8,
+      "version": "v010",
+      "file": "artifacts/d002/s008/landscape/candidate-v010.png",
+      "sha256": "1ab9c32721faba9d169505835d4c7d549eb20492b80af7c82d071f5e35d61359",
+      "dimensions_px": "1672x941",
+      "mean_luminance": 93.9,
+      "median_luminance": 87,
+      "mean_hsv_saturation_pct": 66.1,
+      "high_key_share_pct": 0,
+      "producer_candidate_status": "Producer audit: service, meditation and worship remain distinct; Krishna open hands and feet each show five digits; other hands/feet are partly occluded or too small. Carrier arm patch median RGB (171,86,28), R−B 143, reads warm brown at upper allowed limit. Exact independent review pending. Krishna cheek patch median RGB (95,89,89), B−R −6 (captain target B−R≥40): deep-blue tone residual after final touch-up. Carrier arm patch RGB (171,86,28), R−B 143, reads brown at upper allowed limit Exact independent review pending."
+    },
+    {
+      "sloka": 9,
+      "version": "v010",
+      "file": "artifacts/d002/s009/landscape/candidate-v010.png",
+      "sha256": "d72cb69af5d43449bf1466e8737112a3911b459f5e47d7a378629a8e1c41ab16",
+      "dimensions_px": "1671x941",
+      "mean_luminance": 92.7,
+      "median_luminance": 88,
+      "mean_hsv_saturation_pct": 71.2,
+      "high_key_share_pct": 0,
+      "producer_candidate_status": "Producer audit: three seekers and lotus devotion remain distinct; Krishna open hands and visible feet each show five digits; seeker object grips obscure some digits. Seeker chest patch median RGB (194,96,31), R−B 163: orange-reading residual after final touch-up. Exact independent review pending. Krishna cheek patch median RGB (85,88,92), B−R 7 (captain target B−R≥40): deep-blue tone residual after final touch-up. Seeker chest patch RGB (194,96,31), R−B 163 Exact independent review pending."
+    },
+    {
+      "sloka": 10,
+      "version": "v012",
+      "file": "artifacts/d002/s010/landscape/candidate-v012.png",
+      "sha256": "7ff2f4e24db6a1c5b9ac5834fdd54641b65706df5a83ce23da05fa1deb413cc8",
+      "dimensions_px": "1671x941",
+      "mean_luminance": 99.1,
+      "median_luminance": 97,
+      "mean_hsv_saturation_pct": 69.5,
+      "high_key_share_pct": 0,
+      "producer_candidate_status": "Producer audit: Bhattathiri is at the lotus feet and gestures toward them; Krishna open hands and feet each show five digits, Bhattathiri joined hands partly obscure individual digits. Shoulder patch median RGB (190,97,29), R−B 161: orange-reading residual after final touch-up. Exact independent review pending. Krishna cheek patch median RGB (83,93,106), B−R 23 (captain target B−R≥40): deep-blue tone residual after final touch-up. Bhattathiri shoulder patch RGB (190,97,29), R−B 161 Exact independent review pending."
+    }
+  ]
+}

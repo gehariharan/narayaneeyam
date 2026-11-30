@@ -1,0 +1,141 @@
+{
+  "request_id": "d002-mural-independent-review-v001",
+  "purpose": "One independent exact-checksum review of all ten fresh selected D002 landscape paintings. Review each full-resolution image individually against its exact listed SHA-256 and the exact D002 plan hash. Check retained stanza content (including S001 distinct Kaustubha/Srivatsa and fish earrings, S006 joyful singing, S010 Bhattathiri at the lotus feet), temple-mural style and palette, brightness/high-key claims, warm-brown human skin, young Krishna blue and forehead, normal connected anatomy, every visible hand/finger and foot/toe count in enlarged crops, and text/artifacts. Record pass, needs-fix or uncertain per image with concrete image-specific findings; do not infer counts for hidden or tiny digits. The candidates are unapproved; this review is not art approval.",
+  "batch": "art/batches/d002-comparison-v007.json",
+  "batch_sha256": "1765e9286d5599b629038837c894804244480abfb5b99086caf62babdd895648",
+  "plan": "art/plans/d002.json",
+  "plan_sha256": "707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2",
+  "producer_report": "art/reviews/d002-mural-rework-producer-v001.md",
+  "producer_report_sha256": "25cdfcb6296c99be02900948b59a85428eaa5a28c329191141903c136b11512c",
+  "measurements": "/home/gehariharan/firstmate-narayaneeyam-mate/data/d002-mural-rework/measurements-v002.json",
+  "review_status": "needs-review",
+  "previous_live_batch": "art/batches/d002-comparison-v006.json",
+  "candidates": [
+    {
+      "sloka": 1,
+      "reference": "intake/D002/001.jpg",
+      "version": "v009",
+      "file": "artifacts/d002/s001/landscape/candidate-v009.png",
+      "sha256": "2a3eaa1e59401bf2fe3ac84f9654bf677379ed09fd1935d413abb1da37c3607d",
+      "dimensions_px": "1672x941",
+      "mean_luminance": 91.5,
+      "mean_hsv_saturation_pct": 80.9,
+      "high_key_share_pct": 0.02
+    },
+    {
+      "sloka": 2,
+      "reference": "intake/D002/002.jpg",
+      "version": "v005",
+      "file": "artifacts/d002/s002/landscape/candidate-v005.png",
+      "sha256": "ec820e9cc30247d6f42a3a89662ef9317a78d704720b018b68479daadf80e297",
+      "dimensions_px": "1672x941",
+      "mean_luminance": 100.1,
+      "mean_hsv_saturation_pct": 78.4,
+      "high_key_share_pct": 0.01
+    },
+    {
+      "sloka": 3,
+      "reference": "intake/D002/003.jpg",
+      "version": "v005",
+      "file": "artifacts/d002/s003/landscape/candidate-v005.png",
+      "sha256": "2a28711b496882eb6014a434911321ef66df3298ac51d180cf60b29d62ec7224",
+      "dimensions_px": "1672x941",
+      "mean_luminance": 103,
+      "mean_hsv_saturation_pct": 62.6,
+      "high_key_share_pct": 0
+    },
+    {
+      "sloka": 4,
+      "reference": "intake/D002/004.jpg",
+      "version": "v006",
+      "file": "artifacts/d002/s004/landscape/candidate-v006.png",
+      "sha256": "b7a9c2fe4d7daf93514bf77dfe3f11c2cfcdcc0665186848219dfe0229966c04",
+      "dimensions_px": "1672x941",
+      "mean_luminance": 90,
+      "mean_hsv_saturation_pct": 77.2,
+      "high_key_share_pct": 0
+    },
+    {
+      "sloka": 5,
+      "reference": "intake/D002/005.jpg",
+      "version": "v007",
+      "file": "artifacts/d002/s005/landscape/candidate-v007.png",
+      "sha256": "627253ecd47778085e10e03f815cfa0a7c7e74d049f509c067a3f64414baaf7b",
+      "dimensions_px": "1671x941",
+      "mean_luminance": 97.4,
+      "mean_hsv_saturation_pct": 79.7,
+      "high_key_share_pct": 0.06
+    },
+    {
+      "sloka": 6,
+      "reference": "intake/D002/006.jpg",
+      "version": "v010",
+      "file": "artifacts/d002/s006/landscape/candidate-v010.png",
+      "sha256": "065f33fd89de8c53649529d4d5f30ea6a375929b51fc5bc1bb497fdb920d7d75",
+      "dimensions_px": "1670x942",
+      "mean_luminance": 104.3,
+      "mean_hsv_saturation_pct": 77.7,
+      "high_key_share_pct": 0.13
+    },
+    {
+      "sloka": 7,
+      "reference": "intake/D002/007.jpg",
+      "version": "v007",
+      "file": "artifacts/d002/s007/landscape/candidate-v007.png",
+      "sha256": "3401bc55935c304ee9d059ab0ce9b88077ce5026da6e589df2c68d94620285fa",
+      "dimensions_px": "1672x941",
+      "mean_luminance": 108.7,
+      "mean_hsv_saturation_pct": 69.5,
+      "high_key_share_pct": 0.16
+    },
+    {
+      "sloka": 8,
+      "reference": "intake/D002/008.jpg",
+      "version": "v008",
+      "file": "artifacts/d002/s008/landscape/candidate-v008.png",
+      "sha256": "81aea5aa4f50c32b70eb05d4a66708c6aa64709f6941782de4c152a12a8be8c5",
+      "dimensions_px": "1672x941",
+      "mean_luminance": 107.6,
+      "mean_hsv_saturation_pct": 62.5,
+      "high_key_share_pct": 0.25
+    },
+    {
+      "sloka": 9,
+      "reference": "intake/D002/009.jpg",
+      "version": "v008",
+      "file": "artifacts/d002/s009/landscape/candidate-v008.png",
+      "sha256": "784d58b3d67106455c25fe0920c47785dd8ac5d16584bf8290a62fd92304a4a0",
+      "dimensions_px": "1671x941",
+      "mean_luminance": 98.4,
+      "mean_hsv_saturation_pct": 77.1,
+      "high_key_share_pct": 0.02
+    },
+    {
+      "sloka": 10,
+      "reference": "intake/D002/010.jpg",
+      "version": "v009",
+      "file": "artifacts/d002/s010/landscape/candidate-v009.png",
+      "sha256": "3ce053bec0beaee52590132d6484cb2da352911a8875317bbd161b11f99c192c",
+      "dimensions_px": "1672x941",
+      "mean_luminance": 96.6,
+      "mean_hsv_saturation_pct": 76.7,
+      "high_key_share_pct": 0.02
+    }
+  ],
+  "producer_residuals_to_adjudicate": [
+    {
+      "sloka": 7,
+      "file": "artifacts/d002/s007/landscape/candidate-v007.png",
+      "sha256": "3401bc55935c304ee9d059ab0ce9b88077ce5026da6e589df2c68d94620285fa",
+      "skin": "Visible pilgrim skin patch R−B about 154, reads orange-leaning after the allowed two localized edits.",
+      "tone": "Mean luminance 108.7, slightly above 88–106 aim; high-key 0.16%."
+    },
+    {
+      "sloka": 8,
+      "file": "artifacts/d002/s008/landscape/candidate-v008.png",
+      "sha256": "81aea5aa4f50c32b70eb05d4a66708c6aa64709f6941782de4c152a12a8be8c5",
+      "tone": "Mean luminance 107.6, slightly above 88–106 aim; high-key 0.25%."
+    }
+  ],
+  "provenance_note": "Exact submitted prompt text and ordered reference arguments were not preserved for S002–S010 at generation time. Prompt-builder outputs are retained and must not be treated as full submitted prompts. This is disclosed for the review; candidate identities, paths, image bytes and hashes are pinned."
+}
