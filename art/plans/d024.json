@@ -1,0 +1,692 @@
+{
+  "schema_version": 1,
+  "daskam_id": 24,
+  "slug": "d024",
+  "chapter_label": "Dasakam 24 — Prahlādacaritam",
+  "review_status": "needs-review",
+  "continuity": {
+    "anchor_character": "d024-prahlada-child",
+    "recurring_characters": [
+      "Hiraṇyakaśipu",
+      "Prahlāda as a child",
+      "Nārada in stanza 4"
+    ],
+    "locations": [
+      "Asura court",
+      "austerity and celestial court",
+      "Hiraṇyakaśipu’s search",
+      "Kayādhu’s palace",
+      "teaching hall",
+      "teacher’s residence",
+      "mountain and ordeal tableau",
+      "pillar hall"
+    ],
+    "narrative_arc": "Hiraṇyakaśipu’s grief at Hiraṇyākṣa’s death leads to austerity, a boon and rule over heaven; the Lord eludes him and enters his heart. Prahlāda learns devotion from Nārada before birth, rejects the tutors’ lessons, survives persecution, teaches other Asura children, explains the Lord as universal strength, and witnesses his father’s strike at the pillar. The chapter stops before the undescribed emergence.",
+    "rendering_references": [
+      "artifacts/d001/s004/landscape/master.png",
+      "artifacts/d001/s008/landscape/master.png"
+    ],
+    "palette_arc": "Matte mineral pigment, dark contours, warm cream, earth ochre, deep maroon and muted olive. Human skin reads warm brown; target skin-only R-B 110–130, with orange/copper appearance or values above about 145 treated as defects. Deep indigo-blue is reserved for the Lord. No gloss, metallic shine, border, beams or rays.",
+    "reference_mapping": "Caption labels #1–#10 map to canonical stanzas 24-1–24-10. Images 004-2, 005-2, 007-2 through 007-4, and 008-2 are additional pictures for their captioned stanza. Image 004.jpg has a #4 label but no prose; 004-2.jpg supplies the #4 commentary. All 16 images map to a stanza; there are no nostanza pictures or gaps. Caption #10 asks about the later pillar emergence, which the Sanskrit declines to describe; the plan deliberately stops at the strike.",
+    "second_pictures": [
+      {
+        "stanza": 4,
+        "paths": [
+          "intake/D024/004-2.jpg"
+        ]
+      },
+      {
+        "stanza": 5,
+        "paths": [
+          "intake/D024/005-2.jpg"
+        ]
+      },
+      {
+        "stanza": 7,
+        "paths": [
+          "intake/D024/007-2.jpg",
+          "intake/D024/007-3.jpg",
+          "intake/D024/007-4.jpg"
+        ]
+      },
+      {
+        "stanza": 8,
+        "paths": [
+          "intake/D024/008-2.jpg"
+        ]
+      }
+    ],
+    "unmapped_references": [],
+    "missing_photos": [],
+    "reference_gaps": [],
+    "caption_and_reference_mismatches": [
+      {
+        "stanza": 4,
+        "path": "intake/D024/004.jpg",
+        "detail": "Caption label #4 has no descriptive prose; the second #4 photo has the matching prose. The first image is only partial context for the canonical womb-teaching from Nārada."
+      },
+      {
+        "stanza": 10,
+        "path": "intake/D024/010.jpg",
+        "detail": "Facebook prose teases the later emergence from the pillar, while the verse ends at the strike and says what follows cannot be described. Candidate excludes the emergence."
+      }
+    ],
+    "generation_reference_policy": "Use native Codex ImageGen. Ordered references are: required warm-brown reference /home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png first whenever human skin appears; then the stanza’s primary photo; then any same-stanza extra photo if useful; then D001 S004 and S008 matte style anchors, with no more than five total. If the stanza has multiple photos, include the primary and one selected secondary when space allows; record every mapped photo in the plan regardless of tool attachment. Do not use extra unverified character imagery. Save each exact prompt and exact tool arguments separately per version.",
+    "batch_selection": "Ten landscape-only unapproved candidates, one per canonical stanza; portraits remain paused. Publishing comparison material does not approve art."
+  },
+  "character_bible_refs": [
+    "art/bible/characters/asuras/character.json",
+    "art/bible/characters/brahma/character.json",
+    "art/bible/characters/d024-hiranyakashipu/character-v001.json",
+    "art/bible/characters/d024-kayadhu/character-v001.json",
+    "art/bible/characters/d024-prahlada-child/character-v001.json",
+    "art/bible/characters/d027-vishnu/character.json",
+    "art/bible/characters/devas/character.json",
+    "art/bible/characters/indra/character.json",
+    "art/bible/characters/narada/character.json"
+  ],
+  "character_bible_bindings": {
+    "d024-hiranyakashipu": "art/bible/characters/d024-hiranyakashipu/character-v001.json",
+    "d024-prahlada-child": "art/bible/characters/d024-prahlada-child/character-v001.json",
+    "d024-kayadhu": "art/bible/characters/d024-kayadhu/character-v001.json"
+  },
+  "series_bible_ref": "art/bible/series-amendment-v001.json",
+  "stanzas": [
+    {
+      "n": 1,
+      "concept_id": "d024-s001",
+      "characters": [
+        "d024-hiranyakashipu",
+        "asuras"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/001.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Hiraṇyakaśipu grieves for his slain brother and swears revenge in the Asura assembly. The caption names Lord Varāha as the boar-form who killed Hiraṇyākṣa; this agrees with the opening Sanskrit. The photo is a portrait of Hiraṇyakaśipu and does not show the vow itself. The references are story context; canonical Sanskrit controls the scene. The source photos are not generated art anchors. Reference argument order for actual calls starts with the required warm-brown anchor, then this stanza's photo(s), then D001 matte style images; stay within five inputs.",
+      "caption_anchor": "photo-captions.txt#1",
+      "caption_text_sha256": "09c351f6d5eb4863fc67a9461b987283f5f1085e3fa0b6df15ceb7e822fc301d",
+      "canonical_alignment": "Hiraṇyakaśipu vows revenge after Hiraṇyākṣa is killed by the Lord in boar form.",
+      "reference_assessment": "Hiraṇyakaśipu grieves for his slain brother and swears revenge in the Asura assembly. The caption names Lord Varāha as the boar-form who killed Hiraṇyākṣa; this agrees with the opening Sanskrit. The photo is a portrait of Hiraṇyakaśipu and does not show the vow itself.",
+      "scene_brief": {
+        "mode": "traditional matte South Indian temple-mural narrative",
+        "must_show": [
+          "Hiraṇyakaśipu stands in a restrained Asura court, grief turning into a solemn vow; one or two distinct witnesses remain secondary. Do not show graphic death or make Varāha a second competing focal point.",
+          "Use the mapped Facebook photos and caption as attributed context; follow the canonical Sanskrit when they differ. Keep every named character in its shared or bound character contract.",
+          "Full-bleed native landscape only, independently composed at 16:9. Keep faces and visible hands/feet unobscured; all human figures have ordinary connected anatomy with two arms and legs. No readable text, captions, signatures, logos, watermarks, borders, gloss, metallic reflections, silk sheen, cinematic light beams or rays."
+        ],
+        "composition": "Hiraṇyakaśipu stands in a restrained Asura court, grief turning into a solemn vow; one or two distinct witnesses remain secondary. Do not show graphic death or make Varāha a second competing focal point.",
+        "tone": "Devotional narrative, clear and restrained; opaque mineral pigments, dark drawn contours, warm cream, earth ochre, deep maroon and muted olive.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark or outer border.",
+          "No glossy skin, metallic shine, silk sheen, photorealism, cinematic light beams, rays or shafts.",
+          "Warm-brown human skin should visibly read as brown, targeting skin-only median R-B 110–130; orange/copper appearance or values above about 145 are defects.",
+          "No extra or missing limbs/digits, malformed hands or feet, duplicate or fused bodies, detached props, or gore."
+        ]
+      },
+      "alt": "Hiraṇyakaśipu vows revenge after Hiraṇyākṣa is killed by the Lord in boar form.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; never crop or extend another orientation.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d024/s001/landscape/candidate-v004.png",
+          "prompt_path": "artifacts/d024/s001/landscape/prompt-v005.txt",
+          "arguments_path": "artifacts/d024/s001/landscape/native-arguments-v006.json",
+          "native_return_path": "artifacts/d024/s001/landscape/native-return-v004.json",
+          "candidate_status": "Native 1671×941 mural: Hiraṇyakaśipu sits forward with eyes lowered and fist drawn in; one teacher stands at left and two distinct witnesses stay behind. Face, arms and hand patches read brown (previous patch medians: Hira face 125, upper arm 127, hand 126; teacher 90; witnesses 122 and 127 for R−B). The chair hand is visible but its thumb is partly occluded by the grip; no feet are shown. No duplicate, text, logo, watermark, rays or detached limbs. Producer outcome: uncertain for the partially hidden thumb; no repair remains planned.",
+          "producer_reviewed_at": "2026-11-30T10:48:00Z",
+          "candidate_sha256": "7aa39778ba7d01050a0b699f3dfd89e5e50eb534b35f91600334b493e8a3b957"
+        }
+      },
+      "caption_assessment": "Caption is retained verbatim at intake/D024/photo-captions.txt and in commentary_en; do not copy caption text into generated art.",
+      "generation_reference_selection": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/001.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ]
+    },
+    {
+      "n": 2,
+      "concept_id": "d024-s002",
+      "characters": [
+        "d024-hiranyakashipu",
+        "brahma",
+        "indra",
+        "devas"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/002.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "The caption covers Hiraṇyakaśipu’s austerity, Brahmā’s boon, and his takeover of heaven from Indra, matching all three movements of the Sanskrit. The source image is a devotional scene reference, not authority for additional boon terms. The references are story context; canonical Sanskrit controls the scene. The source photos are not generated art anchors. Reference argument order for actual calls starts with the required warm-brown anchor, then this stanza's photo(s), then D001 matte style images; stay within five inputs.",
+      "caption_anchor": "photo-captions.txt#2",
+      "caption_text_sha256": "1fd857db53feeba396cb9a5476472fe7961ad058b08f7cd3931cf053d6517034",
+      "canonical_alignment": "Hiraṇyakaśipu obtains Brahmā’s boon and takes heaven from Indra.",
+      "reference_assessment": "The caption covers Hiraṇyakaśipu’s austerity, Brahmā’s boon, and his takeover of heaven from Indra, matching all three movements of the Sanskrit. The source image is a devotional scene reference, not authority for additional boon terms.",
+      "scene_brief": {
+        "mode": "traditional matte South Indian temple-mural narrative",
+        "must_show": [
+          "One composed court image: Hiraṇyakaśipu completes austerity before four-faced Brahmā and receives the boon; a quiet secondary sky-court motif shows Indra’s displaced rule. Keep Brahmā’s four heads and four arms within his shared contract.",
+          "Use the mapped Facebook photos and caption as attributed context; follow the canonical Sanskrit when they differ. Keep every named character in its shared or bound character contract.",
+          "Full-bleed native landscape only, independently composed at 16:9. Keep faces and visible hands/feet unobscured; all human figures have ordinary connected anatomy with two arms and legs. No readable text, captions, signatures, logos, watermarks, borders, gloss, metallic reflections, silk sheen, cinematic light beams or rays."
+        ],
+        "composition": "One composed court image: Hiraṇyakaśipu completes austerity before four-faced Brahmā and receives the boon; a quiet secondary sky-court motif shows Indra’s displaced rule. Keep Brahmā’s four heads and four arms within his shared contract.",
+        "tone": "Devotional narrative, clear and restrained; opaque mineral pigments, dark drawn contours, warm cream, earth ochre, deep maroon and muted olive.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark or outer border.",
+          "No glossy skin, metallic shine, silk sheen, photorealism, cinematic light beams, rays or shafts.",
+          "Warm-brown human skin should visibly read as brown, targeting skin-only median R-B 110–130; orange/copper appearance or values above about 145 are defects.",
+          "No extra or missing limbs/digits, malformed hands or feet, duplicate or fused bodies, detached props, or gore."
+        ]
+      },
+      "alt": "Hiraṇyakaśipu obtains Brahmā’s boon and takes heaven from Indra.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; never crop or extend another orientation.",
+          "candidate_version": "v005",
+          "candidate_path": "artifacts/d024/s002/landscape/candidate-v005.png",
+          "prompt_path": "artifacts/d024/s002/landscape/prompt-v007.txt",
+          "arguments_path": "artifacts/d024/s002/landscape/native-arguments-v007.json",
+          "native_return_path": "artifacts/d024/s002/landscape/native-return-v005.json",
+          "candidate_status": "Native 1671×941 mural: kneeling Hiraṇyakaśipu faces Brahmā and a small inset of Indra/devas. The earlier duplicate meditating Hiraṇyakaśipu is gone, but the focused 3× head crop shows FIVE distinct Brahmā faces, not the planned four; this is a content deviation. Skin is orange/copper: an 11×11 patch centered at (535,220) is RGB (246,132,73), R−B 173. Kneeling Hiraṇyakaśipu has two arms and a namaste pose; visible foot toes are side-on and count is uncertain. Producer outcome: needs-fix; report both deviations for independent review and Firstmate decision.",
+          "producer_reviewed_at": "2026-11-30T11:05:18Z",
+          "candidate_sha256": "1bedeb9ef616155f3897a2ae1e3e69d08f37176181ab634fd83d6980a108082d"
+        }
+      },
+      "caption_assessment": "Caption is retained verbatim at intake/D024/photo-captions.txt and in commentary_en; do not copy caption text into generated art.",
+      "generation_reference_selection": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/002.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ]
+    },
+    {
+      "n": 3,
+      "concept_id": "d024-s003",
+      "characters": [
+        "d024-hiranyakashipu",
+        "d027-vishnu"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/003.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "The #3 caption follows the verse: Hiraṇyakaśipu searches for the Lord, who hides in his heart; the king mistakes the Lord’s disappearance for flight and returns proud. Reference picture is contextual and does not set the canonical composition. The references are story context; canonical Sanskrit controls the scene. The source photos are not generated art anchors. Reference argument order for actual calls starts with the required warm-brown anchor, then this stanza's photo(s), then D001 matte style images; stay within five inputs.",
+      "caption_anchor": "photo-captions.txt#3",
+      "caption_text_sha256": "3fef5fa9fbf6d3cb4ece47e52ee95064351c4d6d69f13958d98977ac0b8054d9",
+      "canonical_alignment": "The Lord becomes subtle within Hiraṇyakaśipu’s heart while he searches and roars; Hiraṇyakaśipu cannot find him and later thinks he has won.",
+      "reference_assessment": "Caption #3 says Hiraṇyakaśipu searches, roars, and mistakes the Lord’s disappearance for flight. The Facebook photo is contextual; Sanskrit controls the scene. The candidate shows the roar/search moment and a single subtle Lord in the heart.",
+      "scene_brief": {
+        "mode": "traditional matte South Indian temple-mural narrative",
+        "must_show": [
+          "Hiraṇyakaśipu roars while searching the celestial palace. The Lord appears only as one tiny deep-indigo form within his heart, unseen by him. Keep his boastful search in one moment; do not show an external duplicate of the Lord or the later return.",
+          "Use the mapped Facebook photos and caption as attributed context; follow the canonical Sanskrit when they differ. Keep every named character in its shared or bound character contract.",
+          "Full-bleed native landscape only, independently composed at 16:9. Keep faces and visible hands/feet unobscured; all human figures have ordinary connected anatomy with two arms and legs. No readable text, captions, signatures, logos, watermarks, borders, gloss, metallic reflections, silk sheen, cinematic light beams or rays."
+        ],
+        "composition": "Hiraṇyakaśipu roars while searching the celestial palace. The Lord appears only as one tiny deep-indigo form within his heart, unseen by him. Keep his boastful search in one moment; do not show an external duplicate of the Lord or the later return.",
+        "tone": "Devotional narrative, clear and restrained; opaque mineral pigments, dark drawn contours, warm cream, earth ochre, deep maroon and muted olive.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark or outer border.",
+          "No glossy skin, metallic shine, silk sheen, photorealism, cinematic light beams, rays or shafts.",
+          "Warm-brown human skin should visibly read as brown, targeting skin-only median R-B 110–130; orange/copper appearance or values above about 145 are defects.",
+          "No extra or missing limbs/digits, malformed hands or feet, duplicate or fused bodies, detached props, or gore."
+        ]
+      },
+      "alt": "The Lord becomes subtle within Hiraṇyakaśipu’s heart; the searching king thinks he has won.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; never crop or extend another orientation.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d024/s003/landscape/candidate-v004.png",
+          "prompt_path": "artifacts/d024/s003/landscape/prompt-v006.txt",
+          "arguments_path": "artifacts/d024/s003/landscape/native-arguments-v006.json",
+          "native_return_path": "artifacts/d024/s003/landscape/native-return-v004.json",
+          "candidate_status": "Native 1672×941 mural: one Hiraṇyakaśipu looks down at the small deep-blue Lord inside his heart; both arms are raised open and connected, with no horned forms or external duplicate deity. The two feet are visible, with five toe ends discernible on each. The face and torso retain a warm brown tone; no obvious duplicate person, text, logo, watermark, ray or detached limb. Producer outcome: pass, with the heart figure remaining intentionally small.",
+          "producer_reviewed_at": "2026-11-30T11:05:56Z",
+          "candidate_sha256": "18c183a382ef42dc1ff60e1bba1486321fdf2afb350515d1146f70b31937756d"
+        }
+      },
+      "caption_assessment": "Caption is retained verbatim at intake/D024/photo-captions.txt and in commentary_en; do not copy caption text into generated art.",
+      "generation_reference_selection": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/003.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ]
+    },
+    {
+      "n": 4,
+      "concept_id": "d024-s004",
+      "characters": [
+        "d024-hiranyakashipu",
+        "d024-prahlada-child",
+        "d024-kayadhu",
+        "narada"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/004.jpg",
+        "intake/D024/004-2.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Both photos are captioned #4. 004.jpg has no prose after its label; 004-2.jpg carries the verbatim birth-and-devotion caption. The verse says Prahlāda learned devotion in the womb from the veena-bearing sage Nārada, then became the foremost child devotee. Keep that prenatal teaching visible; the baby-only photo is incomplete context, not the full scene. The references are story context; canonical Sanskrit controls the scene. The source photos are not generated art anchors. Reference argument order for actual calls starts with the required warm-brown anchor, then this stanza's photo(s), then D001 matte style images; stay within five inputs.",
+      "caption_anchor": "photo-captions.txt#4",
+      "caption_text_sha256": "904db84b8d8b3965e3656a486dedd3cabd07da431d3a0c47b6b11c9966ffa0ed",
+      "canonical_alignment": "Prahlāda hears Nārada’s teaching in the womb and grows into a devoted child.",
+      "reference_assessment": "Both photos are captioned #4. 004.jpg has no prose after its label; 004-2.jpg carries the verbatim birth-and-devotion caption. The verse says Prahlāda learned devotion in the womb from the veena-bearing sage Nārada, then became the foremost child devotee. Keep that prenatal teaching visible; the baby-only photo is incomplete context, not the full scene.",
+      "scene_brief": {
+        "mode": "traditional matte South Indian temple-mural narrative",
+        "must_show": [
+          "A quiet palace interior: pregnant Kayādhu seated in profile, Nārada with a small veena teaching beside her; a very subtle unborn-child silhouette within the womb suggests attentive devotion without anatomical detail. Matte and respectful, with no text.",
+          "Use the mapped Facebook photos and caption as attributed context; follow the canonical Sanskrit when they differ. Keep every named character in its shared or bound character contract.",
+          "Full-bleed native landscape only, independently composed at 16:9. Keep faces and visible hands/feet unobscured; all human figures have ordinary connected anatomy with two arms and legs. No readable text, captions, signatures, logos, watermarks, borders, gloss, metallic reflections, silk sheen, cinematic light beams or rays."
+        ],
+        "composition": "A quiet palace interior: pregnant Kayādhu seated in profile, Nārada with a small veena teaching beside her; a very subtle unborn-child silhouette within the womb suggests attentive devotion without anatomical detail. Matte and respectful, with no text.",
+        "tone": "Devotional narrative, clear and restrained; opaque mineral pigments, dark drawn contours, warm cream, earth ochre, deep maroon and muted olive.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark or outer border.",
+          "No glossy skin, metallic shine, silk sheen, photorealism, cinematic light beams, rays or shafts.",
+          "Warm-brown human skin should visibly read as brown, targeting skin-only median R-B 110–130; orange/copper appearance or values above about 145 are defects.",
+          "No extra or missing limbs/digits, malformed hands or feet, duplicate or fused bodies, detached props, or gore."
+        ]
+      },
+      "alt": "Prahlāda hears Nārada’s teaching in the womb and grows into a devoted child.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; never crop or extend another orientation.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d024/s004/landscape/candidate-v004.png",
+          "prompt_path": "artifacts/d024/s004/landscape/prompt-v006.txt",
+          "arguments_path": "artifacts/d024/s004/landscape/native-arguments-v006.json",
+          "native_return_path": "artifacts/d024/s004/landscape/native-return-v004.json",
+          "candidate_status": "Native 1672×941 mural: Nārada teaches pregnant Kayādhu while holding a veena. The enlarged Nārada crop shows one connected raised arm with thumb plus four fingers; the veena hand stays wrapped around its neck. Kayādhu’s arms and belly hands remain connected. The exposed skin reads copper-orange; an 11×11 Nārada cheek patch centered at (1175,230) is RGB (207,107,36), R−B 171. Both feet are visible, but toe separation is ambiguous at native output. Producer outcome: needs-fix for skin and uncertain toe count.",
+          "producer_reviewed_at": "2026-11-30T11:05:24Z",
+          "candidate_sha256": "0c2f9edcaf754dd78902e23f590010b440722de5e02f115a2579a456a9fc18c3"
+        }
+      },
+      "caption_assessment": "Caption is retained verbatim at intake/D024/photo-captions.txt and in commentary_en; do not copy caption text into generated art.",
+      "generation_reference_selection": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/004.jpg",
+        "intake/D024/004-2.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ]
+    },
+    {
+      "n": 5,
+      "concept_id": "d024-s005",
+      "characters": [
+        "d024-hiranyakashipu",
+        "d024-prahlada-child",
+        "asuras"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/005.jpg",
+        "intake/D024/005-2.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "The #5 caption says Hiraṇyakaśipu has Prahlāda taught by gurus because the boy’s devotion displeases him, while Prahlāda rejects their harmful teaching. Both pictures are labeled #5; the second has no additional prose. The canonical verse agrees. The references are story context; canonical Sanskrit controls the scene. The source photos are not generated art anchors. Reference argument order for actual calls starts with the required warm-brown anchor, then this stanza's photo(s), then D001 matte style images; stay within five inputs.",
+      "caption_anchor": "photo-captions.txt#5",
+      "caption_text_sha256": "14dabf94d51378a3c75bd8c826a7161c494064b309fc64561fcdc89dc68981a6",
+      "canonical_alignment": "Prahlāda rejects his tutors’ lessons and grows in devotion to the Lord.",
+      "reference_assessment": "The #5 caption says Hiraṇyakaśipu has Prahlāda taught by gurus because the boy’s devotion displeases him, while Prahlāda rejects their harmful teaching. Both pictures are labeled #5; the second has no additional prose. The canonical verse agrees.",
+      "scene_brief": {
+        "mode": "traditional matte South Indian temple-mural narrative",
+        "must_show": [
+          "Prahlāda sits among two distinct Asura instructors and calmly rejects their lesson, with a simple devotional gesture. Hiraṇyakaśipu watches from the edge, visibly displeased; avoid written scrolls or readable marks.",
+          "Use the mapped Facebook photos and caption as attributed context; follow the canonical Sanskrit when they differ. Keep every named character in its shared or bound character contract.",
+          "Full-bleed native landscape only, independently composed at 16:9. Keep faces and visible hands/feet unobscured; all human figures have ordinary connected anatomy with two arms and legs. No readable text, captions, signatures, logos, watermarks, borders, gloss, metallic reflections, silk sheen, cinematic light beams or rays."
+        ],
+        "composition": "Prahlāda sits among two distinct Asura instructors and calmly rejects their lesson, with a simple devotional gesture. Hiraṇyakaśipu watches from the edge, visibly displeased; avoid written scrolls or readable marks.",
+        "tone": "Devotional narrative, clear and restrained; opaque mineral pigments, dark drawn contours, warm cream, earth ochre, deep maroon and muted olive.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark or outer border.",
+          "No glossy skin, metallic shine, silk sheen, photorealism, cinematic light beams, rays or shafts.",
+          "Warm-brown human skin should visibly read as brown, targeting skin-only median R-B 110–130; orange/copper appearance or values above about 145 are defects.",
+          "No extra or missing limbs/digits, malformed hands or feet, duplicate or fused bodies, detached props, or gore."
+        ]
+      },
+      "alt": "Prahlāda rejects his tutors’ lessons and grows in devotion to the Lord.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; never crop or extend another orientation.",
+          "candidate_version": "v003",
+          "candidate_path": "artifacts/d024/s005/landscape/candidate-v003.png",
+          "prompt_path": "artifacts/d024/s005/landscape/prompt-v004.txt",
+          "arguments_path": "artifacts/d024/s005/landscape/native-arguments-v005.json",
+          "native_return_path": "artifacts/d024/s005/landscape/native-return-v003.json",
+          "candidate_status": "Native 1671×941 teaching hall: Hiraṇyakaśipu watches from the left throne, two visually distinct adult teachers sit beside child Prahlāda, who prays at center. Hiraṇyakaśipu’s arms remain connected; the open teacher gesture and the child’s namaste read as ordinary hands. Skin is visibly warm brown after two localized edits. Child feet are partly overlapped by the crossed seated pose and toe count is uncertain. No duplicate child, fused figures, text, logo, watermark or rays. Producer outcome: uncertain for toe visibility.",
+          "producer_reviewed_at": "2026-11-30T10:57:21Z",
+          "candidate_sha256": "c1b6fc0f737438da995f47d39a6119c74245bcbc530e5dbaad7473fde6805db9"
+        }
+      },
+      "caption_assessment": "Caption is retained verbatim at intake/D024/photo-captions.txt and in commentary_en; do not copy caption text into generated art.",
+      "generation_reference_selection": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/005.jpg",
+        "intake/D024/005-2.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ]
+    },
+    {
+      "n": 6,
+      "concept_id": "d024-s006",
+      "characters": [
+        "d024-hiranyakashipu",
+        "d024-prahlada-child",
+        "asuras"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/006.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "The #6 caption closely paraphrases the verse: his father asks the best lesson, Prahlāda answers devotion, the teachers say it is innate, and the angry father plots his death. The references are story context; canonical Sanskrit controls the scene. The source photos are not generated art anchors. Reference argument order for actual calls starts with the required warm-brown anchor, then this stanza's photo(s), then D001 matte style images; stay within five inputs.",
+      "caption_anchor": "photo-captions.txt#6",
+      "caption_text_sha256": "c54d2ebbf5b025fb048fbb42c9b2985fc1536463449902f86e9d658dafd8ee47",
+      "canonical_alignment": "Prahlāda names devotion as the best teaching, provoking his father’s anger.",
+      "reference_assessment": "The #6 caption closely paraphrases the verse: his father asks the best lesson, Prahlāda answers devotion, the teachers say it is innate, and the angry father plots his death.",
+      "scene_brief": {
+        "mode": "traditional matte South Indian temple-mural narrative",
+        "must_show": [
+          "A single teaching-hall exchange: Hiraṇyakaśipu questions Prahlāda, the boy answers serenely, and two teachers behind them react as the father turns angrily toward them. No visible weapon or injury; keep the child safe and central.",
+          "Use the mapped Facebook photos and caption as attributed context; follow the canonical Sanskrit when they differ. Keep every named character in its shared or bound character contract.",
+          "Full-bleed native landscape only, independently composed at 16:9. Keep faces and visible hands/feet unobscured; all human figures have ordinary connected anatomy with two arms and legs. No readable text, captions, signatures, logos, watermarks, borders, gloss, metallic reflections, silk sheen, cinematic light beams or rays."
+        ],
+        "composition": "A single teaching-hall exchange: Hiraṇyakaśipu questions Prahlāda, the boy answers serenely, and two teachers behind them react as the father turns angrily toward them. No visible weapon or injury; keep the child safe and central.",
+        "tone": "Devotional narrative, clear and restrained; opaque mineral pigments, dark drawn contours, warm cream, earth ochre, deep maroon and muted olive.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark or outer border.",
+          "No glossy skin, metallic shine, silk sheen, photorealism, cinematic light beams, rays or shafts.",
+          "Warm-brown human skin should visibly read as brown, targeting skin-only median R-B 110–130; orange/copper appearance or values above about 145 are defects.",
+          "No extra or missing limbs/digits, malformed hands or feet, duplicate or fused bodies, detached props, or gore."
+        ]
+      },
+      "alt": "Prahlāda names devotion as the best teaching, provoking his father’s anger.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; never crop or extend another orientation.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d024/s006/landscape/candidate-v002.png",
+          "prompt_path": "artifacts/d024/s006/landscape/prompt-v004.txt",
+          "arguments_path": "artifacts/d024/s006/landscape/native-arguments-v004.json",
+          "native_return_path": "artifacts/d024/s006/landscape/native-return-v002.json",
+          "candidate_status": "Native 1671×941 scene: child Prahlāda addresses Hiraṇyakaśipu, with two separate teachers behind him. Face, torso, limbs and visible open hands remain connected; each open hand reads as thumb plus four fingers at the inspected detail. Warm-brown skin patches on Hiraṇyakaśipu and the child fell around R−B 130–139. Feet are visible and no obvious digit defect appears. No duplicate people, text, logo, watermark or rays. Producer outcome: pass.",
+          "producer_reviewed_at": "2026-11-30T10:57:39Z",
+          "candidate_sha256": "f5a6801ad9cbe3b163edfce8a78c4c21f5170544587a987d7a0ccb1606498849"
+        }
+      },
+      "caption_assessment": "Caption is retained verbatim at intake/D024/photo-captions.txt and in commentary_en; do not copy caption text into generated art.",
+      "generation_reference_selection": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/006.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ]
+    },
+    {
+      "n": 7,
+      "concept_id": "d024-s007",
+      "characters": [
+        "d024-prahlada-child"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/007.jpg",
+        "intake/D024/007-2.jpg",
+        "intake/D024/007-3.jpg",
+        "intake/D024/007-4.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "All four images are labeled #7; the single caption names tridents, elephants, serpents, starvation, poison and a mountain fall. These are attacks that the Sanskrit says do not cause Prahlāda suffering because he has surrendered himself to the Lord. Treat all four pictures as references to the same stanza’s ordeals; avoid copying any violent injury. The references are story context; canonical Sanskrit controls the scene. The source photos are not generated art anchors. Reference argument order for actual calls starts with the required warm-brown anchor, then this stanza's photo(s), then D001 matte style images; stay within five inputs.",
+      "caption_anchor": "photo-captions.txt#7",
+      "caption_text_sha256": "87e679ec66f1675115222ec127968f660b8f11660bb87c7e22a49fb4945540c2",
+      "canonical_alignment": "The dangers fail to disturb Prahlāda, whose mind rests in the Lord.",
+      "reference_assessment": "All four images are labeled #7; the single caption names tridents, elephants, serpents, starvation, poison and a mountain fall. These are attacks that the Sanskrit says do not cause Prahlāda suffering because he has surrendered himself to the Lord. Treat all four pictures as references to the same stanza’s ordeals; avoid copying any violent injury.",
+      "scene_brief": {
+        "mode": "traditional matte South Indian temple-mural narrative",
+        "must_show": [
+          "Prahlāda remains peaceful and unharmed at the center of a non-graphic narrative tableau: a trident rests short of him, an elephant stops nearby, a serpent is coiled apart, and a distant cliff suggests the fall. Show no attack contact, wounds, poison or suffering; his absorbed devotion is the focal point.",
+          "Use the mapped Facebook photos and caption as attributed context; follow the canonical Sanskrit when they differ. Keep every named character in its shared or bound character contract.",
+          "Full-bleed native landscape only, independently composed at 16:9. Keep faces and visible hands/feet unobscured; all human figures have ordinary connected anatomy with two arms and legs. No readable text, captions, signatures, logos, watermarks, borders, gloss, metallic reflections, silk sheen, cinematic light beams or rays."
+        ],
+        "composition": "Prahlāda remains peaceful and unharmed at the center of a non-graphic narrative tableau: a trident rests short of him, an elephant stops nearby, a serpent is coiled apart, and a distant cliff suggests the fall. Show no attack contact, wounds, poison or suffering; his absorbed devotion is the focal point.",
+        "tone": "Devotional narrative, clear and restrained; opaque mineral pigments, dark drawn contours, warm cream, earth ochre, deep maroon and muted olive.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark or outer border.",
+          "No glossy skin, metallic shine, silk sheen, photorealism, cinematic light beams, rays or shafts.",
+          "Warm-brown human skin should visibly read as brown, targeting skin-only median R-B 110–130; orange/copper appearance or values above about 145 are defects.",
+          "No extra or missing limbs/digits, malformed hands or feet, duplicate or fused bodies, detached props, or gore."
+        ]
+      },
+      "alt": "The dangers fail to disturb Prahlāda, whose mind rests in the Lord.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; never crop or extend another orientation.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d024/s007/landscape/candidate-v002.png",
+          "prompt_path": "artifacts/d024/s007/landscape/prompt-v004.txt",
+          "arguments_path": "artifacts/d024/s007/landscape/native-arguments-v004.json",
+          "native_return_path": "artifacts/d024/s007/landscape/native-return-v002.json",
+          "candidate_status": "Native 1672×941 tableau: peaceful child Prahlāda sits at center; two separate trident-bearers stay apart from him, with elephant, coiled serpent and distant cliff as distinct dangers. The child is unharmed. The enlarged hands show joined prayer hands; the one exposed foot has a toe contour whose fifth end cannot be confirmed, and the other foot is hidden by his crossed pose. Skin reads warm brown; no contact injury, fused figures, text, logo, watermark or rays. Producer outcome: uncertain for the hidden/ambiguous toes.",
+          "producer_reviewed_at": "2026-11-30T10:59:45Z",
+          "candidate_sha256": "72e918b9b6da5a5bf3601ff9a87679cb95d5d09709cae0be16c096e93ae68c34"
+        }
+      },
+      "caption_assessment": "Caption is retained verbatim at intake/D024/photo-captions.txt and in commentary_en; do not copy caption text into generated art.",
+      "generation_reference_selection": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/007.jpg",
+        "intake/D024/007-2.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ]
+    },
+    {
+      "n": 8,
+      "concept_id": "d024-s008",
+      "characters": [
+        "d024-prahlada-child",
+        "asuras"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/008.jpg",
+        "intake/D024/008-2.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Both #8 photos map to this stanza: the main image/context conveys confinement, while 008-2 is a group of children listening. The caption says Prahlāda is bound at the teacher’s house and teaches the Asura children when the guru is absent, matching the Sanskrit. Compose the canonical shared scene without implying two different times. The references are story context; canonical Sanskrit controls the scene. The source photos are not generated art anchors. Reference argument order for actual calls starts with the required warm-brown anchor, then this stanza's photo(s), then D001 matte style images; stay within five inputs.",
+      "caption_anchor": "photo-captions.txt#8",
+      "caption_text_sha256": "fd52ed3229956f15e68b3195f9af83210360d5e8957dabeba0a5aa90ce9f5fd7",
+      "canonical_alignment": "Prahlāda teaches devotion to the Asura children while the guru is away.",
+      "reference_assessment": "Both #8 photos map to this stanza: the main image/context conveys confinement, while 008-2 is a group of children listening. The caption says Prahlāda is bound at the teacher’s house and teaches the Asura children when the guru is absent, matching the Sanskrit. Compose the canonical shared scene without implying two different times.",
+      "scene_brief": {
+        "mode": "traditional matte South Indian temple-mural narrative",
+        "must_show": [
+          "At the teacher’s residence, Prahlāda sits with a few loosened ropes beside him and quietly teaches a small group of distinct Asura children during the guru’s absence. No adult instructor in the scene, no text or lettering.",
+          "Use the mapped Facebook photos and caption as attributed context; follow the canonical Sanskrit when they differ. Keep every named character in its shared or bound character contract.",
+          "Full-bleed native landscape only, independently composed at 16:9. Keep faces and visible hands/feet unobscured; all human figures have ordinary connected anatomy with two arms and legs. No readable text, captions, signatures, logos, watermarks, borders, gloss, metallic reflections, silk sheen, cinematic light beams or rays."
+        ],
+        "composition": "At the teacher’s residence, Prahlāda sits with a few loosened ropes beside him and quietly teaches a small group of distinct Asura children during the guru’s absence. No adult instructor in the scene, no text or lettering.",
+        "tone": "Devotional narrative, clear and restrained; opaque mineral pigments, dark drawn contours, warm cream, earth ochre, deep maroon and muted olive.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark or outer border.",
+          "No glossy skin, metallic shine, silk sheen, photorealism, cinematic light beams, rays or shafts.",
+          "Warm-brown human skin should visibly read as brown, targeting skin-only median R-B 110–130; orange/copper appearance or values above about 145 are defects.",
+          "No extra or missing limbs/digits, malformed hands or feet, duplicate or fused bodies, detached props, or gore."
+        ]
+      },
+      "alt": "Prahlāda teaches devotion to the Asura children while the guru is away.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; never crop or extend another orientation.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d024/s008/landscape/candidate-v002.png",
+          "prompt_path": "artifacts/d024/s008/landscape/prompt-v004.txt",
+          "arguments_path": "artifacts/d024/s008/landscape/native-arguments-v004.json",
+          "native_return_path": "artifacts/d024/s008/landscape/native-return-v002.json",
+          "candidate_status": "Native 1671×941 scene: Prahlāda, seated with loosened rope beside him, teaches four visually distinct children at the guru’s residence. The enlarged speaking hand shows a thumb plus four fingers; the other hand rests on his knee. Limbs and faces stay connected; several feet are obscured by seated poses. Skin-only patch checks read warm brown (face R−B 122, arm R−B 127). No adult tutor or readable writing appears. Producer outcome: pass.",
+          "producer_reviewed_at": "2026-11-30T11:01:19Z",
+          "candidate_sha256": "22511b7d9cc271530679bd3b34644f22aefc0962468b78c29cf868739f0194f3"
+        }
+      },
+      "caption_assessment": "Caption is retained verbatim at intake/D024/photo-captions.txt and in commentary_en; do not copy caption text into generated art.",
+      "generation_reference_selection": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/008.jpg",
+        "intake/D024/008-2.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ]
+    },
+    {
+      "n": 9,
+      "concept_id": "d024-s009",
+      "characters": [
+        "d024-hiranyakashipu",
+        "d024-prahlada-child",
+        "asuras"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/009.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "The #9 caption describes Hiraṇyakaśipu hearing the children praise the Lord, asking Prahlāda where his strength comes from, and hearing that Viṣṇu is the strength of all. This matches the Sanskrit. The reference image is a context cue, not a mandate to show readable singing text. The references are story context; canonical Sanskrit controls the scene. The source photos are not generated art anchors. Reference argument order for actual calls starts with the required warm-brown anchor, then this stanza's photo(s), then D001 matte style images; stay within five inputs.",
+      "caption_anchor": "photo-captions.txt#9",
+      "caption_text_sha256": "c927f6c8a810841fcf3477824c453b7105ab067e8857f33d5d1e28812fe7fa90",
+      "canonical_alignment": "Prahlāda says Viṣṇu is the strength of all three worlds.",
+      "reference_assessment": "The #9 caption describes Hiraṇyakaśipu hearing the children praise the Lord, asking Prahlāda where his strength comes from, and hearing that Viṣṇu is the strength of all. This matches the Sanskrit. The reference image is a context cue, not a mandate to show readable singing text.",
+      "scene_brief": {
+        "mode": "traditional matte South Indian temple-mural narrative",
+        "must_show": [
+          "Hiraṇyakaśipu confronts Prahlāda in a court with a few distinct Asura children behind the boy. Prahlāda answers calmly; a quiet circular cosmos motif behind him suggests one strength sustaining the three worlds. No separate duplicate deity, lettering or song text.",
+          "Use the mapped Facebook photos and caption as attributed context; follow the canonical Sanskrit when they differ. Keep every named character in its shared or bound character contract.",
+          "Full-bleed native landscape only, independently composed at 16:9. Keep faces and visible hands/feet unobscured; all human figures have ordinary connected anatomy with two arms and legs. No readable text, captions, signatures, logos, watermarks, borders, gloss, metallic reflections, silk sheen, cinematic light beams or rays."
+        ],
+        "composition": "Hiraṇyakaśipu confronts Prahlāda in a court with a few distinct Asura children behind the boy. Prahlāda answers calmly; a quiet circular cosmos motif behind him suggests one strength sustaining the three worlds. No separate duplicate deity, lettering or song text.",
+        "tone": "Devotional narrative, clear and restrained; opaque mineral pigments, dark drawn contours, warm cream, earth ochre, deep maroon and muted olive.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark or outer border.",
+          "No glossy skin, metallic shine, silk sheen, photorealism, cinematic light beams, rays or shafts.",
+          "Warm-brown human skin should visibly read as brown, targeting skin-only median R-B 110–130; orange/copper appearance or values above about 145 are defects.",
+          "No extra or missing limbs/digits, malformed hands or feet, duplicate or fused bodies, detached props, or gore."
+        ]
+      },
+      "alt": "Prahlāda says Viṣṇu is the strength of all three worlds.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; never crop or extend another orientation.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d024/s009/landscape/candidate-v004.png",
+          "prompt_path": "artifacts/d024/s009/landscape/prompt-v006.txt",
+          "arguments_path": "artifacts/d024/s009/landscape/native-arguments-v006.json",
+          "native_return_path": "artifacts/d024/s009/landscape/native-return-v004.json",
+          "candidate_status": "Native 1672×941 court: Hiraṇyakaśipu points at Prahlāda, with three separate children listening behind him and a circular city/landscape motif in the arch. No separate deity is duplicated. The focused figures stay connected; no text, logo, watermark or rays. Exposed skin remains copper-orange: 11×11 patches at (1045,360) and (1560,390) measure RGB (196,108,50) and (206,118,55), R−B 146 and 151. The kids’ feet are shown, but individual toe separation remains difficult to certify. Producer outcome: needs-fix for skin, uncertain toes.",
+          "producer_reviewed_at": "2026-11-30T10:59:58Z",
+          "candidate_sha256": "9f73fe06fea470e6edd5bf9f4ad7c7013643dfd59cdbc666abf8f3102f25aaa8"
+        }
+      },
+      "caption_assessment": "Caption is retained verbatim at intake/D024/photo-captions.txt and in commentary_en; do not copy caption text into generated art.",
+      "generation_reference_selection": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/009.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ]
+    },
+    {
+      "n": 10,
+      "concept_id": "d024-s010",
+      "characters": [
+        "d024-hiranyakashipu",
+        "d024-prahlada-child"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/010.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "The #10 caption asks what emerged from the pillar and adds Bhattadiri’s appeal; the Sanskrit ends as Hiraṇyakaśipu strikes the pillar and the poet says he cannot describe what follows. The reference picture may suggest the later emergence, but this comparison must stop at the blow: do not depict Narasiṃha or any aftermath. The references are story context; canonical Sanskrit controls the scene. The source photos are not generated art anchors. Reference argument order for actual calls starts with the required warm-brown anchor, then this stanza's photo(s), then D001 matte style images; stay within five inputs.",
+      "caption_anchor": "photo-captions.txt#10",
+      "caption_text_sha256": "2eff94f9a31fbe8f88bed1344fc7ab3ff9f5292602ab98dba8be3de78de38f32",
+      "canonical_alignment": "The canonical scene stops at Hiraṇyakaśipu striking the pillar; the emergence remains undescribed.",
+      "reference_assessment": "The #10 caption asks what emerged from the pillar and adds Bhattadiri’s appeal; the Sanskrit ends as Hiraṇyakaśipu strikes the pillar and the poet says he cannot describe what follows. The reference picture may suggest the later emergence, but this comparison must stop at the blow: do not depict Narasiṃha or any aftermath.",
+      "scene_brief": {
+        "mode": "traditional matte South Indian temple-mural narrative",
+        "must_show": [
+          "Hiraṇyakaśipu raises his sword against the cracking palace pillar while Prahlāda watches without fear. Freeze the moment at the first fracture. Show no figure emerging, no Narasiṃha, no aftermath, no injury and no readable text.",
+          "Use the mapped Facebook photos and caption as attributed context; follow the canonical Sanskrit when they differ. Keep every named character in its shared or bound character contract.",
+          "Full-bleed native landscape only, independently composed at 16:9. Keep faces and visible hands/feet unobscured; all human figures have ordinary connected anatomy with two arms and legs. No readable text, captions, signatures, logos, watermarks, borders, gloss, metallic reflections, silk sheen, cinematic light beams or rays."
+        ],
+        "composition": "Hiraṇyakaśipu raises his sword against the cracking palace pillar while Prahlāda watches without fear. Freeze the moment at the first fracture. Show no figure emerging, no Narasiṃha, no aftermath, no injury and no readable text.",
+        "tone": "Devotional narrative, clear and restrained; opaque mineral pigments, dark drawn contours, warm cream, earth ochre, deep maroon and muted olive.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark or outer border.",
+          "No glossy skin, metallic shine, silk sheen, photorealism, cinematic light beams, rays or shafts.",
+          "Warm-brown human skin should visibly read as brown, targeting skin-only median R-B 110–130; orange/copper appearance or values above about 145 are defects.",
+          "No extra or missing limbs/digits, malformed hands or feet, duplicate or fused bodies, detached props, or gore."
+        ]
+      },
+      "alt": "The canonical scene stops at Hiraṇyakaśipu striking the pillar; the emergence remains undescribed.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; never crop or extend another orientation.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d024/s010/landscape/candidate-v002.png",
+          "prompt_path": "artifacts/d024/s010/landscape/prompt-v004.txt",
+          "arguments_path": "artifacts/d024/s010/landscape/native-arguments-v004.json",
+          "native_return_path": "artifacts/d024/s010/landscape/native-return-v002.json",
+          "candidate_status": "Native 1671×941 pillar hall: Hiraṇyakaśipu thrusts the sword tip into the first pillar fracture while Prahlāda watches calmly; no figure emerges and there is no aftermath. Focused sword-grip and feet views show connected arms/legs, a closed hand around the hilt and five toe grooves on the exposed foot. Skin reads dark warm brown; no extra forehead mark, duplicate figure, text, logo, watermark or rays. Producer outcome: pass.",
+          "producer_reviewed_at": "2026-11-30T11:01:27Z",
+          "candidate_sha256": "4023f1d514e21c63470143e2b479edb04a542afd9cb134b8247a9d6eef75092b"
+        }
+      },
+      "caption_assessment": "Caption is retained verbatim at intake/D024/photo-captions.txt and in commentary_en; do not copy caption text into generated art.",
+      "generation_reference_selection": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D024/010.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ]
+    }
+  ]
+}
