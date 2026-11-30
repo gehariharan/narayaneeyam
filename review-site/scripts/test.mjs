@@ -35,6 +35,22 @@ import { verifyLivePages } from './verify-live-pages.mjs';
   assert.equal(reviewFor(exactD094,d094Image).label,"Historical review material — not cleared for final publication. Captain-accepted residual per decision d094-s4-captain-pick: Bhattathiri's skin reads copper-orange, Brahma wears tall jewel-set crowns with heavy ornaments and small U marks on his three foreheads, and Bhagwan's tiered crown is oversized.");
   const mismatchD094=structuredClone(d094);mismatchD094.rows[0].matte.sha256='6a7ada4a8b8d95cddb3d3475b28910647699b1edc7e70316230489fa2fe0ccd9';
   await assert.rejects(validateSelections(root,[mismatchD094]),/Missing or stale visual inspection: 94\/4\/matte\/v005/);
+  const d024Residuals=[
+   [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
+   [2,'artifacts/d024/s002/landscape/candidate-v006.png','v006','c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668',"Hiraṇyakaśipu's skin reads copper-orange (R−B 160)"],
+   [4,'artifacts/d024/s004/landscape/candidate-v005.png','v005','3e789ad909a61092472b13146515a840f6a686bc9875949663da5601c3647687',"Nārada's skin reads copper-orange (R−B 153)"],
+   [8,'artifacts/d024/s008/landscape/candidate-v004.png','v004','dedebc390c5370ad053be1a081618f389641b63c31d262c2f5af96925dab8ac5','Visible skin on Prahlāda and listeners reads orange/copper (Prahlāda cheek R−B 156, upper arm 145, palm 146; left listener arm 147; right listener back 154)'],
+   [9,'artifacts/d024/s009/landscape/candidate-v004.png','v004','9f73fe06fea470e6edd5bf9f4ad7c7013643dfd59cdbc666abf8f3102f25aaa8',"Prahlada's skin reads copper-orange (R-B about 150)"]
+  ];
+  for(const [sloka,file,version,sha256,flaw] of d024Residuals){
+   const fixture={daskam_id:24,plan_sha256:'ed29834a86aa394756629920c3ab2bea251166c046d05dda7e7dc07ff4c1e3c1',rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision skin-forehead-standing-rule-20261129: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 24\\/${sloka}\\/matte\\/${version}`));
+  }
   const orangeResiduals=[
    [17,1,'artifacts/d017/s001/landscape/candidate-v006.png','v006','ec84bdf3a0292385e8927c2aaeb881cb8e26dca51d689f1297f814a9385d0fa9','923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807','d017-orange-stanzas-call',"Suruchi's skin reads orange/copper and Suniti's is above the warm-brown limit"],
    [17,2,'artifacts/d017/s002/landscape/candidate-v006.png','v006','049220838ffe363dc4b54d95a79a557c8e4c51c56fb8e195e4ff88041797fa5e','923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807','d017-orange-stanzas-call',"Suruchi's and Uttanapada's skin reads orange/copper"],
