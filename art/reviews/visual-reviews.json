@@ -96613,6 +96613,91 @@
         "source_map_path": "content/sources/d024/reference-map.json",
         "source_map_sha256": "fc6bd2523c874eb4c30abcc2fe1a5ff1a90376ca9fb94b76dd695342eed6448f"
       }
+    },
+    {
+      "chapter": 24,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d024/s008/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "dedebc390c5370ad053be1a081618f389641b63c31d262c2f5af96925dab8ac5",
+      "reviewer": "Independent reviewer (D024 review C)",
+      "inspected_at": "2026-11-30T12:30:57Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Prahlāda is an ordinary young student with one face, two arms and two legs, teaching four distinct Asura children; no extra or malformed limbs are allowed.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d024.json",
+          "sha256": "ed29834a86aa394756629920c3ab2bea251166c046d05dda7e7dc07ff4c1e3c1"
+        },
+        {
+          "path": "art/bible/characters/d024-prahlada-child/character-v001.json",
+          "sha256": "e9ab34e280758cc80b55d29e6875a63ef7e1ac10d246dca88013214d40c40fda"
+        },
+        {
+          "path": "art/bible/characters/asuras/character.json",
+          "sha256": "00c00f503c33706c54306461c404e467e54ffcc40266f89190e0376a7d4afded"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d024-independent-review-c-v001.md",
+          "sha256": "baad49844185d35bfd8a1bff671d0ba3ac76fbfd9fcc67c714f309fb06c34fe1"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Prahlāda’s raised speaking hand has one thumb and four separated fingers, all attached to the palm. His folded foot shows four distinct toe contours with the rest occluded; other children’s extremities are mostly overlapped, draped or too small for reliable counting, with no visible defect."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Prahlāda and four listening children are distinct, connected figures with ordinary child proportions; no detached limb, fused body, or malformed face/body is visible."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Prahlāda and four children have coherent, distinct faces. No malformed or duplicated face or undisclosed facial mark is visible."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Prahlāda and four distinct Asura children are present; no fused or duplicated person."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, lettering, caption, signature, logo or watermark is visible; corners and ground details were checked."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Prahlāda teaches the children beside loosened rope, consistent with the canonical scene and mapped children-listening reference. His skin reads orange/copper: cheek patch (1048,317) RGB (203,100,47), R−B 156; upper arm (1127,441) RGB (196,100,51), R−B 145; raised palm (833,394) RGB (199,103,53), R−B 146. Other sampled children include left arm R−B 147, front shoulder R−B 137, and right back R−B 154. This skin-only defect is the remaining contract finding."
+        }
+      },
+      "findings": [
+        {
+          "id": "D024-S008-PRAHLADA-SKIN-COPPER-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Prahlāda’s cheek median is R−B 156, upper arm 145, and raised palm 146; left listener arm 147 and right listener back 154. These exposed areas visibly read orange/copper.",
+          "repair": "Repaint the exposed skin to visibly warm brown within the bound tolerance."
+        }
+      ],
+      "source_reference": {
+        "path": "intake/D024/008.jpg",
+        "sha256": "1991a8ac29dca64474045fae52db4c57a8ee27e304122005ec6780bcb0e7eecd",
+        "caption_path": "intake/D024/photo-captions.txt#8",
+        "caption_manifest_sha256": "3c94126bf54c425ddb2b2892d732d3320fa012dc8a009b4d9678ffc835e6548c",
+        "source_map_path": "content/sources/d024/reference-map.json",
+        "source_map_sha256": "fc6bd2523c874eb4c30abcc2fe1a5ff1a90376ca9fb94b76dd695342eed6448f"
+      }
     }
   ]
 }
