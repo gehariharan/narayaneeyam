@@ -723,6 +723,7 @@ const full20=data.chapters.find(c=>c.id===20);assert.ok(full20);assert.deepEqual
 const content20=JSON.parse(await fs.readFile(new URL('../../content/daskams/d020.json',import.meta.url)));
 const selected20=JSON.parse(await fs.readFile(new URL('../../art/batches/d020-comparison-v006.json',import.meta.url)));
 assert.equal(selected20.rows.length,10);assert.equal(selected20.review_status,'needs-review');assert.ok(full20.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full20.reviewNotice.toLowerCase().includes('publishing is not art approval'));
+assert.doesNotMatch(full20.reviewNotice,/pending/i);assert.doesNotMatch(full20.description,/await re-review/i);assert.match(full20.reviewNotice,/S004 v006 received a needs-fix verdict in independent review C/);
 for(const row of full20.rows){
  assert.equal(row.commentarySource,`intake/D020/photo-captions.txt#${row.n}`);
  assert.equal(row.commentary,content20.stanzas.find(s=>s.n===row.n).commentary_en);
