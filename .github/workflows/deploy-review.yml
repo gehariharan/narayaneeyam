@@ -158,6 +158,9 @@ jobs:
       - name: Upload D022 review candidates to R2
         run: node review-site/scripts/upload.mjs --daskam=22
 
+      - name: Upload D024 review candidates to R2
+        run: node review-site/scripts/upload.mjs --daskam=24
+
       - name: Upload D020 review candidates to R2
         run: node review-site/scripts/upload.mjs --daskam=20
 
