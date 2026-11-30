@@ -72,6 +72,20 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: ${chapter}\\/${sloka}\\/matte\\/${version}`));
   }
+  const d025Residuals=[
+   [6,'artifacts/d025/s006/landscape/candidate-v007.png','v007','1892620648f43e363005a878d1be3fcee1498b97c0af106346a95bf6ca940ade','Narasimha and Hiranyakashipu skin reads copper-orange (R-B 174 and 189)'],
+   [8,'artifacts/d025/s008/landscape/candidate-v006.png','v006','f9c068e3ccb3fa79aa1a798c8055bb42e372e98441409071ab8bbb8552fa54ae','Indra and a deva witness read copper-orange (R-B 155-156)'],
+   [10,'artifacts/d025/s010/landscape/candidate-v008.png','v008','349eca1027fee5b3d47dfe90e4d93cd101ceba8b5e74dac60899c8c03de779bc','Narasimha, Prahlada and Indra skin reads copper-orange (R-B 149-162)']
+  ];
+  for(const [sloka,file,version,sha256,flaw] of d025Residuals){
+   const fixture={daskam_id:25,plan_sha256:'8c1a7e2410fc79e650d20006fdc3b1d4eedce9424e9a39cf63dd5384809f560b',rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision skin-forehead-standing-rule-20261129: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 25\\/${sloka}\\/matte\\/${version}`));
+  }
   const newlyAcceptedResiduals=[
    [15,1,'artifacts/d015/s001/landscape/candidate-v010.png','v010','8102bec4089873b15966a8a7eb13292d756fec5ed0a4466ce730d50713fd604d','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','skin-forehead-standing-rule-20261129',"Devahuti's skin reads orange"],
    [15,2,'artifacts/d015/s002/landscape/candidate-v004.png','v004','9f7b579d5887f606886500d96fbd8b31b13243fb6013477d3a3436592f496b13','6dc6ec478a1e067315034e1b87638e03a756002e06e42163441be8d28348108e','d015-orange-call',"Devahuti's skin reads orange"],
