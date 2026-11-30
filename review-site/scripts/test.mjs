@@ -660,7 +660,7 @@ for(const row of full19.rows){
 assert.deepEqual(selected19.rows[8].alternates,[]);assert.equal(selected19.rows[8].unselected_candidates[0].file,'artifacts/d019/s009/landscape/candidate-v006.png');assert.equal(selected19.rows[8].unselected_candidates[0].sha256,'ecd94747565fcc23a32af6904e97e5c948ec636af691c6ab328222d3159d7404');
 assert.equal((await feedback(req({...good,daskam:19,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:19,sloka:11}),env)).status,400);
-console.log('Passed: D019 has ten unpadded caption-keyed, provenance-backed landscape comparisons, exact captain-accepted S005/S009 residuals, an unselected S009 v006 alternate, unapproved status, and stanza-bounded feedback.');
+console.log('Passed: D019 has ten unpadded caption-keyed, provenance-backed landscape comparisons, exact captain-accepted S005/S007/S009/S010 residuals, an unselected S009 v006 alternate, unapproved status, and stanza-bounded feedback.');
 const full21=data.chapters.find(c=>c.id===21);assert.ok(full21);assert.deepEqual(full21.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11,12]);
 const content21=JSON.parse(await fs.readFile(new URL('../../content/daskams/d021.json',import.meta.url)));
 const selected21=JSON.parse(await fs.readFile(new URL('../../art/batches/d021-comparison-v006.json',import.meta.url)));
