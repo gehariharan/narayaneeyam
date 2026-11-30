@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "daskam_id": 23,
+  "plan_sha256": "c0111f229a9001b3a1b4d846febe2398864b6bc6ec001d4c13d7c1696e7cac28",
+  "status": "producer-reviewed-independent-review-pending",
+  "review_status": "needs-review",
+  "note": "Plan and contracts remain frozen. S002/S003 retain exact-checksum independent passes from d023-review-a. S001/S005/S009-S011 are retained as captain-directed accepted residuals with exact defects recorded; S004 and the final touch-up versions of S006-S008 require a fresh independent exact-checksum review. No image is art-approved.",
+  "rows": [
+    {
+      "n": 1,
+      "concept_id": "d023-s001",
+      "version": "v005",
+      "path": "artifacts/d023/s001/landscape/candidate-v005.png",
+      "sha256": "493298a014578c7fe340edd7dbf2a8d6a5811a7b3f0ac10b1b4b10ab852d4b1d",
+      "dimensions_px": "1672x941",
+      "prompt_path": "artifacts/d023/s001/landscape/prompt-submitted-v005.txt",
+      "prompt_sha256": "c1e92abb10d946897ea950f477c946a9209f3c6bd972757546dfe660ce6d1b6e",
+      "arguments_path": "artifacts/d023/s001/landscape/reference-arguments-submitted-v005.json",
+      "arguments_sha256": "26a106580844486569146a077279d97edab3c1a8e7e0b191467526928888e50f",
+      "provenance_path": "artifacts/d023/s001/landscape/provenance-v005.json",
+      "provenance_sha256": "b1a4d8b1fe7b0935675a6ef1777a74a82f6dbbb1b28c2e8140e9f0ee1f6ea001",
+      "producer_report_path": "art/reviews/d023-s001-landscape-v005-producer-review-v002.md",
+      "producer_report_sha256": "cd03a27662c8be59c92df0d9f5d502360ae5886f6ef8291b70519d640f4777fe",
+      "producer_verdict": "needs-fix",
+      "inspection_time": "2026-11-30T11:55:24.985Z",
+      "characters": [
+        "d023-daksha",
+        "d023-asikni",
+        "d027-vishnu"
+      ],
+      "reference_hashes": [
+        {
+          "path": "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s001/landscape/candidate-v003.png",
+          "sha256": "66cf5940a2c5846975cc23c2986e1ab820d231abd035adf2943877b73139d915"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/intake/D023/001.jpg",
+          "sha256": "4dcc5a520e63ad13fe2604cdbcbbb2612a647410b5ebe0f7bafcce5bc631d5a3"
+        }
+      ],
+      "candidate_note": "Vishnu blue is now muted indigo and eight attached arms/hands/feet are coherent; orange U-shaped forehead mark remains. 25×25 skin medians: Asikni arm R−B 212 (orange/copper), Daksha arm R−B 159. Needs-fix after final fresh generation.",
+      "caption_source": "intake/D023/photo-captions.txt#1",
+      "independent_review": "needs-fix (d023-review-b); captain-directed accepted residual, exact flaw retained in candidate_status",
+      "approved": false,
+      "acceptance_label": "skin-forehead-standing-rule-20261129"
+    },
+    {
+      "n": 2,
+      "concept_id": "d023-s002",
+      "version": "v003",
+      "path": "artifacts/d023/s002/landscape/candidate-v003.png",
+      "sha256": "ecd1194812d245a0a7365875f545cfd4f8516366f992be83d98eeeb7ce7745d8",
+      "dimensions_px": "1672x941",
+      "prompt_path": "artifacts/d023/s002/landscape/prompt-submitted-v003.txt",
+      "prompt_sha256": "ab9af473c40d48112d723570fd36722336345cc92697128fa30b7baefa9f1590",
+      "arguments_path": "artifacts/d023/s002/landscape/reference-arguments-v003.json",
+      "arguments_sha256": "3eddc7058cf54f63d7778ecf89dc46195fbaa74de395beaab4da60cb22fdc026",
+      "provenance_path": "artifacts/d023/s002/landscape/provenance-v003.json",
+      "provenance_sha256": "54533e17aea348a44ff8cfc4e33b58b5a310aa5c6af1440a657fb04d05ebc754",
+      "producer_report_path": "art/reviews/d023-s002-landscape-v003-producer-review.md",
+      "producer_report_sha256": "98dae4be4c97cf5463879fe0e70181b145d357a7484820878e3abadb4889ea19",
+      "producer_verdict": "needs-fix",
+      "inspection_time": null,
+      "characters": [
+        "d023-daksha",
+        "narada",
+        "sages"
+      ],
+      "reference_hashes": [],
+      "candidate_note": "Producer needs-fix, skin-only after repair allowance. Elder sage skin patch RGB (242,204,168), R−B 74, visibly pale beige rather than warm brown; other sampled figures were also inspected. Exact image and producer report remain unapproved.",
+      "caption_source": "intake/D023/photo-captions.txt#2",
+      "independent_review": "pass (d023-review-a; exact selected checksum)",
+      "approved": false
+    },
+    {
+      "n": 3,
+      "concept_id": "d023-s003",
+      "version": "v003",
+      "path": "artifacts/d023/s003/landscape/candidate-v003.png",
+      "sha256": "8116f74d8c6c0cdba6cf9715aeadf20d08436c6ce1929d1cd345656d578d0a25",
+      "dimensions_px": "1672x941",
+      "prompt_path": "artifacts/d023/s003/landscape/prompt-submitted-v003.txt",
+      "prompt_sha256": "29001eb6cdd09340b8991be8b6ca36095b916fbe9abf73cb073a9a2d54cabaf7",
+      "arguments_path": "artifacts/d023/s003/landscape/reference-arguments-v003.json",
+      "arguments_sha256": "3315f6b6cb84a357b3be8c518a869f900dad18c4fc5a6cf8d7a4e405827a45d9",
+      "provenance_path": "artifacts/d023/s003/landscape/provenance-v003.json",
+      "provenance_sha256": "7089c6186b5b7830bf65dd699bac650593231b0a87d8ff25ced90fd31254eccf",
+      "producer_report_path": "art/reviews/d023-s003-landscape-v003-producer-review.md",
+      "producer_report_sha256": "1c5bb1821f7a31eedfdb16c833b08842485ef3864d1cbef82c329d0fe9d35079",
+      "producer_verdict": "pass",
+      "inspection_time": "2026-11-30T08:01:12Z",
+      "characters": [
+        "d023-daksha",
+        "d023-vishvarupa",
+        "indra",
+        "asuras"
+      ],
+      "reference_hashes": [
+        {
+          "path": "intake/D023/003.jpg",
+          "sha256": "8c3050627b1191145d25fe732097383a4918b74bcf5d1c1049811b844d2188e2"
+        },
+        {
+          "path": "intake/D023/003-2.jpg",
+          "sha256": "54bc536abe144829b127e86cef742a860c5de2c61e9619eb47b1b3877a22f167"
+        }
+      ],
+      "candidate_note": "Producer pass. Human teacher Vishvarupa remains distinct from Shiva/cosmic Vishvarupa; daughters have varied faces; Indra’s open teaching hand was enlarged and checked for thumb plus four fingers. Exact image and producer report remain unapproved.",
+      "caption_source": "intake/D023/photo-captions.txt#3",
+      "independent_review": "pass (d023-review-a; exact selected checksum)",
+      "approved": false
+    },
+    {
+      "n": 4,
+      "concept_id": "d023-s004",
+      "version": "v006",
+      "path": "artifacts/d023/s004/landscape/candidate-v006.png",
+      "sha256": "f4043706240de9b12a0129a8a0c7d80eed7a13aea203c0ac761eaa2bddd1c686",
+      "dimensions_px": "1671x941",
+      "prompt_path": "artifacts/d023/s004/landscape/prompt-submitted-v006.txt",
+      "prompt_sha256": "18c93aa288903a1d8befa9d70a131203f19c34073fa418b27afdf7ab4d839c46",
+      "arguments_path": "artifacts/d023/s004/landscape/reference-arguments-submitted-v006.json",
+      "arguments_sha256": "fd31a677466da0d7c07f262256c993545881f76044367c602434262ec2c1b1af",
+      "provenance_path": "artifacts/d023/s004/landscape/provenance-v006.json",
+      "provenance_sha256": "1ecace270d31c76abdd72050dd418b1940fae3bfdd123152a19d53434a544afb",
+      "producer_report_path": "art/reviews/d023-s004-landscape-v006-producer-review.md",
+      "producer_report_sha256": "2a0d1dafc0b119b506b1588d81213b9c1fc6bcbba7ac9036edda74d3ed8a500a",
+      "producer_verdict": "needs-fix",
+      "inspection_time": "2026-11-30T12:45:59.237Z",
+      "characters": [
+        "d023-chitraketu",
+        "sages"
+      ],
+      "reference_hashes": [
+        {
+          "path": "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s004/landscape/candidate-v005.png",
+          "sha256": "5726706b43f916f54d8551c399c9c47eba161ca513dbb4378652200eced758a6"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s005/landscape/candidate-v005.png",
+          "sha256": "2b71736dd4d228d0bf75fd6ab7cf79a48a0ba7c7439c1447461a88a2ef2751f6"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        }
+      ],
+      "candidate_note": "Final authorized face/hair touch-up applied. Chitraketu remains fuller/heavier than S005 identity in direct comparison; producer needs-fix content continuity plus skin. 25×25 medians: Chitraketu R−B 164 and Angirasa 162 (orange/copper); queen 141, warm brown.",
+      "caption_source": "intake/D023/photo-captions.txt#4",
+      "independent_review": "pending final exact-checksum review",
+      "approved": false
+    },
+    {
+      "n": 5,
+      "concept_id": "d023-s005",
+      "version": "v005",
+      "path": "artifacts/d023/s005/landscape/candidate-v005.png",
+      "sha256": "2b71736dd4d228d0bf75fd6ab7cf79a48a0ba7c7439c1447461a88a2ef2751f6",
+      "dimensions_px": "1672x941",
+      "prompt_path": "artifacts/d023/s005/landscape/prompt-submitted-v005.txt",
+      "prompt_sha256": "cd71255a329b1be6dfda7f169d806c04f4e52d7ec6369544b58a44c717a3541f",
+      "arguments_path": "artifacts/d023/s005/landscape/reference-arguments-submitted-v005.json",
+      "arguments_sha256": "8620e2ca7bd67d1a82c04e9374405e420641ec55e87834f6885b683791f351ef",
+      "provenance_path": "artifacts/d023/s005/landscape/provenance-v005.json",
+      "provenance_sha256": "dbd74141e7c1d7e3014efb94562b55efac1c4ec8ff3a5e42de2b363d367b99b3",
+      "producer_report_path": "art/reviews/d023-s005-landscape-v005-producer-review.md",
+      "producer_report_sha256": "b020918dcc5d012f05657365e95c963174a342424a8362bf4c6cbdcd494e0c85",
+      "producer_verdict": "needs-fix",
+      "inspection_time": "2026-11-30T11:57:32.304Z",
+      "characters": [
+        "d023-chitraketu",
+        "narada",
+        "sages"
+      ],
+      "reference_hashes": [
+        {
+          "path": "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s005/landscape/candidate-v004.png",
+          "sha256": "6c1db90253a479ed10ba9bc73400369f292cc4043c1ad2f7693bef0a3fad63ff"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/intake/D023/005.jpg",
+          "sha256": "cea267e37559c10a12770f3ce5f37e337e03a297d4f16a0121f38f1a0d87f06c"
+        }
+      ],
+      "candidate_note": "Chitraketu crown is simplified, but uncontracted white forehead marks remain on both Narada and Angirasa. 25×25 medians: Narada 177; Angirasa 169; Chitraketu 132 R−B. Needs-fix forehead marks and orange/copper skin.",
+      "caption_source": "intake/D023/photo-captions.txt#5",
+      "independent_review": "needs-fix (d023-review-b); captain-directed accepted residual, exact flaw retained in candidate_status",
+      "approved": false,
+      "acceptance_label": "skin-forehead-standing-rule-20261129"
+    },
+    {
+      "n": 6,
+      "concept_id": "d023-s006",
+      "version": "v006",
+      "path": "artifacts/d023/s006/landscape/candidate-v006.png",
+      "sha256": "fc1cb693babb26790a31d2308d1c841bf389580f37af804213beb7cb8ddc1969",
+      "dimensions_px": "1671x941",
+      "prompt_path": "artifacts/d023/s006/landscape/prompt-submitted-v006.txt",
+      "prompt_sha256": "e624b6b991626af8e389e587b6f3a9478072b002ebe7fc2bd7737165d1b2a8c0",
+      "arguments_path": "artifacts/d023/s006/landscape/reference-arguments-submitted-v006.json",
+      "arguments_sha256": "03e5a410fc0db578f7b7523fd291f755d70dca24e6916db7755ae6392ca35529",
+      "provenance_path": "artifacts/d023/s006/landscape/provenance-v006.json",
+      "provenance_sha256": "45e0c45d3e9768d4add5cd4fe0911e6cee99cb78ad7e4283b72cd860ba31edd2",
+      "producer_report_path": "art/reviews/d023-s006-landscape-v006-producer-review.md",
+      "producer_report_sha256": "dcb3c12f0caebf130ed031e2c4f5b4c82d10455f625ec833730a583e0b8ad9fb",
+      "producer_verdict": "needs-fix",
+      "inspection_time": "2026-11-30T12:46:34.112Z",
+      "characters": [
+        "d023-chitraketu",
+        "narada",
+        "adishesha",
+        "d027-vishnu"
+      ],
+      "reference_hashes": [
+        {
+          "path": "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s006/landscape/candidate-v005.png",
+          "sha256": "61334565043d7b6de07191b2e8186e39f2c25fd7e4c1aa378735bd6946743404"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s005/landscape/candidate-v005.png",
+          "sha256": "2b71736dd4d228d0bf75fd6ab7cf79a48a0ba7c7439c1447461a88a2ef2751f6"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        }
+      ],
+      "candidate_note": "Final authorized touch-up replaced tiered crown with low plain ochre band. 25×25 medians: Narada R−B 156 orange/copper; Chitraketu 140, still copper-toned. Only remaining producer finding is skin; captain-directed skin-forehead residual label applies after final independent review.",
+      "caption_source": "intake/D023/photo-captions.txt#6",
+      "independent_review": "pending final exact-checksum review",
+      "approved": false,
+      "acceptance_label": "skin-forehead-standing-rule-20261129 (pending final independent review)"
+    },
+    {
+      "n": 7,
+      "concept_id": "d023-s007",
+      "version": "v008",
+      "path": "artifacts/d023/s007/landscape/candidate-v008.png",
+      "sha256": "31993ac74af3999194a0fe82988c55a318c3edf0ceca93397a1856b8f2fc1fbb",
+      "dimensions_px": "1672x941",
+      "prompt_path": "artifacts/d023/s007/landscape/prompt-submitted-v008.txt",
+      "prompt_sha256": "d01894155799bd54134dc46c89d4ec468e583445c519e8b5598d367177996e78",
+      "arguments_path": "artifacts/d023/s007/landscape/reference-arguments-submitted-v008.json",
+      "arguments_sha256": "6ed9b2fb4f53c6e665b00db398b6f13a68f4a4ea4b30dd7c088c6c710b031701",
+      "provenance_path": "artifacts/d023/s007/landscape/provenance-v008.json",
+      "provenance_sha256": "ce9ae59fcef0bffdbbcc1357e01dac5d925f9429ec8224de12238155dbe90318",
+      "producer_report_path": "art/reviews/d023-s007-landscape-v008-producer-review.md",
+      "producer_report_sha256": "c4edd35e1581dbd569b3587693af82770eecb4b2ec2626d93072d8d6cfd492bb",
+      "producer_verdict": "needs-fix",
+      "inspection_time": "2026-11-30T12:47:00.782Z",
+      "characters": [
+        "d023-chitraketu",
+        "adishesha",
+        "sages"
+      ],
+      "reference_hashes": [
+        {
+          "path": "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s007/landscape/candidate-v007.png",
+          "sha256": "fdaca3ed876cb23c8e8092fd4293fc9277e8dfcb4390820be66c6cd76fae4874"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s005/landscape/candidate-v005.png",
+          "sha256": "2b71736dd4d228d0bf75fd6ab7cf79a48a0ba7c7439c1447461a88a2ef2751f6"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        }
+      ],
+      "candidate_note": "Final authorized touch-up replaced tiered crown with low plain ochre band; face, raised hand, five visible toe tips and connected many-hood white Shesha checked. Chitraketu 25×25 skin median R−B 193, orange/copper. Only remaining producer finding is skin; captain-directed skin-forehead residual label applies after final independent review.",
+      "caption_source": "intake/D023/photo-captions.txt#7",
+      "independent_review": "pending final exact-checksum review",
+      "approved": false,
+      "acceptance_label": "skin-forehead-standing-rule-20261129 (pending final independent review)"
+    },
+    {
+      "n": 8,
+      "concept_id": "d023-s008",
+      "version": "v005",
+      "path": "artifacts/d023/s008/landscape/candidate-v005.png",
+      "sha256": "84ad47ae61fb14efef3d74e7138a616b300db15acec4131da0f7031be38be507",
+      "dimensions_px": "1670x942",
+      "prompt_path": "artifacts/d023/s008/landscape/prompt-submitted-v005.txt",
+      "prompt_sha256": "583eeb32bc66e5f0e88157dce891faa39a3a8cd10147840a6908d7af79f7e39e",
+      "arguments_path": "artifacts/d023/s008/landscape/reference-arguments-submitted-v005.json",
+      "arguments_sha256": "cd1c67719bfd5c619e9d5f8f786f36d231785476af771d9a2bd3c27c1351578b",
+      "provenance_path": "artifacts/d023/s008/landscape/provenance-v005.json",
+      "provenance_sha256": "040afa5a364119d096f1f24d760df4365d79d601e333281427938fe7a2c7b1a6",
+      "producer_report_path": "art/reviews/d023-s008-landscape-v005-producer-review.md",
+      "producer_report_sha256": "8365e73a1b7c72baa1bfa5917386b20aa8518dbb2dfbbdfb4a1a10c62e8f3f67",
+      "producer_verdict": "needs-fix",
+      "inspection_time": "2026-11-30T12:47:31.530Z",
+      "characters": [
+        "d023-chitraketu",
+        "apsaras"
+      ],
+      "reference_hashes": [
+        {
+          "path": "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s008/landscape/candidate-v004.png",
+          "sha256": "00861564a7c7f40bbe6b25f3024ce7195ca7e41b31dae51b9da281fec5dd80b0"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s005/landscape/candidate-v005.png",
+          "sha256": "2b71736dd4d228d0bf75fd6ab7cf79a48a0ba7c7439c1447461a88a2ef2751f6"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        }
+      ],
+      "candidate_note": "Final authorized touch-up replaced raised jeweled crown with low plain ochre band; both distinct musicians and instrument grips checked. 25×25 medians: Chitraketu R−B 152, musicians 160 and 159, all orange/copper. Only remaining producer finding is skin; captain-directed skin-forehead residual label applies after final independent review.",
+      "caption_source": "intake/D023/photo-captions.txt#8",
+      "independent_review": "pending final exact-checksum review",
+      "approved": false,
+      "acceptance_label": "skin-forehead-standing-rule-20261129 (pending final independent review)"
+    },
+    {
+      "n": 9,
+      "concept_id": "d023-s009",
+      "version": "v005",
+      "path": "artifacts/d023/s009/landscape/candidate-v005.png",
+      "sha256": "a0cfdeba87ea4c8a08db79e3f921768f7f14173851f543a3da2e4d17275cb4ad",
+      "dimensions_px": "1672x941",
+      "prompt_path": "artifacts/d023/s009/landscape/prompt-submitted-v005.txt",
+      "prompt_sha256": "4858253348cceb8c57517879af23ebc63463204af668c58baef004c280704cb1",
+      "arguments_path": "artifacts/d023/s009/landscape/reference-arguments-submitted-v005.json",
+      "arguments_sha256": "76967b046f43ac4696e24acc3b98fb0d05affbd50d24262b02c5e26a9836b632",
+      "provenance_path": "artifacts/d023/s009/landscape/provenance-v005.json",
+      "provenance_sha256": "1db10059b119b0e35780fc41786adfd503d1585b7f679e678b4120cfbe2920a1",
+      "producer_report_path": "art/reviews/d023-s009-landscape-v005-producer-review.md",
+      "producer_report_sha256": "c1ca7a775b3f3eb1a8b87bada3f16b82e182b83365344835e44840288b9e26b3",
+      "producer_verdict": "needs-fix",
+      "inspection_time": "2026-11-30T12:02:22.576Z",
+      "characters": [
+        "d023-chitraketu",
+        "shiva-d029",
+        "uma-d029",
+        "sages"
+      ],
+      "reference_hashes": [
+        {
+          "path": "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s009/landscape/candidate-v002.png",
+          "sha256": "5ca7fac98bab2436d2de2f4dff04c9a8677bac9472bd47ac3de5d755c4ee1fa0"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s004/landscape/candidate-v003.png",
+          "sha256": "078b67dd22a16a8103959219b53a5c00012add4e690692f6e72d4360af0477d0"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/intake/D023/009.jpg",
+          "sha256": "2073757efa6a0fc79481a77b11df2de584c5d9859b866aa469a640717227cd2a"
+        }
+      ],
+      "candidate_note": "Chitraketu crown is low/simple; raised/open hands and exposed feet show five digits. 25×25 medians: Chitraketu 144; Uma 157 R−B; Uma reads orange/copper. Needs-fix skin.",
+      "caption_source": "intake/D023/photo-captions.txt#9",
+      "independent_review": "needs-fix (d023-review-b); captain-directed accepted residual, exact flaw retained in candidate_status",
+      "approved": false,
+      "acceptance_label": "skin-forehead-standing-rule-20261129"
+    },
+    {
+      "n": 10,
+      "concept_id": "d023-s010",
+      "version": "v005",
+      "path": "artifacts/d023/s010/landscape/candidate-v005.png",
+      "sha256": "5029ee738054f1b490371945a1c9334f53083effb2774fb17f5969938c16e0d9",
+      "dimensions_px": "1672x941",
+      "prompt_path": "artifacts/d023/s010/landscape/prompt-submitted-v005.txt",
+      "prompt_sha256": "8e6b6c4ed756ed30a1e6a10dde11c1cda53b6f66486c07fa7fb7817cd2de2d91",
+      "arguments_path": "artifacts/d023/s010/landscape/reference-arguments-submitted-v005.json",
+      "arguments_sha256": "64456a9de30010e9293bdb606de55f97fd3d5816ef4bbcad3d125fdd3a3c96be",
+      "provenance_path": "artifacts/d023/s010/landscape/provenance-v005.json",
+      "provenance_sha256": "cc4b0a0a9e21afd7b6a2ee6a0d074a8008ffb5fcf9e46e2308b316b328ceac62",
+      "producer_report_path": "art/reviews/d023-s010-landscape-v005-producer-review-v002.md",
+      "producer_report_sha256": "dadd78c426a2d8852225b827842c9f08481567c816d90654eb97104688b44e78",
+      "producer_verdict": "needs-fix",
+      "inspection_time": "2026-11-30T12:07:06.490Z",
+      "characters": [
+        "d023-vritrasura",
+        "indra",
+        "asuras",
+        "devas"
+      ],
+      "reference_hashes": [
+        {
+          "path": "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s010/landscape/candidate-v004.png",
+          "sha256": "c020c5e07d02b83b2e8a75143122a1b90652d8e15f8d726277d3134c765621ef"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s004/landscape/candidate-v003.png",
+          "sha256": "078b67dd22a16a8103959219b53a5c00012add4e690692f6e72d4360af0477d0"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/intake/D023/010.jpg",
+          "sha256": "8115f7fd07688f97710576b35c1cb69acc4dc6df750714cffc8d0e55f4a44779"
+        }
+      ],
+      "candidate_note": "Crowns/armor simplified; Vritrasura open hand has thumb plus four fingers and Indra exposed foot five toes. 25×25 medians: Vritrasura 151 (orange/copper), Indra 134 R−B and copper-toned in context. Needs-fix skin.",
+      "caption_source": "intake/D023/photo-captions.txt#10",
+      "independent_review": "needs-fix (d023-review-b); captain-directed accepted residual, exact flaw retained in candidate_status",
+      "approved": false,
+      "acceptance_label": "skin-forehead-standing-rule-20261129"
+    },
+    {
+      "n": 11,
+      "concept_id": "d023-s011",
+      "version": "v005",
+      "path": "artifacts/d023/s011/landscape/candidate-v005.png",
+      "sha256": "f329898b875855a1ca672db5a6bf89eb69324e15ffb0bfd20c32c2f013ab7209",
+      "dimensions_px": "1672x941",
+      "prompt_path": "artifacts/d023/s011/landscape/prompt-submitted-v005.txt",
+      "prompt_sha256": "57356e8a9a5f1579365ea6a49edfa47864d99839b683c64805d3f702665587f0",
+      "arguments_path": "artifacts/d023/s011/landscape/reference-arguments-submitted-v005.json",
+      "arguments_sha256": "64477104c55b31857b4a17df425bdc22bcd8c0988f35d9e81febc64d78c6a787",
+      "provenance_path": "artifacts/d023/s011/landscape/provenance-v005.json",
+      "provenance_sha256": "26f8dc8ef4b9c6adfa29d0dc11aabe6dd0b32e0fa4baec10c1a3bcd92500f7f4",
+      "producer_report_path": "art/reviews/d023-s011-landscape-v005-producer-review-v002.md",
+      "producer_report_sha256": "c527ce439d0cace185c39acae0049410a47749f81c048000ac9f3e8294acf074",
+      "producer_verdict": "needs-fix",
+      "inspection_time": "2026-11-30T12:07:11.657Z",
+      "characters": [
+        "d023-diti",
+        "indra",
+        "devas"
+      ],
+      "reference_hashes": [
+        {
+          "path": "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+          "sha256": "0085b476c49f53a1285b58c3ac2aa40cc5f592a32e94c75c3b9d13d403fe1474"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s011/landscape/candidate-v004.png",
+          "sha256": "7d23af26124af3c5d1ccdfd28d9fae0207d0e51cb73f32ae350f42da47b0a319"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d023/s004/landscape/candidate-v003.png",
+          "sha256": "078b67dd22a16a8103959219b53a5c00012add4e690692f6e72d4360af0477d0"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/artifacts/d001/s004/landscape/master.png",
+          "sha256": "9fe353cac5bb27947bc469e904d9f1e1303abde3275869a78f8a8bb553aad46d"
+        },
+        {
+          "path": "/home/gehariharan/.treehouse-narayaneeyam-mate/.treehouse/narayaneeyam-9a4f64/2/narayaneeyam/intake/D023/011.jpg",
+          "sha256": "6da29df0748f12a3a3e09fc3ea74b3f5070d9afd1518291056a7c8506010c0db"
+        }
+      ],
+      "candidate_note": "Three Maruts have distinct faces/poses; modest Indra crown, connected limbs and visible five-toe feet. 25×25 medians: Diti 166, Indra 151, Maruts 138/148/162 R−B; Diti, Indra and two Maruts orange/copper. Needs-fix skin.",
+      "caption_source": "intake/D023/photo-captions.txt#11",
+      "independent_review": "needs-fix (d023-review-b); captain-directed accepted residual, exact flaw retained in candidate_status",
+      "approved": false,
+      "acceptance_label": "skin-forehead-standing-rule-20261129"
+    }
+  ]
+}

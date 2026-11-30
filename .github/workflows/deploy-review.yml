@@ -233,6 +233,9 @@ jobs:
       - name: Upload awaiting-painting reference photos to R2
         run: node review-site/scripts/upload.mjs --awaiting
 
+      - name: Upload D023 review candidates to R2
+        run: node review-site/scripts/upload.mjs --daskam=23
+
       - name: Upload D016 review candidates to R2
         run: node review-site/scripts/upload.mjs --daskam=16
 
