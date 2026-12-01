@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "daskam_id": 25,
+  "slug": "d025",
+  "chapter_label": "Dasakam 25",
+  "continuity": {
+    "anchor_character": "narasimha",
+    "recurring_characters": [
+      "Narasimha",
+      "Hiranyakashipu",
+      "Prahlada (child)"
+    ],
+    "locations": [
+      "Hiranyakashipu’s pillar hall",
+      "palace doorway at twilight",
+      "royal assembly",
+      "quiet closing sanctuary"
+    ],
+    "narrative_arc": "A sound from the pillar shakes the worlds; Narasimha emerges and displays a terrifying form, defeats Hiranyakashipu at the threshold, and remains too fierce for the devas until Prahlada’s fearless devotion brings compassion and a quiet closing prayer.",
+    "rendering_references": [
+      "artifacts/d049/s009/landscape/candidate-v009.png",
+      "artifacts/d001/s004/landscape/candidate-v001.png",
+      "artifacts/d001/s008/landscape/candidate-v001.png"
+    ],
+    "palette_arc": "Traditional matte temple-mural palette: warm cream, earth ochre, deep maroon, muted olive and dark contour brown. Keep Narasimha’s humanlike body and human figures warm brown; skin-only median red-minus-blue target 110–130, hard ceiling 145. Use a restrained deep-indigoblue twilight only where needed. No orange/copper skin, gloss, metallic gold, outer borders or rays.",
+    "reference_mapping": "All 14 Facebook pictures are assigned by their own #N captions: 001/001-2→1, 002/002-2→2, 003→3, 004/004-2→4, 005→5, 006→6, 007→7, 008→8, 009→9, 010/010-2→10. The map has no gaps or nostanza pictures. Extra pictures are explicitly retained above; captions without prose still carry their own #N label. Mismatches are recorded per stanza and never override canonical Sanskrit. No photos were reassigned to another stanza.",
+    "batch_selection": "art/batches/d025-comparison-v001.json; one landscape lead per canonical stanza, no portraits; candidates remain unapproved."
+  },
+  "character_bible_refs": [
+    "art/bible/characters/narasimha/character-v001.json",
+    "art/bible/characters/hiranyakashipu/character-v001.json",
+    "art/bible/characters/prahlada-child/character-v001.json",
+    "art/bible/characters/brahma/character.json",
+    "art/bible/characters/shiva/character.json",
+    "art/bible/characters/indra/character.json",
+    "art/bible/characters/devas/character.json",
+    "art/bible/characters/d025-asura-host/character-v001.json"
+  ],
+  "character_bible_bindings": {
+    "hiranyakashipu": "art/bible/characters/hiranyakashipu/character-v001.json",
+    "narasimha": "art/bible/characters/narasimha/character-v001.json",
+    "prahlada-child": "art/bible/characters/prahlada-child/character-v001.json",
+    "d025-asura-host": "art/bible/characters/d025-asura-host/character-v001.json"
+  },
+  "stanzas": [
+    {
+      "n": 1,
+      "concept_id": "d025-s001",
+      "characters": [
+        "hiranyakashipu",
+        "brahma"
+      ],
+      "reference_paths": [
+        "intake/D025/001.jpg",
+        "intake/D025/001-2.jpg"
+      ],
+      "reference_guidance": "The images are caption-mapped to #1. The primary photo shows a manifested Narasimha although canonical stanza 1 describes only the unheard roar; the second is a generic king/pillar confrontation with no caption prose. Follow the canonical stanza and keep Narasimha unseen.",
+      "caption_anchor": "photo-captions.txt#1",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "The king strikes the pillar; a universe-shaking unseen roar makes him recoil while Brahma is visibly unsettled on his distant lotus seat. Keep Narasimha unseen in this stanza.",
+          "Mapped photos guide story/context only; canonical Sanskrit governs scene content. Use the series matte mural treatment."
+        ],
+        "composition": "Compose a wide palace hall with Hiranyakashipu striking one stone pillar, subtle cracks and concentric sound patterns across a still lamp flame and distant cosmic horizon; Brahma sits small on a lotus seat in the far background, visibly startled. The sound is the focal event; no visible Narasimha.",
+        "tone": "Devotional, restrained and legible; distinct faces, clear connected anatomy and full-bleed spatial composition.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks, border, gloss, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
+          "No missing/extra digits, malformed hands or feet, disconnected limbs, fused or duplicated bodies, detached props, or gore beyond the precise restrained scene cue.",
+          "Humanlike skin visibly reads warm brown: skin-only patch median red-minus-blue target 110–130 and never above 145; avoid orange or copper.",
+          "Narasimha follows art/bible/characters/narasimha/character-v001.json; all other figures follow the exact bound character contracts."
+        ]
+      },
+      "alt": "The king strikes the pillar; a universe-shaking unseen roar makes him recoil while Brahma is visibly unsettled on his distant lotus seat. Keep Narasimha unseen in this stanza.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native unapproved comparison mural",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; use safe margins around faces, hands, feet and key props. Never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d025/s001/landscape/candidate-v002.png",
+          "candidate_status": "Producer pass: caption-mapped #1; king strikes a cracked pillar while Brahma is distant and Narasimha stays unseen; open king hand shows thumb plus four fingers; warm-brown king skin median R-B 125. Unapproved; independent review pending.",
+          "prompt_path": "artifacts/d025/s001/landscape/prompt-v002.txt",
+          "provenance_path": "artifacts/d025/s001/landscape/provenance-v002.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      }
+    },
+    {
+      "n": 2,
+      "concept_id": "d025-s002",
+      "characters": [
+        "hiranyakashipu",
+        "narasimha"
+      ],
+      "reference_paths": [
+        "intake/D025/002.jpg",
+        "intake/D025/002-2.jpg"
+      ],
+      "reference_guidance": "The primary image is an emerging Narasimha and fits #2. The second is a generic multi-armed Narasimha icon rather than the specific emergence; use both only for iconographic context and keep the stanza’s single head and two arms.",
+      "caption_anchor": "photo-captions.txt#2",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Narasimha emerges from the pillar in a form that is neither beast nor man; the bewildered king looks in every direction as the luminous mane and body expand.",
+          "Mapped photos guide story/context only; canonical Sanskrit governs scene content. Use the series matte mural treatment."
+        ],
+        "composition": "Compose the instant a single stone pillar opens and a one-faced lion-headed, human-bodied Narasimha expands from it. Hiranyakashipu stands apart, looking around in bewilderment. Give the figure unmistakably mixed human-and-lion features without making it a fully human or fully animal body.",
+        "tone": "Devotional, restrained and legible; distinct faces, clear connected anatomy and full-bleed spatial composition.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks, border, gloss, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
+          "No missing/extra digits, malformed hands or feet, disconnected limbs, fused or duplicated bodies, detached props, or gore beyond the precise restrained scene cue.",
+          "Humanlike skin visibly reads warm brown: skin-only patch median red-minus-blue target 110–130 and never above 145; avoid orange or copper.",
+          "Narasimha follows art/bible/characters/narasimha/character-v001.json; all other figures follow the exact bound character contracts."
+        ]
+      },
+      "alt": "Narasimha emerges from the pillar in a form that is neither beast nor man; the bewildered king looks in every direction as the luminous mane and body expand.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native unapproved comparison mural",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; use safe margins around faces, hands, feet and key props. Never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d025/s002/landscape/candidate-v002.png",
+          "candidate_status": "Producer pass: one lion face and two attached Narasimha arms; both open hands read thumb plus four fingers; separate king and Narasimha bodies, feet visible; Narasimha skin median R-B 127 and Hiranyakashipu R-B 121. Unapproved; independent review pending.",
+          "prompt_path": "artifacts/d025/s002/landscape/prompt-v002.txt",
+          "provenance_path": "artifacts/d025/s002/landscape/provenance-v002.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      }
+    },
+    {
+      "n": 3,
+      "concept_id": "d025-s003",
+      "characters": [
+        "narasimha"
+      ],
+      "reference_paths": [
+        "intake/D025/003.jpg"
+      ],
+      "reference_guidance": "The picture’s caption calls out the same face and mane but shows extra devotional attributes beyond this stanza; the canonical stanza governs. The photo is a feature reference only.",
+      "caption_anchor": "photo-captions.txt#3",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "A close, dramatic but composed portrait of Narasimha’s molten-gold rolling eyes, quivering mane, cave-wide mouth, long tongue and two huge fangs; keep the single face legible.",
+          "Mapped photos guide story/context only; canonical Sanskrit governs scene content. Use the series matte mural treatment."
+        ],
+        "composition": "Compose a broad landscape close portrait of the single leonine face and upper chest of Narasimha, with molten ochre-gold eyes, a wind-tossed tawny mane, cavernous open mouth, visible long tongue and exactly two prominent fangs. Leave breathing room around the head and keep a matte mural setting.",
+        "tone": "Devotional, restrained and legible; distinct faces, clear connected anatomy and full-bleed spatial composition.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks, border, gloss, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
+          "No missing/extra digits, malformed hands or feet, disconnected limbs, fused or duplicated bodies, detached props, or gore beyond the precise restrained scene cue.",
+          "Humanlike skin visibly reads warm brown: skin-only patch median red-minus-blue target 110–130 and never above 145; avoid orange or copper.",
+          "Narasimha follows art/bible/characters/narasimha/character-v001.json; all other figures follow the exact bound character contracts."
+        ]
+      },
+      "alt": "A close, dramatic but composed portrait of Narasimha’s molten-gold rolling eyes, quivering mane, cave-wide mouth, long tongue and two huge fangs; keep the single face legible.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native unapproved comparison mural",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; use safe margins around faces, hands, feet and key props. Never crop or extend another image.",
+          "candidate_version": "v003",
+          "candidate_path": "artifacts/d025/s003/landscape/candidate-v003.png",
+          "candidate_status": "Producer pass: close single face, two prominent fangs and long tongue; humanlike shoulder patch median R-B 111. Unapproved; independent review pending.",
+          "prompt_path": "artifacts/d025/s003/landscape/prompt-v003.txt",
+          "provenance_path": "artifacts/d025/s003/landscape/provenance-v003.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      }
+    },
+    {
+      "n": 4,
+      "concept_id": "d025-s004",
+      "characters": [
+        "narasimha"
+      ],
+      "reference_paths": [
+        "intake/D025/004.jpg",
+        "intake/D025/004-2.jpg"
+      ],
+      "reference_guidance": "Both photos are caption-mapped to #4 and support the many-armed roar. The second contains a readable watermark; neither watermark nor the source framing may be copied. The canonical “hundred arms” is represented by eight ordered arms under the plan’s controlled iconographic contract.",
+      "caption_anchor": "photo-captions.txt#4",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Narasimha roars with a short powerful neck and a clearly fanned set of eight distinct attached arms evoking the verse’s hundred arms; the gathered nails catch restrained ochre highlights.",
+          "Mapped photos guide story/context only; canonical Sanskrit governs scene content. Use the series matte mural treatment."
+        ],
+        "composition": "Compose one powerful, centered Narasimha from waist up, short strong neck, folded jaw and roaring mouth. Show exactly eight clearly separated attached arms, four on each side, in a broad organized fan; hands are individually readable with thumb and four fingers and long claws. Use no weapons, extra heads or crowd.",
+        "tone": "Devotional, restrained and legible; distinct faces, clear connected anatomy and full-bleed spatial composition.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks, border, gloss, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
+          "No missing/extra digits, malformed hands or feet, disconnected limbs, fused or duplicated bodies, detached props, or gore beyond the precise restrained scene cue.",
+          "Humanlike skin visibly reads warm brown: skin-only patch median red-minus-blue target 110–130 and never above 145; avoid orange or copper.",
+          "Narasimha follows art/bible/characters/narasimha/character-v001.json; all other figures follow the exact bound character contracts.",
+          "Exactly eight visible attached Narasimha arms, four on each side; clearly separate the arms and hands. Each open hand has one thumb and four fingers."
+        ]
+      },
+      "alt": "Narasimha roars with a short powerful neck and a clearly fanned set of eight distinct attached arms evoking the verse’s hundred arms; the gathered nails catch restrained ochre highlights.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native unapproved comparison mural",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; use safe margins around faces, hands, feet and key props. Never crop or extend another image.",
+          "candidate_version": "v003",
+          "candidate_path": "artifacts/d025/s004/landscape/candidate-v003.png",
+          "candidate_status": "Producer pass: exactly eight attached arms, four per side; enlarged view shows five clawed digits including thumb on each open hand; humanlike torso skin median R-B 123. Unapproved; independent review pending.",
+          "prompt_path": "artifacts/d025/s004/landscape/prompt-v003.txt",
+          "provenance_path": "artifacts/d025/s004/landscape/provenance-v003.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      }
+    },
+    {
+      "n": 5,
+      "concept_id": "d025-s005",
+      "characters": [
+        "narasimha",
+        "hiranyakashipu"
+      ],
+      "reference_paths": [
+        "intake/D025/005.jpg"
+      ],
+      "reference_guidance": "The picture shows a related combat but differs in arm/weapon placement. Use it for broad encounter context only; the stanza and caption specify the renewed sword-and-shield rush.",
+      "caption_anchor": "photo-captions.txt#5",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "At the palace threshold, Narasimha catches the charging Hiranyakashipu by both upper arms as the king’s mace, sword and shield signal the renewed attack; keep their bodies distinct and connected.",
+          "Mapped photos guide story/context only; canonical Sanskrit governs scene content. Use the series matte mural treatment."
+        ],
+        "composition": "Compose a clear wide action scene at a palace doorway: two-armed Narasimha catches the two-armed Hiranyakashipu across the arms as the king lunges back with a sword and shield; a mace lies or spins safely nearby. Show a readable gap between both figures and clearly attached limbs.",
+        "tone": "Devotional, restrained and legible; distinct faces, clear connected anatomy and full-bleed spatial composition.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks, border, gloss, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
+          "No missing/extra digits, malformed hands or feet, disconnected limbs, fused or duplicated bodies, detached props, or gore beyond the precise restrained scene cue.",
+          "Humanlike skin visibly reads warm brown: skin-only patch median red-minus-blue target 110–130 and never above 145; avoid orange or copper.",
+          "Narasimha follows art/bible/characters/narasimha/character-v001.json; all other figures follow the exact bound character contracts."
+        ]
+      },
+      "alt": "At the palace threshold, Narasimha catches the charging Hiranyakashipu by both upper arms as the king’s mace, sword and shield signal the renewed attack; keep their bodies distinct and connected.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native unapproved comparison mural",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; use safe margins around faces, hands, feet and key props. Never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d025/s005/landscape/candidate-v002.png",
+          "candidate_status": "Producer pass: two distinct combatants, Narasimha has two attached arms, Hiranyakashipu holds sword and shield; feet and grips reviewed in detail; skin medians Narasimha R-B 123, Hiranyakashipu R-B 139, both read brown. Unapproved; independent review pending.",
+          "prompt_path": "artifacts/d025/s005/landscape/prompt-v002.txt",
+          "provenance_path": "artifacts/d025/s005/landscape/provenance-v002.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      }
+    },
+    {
+      "n": 6,
+      "concept_id": "d025-s006",
+      "characters": [
+        "narasimha",
+        "hiranyakashipu"
+      ],
+      "reference_paths": [
+        "intake/D025/006.jpg"
+      ],
+      "reference_guidance": "The primary picture maps to #6 and clearly depicts the lap-at-threshold episode; its blood is more graphic than this restrained plan. Do not copy gore, lighting or exact framing.",
+      "caption_anchor": "photo-captions.txt#6",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "At twilight on the doorway threshold, Narasimha holds Hiranyakashipu across his thighs and tears the chest with his claws; depict the violence with restrained symbolic red pigment, not graphic detail.",
+          "Mapped photos guide story/context only; canonical Sanskrit governs scene content. Use the series matte mural treatment."
+        ],
+        "composition": "Compose a solemn, wide threshold scene at twilight. Narasimha sits at the palace doorway with Hiranyakashipu held securely across his thighs; one hand restrains him and claws touch the chest, indicated by a small symbolic red mark on cloth rather than exposed anatomy or flowing blood. Both figures retain two attached arms and distinct bodies.",
+        "tone": "Devotional, restrained and legible; distinct faces, clear connected anatomy and full-bleed spatial composition.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks, border, gloss, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
+          "No missing/extra digits, malformed hands or feet, disconnected limbs, fused or duplicated bodies, detached props, or gore beyond the precise restrained scene cue.",
+          "Humanlike skin visibly reads warm brown: skin-only patch median red-minus-blue target 110–130 and never above 145; avoid orange or copper.",
+          "Narasimha follows art/bible/characters/narasimha/character-v001.json; all other figures follow the exact bound character contracts.",
+          "No exposed internal anatomy or flowing blood; keep the chest wound a small symbolic pigment mark."
+        ]
+      },
+      "alt": "At twilight on the doorway threshold, Narasimha holds Hiranyakashipu across his thighs and tears the chest with his claws; depict the violence with restrained symbolic red pigment, not graphic detail.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native unapproved comparison mural",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; use safe margins around faces, hands, feet and key props. Never crop or extend another image.",
+          "candidate_version": "v005",
+          "candidate_path": "artifacts/d025/s006/landscape/candidate-v005.png",
+          "candidate_status": "Producer needs-fix residual: scene and two-arm anatomy read correctly, feather removed; Narasimha chest skin patch median RGB (187,97,33), R-B 154, visibly copper/orange after two edits, one fresh generation and final targeted touch-up. Repair budget exhausted; captain decision requested. Unapproved.",
+          "prompt_path": "artifacts/d025/s006/landscape/prompt-v005.txt",
+          "provenance_path": "artifacts/d025/s006/landscape/provenance-v005.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      }
+    },
+    {
+      "n": 7,
+      "concept_id": "d025-s007",
+      "characters": [
+        "narasimha",
+        "d025-asura-host"
+      ],
+      "reference_paths": [
+        "intake/D025/007.jpg"
+      ],
+      "reference_guidance": "The picture is caption-mapped to #7 and echoes the cosmic aftermath, but its crowd and injuries are extremely graphic. Keep the canonical aftermath and avoid repeating the photograph’s gore.",
+      "caption_anchor": "photo-captions.txt#7",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Narasimha rises after the duel amid a distant, distinct Asura host and a trembling cosmic landscape; use scattered weapons, broken standards and tilting hills to suggest turmoil without showing eating or graphic bodies.",
+          "Mapped photos guide story/context only; canonical Sanskrit governs scene content. Use the series matte mural treatment."
+        ],
+        "composition": "Compose a wide cosmic battlefield just after the fall: Narasimha rises alone, mane and waist cloth marked by a few restrained red pigment strokes, while distinct small Asura figures withdraw or lie motionless at a distance. The horizon tilts gently with trembling hills and restless sea; no body is consumed and no injury is graphic.",
+        "tone": "Devotional, restrained and legible; distinct faces, clear connected anatomy and full-bleed spatial composition.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks, border, gloss, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
+          "No missing/extra digits, malformed hands or feet, disconnected limbs, fused or duplicated bodies, detached props, or gore beyond the precise restrained scene cue.",
+          "Humanlike skin visibly reads warm brown: skin-only patch median red-minus-blue target 110–130 and never above 145; avoid orange or copper.",
+          "Narasimha follows art/bible/characters/narasimha/character-v001.json; all other figures follow the exact bound character contracts.",
+          "No eating, close-up injury, or graphic bodies; communicate turmoil through the landscape and distant figures."
+        ]
+      },
+      "alt": "Narasimha rises after the duel amid a distant, distinct Asura host and a trembling cosmic landscape; use scattered weapons, broken standards and tilting hills to suggest turmoil without showing eating or graphic bodies.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native unapproved comparison mural",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; use safe margins around faces, hands, feet and key props. Never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d025/s007/landscape/candidate-v002.png",
+          "candidate_status": "Producer pass: Narasimha stands amid distinct withdrawing/fallen asuras, tilted hills and restless sea; restrained red pigment marks visible on lower mane and waist cloth; Narasimha skin patch median R-B 94 and reads brown. Unapproved; independent review pending.",
+          "prompt_path": "artifacts/d025/s007/landscape/prompt-v002.txt",
+          "provenance_path": "artifacts/d025/s007/landscape/provenance-v002.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      }
+    },
+    {
+      "n": 8,
+      "concept_id": "d025-s008",
+      "characters": [
+        "narasimha",
+        "shiva",
+        "brahma",
+        "indra",
+        "devas"
+      ],
+      "reference_paths": [
+        "intake/D025/008.jpg"
+      ],
+      "reference_guidance": "The single image is mapped to #8 but depicts combat, not the devas’ distant praise. Treat it as a Narasimha iconographic reference only; the canonical stanza controls the scene and witness cast.",
+      "caption_anchor": "photo-captions.txt#8",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Fierce Narasimha remains unapproachable at the center of a royal assembly; Shiva, four-headed Brahma, Indra and a small distinct group of devas stand well back, each offering praise.",
+          "Mapped photos guide story/context only; canonical Sanskrit governs scene content. Use the series matte mural treatment."
+        ],
+        "composition": "Compose an assembly hall with one wrathful Narasimha at center, two arms and a single face, and a broad clear empty space around him. Far across the space Shiva, four-headed Brahma, Indra and two distinct deva witnesses praise him with joined hands. Each named figure remains recognizable and separate; avoid a crowd of cloned faces.",
+        "tone": "Devotional, restrained and legible; distinct faces, clear connected anatomy and full-bleed spatial composition.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks, border, gloss, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
+          "No missing/extra digits, malformed hands or feet, disconnected limbs, fused or duplicated bodies, detached props, or gore beyond the precise restrained scene cue.",
+          "Humanlike skin visibly reads warm brown: skin-only patch median red-minus-blue target 110–130 and never above 145; avoid orange or copper.",
+          "Narasimha follows art/bible/characters/narasimha/character-v001.json; all other figures follow the exact bound character contracts.",
+          "Shiva has one face and two arms; Brahma has exactly four heads and four arms; Indra has one face and two arms; do not duplicate witnesses."
+        ]
+      },
+      "alt": "Fierce Narasimha remains unapproachable at the center of a royal assembly; Shiva, four-headed Brahma, Indra and a small distinct group of devas stand well back, each offering praise.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native unapproved comparison mural",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; use safe margins around faces, hands, feet and key props. Never crop or extend another image.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d025/s008/landscape/candidate-v004.png",
+          "candidate_status": "Producer needs-fix residual: final composition centers Narasimha; Shiva, four-faced Brahma, Indra and separate deva witnesses remain distinct at right. Skin-only median R-B: Narasimha 152, Indra 158; both read orange/copper after two color edits and final composition touch-up. Repair budget exhausted; captain decision requested. Unapproved.",
+          "prompt_path": "artifacts/d025/s008/landscape/prompt-v004.txt",
+          "provenance_path": "artifacts/d025/s008/landscape/provenance-v004.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      }
+    },
+    {
+      "n": 9,
+      "concept_id": "d025-s009",
+      "characters": [
+        "narasimha",
+        "prahlada-child"
+      ],
+      "reference_paths": [
+        "intake/D025/009.jpg"
+      ],
+      "reference_guidance": "The image is caption-mapped to #9 and matches the bowing/blessing action; use as story context only and keep the warm matte series treatment.",
+      "caption_anchor": "photo-captions.txt#9",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Fearless child Prahlada bows at Narasimha’s feet; Narasimha’s anger softens and one hand rests gently on the boy’s head as compassion replaces wrath.",
+          "Mapped photos guide story/context only; canonical Sanskrit governs scene content. Use the series matte mural treatment."
+        ],
+        "composition": "Compose a quiet wide palace threshold: young Prahlada bows with connected hands and clearly visible child proportions at Narasimha’s feet. The lion-faced Lord bends and rests one gentle hand on the boy’s crown; the expression changes from fury to compassion. Keep two arms per figure and uncluttered spacing.",
+        "tone": "Devotional, restrained and legible; distinct faces, clear connected anatomy and full-bleed spatial composition.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks, border, gloss, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
+          "No missing/extra digits, malformed hands or feet, disconnected limbs, fused or duplicated bodies, detached props, or gore beyond the precise restrained scene cue.",
+          "Humanlike skin visibly reads warm brown: skin-only patch median red-minus-blue target 110–130 and never above 145; avoid orange or copper.",
+          "Narasimha follows art/bible/characters/narasimha/character-v001.json; all other figures follow the exact bound character contracts.",
+          "Prahlada is the young child under prahlada-child/character-v001.json, not the elder D031 form."
+        ]
+      },
+      "alt": "Fearless child Prahlada bows at Narasimha’s feet; Narasimha’s anger softens and one hand rests gently on the boy’s head as compassion replaces wrath.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native unapproved comparison mural",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; use safe margins around faces, hands, feet and key props. Never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d025/s009/landscape/candidate-v002.png",
+          "candidate_status": "Producer pass: child Prahlada bows with folded hands, Narasimha touches his head; two attached Narasimha arms; skin medians Narasimha R-B 111, Prahlada R-B 72, both read brown. Unapproved; independent review pending.",
+          "prompt_path": "artifacts/d025/s009/landscape/prompt-v002.txt",
+          "provenance_path": "artifacts/d025/s009/landscape/provenance-v002.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      }
+    },
+    {
+      "n": 10,
+      "concept_id": "d025-s010",
+      "characters": [
+        "narasimha",
+        "prahlada-child",
+        "indra",
+        "shiva",
+        "brahma"
+      ],
+      "reference_paths": [
+        "intake/D025/010.jpg",
+        "intake/D025/010-2.jpg"
+      ],
+      "reference_guidance": "Both pictures carry a #10 caption; the second labels itself “only picture” and appends a separate chant after the caption. The verse is a closing prayer rather than a described throne scene. Use the two images only for devotional context; do not copy text, watermark, or an additional Vishnu form.",
+      "caption_anchor": "photo-captions.txt#10",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "A serene closing invocation: Narasimha sits in a composed, pure form, with Prahlada nearby and a few devas in the distance; the quiet temple setting carries the poet’s plea for protection from illness.",
+          "Mapped photos guide story/context only; canonical Sanskrit governs scene content. Use the series matte mural treatment."
+        ],
+        "composition": "Compose a full landscape devotional tableau for the closing prayer: calm two-armed Narasimha seated in a simple sanctuary, young Prahlada quietly beside the throne, and a few distinct deva witnesses far back. Use a small healing herb bowl as a discreet visual cue, not a modern object or medical scene. Keep the composition contemplative and distinct from the action image of stanza 9. The distant witnesses are specifically Indra, Shiva and four-faced Brahma, each distinct and following their bound character contracts.",
+        "tone": "Devotional, restrained and legible; distinct faces, clear connected anatomy and full-bleed spatial composition.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks, border, gloss, reflective metallic gold, cinematic lighting, beams, rays or shafts.",
+          "No missing/extra digits, malformed hands or feet, disconnected limbs, fused or duplicated bodies, detached props, or gore beyond the precise restrained scene cue.",
+          "Humanlike skin visibly reads warm brown: skin-only patch median red-minus-blue target 110–130 and never above 145; avoid orange or copper.",
+          "Narasimha follows art/bible/characters/narasimha/character-v001.json; all other figures follow the exact bound character contracts.",
+          "Prahlada is the young child under prahlada-child/character-v001.json, not the elder D031 form."
+        ]
+      },
+      "alt": "A serene closing invocation: Narasimha sits in a composed, pure form, with Prahlada nearby and a few devas in the distance; the quiet temple setting carries the poet’s plea for protection from illness.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native unapproved comparison mural",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape; use safe margins around faces, hands, feet and key props. Never crop or extend another image.",
+          "candidate_version": "v003",
+          "candidate_path": "artifacts/d025/s010/landscape/candidate-v003.png",
+          "candidate_status": "Producer pass: calm throne invocation with child and three named deva witnesses; Narasimha open hand shows thumb plus four fingers, five toes visible; U-shaped mark is on Narasimha, not young Krishna; skin medians Narasimha R-B 135, Indra R-B 92, both visibly warm brown. Unapproved; independent review pending.",
+          "prompt_path": "artifacts/d025/s010/landscape/prompt-v003.txt",
+          "provenance_path": "artifacts/d025/s010/landscape/provenance-v003.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      }
+    }
+  ]
+}

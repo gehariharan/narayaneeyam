@@ -684,6 +684,22 @@ for(const row of full62.rows){
 assert.ok(full62.rows[5].images.find(i=>i.role==='matte').inspectionLabel.includes('not art approval'));
 assert.equal((await feedback(req({...good,daskam:62,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400);
+const full25=data.chapters.find(c=>c.id===25);assert.ok(full25);assert.deepEqual(full25.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content25=JSON.parse(await fs.readFile(new URL('../../content/daskams/d025.json',import.meta.url)));
+const selected25=JSON.parse(await fs.readFile(new URL('../../art/batches/d025-comparison-v004.json',import.meta.url)));
+assert.equal(selected25.rows.length,10);assert.equal(selected25.review_status,'needs-review');assert.ok(full25.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full25.reviewNotice.toLowerCase().includes('not art approval'));
+for(const row of full25.rows){
+ assert.equal(row.commentarySource,`intake/D025/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,content25.stanzas.find(s=>s.n===row.n).commentary_en);
+ const selected=selected25.rows.find(r=>r.n===row.n);assert.ok(selected);
+ const references=selected.references||[selected.reference];
+ assert.deepEqual(row.images.map(i=>i.role),[...references.map(()=> 'reference'),'matte',...(selected.alternates||[]).map(()=> 'alternate')]);
+ const referenceRows=row.images.filter(i=>i.role==='reference');assert.equal(referenceRows.length,references.length);
+ for(const [index,reference] of references.entries())assert.equal(provenance.find(p=>p.key===referenceRows[index].key).sourceHash,reference.sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(provenance.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);assert.equal(matte.version,selected.matte.version);assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
+}
+assert.equal((await feedback(req({...good,daskam:25,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:25,sloka:11}),env)).status,400);
 const full19=data.chapters.find(c=>c.id===19);assert.ok(full19);assert.deepEqual(full19.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content19=JSON.parse(await fs.readFile(new URL('../../content/daskams/d019.json',import.meta.url)));
 const selected19=JSON.parse(await fs.readFile(new URL('../../art/batches/d019-comparison-v003.json',import.meta.url)));

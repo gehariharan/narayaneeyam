@@ -99805,6 +99805,940 @@
           "repair": "Authorized repaint/touch-up allowance is exhausted. Carry this exact selected version only under the captain-directed standing residual rule with the flaw disclosed; this is not an art approval."
         }
       ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d025/s001/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "b958d961334d2337f850ab1f25c076561b483cb5b715ce597d8e95ef419eb156",
+      "reviewer": "Independent reviewer (D025 review E)",
+      "inspected_at": "2026-12-01T01:18:37Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Hiranyakashipu is one connected figure; Brahma has four attached arms and three visible frontal faces.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d025-independent-review-e-v001.md",
+          "sha256": "bd5e31b9c98789bb37a8c5ef39b80e523c39a1c0a8ba4f7982a01f5e0ec0abc9"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "The king’s open hand shows thumb plus four fingers; both visible feet show five toes. Brahma’s small hands attach clearly; feet are covered."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "King and lotus-seated Brahma are separate coherent bodies."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "The king’s face is legible; Brahma’s three frontal faces are distinct."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicated or fused person; Narasimha remains unseen."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "King skin patch RGB (182,102,49), R−B 133, warm brown. Brahma’s central crown at x≈1385–1485,y≈148–190 is conspicuously tall and tiered."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S001-BRAHMA-CROWN-REVIEWE-V003",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Brahma’s central head at x≈1385–1485, y≈148–190 has a conspicuous tall, tiered ochre crown beyond his modest-crown contract.",
+          "repair": "Final repair budget is spent; retain the exact best candidate with the flaw labelled under content-touchup-standing-rule-20261129. Candidate remains unapproved."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 2,
+      "role": "matte",
+      "file": "artifacts/d025/s002/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "51da086f1b0e1db0cd77bd6da4078ada676ca22f58bec3ec3d60c6a17c85b0c5",
+      "reviewer": "Independent reviewer (D025 review E)",
+      "inspected_at": "2026-12-01T01:18:45Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Narasimha has one lion head, one torso and two attached arms; the king is separate.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d025-independent-review-e-v001.md",
+          "sha256": "bd5e31b9c98789bb37a8c5ef39b80e523c39a1c0a8ba4f7982a01f5e0ec0abc9"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Narasimha’s two open hands and the king’s raised hand show five digits. The king’s palm-forward chest hand at x≈225–315,y≈410–495 shows three raised fingers plus thumb; the fourth is missing. Visible feet show five toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Both figures’ limbs attach naturally; pillar rubble is separate."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Faces are coherent; the forehead fleck is absent and the king wears a low floral band."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Narasimha and one king; no fused body."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Emergence follows the canonical plan, not the generic multi-armed icon. Skin patches R−B 122 and 136 read warm brown."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S002-MISSING-FINGER-REVIEWE-V003",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Hiranyakashipu’s palm-forward chest hand at x≈225–315, y≈410–495 shows three raised fingers plus thumb; the fourth finger is missing.",
+          "repair": "Final repair budget is spent; retain the exact best candidate with the flaw labelled under content-touchup-standing-rule-20261129. Candidate remains unapproved."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d025/s003/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "8d4a8b541947ddd59143dd2d84f11ae79f96dffc3687cb33405c1b2a76a3002c",
+      "reviewer": "Independent reviewer (D025 review D)",
+      "inspected_at": "2026-12-01T00:31:42Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Narasimha appears as one connected head and upper torso; hands and feet are outside the planned close portrait.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d025-independent-review-d-v001.md",
+          "sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "No hands or feet appear in the planned close portrait."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "One connected upper torso joins the single leonine head."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "One coherent lion face; no malformed feature or forehead mark."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Narasimha appears alone without duplicate or fused anatomy."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "24×24 skin-only patch at (800,790) has median R−B 177; the face and upper body read copper-orange above 145."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S003-SKIN-REVIEWD-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Narasimha’s face and upper body read copper-orange; 24×24 patch at (800,790) median R−B 177.",
+          "repair": "Final repair budget is spent; retain the exact best candidate with the flaw labelled under skin-forehead-standing-rule-20261129. Candidate remains unapproved."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d025/s004/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "2be0b1cef747d83740d2e372c495880aa8d49276c3ea1881803d445ffe739b7d",
+      "reviewer": "Independent reviewer (D025 review D)",
+      "inspected_at": "2026-12-01T00:31:51Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Narasimha has one torso and face with exactly eight attached arms, four on each side.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d025-independent-review-d-v001.md",
+          "sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "All eight open hands show five clawed digits; feet are outside the planned waist-up composition."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Eight arms attach distinctly at the shoulders in an ordered fan."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "One coherent leonine face with paired fangs."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicate face or fused limbs."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark; source watermark is not copied."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Controlled eight-arm scene follows plan. Skin patch R−B 119 reads warm brown."
+        }
+      },
+      "findings": []
+    },
+    {
+      "chapter": 25,
+      "sloka": 5,
+      "role": "matte",
+      "file": "artifacts/d025/s005/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "545ab9f3988479ffd91effe559219525e1eb26e96fba629b9fafcf290f44f60c",
+      "reviewer": "Independent reviewer (D025 review E)",
+      "inspected_at": "2026-12-01T01:18:51Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Narasimha and Hiranyakashipu are distinct connected two-armed figures in combat.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d025-independent-review-e-v001.md",
+          "sha256": "bd5e31b9c98789bb37a8c5ef39b80e523c39a1c0a8ba4f7982a01f5e0ec0abc9"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Sword and shield grips are legible; neither is an open palm. King’s two visible feet and Narasimha’s visible foot show five toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Arms and legs attach naturally; Narasimha catches the king across both arms."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Both faces are distinct; no undisclosed forehead mark."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Two separate combatants, without fused or duplicated bodies."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Sword hand has clear top-frame clearance. Skin patches R−B 135 and 107 read brown."
+        }
+      },
+      "findings": []
+    },
+    {
+      "chapter": 25,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d025/s006/landscape/candidate-v007.png",
+      "version": "v007",
+      "sha256": "1892620648f43e363005a878d1be3fcee1498b97c0af106346a95bf6ca940ade",
+      "reviewer": "Independent reviewer (D025 review D)",
+      "inspected_at": "2026-12-01T00:32:21Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Narasimha and Hiranyakashipu are separate connected figures with two attached arms and legs each.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d025-independent-review-d-v001.md",
+          "sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Open hands and visible feet show five digits/toes; no visible digit fault."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Both figures have connected limbs; king is held across Narasimha’s thighs."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Both faces are coherent; Narasimha is leonine."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No extra, fused, or duplicated person."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Narasimha chest patch 50×30 at (820,360), RGB (188,89,27), R−B 161; king arm/torso patch 25×25 at (1160,440), RGB (174,106,69), R−B 105; both read copper-orange."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S006-SKIN-REVIEWD-V007",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Narasimha chest patch R−B 161 and Hiranyakashipu arm/torso patch R−B 105 read copper-orange.",
+          "repair": "Final repair budget is spent; retain the exact best candidate with the flaw labelled under skin-forehead-standing-rule-20261129. Candidate remains unapproved."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d025/s007/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "5cb4a7ced344f4456989090848f101979586cb6237ec6c56a499e02d149a7133",
+      "reviewer": "Independent reviewer (D025 review D)",
+      "inspected_at": "2026-12-01T00:32:32Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Narasimha has connected two-arm/two-leg anatomy; distant Asuras are distinct.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d025-independent-review-d-v001.md",
+          "sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Frontal foot shows five toes; distant/profile digits are too small to resolve, with no visible defect."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Narasimha’s limbs are connected and distant figures remain separate."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Narasimha face is coherent; no visible malformed distant face."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No fused or cloned body among separated non-graphic Asuras."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Non-graphic aftermath follows plan despite graphic photo. Skin patch R−B 144 reads natural warm brown within allowance."
+        }
+      },
+      "findings": []
+    },
+    {
+      "chapter": 25,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d025/s008/landscape/candidate-v006.png",
+      "version": "v006",
+      "sha256": "f9c068e3ccb3fa79aa1a798c8055bb42e372e98441409071ab8bbb8552fa54ae",
+      "reviewer": "Independent reviewer (D025 review D)",
+      "inspected_at": "2026-12-01T00:37:41Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Narasimha is one two-armed figure; named devas and witnesses are separate.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d025-independent-review-d-v001.md",
+          "sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Narasimha open hand shows five digits and both feet show five toes; distant digits are too small to resolve."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Main figures have connected limbs; witnesses are separate."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Main face is coherent; no visible malformed small deva face."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No fused or duplicated body; Brahma follows contract."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Narasimha and Indra skin patches R−B 136 and 135 are warm brown; generic deva witness patch 16×16 at (1545,350), R−B 153, reads orange-ochre."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S008-SKIN-REVIEWD-V006",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Generic deva witness 16×16 face patch at (1545,350) has median R−B 153 and reads orange-ochre.",
+          "repair": "Final repair budget is spent; retain the exact best candidate with the flaw labelled under skin-forehead-standing-rule-20261129. Candidate remains unapproved."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d025/s009/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "4f5f81a53b9cc16ba0c8dd8e8e96a5f5a0ccc9223ed8eea2a17b1a6c793ad6fe",
+      "reviewer": "Independent reviewer (D025 review D)",
+      "inspected_at": "2026-12-01T00:32:55Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Child Prahlada and Narasimha have connected two-arm/two-leg bodies.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d025-independent-review-d-v001.md",
+          "sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Both open Narasimha hands show five digits; all four visible feet show five toes. Prahlada’s joined hands are not open."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Child and Narasimha remain distinct with natural connected limbs."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Both faces are coherent; no undisclosed forehead mark."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One child and one Narasimha; no fused or duplicated bodies."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Blessing follows plan and mapped story reference; skin patches R−B 101/107 read warm brown."
+        }
+      },
+      "findings": []
+    },
+    {
+      "chapter": 25,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d025/s010/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "349eca1027fee5b3d47dfe90e4d93cd101ceba8b5e74dac60899c8c03de779bc",
+      "reviewer": "Independent reviewer (D025 review D)",
+      "inspected_at": "2026-12-01T00:37:49Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Narasimha, Prahlada, Indra, Shiva and Brahma are distinct; Brahma has four attached arms and three visible frontal heads.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d025-independent-review-d-v001.md",
+          "sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Narasimha’s hands and visible feet show no digit defect; child’s feet show five toes; distant digits are too small to resolve."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Main figures have connected limbs; child is distinct and child-proportioned."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Main faces are coherent; no undisclosed forehead mark; Brahma has three frontal heads with fourth behind."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No fused or duplicate body or extra Vishnu form."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, watermark, or added chant."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Narasimha R−B 148 at (650,445), Prahlada R−B 160 at (250,420), Indra R−B 154 at (1160,290); all read copper-orange."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S010-SKIN-REVIEWD-V008",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Narasimha, Prahlada and Indra skin patches measure R−B 148, 160 and 154 and read copper-orange.",
+          "repair": "Final repair budget is spent; retain the exact best candidate with the flaw labelled under skin-forehead-standing-rule-20261129. Candidate remains unapproved."
+        }
+      ]
     }
   ]
 }
