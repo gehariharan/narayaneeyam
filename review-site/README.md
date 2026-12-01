@@ -78,7 +78,8 @@ collection remains visible as historical review material, including unresolved
 defects and uncertainties; it is not a cleared final set. All new/revised
 selections must have passing inspection evidence, except the exact-checksum
 captain exceptions bound in `image-review.mjs` (the D030 S006 exception below and
-sixty-six captain-accepted residuals: D016 S001 v005, S008 v004, S009 v005,
+seventy-three captain-accepted residuals: D002 S002 v009, S003 v009, S004 v008,
+S005 v009, S006 v012, S009 v010 and S010 v012; D016 S001 v005, S008 v004, S009 v005,
 S010 v003; D017 S001 v006, S002 v006, S005 v005, S006 v003, S007 v003,
 S008 v005 and S010 v003; D051 S006 v016; D052 S001 v017, S003 v006, S007 v004 and S010 v010;
 D053 S003 v020 and S010 v013; D054 S007 v018; D055 S003 v005 and S010 v011;
@@ -399,9 +400,10 @@ R2 objects are not deleted. Portraits remain paused.
 D002 uses the corrected English commentary stored in `content/daskams/d002.json`
 with source pointers to `content/sources/d002/COMMENTRY.txt#N`. The ten selected
 landscape comparisons are pinned in `art/batches/d002-comparison-v006.json` and
-remain unapproved; portrait production is paused. Publish only after the exact
-selected versions have independent visual inspection. Publishing the review page
-does not approve artwork.
+remain unapproved; portrait production is paused. S002 v009, S003 v009, S004 v008,
+S005 v009, S006 v012, S009 v010 and S010 v012 are captain-accepted residuals,
+labelled historical with their disclosed flaws. Publishing the review page does
+not approve artwork.
 
 ## Dasakam 3
 

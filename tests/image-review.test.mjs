@@ -374,6 +374,13 @@ test('D030 publication exception is limited to the exact live S006 selection and
 });
 
 const captainAcceptedResidualFixtures = [
+  { chapter: 2, sloka: 2, version: 'v009', file: 'artifacts/d002/s002/landscape/candidate-v009.png', sha256: 'e4f93b0316dca6dbda007956d2d0452989426b31f0a43276823c714db05fb284', plan_sha256: '707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2', decision_id: 'content-touchup-standing-rule-20261129', flaw: 'After crown reduction the crown remains a jeweled ornamental form, about 53/72 px (0.74× face height), rather than the shared youthful-Krishna contract’s one simple low gold band.' },
+  { chapter: 2, sloka: 3, version: 'v009', file: 'artifacts/d002/s003/landscape/candidate-v009.png', sha256: 'e2f6f8815f0a46709b837f7ce0acdfd5c2f693e114e53c8bc7fe293d8f9a7127', plan_sha256: '707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2', decision_id: 'content-touchup-standing-rule-20261129', flaw: 'After crown reduction the crown remains more ornate than the shared one-simple-low-band contract (about 53/73 px, 0.73× face height); the corrected blue palms retain slight shade variation from adjacent forearms (palm medians RGB (76,83,88) and (75,87,114), forearms (83,92,106) and (86,90,99)).' },
+  { chapter: 2, sloka: 4, version: 'v008', file: 'artifacts/d002/s004/landscape/candidate-v008.png', sha256: 'eae9a608e5436640d6d2c72ef677bcbf709875e265639b76e1cd7b89f81b780f', plan_sha256: '707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2', decision_id: 'skin-forehead-standing-rule-20261129', flaw: 'Lakshmi cheek remains orange-reading, median RGB (213,119,34), R−B 179.' },
+  { chapter: 2, sloka: 5, version: 'v009', file: 'artifacts/d002/s005/landscape/candidate-v009.png', sha256: 'deea7db651af5cb0feabc188346ccca52d9178b0333060a4c3e2108175832ad7', plan_sha256: '707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2', decision_id: 'skin-forehead-standing-rule-20261129', flaw: 'Lakshmi cheek remains orange-reading, median RGB (211,122,46), R−B 165.' },
+  { chapter: 2, sloka: 6, version: 'v012', file: 'artifacts/d002/s006/landscape/candidate-v012.png', sha256: 'b679525067bbf04c7af76afbf060529c544e3b264756be62c9caf635a192d5d3', plan_sha256: '707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2', decision_id: 'skin-forehead-standing-rule-20261129', flaw: 'Singer face skin patch remains orange-reading, median RGB (198,105,36), R−B 162.' },
+  { chapter: 2, sloka: 9, version: 'v010', file: 'artifacts/d002/s009/landscape/candidate-v010.png', sha256: 'd72cb69af5d43449bf1466e8737112a3911b459f5e47d7a378629a8e1c41ab16', plan_sha256: '707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2', decision_id: 'skin-forehead-standing-rule-20261129', flaw: 'Seeker chest skin patch remains orange-reading, median RGB (194,96,31), R−B 163.' },
+  { chapter: 2, sloka: 10, version: 'v012', file: 'artifacts/d002/s010/landscape/candidate-v012.png', sha256: '7ff2f4e24db6a1c5b9ac5834fdd54641b65706df5a83ce23da05fa1deb413cc8', plan_sha256: '707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2', decision_id: 'skin-forehead-standing-rule-20261129', flaw: 'Bhattathiri torso remains orange/copper-reading, median RGB (191,96,28), R−B 163.' },
   { chapter: 17, sloka: 8, version: 'v005', file: 'artifacts/d017/s008/landscape/candidate-v005.png', sha256: '231ae188ee83e0c686e9189830765d7238aa4028b3c1f2fd59098b3a9fcdd16c', plan_sha256: '923c086d3a6c360d2da1bad2ab0a4bfb86243e6e476d8d93a60a8e9bcad09807', decision_id: 'skin-forehead-standing-rule-20261129', flaw: 'a pale vertical stroke on Narayana\'s forehead' },
   { chapter: 18, sloka: 9, version: 'v004', file: 'artifacts/d018/s009/landscape/candidate-v004.png', sha256: 'b73ee1c0b7b9a9acf4b3d22882848eff7db33c15029baa48ed92dc692e03d5e2', plan_sha256: 'a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083', decision_id: 'skin-forehead-standing-rule-20261129', flaw: 'a pale vertical streak on Vishnu\'s forehead' },
   { chapter: 18, sloka: 10, version: 'v004', file: 'artifacts/d018/s010/landscape/candidate-v004.png', sha256: '869c3667491400c8b2705ae8a57eab2321ef46763127111e629549573b61ba57', plan_sha256: 'a1882047b967a91f9e526514bb5532e4d9cbb6dd57d0be5fcd1908b7f03da083', decision_id: 'skin-forehead-standing-rule-20261129', flaw: "a pale-gold vertical stroke on Prthu's forehead" },
@@ -413,7 +420,7 @@ test('exact captain-accepted residual bindings publish as labelled historical ma
     assert.ok(state.label.includes(residual.flaw));
     assert.doesNotMatch(state.label, /clean pass|visually inspected candidate/i);
 
-    if (residual.chapter === 52 && residual.sloka === 1 || residual.chapter === 53 && residual.sloka === 10 || residual.chapter === 19 || residual.chapter === 20) {
+    if (residual.chapter === 2 || residual.chapter === 52 && residual.sloka === 1 || residual.chapter === 53 && residual.sloka === 10 || residual.chapter === 19 || residual.chapter === 20) {
       f.data.chapters[0].id = residual.chapter;
       f.data.chapters[0].rows[0].n = residual.sloka;
       Object.assign(f.data.chapters[0].rows[0].images[0], {
@@ -434,7 +441,7 @@ test('exact captain-accepted residual bindings publish as labelled historical ma
 });
 
 test('a one-field residual mismatch returns to strict independent review checks', async t => {
-  const acceptedFixtures = captainAcceptedResidualFixtures.filter(item => [17, 18, 19, 20, 52, 53, 55].includes(item.chapter));
+  const acceptedFixtures = captainAcceptedResidualFixtures.filter(item => [2, 17, 18, 19, 20, 52, 53, 55].includes(item.chapter));
   for (const accepted of acceptedFixtures) {
     for (const field of ['sha256', 'version', 'plan_sha256', 'chapter', 'sloka', 'file']) {
       const f = await fixture(t);
