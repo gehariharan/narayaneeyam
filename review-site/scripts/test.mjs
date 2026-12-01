@@ -35,6 +35,20 @@ import { verifyLivePages } from './verify-live-pages.mjs';
   assert.equal(reviewFor(exactD094,d094Image).label,"Historical review material — not cleared for final publication. Captain-accepted residual per decision d094-s4-captain-pick: Bhattathiri's skin reads copper-orange, Brahma wears tall jewel-set crowns with heavy ornaments and small U marks on his three foreheads, and Bhagwan's tiered crown is oversized.");
   const mismatchD094=structuredClone(d094);mismatchD094.rows[0].matte.sha256='6a7ada4a8b8d95cddb3d3475b28910647699b1edc7e70316230489fa2fe0ccd9';
   await assert.rejects(validateSelections(root,[mismatchD094]),/Missing or stale visual inspection: 94\/4\/matte\/v005/);
+  const d026Residuals=[
+   [1,'artifacts/d026/s001/landscape/candidate-v005.png','v005','9b3386be75c026dd58a9ea0145cbf44e0fa9a5fbf8b7da8eff2a2799fdf3890b','content-touchup-standing-rule-20261129','Both King feet show four visible toe ends rather than five after the final touch-up; skin also reads copper-orange (King R-B 147, Agastya R-B 137), accepted under the skin and forehead standing rule as well'],
+   [9,'artifacts/d026/s009/landscape/candidate-v006.png','v006','dcc3a03e3b490a7270e266eecc7fa484af180107466050bebfc67ed50157940f','skin-forehead-standing-rule-20261129','Gandharva and Gajendra skin reads copper-orange (R-B 140 and 142); Vishnu skin is saturated cobalt blue (sample RGB 24,82,159.5), brighter than muted indigo'],
+   [10,'artifacts/d026/s010/landscape/candidate-v006.png','v006','8e1448d159fca6c0929a75f81655d231a2d160a473817564d1256b5e3690b0fd','skin-forehead-standing-rule-20261129','An undisclosed white U-shaped namam remains on Vishnu’s forehead at approximately x=807–836, y=142–164']
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d026Residuals){
+   const fixture={daskam_id:26,plan_sha256:'4b39d5186816bf38fe573a4f6da6fa039f614f7d0421d85a2c811c94974bbae6',rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 26\\/${sloka}\\/matte\\/${version}`));
+  }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
    [2,'artifacts/d024/s002/landscape/candidate-v006.png','v006','c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668',"Hiraṇyakaśipu's skin reads copper-orange (R−B 160)"],
