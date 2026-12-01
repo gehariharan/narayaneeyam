@@ -77,21 +77,8 @@ visual review evidence before building, packaging or uploading. See
 collection remains visible as historical review material, including unresolved
 defects and uncertainties; it is not a cleared final set. All new/revised
 selections must have passing inspection evidence, except the exact-checksum
-captain exceptions bound in `image-review.mjs` (the D030 S006 exception below and
-seventy-nine captain-accepted residuals: D002 S002 v009, S003 v009, S004 v008,
-S005 v009, S006 v012, S009 v010 and S010 v012; D016 S001 v005, S008 v004, S009 v005,
-S010 v003; D017 S001 v006, S002 v006, S005 v005, S006 v003, S007 v003,
-S008 v005 and S010 v003; D051 S006 v016; D052 S001 v017, S003 v006, S007 v004 and S010 v010;
-D053 S003 v020 and S010 v013; D054 S007 v018; D055 S003 v005 and S010 v011;
-D056 S002 v012; D094 S004 v005; D015 S002 v004, S003 v004, S004 v004,
-S005 v003, S008 v003, S009 v003 and S010 v003; and D018 S009 v004 and
-S010 v004; D015 S001 v010 and D018 S008 v003; D018 S005 v006; D019 S007 v004,
-S005 v006, S009 v005 and S010 v004; D020 S001 v005 and S004 v006; and D021 S005 v004
-and S012 v004; D022 S002 v004, S004 v005, S006 v002, S007 v003 and S009 v004;
-D024 S001 v005, S002 v006, S004 v005, S008 v004 and S009 v004; D023 S001 v005,
-S002 v003, S004 v006, S005 v005, S006 v006, S007 v008, S008 v005, S009 v005, S010 v005
-and S011 v005; D025 S001 v003, S002 v003, S003 v005, S006 v007, S008 v006 and
-S010 v008; and D060 S003 v005, S006 v004 and S011 v003. Each pins
+captain exceptions bound in [`image-review.mjs`](image-review.mjs), the authoritative
+inventory for the D030 S006 exception and captain-accepted residuals. Each pins
 file, version, SHA-256 and plan SHA-256; a match is labelled historical with its
 decision id and disclosed flaw, never a clean pass or final approval, and any
 mismatch falls back to the normal checks. Run `npm test`,

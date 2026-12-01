@@ -69,7 +69,10 @@ all required plan/series/character contracts with their current hashes, plus any
 incidental character rules used. Every check needs observations; when no people
 are present, explain that fact rather than skipping anatomy. Only a real
 inspection with `outcome: pass`, all six checks `pass`, and an empty findings array
-can clear a new selection. `needs-fix`, `uncertain` and `needs-human-review` block.
+can clear a new selection. `needs-fix`, `uncertain` and `needs-human-review` block
+normal publication. The [review-site publication exceptions](../../review-site/README.md#build-and-publish)
+permit exact captain-accepted candidates to appear with historical labels; they
+do not clear inspection findings or grant final art approval.
 Changing the source path, version, bytes, stanza or role invalidates that binding.
 Contract or report edits also invalidate the review. A new inspection report and
 record may supersede a failed review of the same bytes only after the reported
