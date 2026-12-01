@@ -1,0 +1,843 @@
+{
+  "schema_version": 1,
+  "daskam_id": 25,
+  "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651",
+  "reference_map_sha256": "a7fecda77bcc4cee920091abfb95dd57c2e2563051f90650bbf9dbb7d151b26b",
+  "approval_status": "unapproved",
+  "independent_review_status": "Independent reviews D/E cover all selected exact checksums: S004/S005/S007/S009 pass; S001/S002 content and S003/S006/S008/S010 skin findings are accepted for unapproved comparison with residuals disclosed.",
+  "stanzas": [
+    {
+      "n": 1,
+      "version": "v003",
+      "file": "artifacts/d025/s001/landscape/candidate-v003.png",
+      "sha256": "b958d961334d2337f850ab1f25c076561b483cb5b715ce597d8e95ef419eb156",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "pass",
+      "inspected_at": "2026-12-01T01:08:18.804Z",
+      "characters": [
+        "hiranyakashipu",
+        "brahma"
+      ],
+      "observation": "Brahma’s central head at x≈1385–1485, y≈148–190 has a conspicuous tall, tiered ochre crown beyond his modest-crown contract.",
+      "producer_report": "art/reviews/d025-s001-landscape-v003-producer-v001.md",
+      "producer_report_sha256": "cfff834923050da3d4e39641e0edfa92c5d1cf3dd7c62d7470b4eb7f2bbb17d0",
+      "compared_reference_paths": [
+        "intake/D025/001.jpg",
+        "intake/D025/001-2.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Hiranyakashipu",
+          "roi": "24x24 at (500,300)",
+          "median_rgb": [
+            180,
+            101,
+            47
+          ],
+          "red_minus_blue": 132
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        }
+      ],
+      "selection_status": "review E needs-fix; accepted for unapproved comparison with disclosed content-touchup-standing-rule-20261129 residual",
+      "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651",
+      "independent_review_status": "review E needs-fix; accepted residual disclosed",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer (D025 review E)",
+        "inspected_at": "2026-12-01T01:18:37Z",
+        "report": "art/reviews/d025-independent-review-e-v001.md",
+        "report_sha256": "bd5e31b9c98789bb37a8c5ef39b80e523c39a1c0a8ba4f7982a01f5e0ec0abc9",
+        "candidate_sha256": "b958d961334d2337f850ab1f25c076561b483cb5b715ce597d8e95ef419eb156"
+      },
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651",
+        "file": "artifacts/d025/s001/landscape/candidate-v003.png",
+        "sha256": "b958d961334d2337f850ab1f25c076561b483cb5b715ce597d8e95ef419eb156",
+        "decision_id": "content-touchup-standing-rule-20261129",
+        "residual": "Brahma’s central head at x≈1385–1485, y≈148–190 has a conspicuous tall, tiered ochre crown beyond his modest-crown contract."
+      }
+    },
+    {
+      "n": 2,
+      "version": "v003",
+      "file": "artifacts/d025/s002/landscape/candidate-v003.png",
+      "sha256": "51da086f1b0e1db0cd77bd6da4078ada676ca22f58bec3ec3d60c6a17c85b0c5",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "uncertain",
+      "inspected_at": "2026-12-01T01:08:23.695Z",
+      "characters": [
+        "hiranyakashipu",
+        "narasimha"
+      ],
+      "observation": "Hiranyakashipu’s palm-forward chest hand at x≈225–315, y≈410–495 shows three raised fingers plus thumb; the fourth finger is missing.",
+      "producer_report": "art/reviews/d025-s002-landscape-v003-producer-v001.md",
+      "producer_report_sha256": "aee92ea2a07919c093cc19150d21f4b88574423267ad3d79350777be6164a5c7",
+      "compared_reference_paths": [
+        "intake/D025/002.jpg",
+        "intake/D025/002-2.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Narasimha",
+          "roi": "24x24 at (1040,420)",
+          "median_rgb": [
+            171,
+            93.5,
+            45
+          ],
+          "red_minus_blue": 125
+        },
+        {
+          "figure": "Hiranyakashipu",
+          "roi": "24x24 at (210,380)",
+          "median_rgb": [
+            169.5,
+            93.5,
+            31
+          ],
+          "red_minus_blue": 126
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        }
+      ],
+      "selection_status": "review E needs-fix; accepted for unapproved comparison with disclosed content-touchup-standing-rule-20261129 residual",
+      "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651",
+      "independent_review_status": "review E needs-fix; accepted residual disclosed",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer (D025 review E)",
+        "inspected_at": "2026-12-01T01:18:45Z",
+        "report": "art/reviews/d025-independent-review-e-v001.md",
+        "report_sha256": "bd5e31b9c98789bb37a8c5ef39b80e523c39a1c0a8ba4f7982a01f5e0ec0abc9",
+        "candidate_sha256": "51da086f1b0e1db0cd77bd6da4078ada676ca22f58bec3ec3d60c6a17c85b0c5"
+      },
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651",
+        "file": "artifacts/d025/s002/landscape/candidate-v003.png",
+        "sha256": "51da086f1b0e1db0cd77bd6da4078ada676ca22f58bec3ec3d60c6a17c85b0c5",
+        "decision_id": "content-touchup-standing-rule-20261129",
+        "residual": "Hiranyakashipu’s palm-forward chest hand at x≈225–315, y≈410–495 shows three raised fingers plus thumb; the fourth finger is missing."
+      }
+    },
+    {
+      "n": 3,
+      "version": "v005",
+      "file": "artifacts/d025/s003/landscape/candidate-v005.png",
+      "sha256": "8d4a8b541947ddd59143dd2d84f11ae79f96dffc3687cb33405c1b2a76a3002c",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "needs-fix",
+      "inspected_at": "2026-11-30T15:22:08.158Z",
+      "characters": [
+        "narasimha"
+      ],
+      "observation": "Narasimha’s face and upper body read copper-orange; 24×24 patch at (800,790) median R−B 177.",
+      "producer_report": "art/reviews/d025-s003-landscape-v005-producer-v001.md",
+      "producer_report_sha256": "4296e2355e431a113472b25ef4d746c3ccbcef4706bea6eca088ca1db6eb40d3",
+      "compared_reference_paths": [
+        "intake/D025/003.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Narasimha shoulder",
+          "roi": "150x100 at (650,785), reviewer-measured",
+          "median_rgb": [
+            160,
+            83,
+            38
+          ],
+          "red_minus_blue": 122
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        }
+      ],
+      "selection_status": "review D needs-fix; accepted for unapproved comparison with disclosed skin-forehead-standing-rule-20261129 residual",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer (D025 review D)",
+        "inspected_at": "2026-12-01T00:31:42Z",
+        "report": "art/reviews/d025-independent-review-d-v001.md",
+        "report_sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104",
+        "candidate_sha256": "8d4a8b541947ddd59143dd2d84f11ae79f96dffc3687cb33405c1b2a76a3002c"
+      },
+      "independent_review_status": "review D needs-fix; accepted residual disclosed",
+      "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651",
+        "file": "artifacts/d025/s003/landscape/candidate-v005.png",
+        "sha256": "8d4a8b541947ddd59143dd2d84f11ae79f96dffc3687cb33405c1b2a76a3002c",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "Narasimha’s face and upper body read copper-orange; 24×24 patch at (800,790) median R−B 177."
+      }
+    },
+    {
+      "n": 4,
+      "version": "v005",
+      "file": "artifacts/d025/s004/landscape/candidate-v005.png",
+      "sha256": "2be0b1cef747d83740d2e372c495880aa8d49276c3ea1881803d445ffe739b7d",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "pass",
+      "inspected_at": "2026-11-30T15:21:34.610Z",
+      "characters": [
+        "narasimha"
+      ],
+      "observation": "Independent review B pass on exact candidate v005: one face, exactly eight attached arms, four per side; all eight open hands have five clawed digits. Warm-brown torso patch R-B 121; restrained cloth and ornaments.",
+      "producer_report": "art/reviews/d025-s004-landscape-v005-producer-v001.md",
+      "producer_report_sha256": "7f84a3a758e6a509268b51726b12a7b006a05fc3d6412bc0bcbb6f151d2f6e97",
+      "compared_reference_paths": [
+        "intake/D025/004.jpg",
+        "intake/D025/004-2.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Narasimha torso",
+          "roi": "120x100 at (750,620), reviewer-measured",
+          "median_rgb": [
+            167,
+            92,
+            46
+          ],
+          "red_minus_blue": 121
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        }
+      ],
+      "selection_status": "review D pass; selected for unapproved comparison only",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer (D025 review D)",
+        "inspected_at": "2026-12-01T00:31:51Z",
+        "report": "art/reviews/d025-independent-review-d-v001.md",
+        "report_sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104",
+        "candidate_sha256": "2be0b1cef747d83740d2e372c495880aa8d49276c3ea1881803d445ffe739b7d"
+      },
+      "independent_review_status": "review D pass",
+      "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+    },
+    {
+      "n": 5,
+      "version": "v003",
+      "file": "artifacts/d025/s005/landscape/candidate-v003.png",
+      "sha256": "545ab9f3988479ffd91effe559219525e1eb26e96fba629b9fafcf290f44f60c",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "uncertain",
+      "inspected_at": "2026-12-01T01:08:29.601Z",
+      "characters": [
+        "narasimha",
+        "hiranyakashipu"
+      ],
+      "observation": "Review E exact-checksum pass on v003: the sword fist and wrist are fully inside the frame, combat grips are coherent, visible feet show five toes, crowns comply and both figures read warm brown. Selected for unapproved comparison only; not art-approved.",
+      "producer_report": "art/reviews/d025-s005-landscape-v003-producer-v001.md",
+      "producer_report_sha256": "eb2915472e888e7dc73835f41d18fb5bfd160499bf9962958d476dc22427d464",
+      "compared_reference_paths": [
+        "intake/D025/005.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Narasimha",
+          "roi": "24x24 at (400,500)",
+          "median_rgb": [
+            168,
+            58,
+            38
+          ],
+          "red_minus_blue": 128
+        },
+        {
+          "figure": "Hiranyakashipu",
+          "roi": "24x24 at (1100,500)",
+          "median_rgb": [
+            153,
+            53,
+            34
+          ],
+          "red_minus_blue": 117
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        }
+      ],
+      "selection_status": "review E pass; selected for unapproved comparison only",
+      "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651",
+      "independent_review_status": "review E pass",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer (D025 review E)",
+        "inspected_at": "2026-12-01T01:18:51Z",
+        "report": "art/reviews/d025-independent-review-e-v001.md",
+        "report_sha256": "bd5e31b9c98789bb37a8c5ef39b80e523c39a1c0a8ba4f7982a01f5e0ec0abc9",
+        "candidate_sha256": "545ab9f3988479ffd91effe559219525e1eb26e96fba629b9fafcf290f44f60c"
+      }
+    },
+    {
+      "n": 6,
+      "version": "v007",
+      "file": "artifacts/d025/s006/landscape/candidate-v007.png",
+      "sha256": "1892620648f43e363005a878d1be3fcee1498b97c0af106346a95bf6ca940ade",
+      "dimensions_px": "1671x941",
+      "producer_verdict": "needs-fix",
+      "inspected_at": "2026-11-30T16:29:53Z",
+      "characters": [
+        "narasimha",
+        "hiranyakashipu"
+      ],
+      "observation": "Narasimha chest patch R−B 161 and Hiranyakashipu arm/torso patch R−B 105 read copper-orange.",
+      "producer_report": "art/reviews/d025-s006-landscape-v007-producer-v002.md",
+      "producer_report_sha256": "3c8856e7ad669f23f08a663f9d6cb650ae27d33ea76ab502502ceaa97459e027",
+      "compared_reference_paths": [
+        "intake/D025/006.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Narasimha shoulder",
+          "roi": "30x30 at (790,330)",
+          "median_rgb": [
+            203,
+            101,
+            29
+          ],
+          "red_minus_blue": 174
+        },
+        {
+          "figure": "Hiranyakashipu arm",
+          "roi": "30x30 at (1240,440)",
+          "median_rgb": [
+            226,
+            114,
+            37
+          ],
+          "red_minus_blue": 189
+        },
+        {
+          "figure": "Narasimha chest",
+          "roi": "50x30 at (820,360), independent reviewer C",
+          "median_rgb": [
+            188,
+            89,
+            27
+          ],
+          "red_minus_blue": 161
+        },
+        {
+          "figure": "Hiranyakashipu arm/torso",
+          "roi": "25x25 at (1160,440), independent reviewer C",
+          "median_rgb": [
+            174,
+            106,
+            69
+          ],
+          "red_minus_blue": 105
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        }
+      ],
+      "selection_status": "review D needs-fix; accepted for unapproved comparison with disclosed skin-forehead-standing-rule-20261129 residual",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651",
+        "file": "artifacts/d025/s006/landscape/candidate-v007.png",
+        "sha256": "1892620648f43e363005a878d1be3fcee1498b97c0af106346a95bf6ca940ade",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "Narasimha chest patch R−B 161 and Hiranyakashipu arm/torso patch R−B 105 read copper-orange."
+      },
+      "independent_review_status": "review D needs-fix; accepted residual disclosed",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer (D025 review D)",
+        "inspected_at": "2026-12-01T00:32:21Z",
+        "report": "art/reviews/d025-independent-review-d-v001.md",
+        "report_sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104",
+        "candidate_sha256": "1892620648f43e363005a878d1be3fcee1498b97c0af106346a95bf6ca940ade"
+      },
+      "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+    },
+    {
+      "n": 7,
+      "version": "v003",
+      "file": "artifacts/d025/s007/landscape/candidate-v003.png",
+      "sha256": "5cb4a7ced344f4456989090848f101979586cb6237ec6c56a499e02d149a7133",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "pass",
+      "inspected_at": "2026-11-30T15:23:51.267Z",
+      "characters": [
+        "narasimha",
+        "d025-asura-host"
+      ],
+      "observation": "Independent review B pass on exact candidate v003: one face and two arms, distinct non-graphic Asuras, no crown or excessive jewelry. Skin patch R-B 143 visibly reads warm brown within allowance.",
+      "producer_report": "art/reviews/d025-s007-landscape-v003-producer-v001.md",
+      "producer_report_sha256": "2ee2febb171427658e64dc7dab04bf188ee2123f7a4b7ccf290f79e101c589bc",
+      "compared_reference_paths": [
+        "intake/D025/007.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Narasimha torso",
+          "roi": "100x80 at (525,290), reviewer-measured",
+          "median_rgb": [
+            185,
+            101,
+            42
+          ],
+          "red_minus_blue": 143
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "selection_status": "review D pass; selected for unapproved comparison only",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer (D025 review D)",
+        "inspected_at": "2026-12-01T00:32:32Z",
+        "report": "art/reviews/d025-independent-review-d-v001.md",
+        "report_sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104",
+        "candidate_sha256": "5cb4a7ced344f4456989090848f101979586cb6237ec6c56a499e02d149a7133"
+      },
+      "independent_review_status": "review D pass",
+      "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+    },
+    {
+      "n": 8,
+      "version": "v006",
+      "file": "artifacts/d025/s008/landscape/candidate-v006.png",
+      "sha256": "f9c068e3ccb3fa79aa1a798c8055bb42e372e98441409071ab8bbb8552fa54ae",
+      "dimensions_px": "1670x942",
+      "producer_verdict": "needs-fix",
+      "inspected_at": "2026-11-30T16:32:02Z",
+      "characters": [
+        "narasimha",
+        "shiva",
+        "brahma",
+        "indra",
+        "devas"
+      ],
+      "observation": "Generic deva witness 16×16 face patch at (1545,350) has median R−B 153 and reads orange-ochre.",
+      "producer_report": "art/reviews/d025-s008-landscape-v006-producer-v002.md",
+      "producer_report_sha256": "ef20511c7192c06ea0a1ff47607b7bce0455e22ad5fb2b986612811cd478ebfe",
+      "compared_reference_paths": [
+        "intake/D025/008.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Narasimha torso",
+          "roi": "30x30 at (810,340)",
+          "median_rgb": [
+            183,
+            104,
+            39
+          ],
+          "red_minus_blue": 144
+        },
+        {
+          "figure": "Indra face",
+          "roi": "10x10 at (1495,345)",
+          "median_rgb": [
+            200,
+            117,
+            62
+          ],
+          "red_minus_blue": 138
+        },
+        {
+          "figure": "Deva witness 2 face",
+          "roi": "10x10 at (1550,355)",
+          "median_rgb": [
+            221,
+            129,
+            66
+          ],
+          "red_minus_blue": 155
+        },
+        {
+          "figure": "Deva witness 3 face",
+          "roi": "10x10 at (1600,360)",
+          "median_rgb": [
+            219,
+            124,
+            63
+          ],
+          "red_minus_blue": 156
+        },
+        {
+          "figure": "Indra upper arm",
+          "roi": "18x20 at (1435,365), independent reviewer C",
+          "median_rgb": [
+            238,
+            141,
+            71
+          ],
+          "red_minus_blue": 167
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        }
+      ],
+      "selection_status": "review D needs-fix; accepted for unapproved comparison with disclosed skin-forehead-standing-rule-20261129 residual",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651",
+        "file": "artifacts/d025/s008/landscape/candidate-v006.png",
+        "sha256": "f9c068e3ccb3fa79aa1a798c8055bb42e372e98441409071ab8bbb8552fa54ae",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "Generic deva witness 16×16 face patch at (1545,350) has median R−B 153 and reads orange-ochre."
+      },
+      "independent_review_status": "review D needs-fix; accepted residual disclosed",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer (D025 review D)",
+        "inspected_at": "2026-12-01T00:37:41Z",
+        "report": "art/reviews/d025-independent-review-d-v001.md",
+        "report_sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104",
+        "candidate_sha256": "f9c068e3ccb3fa79aa1a798c8055bb42e372e98441409071ab8bbb8552fa54ae"
+      },
+      "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+    },
+    {
+      "n": 9,
+      "version": "v005",
+      "file": "artifacts/d025/s009/landscape/candidate-v005.png",
+      "sha256": "4f5f81a53b9cc16ba0c8dd8e8e96a5f5a0ccc9223ed8eea2a17b1a6c793ad6fe",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "needs-fix",
+      "inspected_at": "2026-11-30T15:26:07.927Z",
+      "characters": [
+        "narasimha",
+        "prahlada-child"
+      ],
+      "observation": "Independent review B pass on exact candidate v005: blessing action and distinct child match plan; both faces coherent, child uncrowned, restrained ornaments. Narasimha and Prahlada skin patches R-B 108 and 107 read warm brown.",
+      "producer_report": "art/reviews/d025-s009-landscape-v005-producer-v001.md",
+      "producer_report_sha256": "ac0e5cdfb6ba42cc3437404c1483ca702ac76480e22f9a37cb17c00d570db7cd",
+      "compared_reference_paths": [
+        "intake/D025/009.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Narasimha torso",
+          "roi": "100x80 at (940,270), reviewer-measured",
+          "median_rgb": [
+            160,
+            94,
+            52
+          ],
+          "red_minus_blue": 108
+        },
+        {
+          "figure": "Prahlada shoulder",
+          "roi": "70x70 at (425,480), reviewer-measured",
+          "median_rgb": [
+            159,
+            94,
+            52
+          ],
+          "red_minus_blue": 107
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        }
+      ],
+      "selection_status": "review D pass; selected for unapproved comparison only",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer (D025 review D)",
+        "inspected_at": "2026-12-01T00:32:55Z",
+        "report": "art/reviews/d025-independent-review-d-v001.md",
+        "report_sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104",
+        "candidate_sha256": "4f5f81a53b9cc16ba0c8dd8e8e96a5f5a0ccc9223ed8eea2a17b1a6c793ad6fe"
+      },
+      "independent_review_status": "review D pass",
+      "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+    },
+    {
+      "n": 10,
+      "version": "v008",
+      "file": "artifacts/d025/s010/landscape/candidate-v008.png",
+      "sha256": "349eca1027fee5b3d47dfe90e4d93cd101ceba8b5e74dac60899c8c03de779bc",
+      "dimensions_px": "1672x941",
+      "producer_verdict": "needs-fix",
+      "inspected_at": "2026-11-30T16:21:36Z",
+      "characters": [
+        "narasimha",
+        "prahlada-child",
+        "indra",
+        "shiva",
+        "brahma"
+      ],
+      "observation": "Narasimha, Prahlada and Indra skin patches measure R−B 148, 160 and 154 and read copper-orange.",
+      "producer_report": "art/reviews/d025-s010-landscape-v008-producer-v001.md",
+      "producer_report_sha256": "3d58086ac75223bc1eb450da9ca969621a4995ca71d70448fb055994c3ad13a6",
+      "compared_reference_paths": [
+        "intake/D025/010.jpg",
+        "intake/D025/010-2.jpg"
+      ],
+      "approval_status": "unapproved",
+      "human_skin_samples": [
+        {
+          "figure": "Narasimha chest",
+          "roi": "30x30 at (650,375)",
+          "median_rgb": [
+            204,
+            111,
+            53
+          ],
+          "red_minus_blue": 151
+        },
+        {
+          "figure": "Prahlada torso",
+          "roi": "30x30 at (240,440)",
+          "median_rgb": [
+            204,
+            107,
+            42
+          ],
+          "red_minus_blue": 162
+        },
+        {
+          "figure": "Indra face",
+          "roi": "20x20 at (1145,305)",
+          "median_rgb": [
+            187,
+            100,
+            38
+          ],
+          "red_minus_blue": 149
+        },
+        {
+          "figure": "Narasimha torso",
+          "roi": "35x22 at (650,445), independent reviewer C",
+          "median_rgb": [
+            201,
+            110,
+            53
+          ],
+          "red_minus_blue": 148
+        },
+        {
+          "figure": "Prahlada torso",
+          "roi": "30x35 at (250,420), independent reviewer C",
+          "median_rgb": [
+            200,
+            104,
+            40
+          ],
+          "red_minus_blue": 160
+        },
+        {
+          "figure": "Indra face",
+          "roi": "20x22 at (1160,290), independent reviewer C",
+          "median_rgb": [
+            195,
+            105,
+            41
+          ],
+          "red_minus_blue": 154
+        }
+      ],
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        }
+      ],
+      "selection_status": "review D needs-fix; accepted for unapproved comparison with disclosed skin-forehead-standing-rule-20261129 residual",
+      "independent_review_status": "review D needs-fix; accepted residual disclosed",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651",
+        "file": "artifacts/d025/s010/landscape/candidate-v008.png",
+        "sha256": "349eca1027fee5b3d47dfe90e4d93cd101ceba8b5e74dac60899c8c03de779bc",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "Narasimha, Prahlada and Indra skin patches measure R−B 148, 160 and 154 and read copper-orange."
+      },
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer (D025 review D)",
+        "inspected_at": "2026-12-01T00:37:49Z",
+        "report": "art/reviews/d025-independent-review-d-v001.md",
+        "report_sha256": "86b3d496b9768c57d9c6d461ed1293062cce57d98f789588132981b7ee0db104",
+        "candidate_sha256": "349eca1027fee5b3d47dfe90e4d93cd101ceba8b5e74dac60899c8c03de779bc"
+      },
+      "plan_sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+    }
+  ],
+  "delivery_status": "Final D025 batch v004 pins ten exact checksums under the final plan. All remain unapproved. Six residuals are recorded in the Firstmate handoff JSON."
+}
