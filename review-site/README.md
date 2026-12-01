@@ -455,7 +455,6 @@ Fresh independent exact-checksum review of all ten selected candidates passes ag
 Supplied captions are shown as commentary; no sourced English translation was found.
 Portrait production remains paused.
 For an authorized deployment, upload only D035 review derivatives with `node review-site/scripts/upload.mjs --daskam=35`.
-With D035 added, the union holds 30 chapters, 310 stanza rows, 633 review media inputs and 316 selected generated images.
 
 ## Dasakam 38
 
