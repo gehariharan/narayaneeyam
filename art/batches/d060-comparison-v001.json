@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "daskam_id": 60,
+  "description": "Eleven mapped D060 landscape candidates pinned to native versions and checksums for unapproved reference comparison.",
+  "review_notice": "Unapproved landscape candidates for comparison only. Producer visual reviews are recorded per exact version; independent exact-checksum review is pending for all eleven leads. D060 S003 retains one sampled human skin patch R−B 153 (other four: 142, 145, 143, 144); S006 retains four of five sampled gopika cheek patches above the captain ceiling, with R−B values 145, 164, 165, 164 and 163 (median 164, maximum 165) and visibly orange skin after two localized edits and one fresh generation. These skin residuals are disclosed for review and captain decision. Publishing does not approve artwork.",
+  "review_status": "needs-review",
+  "visual_review_status": "Producer reviews only; independent exact-checksum review is pending for all eleven selected versions. See per-row candidate_status and producer reports. No art approval.",
+  "source_mapping_sha256": "eee51a2e20a87d612a840dd253066604d20758a88fdfcb8b8e1d7d245022e12f",
+  "plan_sha256": "93bdf024cf17260c62a5c0c3e5674c7b237a2d28a883107e47cb889bec13e679",
+  "rows": [
+    {
+      "n": 1,
+      "concept_id": "d060-s001",
+      "scene": "Six distinct adult gopikas gather at the Yamuna sandbank around a seated sand Girija, flowers and food offerings; no Krishna appears.",
+      "reference": {
+        "file": "intake/D060/001.jpg",
+        "sha256": "7ea687d7c5c5b6ef9802a768b0d2035aa55ed34bfa9805c98347c36a3c320e9c",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d060/s001/landscape/candidate-v002.png",
+        "sha256": "c011e63e2c7793e4af5ee6b92f7dbc70b0a958af36a906fec5c98d9baebd0718",
+        "version": "v002",
+        "label": "Landscape candidate v002",
+        "displayLabel": "Landscape candidate v002",
+        "dimensions_px": "1672x941"
+      },
+      "candidate_status": "Producer pass: Six warm-brown gopika face patches had R−B medians 121–123. Six distinct adult gopikas gather at the Yamuna sandbank around a seated sand Girija, flowers and food offerings; no Krishna appears. Independent exact-checksum review is pending; candidate remains unapproved.",
+      "alternates": [],
+      "producer_review": {
+        "type": "producer review",
+        "outcome": "pass",
+        "inspected_at": "2026-12-01T01:24:48Z",
+        "report": "artifacts/d060/producer-reviews/d060-s001-landscape-v002-producer-v001.md",
+        "report_sha256": "ef623e2292b5f28404bbb77136d375b45a0e242f9cf84316f599d6572ce104b7"
+      }
+    },
+    {
+      "n": 2,
+      "concept_id": "d060-s002",
+      "scene": "A large distinct group of adult gopikas kneels around the sand Girija with bowls, fruit, flowers and the Yamuna behind them; no Krishna appears.",
+      "reference": {
+        "file": "intake/D060/002.jpg",
+        "sha256": "b1e9ae43604dc916a170338121156808fa365d790b8eb6b73b2a5c9b14c303fe",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d060/s002/landscape/candidate-v002.png",
+        "sha256": "8c11375cc1151dea011c4736bc2548dbe1751b7a6f681163714b9521edeb46b2",
+        "version": "v002",
+        "label": "Landscape candidate v002",
+        "displayLabel": "Landscape candidate v002",
+        "dimensions_px": "1671x941"
+      },
+      "candidate_status": "Producer pass: Five warm-brown gopika face patches had R−B medians 124–132. A large distinct group of adult gopikas kneels around the sand Girija with bowls, fruit, flowers and the Yamuna behind them; no Krishna appears. Independent exact-checksum review is pending; candidate remains unapproved.",
+      "alternates": [],
+      "producer_review": {
+        "type": "producer review",
+        "outcome": "pass",
+        "inspected_at": "2026-12-01T01:24:54Z",
+        "report": "artifacts/d060/producer-reviews/d060-s002-landscape-v002-producer-v001.md",
+        "report_sha256": "78ee0cc8d3bf9400e9fb5abca99fc3e340ebc92965f8cd248a91adf7e8d6b8a4"
+      }
+    },
+    {
+      "n": 3,
+      "concept_id": "d060-s003",
+      "scene": "Krishna stands on the bank addressing six seated gopikas; the Yamuna and forest frame them, with offerings at their feet.",
+      "reference": {
+        "file": "intake/D060/003.jpg",
+        "sha256": "6a462b19e5cd40f78059e6175dd851430c085b5f2b08658f17b57af8d7b70ba4",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d060/s003/landscape/candidate-v003.png",
+        "sha256": "7d5db39e4f1bd3f668f623608d3689d506d5b2d148ebf0619a8f589414de7f4c",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "candidate_status": "Producer needs-fix: Five warm-brown gopika face patches measured R−B 142, 145, 153, 143 and 144 (median 144, maximum 153); the 153 patch exceeds the captain ceiling. Krishna stands on the bank addressing six seated gopikas; the Yamuna and forest frame them, with offerings at their feet. Independent exact-checksum review is pending; candidate remains unapproved.",
+      "alternates": [],
+      "producer_review": {
+        "type": "producer review",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-01T01:25:02Z",
+        "report": "artifacts/d060/producer-reviews/d060-s003-landscape-v003-producer-v001.md",
+        "report_sha256": "d2ba53e881f8843b616557036b26aa72f0b4bbb2b436c02961c915ce6394a403"
+      }
+    },
+    {
+      "n": 4,
+      "concept_id": "d060-s004",
+      "scene": "Krishna stands on the bank addressing four gopikas playing in the shallow river; all are clothed in opaque saris.",
+      "reference": {
+        "file": "intake/D060/004.jpg",
+        "sha256": "c28bdff8a5efc38fd897ee973afb74c2f058e812ea54f90b0f3421c2754c82be",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d060/s004/landscape/candidate-v002.png",
+        "sha256": "ac8b983d2c2ce09e4a33adac49e358d30c6b52eef11c92b721a65012131af1d9",
+        "version": "v002",
+        "label": "Landscape candidate v002",
+        "displayLabel": "Landscape candidate v002",
+        "dimensions_px": "1672x941"
+      },
+      "candidate_status": "Producer pass: Four warm-brown gopika face patches measured R−B 130–132. Krishna stands on the bank addressing four gopikas playing in the shallow river; all are clothed in opaque saris. Independent exact-checksum review is pending; candidate remains unapproved.",
+      "alternates": [],
+      "producer_review": {
+        "type": "producer review",
+        "outcome": "pass",
+        "inspected_at": "2026-12-01T01:25:09Z",
+        "report": "artifacts/d060/producer-reviews/d060-s004-landscape-v002-producer-v001.md",
+        "report_sha256": "0bc797a8bcf5a090f4f1d0c3c6eb6517186a2dd12a64eb724ed6ce3cd36d1e24"
+      }
+    },
+    {
+      "n": 5,
+      "concept_id": "d060-s005",
+      "scene": "Krishna sits on a broad branch holding the folded gopikas’ clothes above five women in the Yamuna; every woman remains clothed.",
+      "reference": {
+        "file": "intake/D060/005.jpg",
+        "sha256": "7493556e65c822b6b0b77c71d9d820a205f5143b8369271c692e54f7e230f581",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d060/s005/landscape/candidate-v003.png",
+        "sha256": "68ad648785309681af6cbb29671b3656fcddfd398cf311a4c792b425d99ebc3e",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "candidate_status": "Producer pass: Four face patches on the corrected v002 base measured R−B 130, 137, 138 and 139; the v003 localized foot edit does not change them. Krishna sits on a broad branch holding the folded gopikas’ clothes above five women in the Yamuna; every woman remains clothed. Independent exact-checksum review is pending; candidate remains unapproved.",
+      "alternates": [],
+      "producer_review": {
+        "type": "producer review",
+        "outcome": "pass",
+        "inspected_at": "2026-12-01T01:25:17Z",
+        "report": "artifacts/d060/producer-reviews/d060-s005-landscape-v003-producer-v001.md",
+        "report_sha256": "8b55cf32d335f69afe023c60c8a5a9318b34d049f936a6f5a688d0a4da04c805"
+      }
+    },
+    {
+      "n": 6,
+      "concept_id": "d060-s006",
+      "scene": "Krishna sits on a sturdy branch with folded clothes and invites five distinct gopikas in the Yamuna shallows; the S006 green sari now covers the full torso and waist.",
+      "reference": {
+        "file": "intake/D060/006.jpg",
+        "sha256": "e421dde7552a67de98cc007267c860acd48fb794761268da82956af5c529b6e8",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d060/s006/landscape/candidate-v004.png",
+        "sha256": "94332bdf3ed2c3aaa6157632f975e4a273dbcc98c8576ebe46dff06c8ede7979",
+        "version": "v004",
+        "label": "Landscape candidate v004",
+        "displayLabel": "Landscape candidate v004",
+        "dimensions_px": "1672x941"
+      },
+      "candidate_status": "Producer needs-fix: Five gopika cheek patches measured R−B 145, 164, 165, 164 and 163 (median 164, maximum 165); four exceed the captain ceiling and visibly read orange. Krishna sits on a sturdy branch with folded clothes and invites five distinct gopikas in the Yamuna shallows; the S006 green sari now covers the full torso and waist. Independent exact-checksum review is pending; candidate remains unapproved.",
+      "alternates": [],
+      "producer_review": {
+        "type": "producer review",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-01T01:31:47Z",
+        "report": "artifacts/d060/producer-reviews/d060-s006-landscape-v004-producer-v001.md",
+        "report_sha256": "02d2f206c3f2d8eb940bfd2710d36c51cafa062bc32d12de01a7ca5a65f5a24b"
+      }
+    },
+    {
+      "n": 7,
+      "concept_id": "d060-s007",
+      "scene": "Krishna sits on a branch beside the folded garments while three gopikas stand on the bank with joined palms.",
+      "reference": {
+        "file": "intake/D060/007.jpg",
+        "sha256": "9db1f6ea4d5fbb3769a2d507ded2eceebaadb23d4cf5525887a46b00f82f0b56",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d060/s007/landscape/candidate-v002.png",
+        "sha256": "d179ccc92e624755653479829c31536c3241022475e198f959fa4df2682470cc",
+        "version": "v002",
+        "label": "Landscape candidate v002",
+        "displayLabel": "Landscape candidate v002",
+        "dimensions_px": "1672x941"
+      },
+      "candidate_status": "Producer pass: Gopika face patches measured R−B 132–144 and read warm brown. Krishna sits on a branch beside the folded garments while three gopikas stand on the bank with joined palms. Independent exact-checksum review is pending; candidate remains unapproved.",
+      "alternates": [],
+      "producer_review": {
+        "type": "producer review",
+        "outcome": "pass",
+        "inspected_at": "2026-12-01T01:27:23Z",
+        "report": "artifacts/d060/producer-reviews/d060-s007-landscape-v002-producer-v001.md",
+        "report_sha256": "50eb71f98351c9540196f51e8d5559c7fe446c27b22fbe92c2b085ab4245861c"
+      }
+    },
+    {
+      "n": 8,
+      "concept_id": "d060-s008",
+      "scene": "Krishna stands on the bank holding folded garments and speaks to five gopikas in fully wrapped saris.",
+      "reference": {
+        "file": "intake/D060/008.jpg",
+        "sha256": "442ec32465510b7200131066e464513d3686b63c44617fd3ea60bfd9fb81eb2c",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d060/s008/landscape/candidate-v002.png",
+        "sha256": "5466626d7a7a2d05398c2c1cf0d25b2323d737915412778b02ff857f870ba321",
+        "version": "v002",
+        "label": "Landscape candidate v002",
+        "displayLabel": "Landscape candidate v002",
+        "dimensions_px": "1672x941"
+      },
+      "candidate_status": "Producer pass: Gopika face patches measured R−B 120–137 and read warm brown. Krishna stands on the bank holding folded garments and speaks to five gopikas in fully wrapped saris. Independent exact-checksum review is pending; candidate remains unapproved.",
+      "alternates": [],
+      "producer_review": {
+        "type": "producer review",
+        "outcome": "pass",
+        "inspected_at": "2026-12-01T01:27:30Z",
+        "report": "artifacts/d060/producer-reviews/d060-s008-landscape-v002-producer-v001.md",
+        "report_sha256": "6521e56ca5c5b452d2331b27939e018a6ad9f638e28d52000656cc24fbdf19fd"
+      }
+    },
+    {
+      "n": 9,
+      "concept_id": "d060-s009",
+      "scene": "Krishna sits on the sandy bank with four seated gopikas in a calm conversation; the Yamuna, moon and forest are visible.",
+      "reference": {
+        "file": "intake/D060/009.jpg",
+        "sha256": "2527ef10d3818d1689bcf5280baab6cc5c70294566fb2166d72f0ecd35a491d1",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d060/s009/landscape/candidate-v002.png",
+        "sha256": "8407bedbfa5caf43f4011e1bb7c38940072fee87a462ca24265ff5b5a5a9b352",
+        "version": "v002",
+        "label": "Landscape candidate v002",
+        "displayLabel": "Landscape candidate v002",
+        "dimensions_px": "1672x941"
+      },
+      "candidate_status": "Producer pass: Gopika face patches measured R−B 132–137 and read warm brown. Krishna sits on the sandy bank with four seated gopikas in a calm conversation; the Yamuna, moon and forest are visible. Independent exact-checksum review is pending; candidate remains unapproved.",
+      "alternates": [],
+      "producer_review": {
+        "type": "producer review",
+        "outcome": "pass",
+        "inspected_at": "2026-12-01T01:27:43Z",
+        "report": "artifacts/d060/producer-reviews/d060-s009-landscape-v002-producer-v001.md",
+        "report_sha256": "d5c4bd8f5fe0f6812f10ed98c4822f29c4cba31311c35756552909c5e5d5caca"
+      }
+    },
+    {
+      "n": 10,
+      "concept_id": "d060-s010",
+      "scene": "Krishna sits beside the Yamuna as five fully clothed gopikas walk away along the sandy path toward village houses.",
+      "reference": {
+        "file": "intake/D060/010.jpg",
+        "sha256": "7f8ab7b8fe68492199dcd2c9dce155afd0564a7805778c15fa085f33fa43654e",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d060/s010/landscape/candidate-v002.png",
+        "sha256": "6dbcdd33ce64470a0b652d8b6f05550f45924eac5394e2c729ca0462efeb3c64",
+        "version": "v002",
+        "label": "Landscape candidate v002",
+        "displayLabel": "Landscape candidate v002",
+        "dimensions_px": "1672x941"
+      },
+      "candidate_status": "Producer pass: Gopika face patches measured R−B 139–144 and read warm brown. Krishna sits beside the Yamuna as five fully clothed gopikas walk away along the sandy path toward village houses. Independent exact-checksum review is pending; candidate remains unapproved.",
+      "alternates": [],
+      "producer_review": {
+        "type": "producer review",
+        "outcome": "pass",
+        "inspected_at": "2026-12-01T01:28:00Z",
+        "report": "artifacts/d060/producer-reviews/d060-s010-landscape-v002-producer-v001.md",
+        "report_sha256": "d8e5fbd7bdf6ec0f7d50d3e21d292ecf94cd45222d515951a022bad72969da18"
+      }
+    },
+    {
+      "n": 11,
+      "concept_id": "d060-s011",
+      "scene": "Krishna walks alone on a broad sandy path through a wooded Vraja landscape; no other person appears.",
+      "reference": {
+        "file": "intake/D060/011.jpg",
+        "sha256": "435160a8ddc6b97afd8ea65285a54820760e6b40a7f539f0e9baf6809d6cf9e5",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d060/s011/landscape/candidate-v002.png",
+        "sha256": "810dfb29830eb57b87b1aeac19959debd25ac88cdc3f3e89ae76e496584bb152",
+        "version": "v002",
+        "label": "Landscape candidate v002",
+        "displayLabel": "Landscape candidate v002",
+        "dimensions_px": "1672x941"
+      },
+      "candidate_status": "Producer pass: No human figures or human skin are present; Krishna is the only figure. Krishna walks alone on a broad sandy path through a wooded Vraja landscape; no other person appears. Independent exact-checksum review is pending; candidate remains unapproved.",
+      "alternates": [],
+      "producer_review": {
+        "type": "producer review",
+        "outcome": "pass",
+        "inspected_at": "2026-12-01T01:28:08Z",
+        "report": "artifacts/d060/producer-reviews/d060-s011-landscape-v002-producer-v001.md",
+        "report_sha256": "c1584e5ddb2408c242dafa5912133471a1cdbf10287a86ab5ac88c4ce5f3a527"
+      }
+    }
+  ]
+}
