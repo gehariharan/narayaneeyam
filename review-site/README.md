@@ -399,8 +399,7 @@ R2 objects are not deleted. Portraits remain paused.
 
 D002 uses the corrected English commentary stored in `content/daskams/d002.json`
 with source pointers to `content/sources/d002/COMMENTRY.txt#N`. The ten selected
-landscape comparisons are pinned in `art/batches/d002-comparison-v006.json` and
-remain unapproved; portrait production is paused. S002 v009, S003 v009, S004 v008,
+landscape comparisons remain unapproved; portrait production is paused. S002 v009, S003 v009, S004 v008,
 S005 v009, S006 v012, S009 v010 and S010 v012 are captain-accepted residuals,
 labelled historical with their disclosed flaws. Publishing the review page does
 not approve artwork.
