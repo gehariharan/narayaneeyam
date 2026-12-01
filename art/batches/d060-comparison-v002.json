@@ -2,9 +2,9 @@
   "schema_version": 1,
   "daskam_id": 60,
   "description": "Eleven D060 landscape candidates pinned to current exact versions and checksums for unapproved reference comparison; S003 and S011 contain the final toe-touch-up versions.",
-  "review_notice": "Unapproved landscape candidates for comparison only. Independent exact-checksum review passed for S001, S002, S004, S005, S007, S008, S009 and S010. S003 and S011 retain a four-toed Krishna foot after their authorized last touch-ups and are accepted labelled under content-touchup-standing-rule-20261129; a fresh exact-checksum review of these changed stanzas is pending. S006 retains orange/copper gopika skin (independent patch median R−B 170) and is accepted labelled under skin-forehead-standing-rule-20261129. Publishing does not approve artwork.",
+  "review_notice": "Unapproved landscape candidates for comparison only. Independent exact-checksum review passed for S001, S002, S004, S005, S007, S008, S009 and S010. S003 v005 has five toes on both visible feet but retains gopika skin reading copper-orange (patch medians R\u2212B median 148, maximum 154), accepted labelled under skin-forehead-standing-rule-20261129. S006 retains orange/copper gopika skin (independent forearm patch median R\u2212B 170), accepted labelled under skin-forehead-standing-rule-20261129. S011 v003 retains four visible toes on the raised/rear foot after its last touch-up, accepted labelled under content-touchup-standing-rule-20261129. Publishing does not approve artwork.",
   "review_status": "needs-review",
-  "visual_review_status": "Eight exact selections independently pass. S006 has a captain-standing skin residual. S003 and S011 have producer-observed four-toe residuals after final touch-ups; fresh exact-checksum review is pending. No art approval.",
+  "visual_review_status": "Eight exact selections independently pass. S003, S006 and S011 have independent needs-fix findings accepted with their stated captain-standing residual labels. All selected versions received exact-checksum independent review; no art approval.",
   "source_mapping_sha256": "eee51a2e20a87d612a840dd253066604d20758a88fdfcb8b8e1d7d245022e12f",
   "plan_sha256": "93bdf024cf17260c62a5c0c3e5674c7b237a2d28a883107e47cb889bec13e679",
   "rows": [
@@ -103,7 +103,7 @@
         "displayLabel": "Landscape candidate v005",
         "dimensions_px": "1672x941"
       },
-      "candidate_status": "Producer needs-fix after final localized touch-up: Krishna’s trailing/left foot still has four toes; one gopika skin-only 16×16 patch at (930,295) measured R−B 139 and reads warm brown. Accepted labelled under content-touchup-standing-rule-20261129; fresh exact-checksum review pending. Artwork remains unapproved.",
+      "candidate_status": "Independent review needs-fix: both visible Krishna feet now show five toes, but gopika skin visibly reads copper-orange (five skin-only patch medians: median R\u2212B 148, maximum 154). Accepted labelled under skin-forehead-standing-rule-20261129; no repaint allowance remains. Artwork remains unapproved.",
       "alternates": [],
       "producer_review": {
         "type": "producer review",
@@ -111,6 +111,15 @@
         "inspected_at": "2026-12-01T02:18:01Z",
         "report": "artifacts/d060/producer-reviews/d060-s003-landscape-v005-producer-v001.md",
         "report_sha256": "2c6cefc97e4400f730a48eb3d9d2eb985e88b63ef01be10471243666bfc95a15"
+      },
+      "independent_review": {
+        "request_id": "d060-followup-review-v2",
+        "outcome": "needs-fix",
+        "reviewer_id": "d060-review-b",
+        "report": "art/reviews/d060-independent-review-b-v001.md",
+        "report_sha256": "d931bdd92b1f5fec72bcd229bc35932ed3a9d78b133f52483fd94740d85b23c8",
+        "inspected_at": "2026-12-01T20:06:59Z",
+        "plan_sha256": "93bdf024cf17260c62a5c0c3e5674c7b237a2d28a883107e47cb889bec13e679"
       }
     },
     {
@@ -154,7 +163,7 @@
     {
       "n": 5,
       "concept_id": "d060-s005",
-      "scene": "Krishna sits on a broad branch holding the folded gopikas’ clothes above five women in the Yamuna; every woman remains clothed.",
+      "scene": "Krishna sits on a broad branch holding the folded gopikas\u2019 clothes above five women in the Yamuna; every woman remains clothed.",
       "reference": {
         "file": "intake/D060/005.jpg",
         "sha256": "7493556e65c822b6b0b77c71d9d820a205f5143b8369271c692e54f7e230f581",
@@ -208,7 +217,7 @@
         "displayLabel": "Landscape candidate v004",
         "dimensions_px": "1672x941"
       },
-      "candidate_status": "Independent review needs-fix: gopika forearm patch at native x=750–765,y=580–595 measured median R−B 170 and visibly reads orange/copper. No repaint allowance remains. Captain-accepted residual per skin-forehead-standing-rule-20261129; artwork remains unapproved.",
+      "candidate_status": "Independent review needs-fix: gopika forearm patch at native x=750\u2013765,y=580\u2013595 measured median R\u2212B 170 and visibly reads orange/copper. No repaint allowance remains. Accepted labelled under skin-forehead-standing-rule-20261129; artwork remains unapproved.",
       "alternates": [],
       "producer_review": {
         "type": "producer review",
@@ -398,7 +407,7 @@
         "displayLabel": "Landscape candidate v003",
         "dimensions_px": "1672x941"
       },
-      "candidate_status": "Producer needs-fix after localized touch-up: Krishna’s rear/left foot still has four toes. Accepted labelled under content-touchup-standing-rule-20261129; fresh exact-checksum review pending. Artwork remains unapproved.",
+      "candidate_status": "Independent review needs-fix: raised/rear Krishna foot at native x=645\u2013750,y=840\u2013890 has four clearly separated toes; fifth is absent after the final authorized localized touch-up. Accepted labelled under content-touchup-standing-rule-20261129; artwork remains unapproved.",
       "alternates": [],
       "producer_review": {
         "type": "producer review",
@@ -406,6 +415,15 @@
         "inspected_at": "2026-12-01T02:18:11Z",
         "report": "artifacts/d060/producer-reviews/d060-s011-landscape-v003-producer-v001.md",
         "report_sha256": "d9f41266f954f18877bfec22fe558580eab022252a87414d024e60219e54851e"
+      },
+      "independent_review": {
+        "request_id": "d060-followup-review-v2",
+        "outcome": "needs-fix",
+        "reviewer_id": "d060-review-b",
+        "report": "art/reviews/d060-independent-review-b-v001.md",
+        "report_sha256": "d931bdd92b1f5fec72bcd229bc35932ed3a9d78b133f52483fd94740d85b23c8",
+        "inspected_at": "2026-12-01T20:07:16Z",
+        "plan_sha256": "93bdf024cf17260c62a5c0c3e5674c7b237a2d28a883107e47cb889bec13e679"
       }
     }
   ]
