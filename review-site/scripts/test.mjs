@@ -731,7 +731,7 @@ assert.equal((await feedback(req({...good,daskam:21,sloka:13}),env)).status,400)
 console.log('Passed: D021 has twelve exact-hash, caption-mapped unapproved landscape comparisons with provenance-backed references, independent verdicts, disclosed captain-accepted residuals, no displayed alternates and stanza-bounded feedback.');
 const full2=data.chapters.find(c=>c.id===2);assert.ok(full2);assert.deepEqual(full2.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content2=JSON.parse(await fs.readFile(new URL('../../content/daskams/d002.json',import.meta.url)));
-const selected2=JSON.parse(await fs.readFile(new URL('../../art/batches/d002-comparison-v006.json',import.meta.url)));
+const selected2=JSON.parse(await fs.readFile(new URL('../../art/batches/d002-comparison-v011.json',import.meta.url)));
 const provenance2=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected2.rows.length,10);assert.equal(selected2.review_status,'needs-review');
 for(const row of full2.rows){
@@ -741,11 +741,15 @@ for(const row of full2.rows){
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  const selected=selected2.rows.find(r=>r.n===row.n);
  for(const role of ['reference','matte'])assert.equal(provenance2.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
- const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);
+ const residual=[2,3,4,5,6,9,10].includes(row.n);assert.equal(matte.inspectionStatus,residual?'historical':'inspected');
+ if(residual)assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));
+ else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
 }
+assert.deepEqual(full2.rows.map(r=>r.images.find(i=>i.role==='matte').version),['v009','v009','v009','v008','v009','v012','v011','v010','v010','v012']);
 assert.equal((await feedback(req({...good,daskam:2,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:2,sloka:11}),env)).status,400);
-console.log('Passed: D002 has ten commentary-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
+console.log('Passed: D002 serves the v011 temple-mural set: ten commentary-mapped, exact-hash reference/candidate pairs with three inspected passes, seven disclosed captain-accepted residuals, unapproved status and stanza-bounded feedback.');
 const full15=data.chapters.find(c=>c.id===15);assert.ok(full15);assert.deepEqual(full15.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content15=JSON.parse(await fs.readFile(new URL('../../content/daskams/d015.json',import.meta.url)));
 const selected15=JSON.parse(await fs.readFile(new URL('../../art/batches/d015-comparison-v005.json',import.meta.url)));
