@@ -375,13 +375,13 @@ Then, as for any review change:
 
 ## Dasakam 1
 
-D001 landscape regeneration is staged as a ten-row review set in
-`art/batches/d001-comparison-v001.json`. It uses new, versioned candidate
-masters and their source references; the existing `approved-legacy` masters and
-`art/approved/d001.json` remain unchanged. The candidates remain `needs-review`
-and are shown on the public review page without approval. The batch manifest can
-be repointed to the preserved legacy masters for a later rollback; content-addressed
-R2 objects are not deleted. Portraits remain paused.
+D001 landscape rework is staged as a ten-row comparison in
+`art/batches/d001-comparison-v002.json`. It selects revised S001, S002, S005,
+and S006 candidates and retains the existing selections for all other stanzas.
+Their exact captain-accepted residual labels remain visible on the review page;
+all artwork stays unapproved, and `art/approved/d001.json` is unchanged. Earlier
+candidate versions remain in `artifacts/d001/` with history pinned in the batch.
+Portraits remain paused.
 
 ## Dasakam 2
 
