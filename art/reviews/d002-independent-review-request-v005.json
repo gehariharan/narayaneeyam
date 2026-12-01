@@ -1,0 +1,54 @@
+{
+  "request_id": "d002-mural-independent-review-v003",
+  "purpose": "Independent exact-checksum re-review of only the two candidates that failed in Review D. For S002 v008, confirm the screen-right foot now visibly has five toes, other main anatomy and the four emblems remain correct, and no new content/style/artifact fault was introduced. For S003 v008, confirm the upper-right flute is removed, no replacement instrument appears, the plan content and main anatomy remain correct, and no new fault was introduced. Inspect each full image and exact enlarged crops. Keep the exact plan hash bound below. Record pass/needs-fix/uncertain per image with image-specific evidence. Do not review or change other selections; artwork remains unapproved.",
+  "batch": "art/batches/d002-comparison-v009.json",
+  "batch_sha256": "f882473780da9b3f12b2dbdd6af68490e481288a66771517190cf057630e67b7",
+  "plan": "art/plans/d002.json",
+  "plan_sha256": "707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2",
+  "producer_report": "art/reviews/d002-mural-rework-producer-v003.md",
+  "producer_report_sha256": "2a894de251ed818675e1f18a8ccc80dcb2b826eff21382d8a5276625b2c6aee5",
+  "measurements": "/home/gehariharan/firstmate-narayaneeyam-mate/data/d002-mural-rework/measurements-v004.json",
+  "measurement_method": "Sharp resize to 512px width; Rec.709 luminance; mean and histogram median on 0–255; mean per-pixel HSV saturation S=(max-min)/max on 0–100%; high-key share Y>=220. Full-image SHA-256 and native dimensions.",
+  "previous_independent_report": "art/reviews/d002-independent-review-d-v001.md",
+  "previous_independent_report_sha256": "debdbaa48985e55b5a7cfc564b7fd0303dcafb51bf2b01d7b6d5f01300572ec7",
+  "contracts": [
+    {
+      "file": "art/bible/series.json",
+      "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+    },
+    {
+      "file": "art/plans/d002.json",
+      "sha256": "707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2"
+    },
+    {
+      "file": "art/bible/characters/guruvayurappan/character.json",
+      "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+    }
+  ],
+  "candidates": [
+    {
+      "sloka": 2,
+      "version": "v008",
+      "file": "artifacts/d002/s002/landscape/candidate-v008.png",
+      "sha256": "a60dbfa8de80744f5f7b77d36362ef332294b94870d4b022d7ae33b5c63ae222",
+      "dimensions_px": "1672x941",
+      "mean_luminance": 96.1,
+      "median_luminance": 91,
+      "mean_hsv_saturation_pct": 79.8,
+      "high_key_share_pct": 0,
+      "producer_candidate_status": "Producer recheck v008: screen-right foot toe row now has five distinct toe marks; screen-left foot also has five. The four-arm murti and single devotee remain. Exact-checksum re-review pending; candidate remains unapproved."
+    },
+    {
+      "sloka": 3,
+      "version": "v008",
+      "file": "artifacts/d002/s003/landscape/candidate-v008.png",
+      "sha256": "cb7a7461e0423c771d2c27050c831f844f5c19c2dab71bb6128b22eee35804aa",
+      "dimensions_px": "1672x941",
+      "mean_luminance": 101.9,
+      "median_luminance": 98,
+      "mean_hsv_saturation_pct": 70.1,
+      "high_key_share_pct": 0,
+      "producer_candidate_status": "Producer recheck v008: upper-right celestial figure is in namaste with no flute or other instrument; three realms and central deity remain. Exact-checksum re-review pending; candidate remains unapproved."
+    }
+  ]
+}

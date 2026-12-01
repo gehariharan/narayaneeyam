@@ -398,7 +398,11 @@ R2 objects are not deleted. Portraits remain paused.
 ## Dasakam 2
 
 D002 uses the corrected English commentary stored in `content/daskams/d002.json`
-with source pointers to `content/sources/d002/COMMENTRY.txt#N`. The ten selected
+with source pointers to `content/sources/d002/COMMENTRY.txt#N`. The selection is
+the temple-mural rework batch `art/batches/d002-comparison-v011.json` (S001 v009,
+S002 v009, S003 v009, S004 v008, S005 v009, S006 v012, S007 v011, S008 v010,
+S009 v010, S010 v012), published per the captain's decision to publish the whole
+new set; earlier batches stay on disk. The ten selected
 landscape comparisons remain unapproved; portrait production is paused. S002 v009, S003 v009, S004 v008,
 S005 v009, S006 v012, S009 v010 and S010 v012 are captain-accepted residuals,
 labelled historical with their disclosed flaws. Publishing the review page does
