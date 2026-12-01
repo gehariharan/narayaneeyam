@@ -43,8 +43,9 @@ Before no-mistakes, run `npm test` and `npm run art:review:validate`. The projec
 no-mistakes configuration pins these evidence checks and the actual viewing
 procedure. New/revised comparison selections and visible alternates require real
 inspection records; the builder, release packager, uploader and deployment tests
-reject missing, stale or unresolved evidence. Automated checks prove completeness
-and hash binding, never visual correctness.
+reject missing, stale or unresolved evidence except for the
+[review-site publication exceptions](review-site/README.md#build-and-publish).
+Automated checks prove completeness and hash binding, never visual correctness.
 
 Shared continuity decisions that change contract bytes must use new versioned files; do not edit a contract already named by visual review evidence. A plan may opt into an additive series amendment with `series_bible_ref` (for example, `art/bible/series-amendment-v001.json`) and a versioned character sheet with `character_bible_bindings`, a map from character id to a file such as `art/bible/characters/krishna-vrindavan-youth/character-v002.json`. Prompt building uses only the files explicitly bound by that plan. Review records must include the base series contract, the plan, and the exact hashes of each bound amendment or character contract. Plans without these fields continue to use the existing shared contracts.
 
