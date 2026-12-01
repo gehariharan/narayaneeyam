@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "daskam_id": 26,
+  "slug": "d026",
+  "chapter_label": "Dasakam 26",
+  "review_status": "needs-review",
+  "continuity": {
+    "anchor_character": "d026-indradyumna",
+    "recurring_characters": [
+      "Indradyumna / Gajendra",
+      "Huhu",
+      "Agastya",
+      "Vishnu",
+      "Garuda"
+    ],
+    "locations": [
+      "Malaya/Chandana mountain hermitage",
+      "Trikuta mountain and lake",
+      "Vaikuntha"
+    ],
+    "narrative_arc": "A devotee’s absorbed worship leads through a curse and elephant birth, Gajendra’s lake struggle and prayer, Hari’s rescue, and their departure for Vaikuntha.",
+    "rendering_references": [
+      "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png"
+    ],
+    "palette_arc": "Traditional matte temple mural in warm cream, earth ochre, deep maroon, muted olive and dark contour brown. Human skin is visibly warm brown with red-minus-blue aimed at 110–130 and never above 145; divine Vishnu skin is deep indigo-blue. No purple storm skies, outer border, gloss or rays.",
+    "reference_mapping": "All 14 Facebook photos are mapped by their own #N captions: 001 and 001-2 to stanza 1; 002 and 002-2 to 2; 003 to 3; 004 to 4; 005 and 005-2 to 5; 006 to 6; 007 to 7; 008 to 8; 009 and 009-2 to 9; 010 to 10. No caption/Sanskrit mismatch, canonical stanza gap, or nostanza photo found. Second pictures are retained as source alternates. Canonical Sanskrit controls each scene."
+  },
+  "character_bible_refs": [
+    "art/bible/characters/d026-indradyumna/character.json",
+    "art/bible/characters/d026-huhu/character.json",
+    "art/bible/characters/d026-elephant-herd/character.json",
+    "art/bible/characters/agastya/character.json",
+    "art/bible/characters/d027-vishnu/character.json",
+    "art/bible/characters/d027-garuda/character.json"
+  ],
+  "reference_mapping_audit": {
+    "source": "intake/D026/photo-captions.txt",
+    "source_manifest": "content/sources/d026/facebook-intake-copy.json",
+    "canonical_stanza_count": 10,
+    "pictures": 14,
+    "mapping": "Every picture caption contains exactly one matching #N label; source filenames and reference-map hashes agree.",
+    "caption_vs_sanskrit": "All caption #N labels match the mapped canonical stanza numbers and captions #1–#10 describe the same broad episode sequence. Visual mismatches or composites in individual source pictures are recorded below; generated compositions follow canonical Sanskrit.",
+    "mismatches": [
+      {
+        "file": "intake/D026/001.jpg",
+        "stanza": 1,
+        "finding": "The image is a title-like royal compound scene with a large readable name and a small seated king; it does not show Agastya arriving or the king absorbed in worship. The second #1 picture 001-2.jpg depicts the encounter more directly."
+      },
+      {
+        "file": "intake/D026/005.jpg",
+        "stanza": 5,
+        "finding": "The picture shows a crowned Gandharva-like figure associated with or riding a crocodile, not the canonical moment when Huhu in crocodile form seizes Gajendra by the foot. The second #5 picture 005-2.jpg shows the foot-grip more directly."
+      },
+      {
+        "file": "intake/D026/007.jpg",
+        "stanza": 7,
+        "finding": "The picture is a crowded multi-episode mural with a divine figure already present; it does not clearly show Gajendra raising a white lotus with his trunk while praying. The canonical stanza governs the composition."
+      },
+      {
+        "file": "intake/D026/010.jpg",
+        "stanza": 10,
+        "finding": "The picture shows Vishnu reclining with Adishesha and attendant deities, with no Gajendra or departure to Vaikuntha; it does not match the stanza event."
+      }
+    ],
+    "gaps": [],
+    "second_pictures": {
+      "1": [
+        "intake/D026/001-2.jpg"
+      ],
+      "2": [
+        "intake/D026/002-2.jpg"
+      ],
+      "5": [
+        "intake/D026/005-2.jpg"
+      ],
+      "9": [
+        "intake/D026/009-2.jpg"
+      ]
+    },
+    "nostanza_pictures": []
+  },
+  "stanzas": [
+    {
+      "n": 1,
+      "concept_id": "d026-s001",
+      "characters": [
+        "d026-indradyumna",
+        "agastya"
+      ],
+      "reference_paths": [
+        "intake/D026/001.jpg",
+        "intake/D026/001-2.jpg"
+      ],
+      "reference_guidance": "The primary photo 001.jpg is a title-like royal image with text and omits Agastya; the second 001-2.jpg more directly shows the encounter. Both map by their own #1 captions, but compose from canonical text and omit all text.",
+      "caption_anchor": "photo-captions.txt#1",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Indradyumna worships in the quiet Malaya mountain hermitage, eyes lowered in devotion as sage Agastya arrives expecting hospitality. Keep the king and sage distinct and connected by the same space; the ignored guest remains at a respectful distance. Use simple shrine objects without readable symbols. Both are human with visibly warm-brown skin.",
+          "Use broad matte mineral colour fields and firm dark contours; no readable text, captions, signature, logo, watermark, glossy shading, metallic shine, outer border, rays or shafts. Human skin visibly reads warm brown, target skin-only patch median red-minus-blue 110–130 and never over 145."
+        ],
+        "composition": "A broad quiet hermitage with the meditating king in the foreground and Agastya entering at one side; warm-brown skin and natural hands/feet, restrained clothing, simple altar objects.",
+        "tone": "Devotional, composed and legible, with distinct faces and connected natural anatomy.",
+        "avoid": [
+          "No extra/missing limbs or digits, malformed hands/feet, fused bodies, duplicate people or detached props.",
+          "No orange/copper human skin; no purple storm skies, cinematic beams, rays or shafts.",
+          "No readable text, captions, signatures, logos, watermarks, glossy skin, reflective gold, silk sheen or outer border."
+        ]
+      },
+      "alt": "An absorbed king fails to notice Agastya",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 scene with complete anatomy and safe margins; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 2,
+      "concept_id": "d026-s002",
+      "characters": [
+        "agastya",
+        "d026-indradyumna"
+      ],
+      "reference_paths": [
+        "intake/D026/002.jpg",
+        "intake/D026/002-2.jpg"
+      ],
+      "reference_guidance": "Use the mapped Facebook images as contextual source references only; canonical Sanskrit controls scene meaning. Preserve all source pictures as alternates where supplied.",
+      "caption_anchor": "photo-captions.txt#2",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Show the consequence of Agastya’s curse without magic effects: Agastya turns away along the path while Gajendra, newly elephant-formed, stands by the hermitage with a calm devotional gaze. The human king is not duplicated. The scene must read as a dignified elephant birth and retained remembrance of Bhagwan, not punishment violence.",
+          "Use broad matte mineral colour fields and firm dark contours; no readable text, captions, signature, logo, watermark, glossy shading, metallic shine, outer border, rays or shafts. Human skin visibly reads warm brown, target skin-only patch median red-minus-blue 110–130 and never over 145."
+        ],
+        "composition": "Agastya recedes in the background; one complete noble elephant occupies the foreground, with a simple lotus shrine suggesting retained devotion. Keep the sage’s visible skin brown and elephant anatomy fully coherent.",
+        "tone": "Devotional, composed and legible, with distinct faces and connected natural anatomy.",
+        "avoid": [
+          "No extra/missing limbs or digits, malformed hands/feet, fused bodies, duplicate people or detached props.",
+          "No orange/copper human skin; no purple storm skies, cinematic beams, rays or shafts.",
+          "No readable text, captions, signatures, logos, watermarks, glossy skin, reflective gold, silk sheen or outer border."
+        ]
+      },
+      "alt": "Indradyumna becomes the elephant king",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 scene with complete anatomy and safe margins; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 3,
+      "concept_id": "d026-s003",
+      "characters": [
+        "d026-indradyumna",
+        "d026-elephant-herd"
+      ],
+      "reference_paths": [
+        "intake/D026/003.jpg"
+      ],
+      "reference_guidance": "Use the mapped Facebook images as contextual source references only; canonical Sanskrit controls scene meaning. Preserve all source pictures as alternates where supplied.",
+      "caption_anchor": "photo-captions.txt#3",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Gajendra plays among his female elephant companions on Trikuta, flourishing as their leader. Show the milk-ocean setting only through a pale distant waterline and layered mountain forms; no literal ocean of milk texture.",
+          "Use broad matte mineral colour fields and firm dark contours; no readable text, captions, signature, logo, watermark, glossy shading, metallic shine, outer border, rays or shafts. Human skin visibly reads warm brown, target skin-only patch median red-minus-blue 110–130 and never over 145."
+        ],
+        "composition": "One large elephant with two or three smaller distinct female elephants moving in a calm mountain meadow; layered Trikuta peaks and pale water in the distance.",
+        "tone": "Devotional, composed and legible, with distinct faces and connected natural anatomy.",
+        "avoid": [
+          "No extra/missing limbs or digits, malformed hands/feet, fused bodies, duplicate people or detached props.",
+          "No orange/copper human skin; no purple storm skies, cinematic beams, rays or shafts.",
+          "No readable text, captions, signatures, logos, watermarks, glossy skin, reflective gold, silk sheen or outer border."
+        ]
+      },
+      "alt": "Gajendra leads the herd at Trikuta",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 scene with complete anatomy and safe margins; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 4,
+      "concept_id": "d026-s004",
+      "characters": [
+        "d026-indradyumna",
+        "d026-elephant-herd"
+      ],
+      "reference_paths": [
+        "intake/D026/004.jpg"
+      ],
+      "reference_guidance": "Use the mapped Facebook images as contextual source references only; canonical Sanskrit controls scene meaning. Preserve all source pictures as alternates where supplied.",
+      "caption_anchor": "photo-captions.txt#4",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "On a hot day at the mountain lake, Gajendra and his herd rest and drink in the water. Show the heat through dry ochre rock and shade, not beams or visible heat rays.",
+          "Use broad matte mineral colour fields and firm dark contours; no readable text, captions, signature, logo, watermark, glossy shading, metallic shine, outer border, rays or shafts. Human skin visibly reads warm brown, target skin-only patch median red-minus-blue 110–130 and never over 145."
+        ],
+        "composition": "Gajendra at the near lake edge with two distinct herd elephants behind; clearly connected legs and trunks, shaded water, warm rocks and foliage.",
+        "tone": "Devotional, composed and legible, with distinct faces and connected natural anatomy.",
+        "avoid": [
+          "No extra/missing limbs or digits, malformed hands/feet, fused bodies, duplicate people or detached props.",
+          "No orange/copper human skin; no purple storm skies, cinematic beams, rays or shafts.",
+          "No readable text, captions, signatures, logos, watermarks, glossy skin, reflective gold, silk sheen or outer border."
+        ]
+      },
+      "alt": "Gajendra reaches the lake",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 scene with complete anatomy and safe margins; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 5,
+      "concept_id": "d026-s005",
+      "characters": [
+        "d026-indradyumna",
+        "d026-huhu"
+      ],
+      "reference_paths": [
+        "intake/D026/005.jpg",
+        "intake/D026/005-2.jpg"
+      ],
+      "reference_guidance": "The primary 005.jpg depicts a Gandharva-like figure with a crocodile, not the foot-grip. The second 005-2.jpg better supports the canonical event. Preserve both in the comparison and follow the Sanskrit.",
+      "caption_anchor": "photo-captions.txt#5",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "The cursed Huhu, in crocodile form beneath the lake surface, grips Gajendra’s foot. The elephant struggles but no gore is shown. The canonical stanza names Huhu and the foot-grip; no human Gandharva appears yet.",
+          "Use broad matte mineral colour fields and firm dark contours; no readable text, captions, signature, logo, watermark, glossy shading, metallic shine, outer border, rays or shafts. Human skin visibly reads warm brown, target skin-only patch median red-minus-blue 110–130 and never over 145."
+        ],
+        "composition": "A clear waterline composition: Gajendra’s near foot is held by one crocodile jaw beneath the surface; the elephant’s trunk and head are visible above water. Keep anatomy and contact readable.",
+        "tone": "Devotional, composed and legible, with distinct faces and connected natural anatomy.",
+        "avoid": [
+          "No extra/missing limbs or digits, malformed hands/feet, fused bodies, duplicate people or detached props.",
+          "No orange/copper human skin; no purple storm skies, cinematic beams, rays or shafts.",
+          "No readable text, captions, signatures, logos, watermarks, glossy skin, reflective gold, silk sheen or outer border."
+        ]
+      },
+      "alt": "Huhu seizes Gajendra by the foot",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 scene with complete anatomy and safe margins; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 6,
+      "concept_id": "d026-s006",
+      "characters": [
+        "d026-indradyumna",
+        "d026-huhu"
+      ],
+      "reference_paths": [
+        "intake/D026/006.jpg"
+      ],
+      "reference_guidance": "Use the mapped Facebook images as contextual source references only; canonical Sanskrit controls scene meaning. Preserve all source pictures as alternates where supplied.",
+      "caption_anchor": "photo-captions.txt#6",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Gajendra and the crocodile remain locked in a draining struggle that has lasted a thousand years; suggest time through repeated lotus leaves and aged shoreline strata, without letters or a literal clock. The Lord’s grace brings the moment of one-pointed devotion near.",
+          "Use broad matte mineral colour fields and firm dark contours; no readable text, captions, signature, logo, watermark, glossy shading, metallic shine, outer border, rays or shafts. Human skin visibly reads warm brown, target skin-only patch median red-minus-blue 110–130 and never over 145."
+        ],
+        "composition": "The elephant and crocodile form one legible continuous struggle in still water; quiet concentric ripples and a repeated seasonal shoreline motif imply the passage of time.",
+        "tone": "Devotional, composed and legible, with distinct faces and connected natural anatomy.",
+        "avoid": [
+          "No extra/missing limbs or digits, malformed hands/feet, fused bodies, duplicate people or detached props.",
+          "No orange/copper human skin; no purple storm skies, cinematic beams, rays or shafts.",
+          "No readable text, captions, signatures, logos, watermarks, glossy skin, reflective gold, silk sheen or outer border."
+        ]
+      },
+      "alt": "The long struggle reaches its turning point",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 scene with complete anatomy and safe margins; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 7,
+      "concept_id": "d026-s007",
+      "characters": [
+        "d026-indradyumna"
+      ],
+      "reference_paths": [
+        "intake/D026/007.jpg"
+      ],
+      "reference_guidance": "The source is a multi-episode mural and does not clearly depict Gajendra raising the lotus in prayer; follow the canonical stanza.",
+      "caption_anchor": "photo-captions.txt#7",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Exhausted but inwardly devoted, Gajendra lifts a white lotus with his trunk and offers it while reciting the hymn learned in his former life. No human speech or written verse.",
+          "Use broad matte mineral colour fields and firm dark contours; no readable text, captions, signature, logo, watermark, glossy shading, metallic shine, outer border, rays or shafts. Human skin visibly reads warm brown, target skin-only patch median red-minus-blue 110–130 and never over 145."
+        ],
+        "composition": "Gajendra raises one white lotus high in his trunk above calm lake water; the prayer is conveyed by focused upward gaze and stillness. Keep elephant anatomy natural.",
+        "tone": "Devotional, composed and legible, with distinct faces and connected natural anatomy.",
+        "avoid": [
+          "No extra/missing limbs or digits, malformed hands/feet, fused bodies, duplicate people or detached props.",
+          "No orange/copper human skin; no purple storm skies, cinematic beams, rays or shafts.",
+          "No readable text, captions, signatures, logos, watermarks, glossy skin, reflective gold, silk sheen or outer border."
+        ]
+      },
+      "alt": "Gajendra offers a lotus and prays",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 scene with complete anatomy and safe margins; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 8,
+      "concept_id": "d026-s008",
+      "characters": [
+        "d027-vishnu",
+        "d027-garuda",
+        "d026-indradyumna",
+        "d026-huhu"
+      ],
+      "reference_paths": [
+        "intake/D026/008.jpg"
+      ],
+      "reference_guidance": "Use the mapped Facebook images as contextual source references only; canonical Sanskrit controls scene meaning. Preserve all source pictures as alternates where supplied.",
+      "caption_anchor": "photo-captions.txt#8",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Vishnu hears the hymn and arrives before Gajendra mounted on Garuda, moved by compassion. Vishnu has exactly four attached arms; Garuda has one eagle head, two wings and two legs; Gajendra remains a single elephant. No rays, beams, shafts or duplicated deities. The single crocodile Huhu remains partly visible in the water as the ongoing threat.",
+        "Follow the shared Vishnu contract's restrained sacred ornament: a simple modest crown or diadem and at most one small neck strand; no layered necklaces, long garlands, earrings, armlets or wrist jewellery.",
+          "Use broad matte mineral colour fields and firm dark contours; no readable text, captions, signature, logo, watermark, glossy shading, metallic shine, outer border, rays or shafts. Human skin visibly reads warm brown, target skin-only patch median red-minus-blue 110–130 and never over 145."
+        ],
+        "composition": "A strong diagonal arrival: one four-armed indigo Vishnu seated securely on one coherent Garuda, descending toward Gajendra at the lake. Keep all limbs connected and distinct; no abstract light effects.",
+        "tone": "Devotional, composed and legible, with distinct faces and connected natural anatomy.",
+        "avoid": [
+          "No extra/missing limbs or digits, malformed hands/feet, fused bodies, duplicate people or detached props.",
+          "No orange/copper human skin; no purple storm skies, cinematic beams, rays or shafts.",
+          "No readable text, captions, signatures, logos, watermarks, glossy skin, reflective gold, silk sheen or outer border."
+        ]
+      },
+      "alt": "Hari appears on Garuda",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 scene with complete anatomy and safe margins; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 9,
+      "concept_id": "d026-s009",
+      "characters": [
+        "d027-vishnu",
+        "d026-indradyumna",
+        "d026-huhu"
+      ],
+      "reference_paths": [
+        "intake/D026/009.jpg",
+        "intake/D026/009-2.jpg"
+      ],
+      "reference_guidance": "Use the mapped Facebook images as contextual source references only; canonical Sanskrit controls scene meaning. Preserve all source pictures as alternates where supplied.",
+      "caption_anchor": "photo-captions.txt#9",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Vishnu holds Gajendra securely with a lotus hand and uses the discus to free him from Huhu, the crocodile. Huhu’s curse ends and exactly one Gandharva form stands at the left; Gajendra receives a divine humanlike form resembling the Lord and kneels beside his elephant form. These are the two distinct beings named by the stanza, not duplicate copies. Vishnu has exactly four attached arms; Gajendra and Huhu each appear once in each post-transformation form described by the verse.",
+        "Follow the shared Vishnu contract's restrained sacred ornament: a simple modest crown or diadem and at most one small neck strand; no layered necklaces, long garlands, earrings, armlets or wrist jewellery.",
+          "Use broad matte mineral colour fields and firm dark contours; no readable text, captions, signature, logo, watermark, glossy shading, metallic shine, outer border, rays or shafts. Human skin visibly reads warm brown, target skin-only patch median red-minus-blue 110–130 and never over 145."
+        ],
+        "composition": "One calm continuous lake rescue: Vishnu supports the elephant, one freed Gandharva stands at the left, and Gajendra’s divine humanlike form kneels beside the elephant. Keep the two human figures distinct in face, pose and placement; they represent Huhu and Gajendra respectively.",
+        "tone": "Devotional, composed and legible, with distinct faces and connected natural anatomy.",
+        "avoid": [
+          "No extra/missing limbs or digits, malformed hands/feet, fused bodies, duplicate people or detached props.",
+          "No orange/copper human skin; no purple storm skies, cinematic beams, rays or shafts.",
+          "No readable text, captions, signatures, logos, watermarks, glossy skin, reflective gold, silk sheen or outer border."
+        ]
+      },
+      "alt": "Vishnu frees Gajendra and Huhu",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 scene with complete anatomy and safe margins; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 10,
+      "concept_id": "d026-s010",
+      "characters": [
+        "d027-vishnu",
+        "d026-indradyumna"
+      ],
+      "reference_paths": [
+        "intake/D026/010.jpg"
+      ],
+      "reference_guidance": "The supplied #10 image shows Vishnu reclining with Adishesha and attendants, not Gajendra’s departure. Retain it as the mapped source reference while composing from canonical Sanskrit.",
+      "caption_anchor": "photo-captions.txt#10",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Vishnu departs with Gajendra toward Vaikuntha after blessing the telling of the rescue. Vishnu has one face and exactly four attached arms; one lower hand gives a calm protection gesture, the other rests naturally by his side, and the upper hands hold the discus and conch. Gajendra is one complete elephant with four legs, one trunk and two ears.",
+        "Follow the shared Vishnu contract's restrained sacred ornament: a simple modest crown or diadem and at most one small neck strand; no layered necklaces, long garlands, earrings, armlets or wrist jewellery.",
+          "Use broad matte mineral colour fields and firm dark contours; no readable text, captions, signature, logo, watermark, glossy shading, metallic shine, outer border, rays or shafts. Human skin visibly reads warm brown, target skin-only patch median red-minus-blue 110–130 and never over 145."
+        ],
+        "composition": "Vishnu and one elephant Gajendra travel together toward a serene Vaikuntha gate, set against a warm cream and muted indigo horizon; preserve an open, uncluttered frame.",
+        "tone": "Devotional, composed and legible, with distinct faces and connected natural anatomy.",
+        "avoid": [
+          "No extra/missing limbs or digits, malformed hands/feet, fused bodies, duplicate people or detached props.",
+          "No orange/copper human skin; no purple storm skies, cinematic beams, rays or shafts.",
+          "No readable text, captions, signatures, logos, watermarks, glossy skin, reflective gold, silk sheen or outer border."
+        ]
+      },
+      "alt": "Vishnu and Gajendra depart for Vaikuntha",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 scene with complete anatomy and safe margins; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    }
+  ]
+}
