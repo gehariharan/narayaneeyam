@@ -85,8 +85,8 @@ mismatch falls back to the normal checks. Run `npm test`,
 `npm run art:review:validate`, and (after building)
 `npm run art:review:validate -- --bundle` before publication.
 
-Detailed/glossy
-candidates are retained only as historical files and are not published. Commentary
+Detailed/glossy candidates are retained only as historical files unless covered
+by the exact-checksum publication exceptions described above. Commentary
 is copied verbatim from content JSON only when its source is an allowlisted Facebook
 photo-caption file, the numbered `#N` captions of a Facebook post kept in
 `content/sources/dNNN/facebook-commentary.json` (source `...#captions.N`), or a
@@ -375,17 +375,12 @@ Then, as for any review change:
 
 ## Dasakam 1
 
-D001 landscape rework is staged as a ten-row comparison in
-`art/batches/d001-comparison-v002.json`. It selects revised S001, S002, S005,
-and S006 candidates and retains the existing selections for all other stanzas.
-Their exact captain-accepted residual labels remain visible on the review page;
-all artwork stays unapproved, and `art/approved/d001.json` is unchanged. Earlier
-candidate versions remain in `artifacts/d001/` with history pinned in the batch.
-Portraits remain paused. The explicit selection in `review-site/selections.mjs`
-is authoritative, regardless of manifest version order. See the
-[D001 publication and preserved draft history](../art/batches/d001-history.md)
-for the lifecycle of comparison v003 and status snapshots v001–v003, including
-the stale historical v001 checksum pin. Those files remain unchanged.
+See the [D001 publication and preserved draft history](../art/batches/d001-history.md)
+for the published selection, revised stanzas, superseded drafts and historical
+checksum pins. The review page retains the exact captain-accepted residual
+labels; all artwork stays unapproved, and `art/approved/d001.json` is unchanged.
+Earlier candidate versions remain in `artifacts/d001/` with history pinned in
+the batch. Portraits remain paused.
 
 ## Dasakam 2
 
