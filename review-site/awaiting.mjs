@@ -14,6 +14,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { loadSelections } from './selections.mjs';
 import { readLog, rowFix } from './feedback-log.mjs';
+import { reviewTitle } from './titles.mjs';
 
 const pad = n => String(n).padStart(3, '0');
 const sha256 = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
@@ -114,7 +115,7 @@ export async function awaitingChapter(root, id, { asset }) {
     // Text fixes answer notes on an awaiting card too; there is no painting to redraw yet.
     const answered = rowFix(log, id, n, null);
     const fix = answered && { notes: answered.notes, kind: 'text', version: null };
-    chapter.rows.push({ n, title: plan?.stanzas?.find(x => x.n === n)?.alt || '', ...awaitingCommentary(stanza, id, cleanup), commentarySource: stanza.commentary_source || '', sanskrit: stanza.sanskrit || '', transliteration: stanza.stanza_roman || '', editorialStatus: stanza.review_status || 'needs-review', images, ...(fix ? { fix } : {}) });
+    chapter.rows.push({ n, title: reviewTitle(stanza, plan?.stanzas?.find(x => x.n === n)?.alt), ...awaitingCommentary(stanza, id, cleanup), commentarySource: stanza.commentary_source || '', sanskrit: stanza.sanskrit || '', transliteration: stanza.stanza_roman || '', editorialStatus: stanza.review_status || 'needs-review', images, ...(fix ? { fix } : {}) });
   }
   chapter.revision = chapterRevision(chapter);
   return chapter;
