@@ -86,7 +86,12 @@ mismatch falls back to the normal checks. Run `npm test`,
 `npm run art:review:validate -- --bundle` before publication.
 
 Detailed/glossy candidates are retained only as historical files unless covered
-by the exact-checksum publication exceptions described above. Commentary
+by the exact-checksum publication exceptions described above. Each stanza card's
+heading uses the optional `review_title` in `content/daskams/dNNN.json`, trimmed
+of surrounding whitespace; an absent or blank override falls back to the visual
+plan's stanza `alt` (or no title if neither is available). This applies to both
+painted and awaiting-painting chapters. Edit review titles in the content file
+without changing visual plans pinned by image-review evidence. Commentary
 is copied verbatim from content JSON only when its source is an allowlisted Facebook
 photo-caption file, the numbered `#N` captions of a Facebook post kept in
 `content/sources/dNNN/facebook-commentary.json` (source `...#captions.N`), or a
