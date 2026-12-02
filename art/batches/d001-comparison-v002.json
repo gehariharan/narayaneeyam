@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "daskam_id": 1,
+  "description": "D001 landscape comparison with the final accepted rework selections for S001, S002, S005 and S006, plus unchanged reviewer-approved selections for other stanzas. Portraits remain paused.",
+  "review_status": "needs-review",
+  "visual_review_status": "Exact candidate and plan checksums match the four captain-accepted residual entries merged on main. S003, S004, S007, S008, S009 and S010 retain their existing selections. No artwork is approved.",
+  "review_notice": "Unapproved landscape candidates for comparison only. S001, S002, S005 and S006 retain disclosed captain-accepted residuals bound to exact candidate and plan checksums. S003, S004, S007, S008, S009 and S010 retain their existing selections. Publishing does not approve artwork.",
+  "created_at": "2026-12-01T21:56:00Z",
+  "plan_sha256": "70a04915f1f57843b8d6730eff2360c7a723055d30e758f702813eeeaa1e39c9",
+  "rows": [
+    {
+      "n": 1,
+      "reference": {
+        "file": "intake/D001/001.jpg",
+        "version": "source",
+        "sha256": "47cafd89d2c1f453ca2b41f058109eab43493be7a34e937fc81c0abef8e29bc6",
+        "label": "D001 numbered source photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d001/s001/landscape/candidate-v005.png",
+        "version": "v005",
+        "sha256": "3e70521cb8441478b5c226dec3dfdfaacc9306df1ade5ad1b404cb4f72dcb9c7",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
+        "dimensions_px": "1671x941"
+      },
+      "concept_id": "d001-s001",
+      "scene": "Guruvayur temple murti flanked by two distinct, lively carved stone elephant guardians.",
+      "notes": "Producer exact-version inspection: art/reviews/d001-s001-landscape-v005-producer-review-v001.md. One independent exact-checksum review is pending.",
+      "candidate_status": "Unapproved; captain-accepted residual: the polished gold architecture and glossy idol modelling remain more saturated and metallic than the matte D001 S004/S008 painted-ochre mural reference.",
+      "alternates": [],
+      "candidate_history": [
+        {
+          "version": "v003",
+          "file": "artifacts/d001/s001/landscape/candidate-v003.png",
+          "sha256": "6af6fdb4224845a9e6b4fd5f5b5be304a47f8889a9023d559470166e65abf041",
+          "selected": false,
+          "history_status": "generated-needs-review"
+        },
+        {
+          "version": "v004",
+          "file": "artifacts/d001/s001/landscape/candidate-v004.png",
+          "sha256": "f00f5f2cb923ea42d58cdfd51e8eab111e650e25c1e5b788e5ff8221542edf63",
+          "selected": false,
+          "history_status": "independent-review-needs-fix",
+          "prior_independent_review": {
+            "request_id": "d001-independent-review-v001",
+            "outcome": "needs-fix",
+            "report": "art/reviews/d001-independent-review-b-v001.md",
+            "report_sha256": "f1f1303acd6c0aabe51d86bf93a2c2145613eaa183e342d93faeaf3b3a4d8ebe"
+          }
+        },
+        {
+          "version": "v005",
+          "file": "artifacts/d001/s001/landscape/candidate-v005.png",
+          "sha256": "3e70521cb8441478b5c226dec3dfdfaacc9306df1ade5ad1b404cb4f72dcb9c7",
+          "selected": true,
+          "history_status": "generated-needs-review"
+        }
+      ],
+      "comparison_copy": {
+        "file": "intake/D001/mural-s001-landscape-v005.png",
+        "sha256": "3e70521cb8441478b5c226dec3dfdfaacc9306df1ade5ad1b404cb4f72dcb9c7"
+      },
+      "independent_review_status": "pending exact-checksum review v002"
+    },
+    {
+      "n": 2,
+      "reference": {
+        "file": "intake/D001/002.jpg",
+        "version": "source",
+        "sha256": "3b2686b52dba69913a6d05791d95fb8123ada573ed3d78479af52691940e09da",
+        "label": "D001 numbered source photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d001/s002/landscape/candidate-v007.png",
+        "version": "v007",
+        "sha256": "072859d99a740d048bbae47a0906b79f2104ccd02a8fb9293dd7e9e8b65cdecc",
+        "label": "Landscape candidate v007",
+        "displayLabel": "Landscape candidate v007",
+        "dimensions_px": "1670x941"
+      },
+      "concept_id": "d001-s002",
+      "scene": "The rare refuge is visible in the sanctum; the left devotee has natural adult proportions and complete five-toed feet.",
+      "notes": "Producer exact-version inspection: art/reviews/d001-s002-landscape-v007-producer-review-v001.md. One independent exact-checksum review is pending.",
+      "candidate_status": "Unapproved; captain-accepted residual: reflective glossy gold and high-contrast shrine/deity modelling depart from the matte D001 mural style; the left devotee’s skin reads orange/copper at R−B 158.",
+      "alternates": [],
+      "candidate_history": [
+        {
+          "version": "v004",
+          "file": "artifacts/d001/s002/landscape/candidate-v004.png",
+          "sha256": "94f0040ef25654384cf05401261f487520c184c6fccde2e3b756c4c57beac9c0",
+          "selected": false,
+          "history_status": "generated-needs-review"
+        },
+        {
+          "version": "v005",
+          "file": "artifacts/d001/s002/landscape/candidate-v005.png",
+          "sha256": "6d13634779aea00e0c7ab4ebd0f18ce396be4c954884daf0463b9f412e6a1da8",
+          "selected": false,
+          "history_status": "generated-needs-review"
+        },
+        {
+          "version": "v006",
+          "file": "artifacts/d001/s002/landscape/candidate-v006.png",
+          "sha256": "2877f65b1e47dd6b82ec0ff61788c8e0a980a1299c6b20ff006c5639864f47b1",
+          "selected": false,
+          "history_status": "independent-review-needs-fix",
+          "prior_independent_review": {
+            "request_id": "d001-independent-review-v001",
+            "outcome": "needs-fix",
+            "report": "art/reviews/d001-independent-review-b-v001.md",
+            "report_sha256": "f1f1303acd6c0aabe51d86bf93a2c2145613eaa183e342d93faeaf3b3a4d8ebe"
+          }
+        },
+        {
+          "version": "v007",
+          "file": "artifacts/d001/s002/landscape/candidate-v007.png",
+          "sha256": "072859d99a740d048bbae47a0906b79f2104ccd02a8fb9293dd7e9e8b65cdecc",
+          "selected": true,
+          "history_status": "generated-needs-review"
+        }
+      ],
+      "comparison_copy": {
+        "file": "intake/D001/mural-s002-landscape-v007.png",
+        "sha256": "072859d99a740d048bbae47a0906b79f2104ccd02a8fb9293dd7e9e8b65cdecc"
+      },
+      "independent_review_status": "pending exact-checksum review v002"
+    },
+    {
+      "n": 3,
+      "reference": {
+        "file": "intake/D001/003.jpg",
+        "version": "source",
+        "sha256": "cd3d5b8821d53fa03753cead408856d0fb13df99072730001130029370a25e5a",
+        "label": "D001 numbered source photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d001/s003/landscape/candidate-v001.png",
+        "version": "v001",
+        "sha256": "adc1f28c2ce39fccc8a4c479f82ade2f12e9396b5bbcdce52f1cb6bbfe413b24"
+      },
+      "concept_id": "d001-s003",
+      "scene": "The pure sattva form revealing bliss and consciousness",
+      "candidate_status": "Unchanged current selection. Previously reviewer-approved; retained without changes.",
+      "alternates": [],
+      "comparison_copy": {
+        "file": "intake/D001/mural-s003-landscape-v001.png",
+        "sha256": "adc1f28c2ce39fccc8a4c479f82ade2f12e9396b5bbcdce52f1cb6bbfe413b24"
+      }
+    },
+    {
+      "n": 4,
+      "reference": {
+        "file": "intake/D001/004.jpg",
+        "version": "source",
+        "sha256": "1c78e40bae52bd45be6f933881d07ad62ed1982982e3bae652990d7e805c6e58",
+        "label": "D001 numbered source photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d001/s004/landscape/candidate-v001.png",
+        "version": "v001",
+        "sha256": "d947a8120217dfb227ff4422a6bd10c2ae87ef4e25a4714e6eb7cbb06869bacc"
+      },
+      "concept_id": "d001-s004",
+      "scene": "Daskam 1 — Sloka 4",
+      "candidate_status": "Unchanged current selection. Previously reviewer-approved; retained without changes.",
+      "alternates": [],
+      "comparison_copy": {
+        "file": "intake/D001/mural-s004-landscape-v001.png",
+        "sha256": "d947a8120217dfb227ff4422a6bd10c2ae87ef4e25a4714e6eb7cbb06869bacc"
+      }
+    },
+    {
+      "n": 5,
+      "reference": {
+        "file": "intake/D001/005.jpg",
+        "version": "source",
+        "sha256": "640eac00f93e9a46c215ea0a05b59599a0c2bfd72919ade7efd432862b3e2f21",
+        "label": "D001 numbered source photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d001/s005/landscape/candidate-v007.png",
+        "version": "v007",
+        "sha256": "4a2c8d2024781c2da3168b96a84c22b41936a8420b3f0c05d07d439860aaf516",
+        "label": "Landscape candidate v007",
+        "displayLabel": "Landscape candidate v007",
+        "dimensions_px": "1671x941"
+      },
+      "concept_id": "d001-s005",
+      "scene": "A single divine form symbolizes the initiation of Prakriti; no human figures appear.",
+      "notes": "Producer exact-version inspection: art/reviews/d001-s005-landscape-v007-producer-review-v001.md. One independent exact-checksum review is pending.",
+      "candidate_status": "Unapproved; captain-accepted residual: bright specular gold and highly detailed glossy finish remain outside the matte D001 temple-mural treatment.",
+      "alternates": [],
+      "candidate_history": [
+        {
+          "version": "v002",
+          "file": "artifacts/d001/s005/landscape/candidate-v002.png",
+          "sha256": "8c9d81b63ebea37864fd67aa0df34b8682a6b8fb070e8039179f2781a9cbeca6",
+          "selected": false,
+          "history_status": "generated-needs-review"
+        },
+        {
+          "version": "v003",
+          "file": "artifacts/d001/s005/landscape/candidate-v003.png",
+          "sha256": "a33d57d9a8ac16bb4fecb26fece9bbe2a2e04094634bd875556a6e7a9c0d9c89",
+          "selected": false,
+          "history_status": "generated-needs-review"
+        },
+        {
+          "version": "v004",
+          "file": "artifacts/d001/s005/landscape/candidate-v004.png",
+          "sha256": "8ffa8932db00dc922ed8f16749eba7f696d40cbb376e3ccef00e8b9c9ee260d2",
+          "selected": false,
+          "history_status": "generated-needs-review"
+        },
+        {
+          "version": "v005",
+          "file": "artifacts/d001/s005/landscape/candidate-v005.png",
+          "sha256": "2445f9be3adf05269e3207e45d92d6a4a0c0da8833d473c531044476b336aa85",
+          "selected": false,
+          "history_status": "generated-needs-review"
+        },
+        {
+          "version": "v006",
+          "file": "artifacts/d001/s005/landscape/candidate-v006.png",
+          "sha256": "71d2a449628a0ff9aab7df37aa050d802f71d106e643357ff6286553179d481e",
+          "selected": false,
+          "history_status": "independent-review-needs-fix",
+          "prior_independent_review": {
+            "request_id": "d001-independent-review-v001",
+            "outcome": "needs-fix",
+            "report": "art/reviews/d001-independent-review-b-v001.md",
+            "report_sha256": "f1f1303acd6c0aabe51d86bf93a2c2145613eaa183e342d93faeaf3b3a4d8ebe"
+          }
+        },
+        {
+          "version": "v007",
+          "file": "artifacts/d001/s005/landscape/candidate-v007.png",
+          "sha256": "4a2c8d2024781c2da3168b96a84c22b41936a8420b3f0c05d07d439860aaf516",
+          "selected": true,
+          "history_status": "generated-needs-review"
+        }
+      ],
+      "comparison_copy": {
+        "file": "intake/D001/mural-s005-landscape-v007.png",
+        "sha256": "4a2c8d2024781c2da3168b96a84c22b41936a8420b3f0c05d07d439860aaf516"
+      },
+      "independent_review_status": "pending exact-checksum review v002"
+    },
+    {
+      "n": 6,
+      "reference": {
+        "file": "intake/D001/006.jpg",
+        "version": "source",
+        "sha256": "43ccecff8ddc8d9ecee378fdd9050def800d8091825f325d42f2606e4e97af7e",
+        "label": "D001 numbered source photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d001/s006/landscape/candidate-v005.png",
+        "version": "v005",
+        "sha256": "7023ba9df7544cfe58497f5f315e4e8a25b602445370dfee8d3e286b030b2f23",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
+        "dimensions_px": "1671x941"
+      },
+      "concept_id": "d001-s006",
+      "scene": "Lakshmi abides at Bhagwan’s chest/Srivatsa; no separate side idol or elephant sculptures.",
+      "notes": "Producer exact-version inspection: art/reviews/d001-s006-landscape-v005-producer-review-v001.md. One independent exact-checksum review is pending.",
+      "candidate_status": "Unapproved; captain-accepted residual: the seated devotee’s skin reads copper-orange at R−B 161, and saturated shrine gold remains glossy/specular rather than matte D001 mural ochre.",
+      "alternates": [],
+      "candidate_history": [
+        {
+          "version": "v001",
+          "file": "artifacts/d001/s006/landscape/candidate-v001.png",
+          "sha256": "bec1b40c7729d6181005e414ff024602f6255faca5d26f4f1410cc510b8616e6",
+          "selected": false,
+          "history_status": "generated-needs-review"
+        },
+        {
+          "version": "v002",
+          "file": "artifacts/d001/s006/landscape/candidate-v002.png",
+          "sha256": "420856056829832a99cfa1684288668cd8ace345c95262a2a89d39d39ff27cd7",
+          "selected": false,
+          "history_status": "generated-needs-review"
+        },
+        {
+          "version": "v003",
+          "file": "artifacts/d001/s006/landscape/candidate-v003.png",
+          "sha256": "64201670e401ec6065808655d422f927417c8e932a8b5d3f21347041845e6938",
+          "selected": false,
+          "history_status": "generated-needs-review"
+        },
+        {
+          "version": "v004",
+          "file": "artifacts/d001/s006/landscape/candidate-v004.png",
+          "sha256": "a7f388a0076c4a6754c120b7a22d214bab78ff06512db72303fe792e4ef0d279",
+          "selected": false,
+          "history_status": "independent-review-needs-fix",
+          "prior_independent_review": {
+            "request_id": "d001-independent-review-v001",
+            "outcome": "needs-fix",
+            "report": "art/reviews/d001-independent-review-b-v001.md",
+            "report_sha256": "f1f1303acd6c0aabe51d86bf93a2c2145613eaa183e342d93faeaf3b3a4d8ebe"
+          }
+        },
+        {
+          "version": "v005",
+          "file": "artifacts/d001/s006/landscape/candidate-v005.png",
+          "sha256": "7023ba9df7544cfe58497f5f315e4e8a25b602445370dfee8d3e286b030b2f23",
+          "selected": true,
+          "history_status": "generated-needs-review"
+        }
+      ],
+      "comparison_copy": {
+        "file": "intake/D001/mural-s006-landscape-v005.png",
+        "sha256": "7023ba9df7544cfe58497f5f315e4e8a25b602445370dfee8d3e286b030b2f23"
+      },
+      "independent_review_status": "pending exact-checksum review v002"
+    },
+    {
+      "n": 7,
+      "reference": {
+        "file": "intake/D001/007.jpg",
+        "version": "source",
+        "sha256": "4ebbcc63681c88f25326d1bba0e487281ee596911febeeafca063435841b2f8f",
+        "label": "D001 numbered source photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d001/s007/landscape/candidate-v002.png",
+        "version": "v002",
+        "sha256": "499410063c1bfda33730aea623644bb39c3a8480377511ffa9304a8079bb5bef"
+      },
+      "concept_id": "d001-s007",
+      "scene": "Daskam 1 — Sloka 7",
+      "candidate_status": "Unchanged current selection. Previously reviewer-approved; retained without changes.",
+      "alternates": [],
+      "comparison_copy": {
+        "file": "intake/D001/mural-s007-landscape-v002.png",
+        "sha256": "499410063c1bfda33730aea623644bb39c3a8480377511ffa9304a8079bb5bef"
+      }
+    },
+    {
+      "n": 8,
+      "reference": {
+        "file": "intake/D001/008.jpg",
+        "version": "source",
+        "sha256": "17d1234be88f592130b0539da4c893b7dcc3e23423499202795e34a7b16a3deb",
+        "label": "D001 numbered source photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d001/s008/landscape/candidate-v001.png",
+        "version": "v001",
+        "sha256": "3a651c10157339446b315edb1d4eeccf45cf7e099020f3ff9595db931c782493"
+      },
+      "concept_id": "d001-s008",
+      "scene": "Daskam 1 — Sloka 8",
+      "candidate_status": "Unchanged current selection. Previously reviewer-approved; retained without changes.",
+      "alternates": [],
+      "comparison_copy": {
+        "file": "intake/D001/mural-s008-landscape-v001.png",
+        "sha256": "3a651c10157339446b315edb1d4eeccf45cf7e099020f3ff9595db931c782493"
+      }
+    },
+    {
+      "n": 9,
+      "reference": {
+        "file": "intake/D001/009.jpg",
+        "version": "source",
+        "sha256": "fa680ae5402f8f86c1be4cb34252cae26273a8ebd7d841d2e8540948e91d62a1",
+        "label": "D001 numbered source photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d001/s009/landscape/candidate-v001.png",
+        "version": "v001",
+        "sha256": "c226c6cf69c0dc77095d2bf623b4150c7ccda01ca950c5c603086c398287f963"
+      },
+      "concept_id": "d001-s009",
+      "scene": "Daskam 1 — Sloka 9",
+      "candidate_status": "Unchanged current selection. Previously reviewer-approved; retained without changes.",
+      "alternates": [],
+      "comparison_copy": {
+        "file": "intake/D001/mural-s009-landscape-v001.png",
+        "sha256": "c226c6cf69c0dc77095d2bf623b4150c7ccda01ca950c5c603086c398287f963"
+      }
+    },
+    {
+      "n": 10,
+      "reference": {
+        "file": "intake/D001/010.jpg",
+        "version": "source",
+        "sha256": "e1f18e54bb27c1e5017ce7771d85955539e1c37eb6ec67a502c5369c6eae5efb",
+        "label": "D001 numbered source photo",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d001/s010/landscape/candidate-v001.png",
+        "version": "v001",
+        "sha256": "4e3045b814974ed98a8d60abe7c71a9a9aa6c3969d9f1a9af489912472fdd3d8"
+      },
+      "concept_id": "d001-s010",
+      "scene": "Daskam 1 — Sloka 10",
+      "candidate_status": "Image unchanged. Previously reviewer-approved painting retained; S010 displayed text now has normalized spacing and Bhagwan spelling.",
+      "alternates": [],
+      "comparison_copy": {
+        "file": "intake/D001/mural-s010-landscape-v001.png",
+        "sha256": "4e3045b814974ed98a8d60abe7c71a9a9aa6c3969d9f1a9af489912472fdd3d8"
+      }
+    }
+  ]
+}

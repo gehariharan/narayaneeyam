@@ -85,8 +85,8 @@ mismatch falls back to the normal checks. Run `npm test`,
 `npm run art:review:validate`, and (after building)
 `npm run art:review:validate -- --bundle` before publication.
 
-Detailed/glossy
-candidates are retained only as historical files and are not published. Commentary
+Detailed/glossy candidates are retained only as historical files unless covered
+by the exact-checksum publication exceptions described above. Commentary
 is copied verbatim from content JSON only when its source is an allowlisted Facebook
 photo-caption file, the numbered `#N` captions of a Facebook post kept in
 `content/sources/dNNN/facebook-commentary.json` (source `...#captions.N`), or a
@@ -375,13 +375,12 @@ Then, as for any review change:
 
 ## Dasakam 1
 
-D001 landscape regeneration is staged as a ten-row review set in
-`art/batches/d001-comparison-v001.json`. It uses new, versioned candidate
-masters and their source references; the existing `approved-legacy` masters and
-`art/approved/d001.json` remain unchanged. The candidates remain `needs-review`
-and are shown on the public review page without approval. The batch manifest can
-be repointed to the preserved legacy masters for a later rollback; content-addressed
-R2 objects are not deleted. Portraits remain paused.
+See the [D001 publication and preserved draft history](../art/batches/d001-history.md)
+for the published selection, revised stanzas, superseded drafts and historical
+checksum pins. The review page retains the exact captain-accepted residual
+labels; all artwork stays unapproved, and `art/approved/d001.json` is unchanged.
+Earlier candidate versions remain in `artifacts/d001/` with history pinned in
+the batch. Portraits remain paused.
 
 ## Dasakam 2
 

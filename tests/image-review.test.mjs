@@ -277,7 +277,8 @@ test('repository historical labels match the preserved audits', async () => {
   };
   assert.match(await oldLabel(4, 12), /needs-fix\. Findings: character-anatomy-contract:/);
   assert.match(await oldLabel(3, 1), /uncertain\. Findings: possible-same-person-duplication:/);
-  assert.match(label(1, 1), /outcome for this exact version: pass\.$/);
+  assert.match(label(1, 1), /Captain-accepted residual per decision content-touchup-standing-rule-20261129/);
+  assert.match(label(1, 3), /outcome for this exact version: pass\.$/);
   assert.match(label(38, 1), /Unreviewed/);
   assert.match(label(96, 1), /Unreviewed/);
   const labels = [...validation.results.values()].map(item => item.label);
@@ -285,7 +286,10 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(labels.length - historicalLabels.length, 610);
+  assert.equal(labels.length - historicalLabels.length, 609);
+  const d001 = selectedImages(batches).filter(image => image.chapter === 1).map(image => ({ image, review: reviewFor(validation, image) }));
+  assert.deepEqual(d001.filter(item => [1, 2, 5, 6].includes(item.image.sloka)).map(item => [item.image.sloka, item.image.version]), [[1, 'v005'], [2, 'v007'], [5, 'v007'], [6, 'v005']]);
+  assert.ok(d001.filter(item => [1, 2, 5, 6].includes(item.image.sloka)).every(item => item.review.status === 'historical' && /Captain-accepted residual/.test(item.review.label)));
   const d002 = selectedImages(batches).filter(image => image.chapter === 2).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.equal(d002.length, 10);
   assert.deepEqual(d002.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [2, 3, 4, 5, 6, 9, 10]);
@@ -379,6 +383,10 @@ test('D030 publication exception is limited to the exact live S006 selection and
 });
 
 const captainAcceptedResidualFixtures = [
+  { chapter: 1, sloka: 1, version: 'v005', file: 'artifacts/d001/s001/landscape/candidate-v005.png', sha256: '3e70521cb8441478b5c226dec3dfdfaacc9306df1ade5ad1b404cb4f72dcb9c7', plan_sha256: '70a04915f1f57843b8d6730eff2360c7a723055d30e758f702813eeeaa1e39c9', decision_id: 'content-touchup-standing-rule-20261129', flaw: 'At full-image scale, bright polished gold architecture and glossy idol modelling remain more saturated, finely textured and metallic-looking than the required matte D001 S004/S008 painted-ochre mural treatment' },
+  { chapter: 1, sloka: 2, version: 'v007', file: 'artifacts/d001/s002/landscape/candidate-v007.png', sha256: '072859d99a740d048bbae47a0906b79f2104ccd02a8fb9293dd7e9e8b65cdecc', plan_sha256: '70a04915f1f57843b8d6730eff2360c7a723055d30e758f702813eeeaa1e39c9', decision_id: 'content-touchup-standing-rule-20261129', flaw: 'Reflective glossy gold and high-contrast shrine/deity modelling still depart from the matte D001 mural style; the left devotee’s skin reads orange/copper at R−B 158' },
+  { chapter: 1, sloka: 5, version: 'v007', file: 'artifacts/d001/s005/landscape/candidate-v007.png', sha256: '4a2c8d2024781c2da3168b96a84c22b41936a8420b3f0c05d07d439860aaf516', plan_sha256: '70a04915f1f57843b8d6730eff2360c7a723055d30e758f702813eeeaa1e39c9', decision_id: 'content-touchup-standing-rule-20261129', flaw: 'Bright specular gold on the halo and ornaments with a highly detailed glossy finish remains outside the matte D001 S004/S008 painted-ochre mural treatment' },
+  { chapter: 1, sloka: 6, version: 'v005', file: 'artifacts/d001/s006/landscape/candidate-v005.png', sha256: '7023ba9df7544cfe58497f5f315e4e8a25b602445370dfee8d3e286b030b2f23', plan_sha256: '70a04915f1f57843b8d6730eff2360c7a723055d30e758f702813eeeaa1e39c9', decision_id: 'content-touchup-standing-rule-20261129', flaw: 'The seated devotee’s skin reads copper-orange at R−B 161, and saturated finely modelled shrine gold remains glossy/specular rather than the required matte D001 temple-mural ochre' },
   { chapter: 2, sloka: 2, version: 'v009', file: 'artifacts/d002/s002/landscape/candidate-v009.png', sha256: 'e4f93b0316dca6dbda007956d2d0452989426b31f0a43276823c714db05fb284', plan_sha256: '707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2', decision_id: 'content-touchup-standing-rule-20261129', flaw: 'After crown reduction the crown remains a jeweled ornamental form, about 53/72 px (0.74× face height), rather than the shared youthful-Krishna contract’s one simple low gold band.' },
   { chapter: 2, sloka: 3, version: 'v009', file: 'artifacts/d002/s003/landscape/candidate-v009.png', sha256: 'e2f6f8815f0a46709b837f7ce0acdfd5c2f693e114e53c8bc7fe293d8f9a7127', plan_sha256: '707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2', decision_id: 'content-touchup-standing-rule-20261129', flaw: 'After crown reduction the crown remains more ornate than the shared one-simple-low-band contract (about 53/73 px, 0.73× face height); the corrected blue palms retain slight shade variation from adjacent forearms (palm medians RGB (76,83,88) and (75,87,114), forearms (83,92,106) and (86,90,99)).' },
   { chapter: 2, sloka: 4, version: 'v008', file: 'artifacts/d002/s004/landscape/candidate-v008.png', sha256: 'eae9a608e5436640d6d2c72ef677bcbf709875e265639b76e1cd7b89f81b780f', plan_sha256: '707f58c173ce367e8fee424b2dbf54d24d03fb01d9e39eebb73acfbd367040d2', decision_id: 'skin-forehead-standing-rule-20261129', flaw: 'Lakshmi cheek remains orange-reading, median RGB (213,119,34), R−B 179.' },
@@ -446,7 +454,7 @@ test('exact captain-accepted residual bindings publish as labelled historical ma
 });
 
 test('a one-field residual mismatch returns to strict independent review checks', async t => {
-  const acceptedFixtures = captainAcceptedResidualFixtures.filter(item => [2, 17, 18, 19, 20, 52, 53, 55].includes(item.chapter));
+  const acceptedFixtures = captainAcceptedResidualFixtures.filter(item => [1, 2, 17, 18, 19, 20, 52, 53, 55].includes(item.chapter));
   for (const accepted of acceptedFixtures) {
     for (const field of ['sha256', 'version', 'plan_sha256', 'chapter', 'sloka', 'file']) {
       const f = await fixture(t);
