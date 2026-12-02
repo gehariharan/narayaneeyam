@@ -643,6 +643,15 @@ D021 contains twelve native landscape comparison candidates in `art/batches/d021
 
 D022 contains eleven native landscape comparison candidates in `art/batches/d022-comparison-v005.json`, one per canonical stanza, pinned by SHA-256 to the plan `art/plans/d022.json` and paired with the Facebook group reference pictures and captions in `intake/D022` where they exist. The batch owns the selected versions, exact checksums, reference labels, review notice and disclosed residuals. S003, S008 and S011 show mismatched context photos and S006, S007 and S009 have no applicable photo; canonical verses govern those scenes. Independent exact-checksum reviews A and B (`art/reviews/d022-independent-review-v001.md`, `art/reviews/d022-independent-review-b-v001.md`) are recorded per image in `art/reviews/visual-reviews.json`: S001, S003, S005, S008, S010 and S011 pass; S002 v004, S004 v005, S006 v002, S007 v003 and S009 v004 are captain-accepted residuals, labelled historical with their disclosed flaws. Candidates remain unapproved; publishing is not art approval, and portraits are paused. Upload only D022's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=22` before a serialized Worker deployment.
 
+## Dasakam 26
+
+The D026 comparison selection, mapped Facebook references, review status and
+disclosed residuals are owned by
+[`d026-comparison-v001.json`](../art/batches/d026-comparison-v001.json).
+Candidate generation history is recorded in
+[`d026-candidate-versions-v001.json`](../art/batches/d026-candidate-versions-v001.json).
+The publication and approval rules above apply to this chapter.
+
 ## Dasakam 27
 
 D027 contains eleven caption-mapped landscape candidates in `art/batches/d027-comparison-v001.json`, linked to the eleven canonical stanzas and the selected lead reference for each. The eighteen supplied photos include alternates and text/UI extras, preserved in intake with their mapping and checksums; photo number is not stanza number. The comparison remains unapproved review material, and publication does not change the approval manifest. Upload only D027's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=27` before any serialized Worker deployment. With D027 added, the union holds 29 chapters, 300 stanza rows, 613 review media inputs and 306 selected generated images.
