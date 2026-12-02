@@ -20,6 +20,7 @@
         "required": ["n", "sanskrit", "stanza_roman", "translation_en", "commentary_en", "review_status"],
         "properties": {
           "n": { "type": "integer", "minimum": 1 },
+          "review_title": { "type": "string", "minLength": 1 },
           "sanskrit": { "type": "string" },
           "stanza_roman": { "type": "string" },
           "translation_en": { "type": "string" },
