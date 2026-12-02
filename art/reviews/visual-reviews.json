@@ -103614,7 +103614,7 @@
       "version": "v002",
       "sha256": "42fefce91a02607c876425899bf7c977ea1708fb685ee1cbae57b0982135c55a",
       "inspected_at": "2026-12-01T20:07:42Z",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "The elephant and crocodile each follow their animal anatomy contracts; no human figure is present.",
       "contracts": [
         {
@@ -103664,8 +103664,8 @@
           "observations": "Elephant and crocodile faces are coherent at native size."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "One elephant and one crocodile; no duplicate animal."
+          "status": "needs-fix",
+          "observations": "One elephant and one crocodile, but Gajendra has three tusks: two separately outlined far-side tusks plus the near tusk."
         },
         "text_artifacts": {
           "status": "pass",
@@ -103676,13 +103676,19 @@
           "observations": "The foot-grip is clear and follows the canonical stanza; the mismatch in primary photo 005.jpg is addressed by the mapped alternate 005-2.jpg. No human skin is present."
         }
       },
-      "findings": [],
+      "findings": [
+        "Gajendra shows three tusks: two separately outlined far-side tusks at approximately x=640–770, y=125–245 plus the near tusk, against the no-extra-tusks rule."
+      ],
       "reviewer": "Independent reviewer (D026 review B)",
       "method": "individual-native-resolution",
       "evidence": [
         {
           "path": "art/reviews/d026-independent-review-b-v001.md",
           "sha256": "bf58087e19c97f66792a66c7febd45bdb403ccb16576a48432732fba8ad24f3c"
+        },
+        {
+          "path": "art/reviews/d026-s005-landscape-v002-tusk-review-v001.md",
+          "sha256": "10ca5af6204e9b24f1de046ac8f956818c1512c6252358596fcf8116d429d48e"
         }
       ],
       "test_phase_inspections": [
@@ -103727,6 +103733,30 @@
             "reference_comparison": "Matches canonical grip and second reference 005-2, rather than the human-on-crocodile first reference. No gore.",
             "limitations": "Occluded far limbs and subpixel details are not asserted individually visible. This is unapproved comparison review, not final clearance.",
             "corroborating_reports": "The evidence bindings retain prior independent reports; fresh observations are in checks and the dedicated evidence directory."
+          }
+        },
+        {
+          "reviewer": "Claude local Test phase native inspection",
+          "inspected_at": "2026-12-02T23:00:00Z",
+          "method": "individual-native-resolution",
+          "outcome": "needs-fix",
+          "sha256": "42fefce91a02607c876425899bf7c977ea1708fb685ee1cbae57b0982135c55a",
+          "checks": {
+            "duplication_fusion": {
+              "status": "needs-fix",
+              "observations": "Three tusks: two separately outlined far-side tusks plus the near tusk. The final native touch-up attempt produced no image because the workspace is out of credits, so v002 is kept as a captain-accepted residual under content-touchup-standing-rule-20261129."
+            }
+          },
+          "findings": [
+            "Gajendra shows three tusks: two separately outlined far-side tusks at approximately x=640–770, y=125–245 plus the near tusk, against the no-extra-tusks rule."
+          ],
+          "evidence": {
+            "directory": "/home/gehariharan/.no-mistakes/evidence/01M8W85TK6YYEHCJHHYZW6VFNW",
+            "close_views": [
+              "d026-round6-s005-tusks-native-3x.png",
+              "d026-round4-s005-tusks-native-3x.png"
+            ],
+            "limitations": "This is an unapproved comparison review, not final clearance."
           }
         }
       ]

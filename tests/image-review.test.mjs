@@ -286,7 +286,7 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(labels.length - historicalLabels.length, 616);
+  assert.equal(labels.length - historicalLabels.length, 615);
   const d001 = selectedImages(batches).filter(image => image.chapter === 1).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.deepEqual(d001.filter(item => [1, 2, 5, 6].includes(item.image.sloka)).map(item => [item.image.sloka, item.image.version]), [[1, 'v005'], [2, 'v007'], [5, 'v007'], [6, 'v005']]);
   assert.ok(d001.filter(item => [1, 2, 5, 6].includes(item.image.sloka)).every(item => item.review.status === 'historical' && /Captain-accepted residual/.test(item.review.label)));
