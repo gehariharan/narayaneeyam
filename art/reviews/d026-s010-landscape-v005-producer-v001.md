@@ -15,7 +15,7 @@
 ## Exact generation record
 
 - Prompt: `artifacts/d026/s010/landscape/prompt-v005.txt` SHA-256 `e7b9cccaf26b5eb816b9d3a1edf0c73f51b5b590288d7a3d6693ce0954fa19b7`
-- Arguments: `artifacts/d026/s010/landscape/reference-args-v005.json` SHA-256 `ddddf5fc4c6e4c88ab488276c44fe4bb5266e062496f6498b9d25e3c2abf5397f`
+- Arguments: `artifacts/d026/s010/landscape/reference-args-v005.json` SHA-256 `dddf5fc4c6e4c88ab488276c44fe4bb5266e062496f6498b9d25e3c2abf5397f`
 
 ## Applicable contracts
 
