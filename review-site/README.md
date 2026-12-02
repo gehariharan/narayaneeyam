@@ -381,7 +381,11 @@ and S006 candidates and retains the existing selections for all other stanzas.
 Their exact captain-accepted residual labels remain visible on the review page;
 all artwork stays unapproved, and `art/approved/d001.json` is unchanged. Earlier
 candidate versions remain in `artifacts/d001/` with history pinned in the batch.
-Portraits remain paused.
+Portraits remain paused. The explicit selection in `review-site/selections.mjs`
+is authoritative, regardless of manifest version order. See the
+[D001 publication and preserved draft history](../art/batches/d001-history.md)
+for the lifecycle of comparison v003 and status snapshots v001–v003, including
+the stale historical v001 checksum pin. Those files remain unchanged.
 
 ## Dasakam 2
 
