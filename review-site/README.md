@@ -16,9 +16,9 @@ Production deployment may run through the manual GitHub Actions workflow
 Worker, plus Edit access to the `narayaneeyam-feedback` D1 database. Its routes are
 already attached; Actions uploads review WebPs to R2, applies pending D1 migrations
 (`wrangler d1 migrations apply narayaneeyam-feedback --remote`; the deploy stops if
-this fails) and deploys a Worker version without changing those routes. For the D001 regeneration,
-the workflow uploads the D001 image selection from the checksum-pinned review-only
-release bundle before deploying the Worker. Actions then verifies anonymously,
+this fails) and deploys a Worker version without changing those routes. Before
+deploying the Worker, the workflow uploads review media from the checksum-pinned
+review-only release bundle (see "Delta media uploads" below). Actions then verifies anonymously,
 without the passphrase, that the live index, every chapter page, a media path,
 feedback, reviewer decisions, sign-off, captain confirmation and the captain key all return the locked 401 response (`review-site/scripts/verify-live-pages.mjs`).
 Page content is checked before deployment by `review-site/scripts/test.mjs`. Raw intake, masters, candidates, prompts, and
@@ -43,13 +43,7 @@ blog repository is a separate
 Worker and is not part of this deployment path.
 
 For a GitHub Actions deployment, validate and ship the source through no-mistakes,
-then build and package the exact commit. The workflow's per-chapter `Upload DNNN review ... to R2`
-steps define which chapters' media are uploaded from the release, using the existing
-`CLOUDFLARE_API_TOKEN` environment secret. Other selected chapter derivatives
-need their chapter-scoped R2 upload before deployment. Each selected chapter's
-R2 upload runs before the Worker version upload/deploy and writes only that
-chapter's content-addressed derivatives, preserving existing bucket objects.
-Then release the bundle and dispatch the workflow:
+then build and package the exact commit. Then release the bundle and dispatch the workflow:
 
 ```sh
 node review-site/scripts/build.mjs
@@ -65,7 +59,24 @@ gh workflow run deploy-review.yml --ref "review-bundle-$sha"
 
 The release bundle contains only rendered review HTML, the review data and
 provenance manifests, and WebP derivatives. The Worker deployment uses a separate
-GitHub environment secret; GitHub Actions uploads the chapters listed above to R2.
+GitHub environment secret.
+
+### Delta media uploads
+
+The workflow has one R2 upload step, `Upload new or changed review media to R2`,
+using the `CLOUDFLARE_API_TOKEN` environment secret. It downloads the release bundle
+of the last successful deploy run, verifies its checksum, and runs
+`node review-site/scripts/upload.mjs --delta-from=<that bundle>`, which uploads only
+media keys that are absent from that bundle's `data.json` or whose `sha256` or byte
+size differ. Media keys are content-addressed, so unchanged keys are already in R2;
+existing bucket objects are never deleted. With no earlier successful deploy it
+uploads every asset. A new dasakam needs no workflow edit: its keys are new, so
+they are in the delta.
+
+If R2 is missing objects (for example after a failed or manual bucket change), or
+the last deploy's `review-bundle-<sha>` release has been deleted (the baseline
+download then fails), dispatch the workflow with the `full_upload` input to upload
+every asset: `gh workflow run deploy-review.yml --ref "review-bundle-$sha" -f full_upload=true`.
 
 Build creates a standalone index and chapter HTML reviews under `artifacts/review-site/`
 and WebP derivatives from an explicit list of local images. Originals remain
@@ -360,21 +371,19 @@ It does the local part in one step:
 
 1. selects the batch in `review-site/selections.mjs` (by default the highest
    `art/batches/dNNN-comparison-vNNN.json`; a newer batch replaces the selected one);
-2. adds the dasakam's `Upload DNNN review candidates to R2` step to
-   `.github/workflows/deploy-review.yml`;
-3. runs `node review-site/scripts/build.mjs`, `node review-site/scripts/test.mjs` and
+2. runs `node review-site/scripts/build.mjs`, `node review-site/scripts/test.mjs` and
    `node scripts/validate-image-reviews.mjs --bundle`. The build checks every selected
    image's visual review evidence and checksums, as for any selection. If any step
-   fails, both edits are undone.
+   fails, the selection is undone.
 
 Then, as for any review change:
 
-4. commit the two edited files (with the batch and its review evidence) and ship them
+3. commit `review-site/selections.mjs` (with the batch and its review evidence) and ship them
    through no-mistakes;
-5. on the landed commit, in an asset-bearing checkout:
+4. on the landed commit, in an asset-bearing checkout:
    `node review-site/scripts/build.mjs`, `node review-site/scripts/test.mjs`,
    `node review-site/scripts/package-release.mjs`;
-6. release the bundle and dispatch the deploy workflow (`gh release create
+5. release the bundle and dispatch the deploy workflow (`gh release create
    "review-bundle-$sha" …` and `gh workflow run deploy-review.yml --ref
    "review-bundle-$sha"`, as in "Build and publish" above).
 
