@@ -82,6 +82,19 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 61\\/${sloka}\\/matte\\/${version}`));
   }
+  const d068Residuals=[
+   [9, 'artifacts/d068/s009/landscape/candidate-v004.png', 'v004', 'b631244e22761dd2786cfac938385dd6393ee6cf2c90008656b8671c8a63202d', 'skin-forehead-standing-rule-20261129', 'Gopika face patches at (240,325) and (1090,305) have R-B medians 149 and 164.5, above the warm-brown ceiling and visibly orange/copper; repair allowance is spent.'],
+   [10, 'artifacts/d068/s010/landscape/candidate-v004.png', 'v004', '2fe460efd2430710491b3135cf14b8fca03f55696b5a89c78838409c89b9a637', 'skin-forehead-standing-rule-20261129', 'Gopika face patches at (475,180), (1170,150), and (985,455) have R-B medians 160, 154, and 160.5, visibly orange/copper; repair allowance is spent.'],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d068Residuals){
+   const fixture={daskam_id:68,plan_sha256:'9f3bd9b046dafcbf3726dd573434073f258e6f928a935d347c5233f63640f7a4',rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 68\\/${sloka}\\/matte\\/${version}`));
+  }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
    [2,'artifacts/d024/s002/landscape/candidate-v006.png','v006','c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668',"Hiraṇyakaśipu's skin reads copper-orange (R−B 160)"],
