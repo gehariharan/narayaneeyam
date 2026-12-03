@@ -738,6 +738,23 @@ for(const row of full62.rows){
 assert.ok(full62.rows[5].images.find(i=>i.role==='matte').inspectionLabel.includes('not art approval'));
 assert.equal((await feedback(req({...good,daskam:62,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400);
+
+const full59=data.chapters.find(c=>c.id===59);assert.ok(full59);assert.deepEqual(full59.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content59=JSON.parse(await fs.readFile(new URL('../../content/daskams/d059.json',import.meta.url)));
+const selected59=JSON.parse(await fs.readFile(new URL('../../art/batches/d059-comparison-v002.json',import.meta.url)));
+const provenance59=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+assert.equal(selected59.rows.length,10);assert.equal(selected59.review_status,'needs-review');assert.ok(full59.reviewNotice.toLowerCase().includes('unapproved'));
+for(const row of full59.rows){
+ assert.equal(row.commentarySource,`intake/D059/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,content59.stanzas.find(s=>s.n===row.n).commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected59.rows.find(r=>r.n===row.n);
+ for(const role of ['reference','matte'])assert.equal(provenance59.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ assert.equal(row.images.find(i=>i.role==='matte').inspectionStatus,'inspected');
+}
+assert.ok(selected59.review_notice.toLowerCase().includes('publishing is not art approval'));
+assert.equal((await feedback(req({...good,daskam:59,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:59,sloka:11}),env)).status,400);
 const full25=data.chapters.find(c=>c.id===25);assert.ok(full25);assert.deepEqual(full25.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content25=JSON.parse(await fs.readFile(new URL('../../content/daskams/d025.json',import.meta.url)));
 const selected25=JSON.parse(await fs.readFile(new URL('../../art/batches/d025-comparison-v004.json',import.meta.url)));
