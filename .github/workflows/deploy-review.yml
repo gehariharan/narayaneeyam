@@ -2,8 +2,15 @@ name: Deploy review site
 
 on:
   workflow_dispatch:
+    inputs:
+      full_upload:
+        description: Upload every review image for recovery
+        type: boolean
+        required: false
+        default: false
 
 permissions:
+  actions: read
   contents: read
 
 concurrency:
@@ -41,227 +48,33 @@ jobs:
       - name: Verify bundled review dataset
         run: node review-site/scripts/test.mjs
 
-      - name: Upload D001 review images to R2
-        run: node review-site/scripts/upload.mjs --daskam=1
-
-      - name: Upload D002 review images to R2
-        run: node review-site/scripts/upload.mjs --daskam=2
-
-      - name: Upload D003 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=3
-
-      - name: Upload D005 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=5
-
-      - name: Upload D006 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=6
-
-      - name: Upload D007 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=7
-
-      - name: Upload D008 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=8
-
-      - name: Upload D009 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=9
-
-      - name: Upload D010 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=10
-
-      - name: Upload D011 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=11
-
-      - name: Upload D012 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=12
-
-      - name: Upload D013 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=13
-
-      - name: Upload D014 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=14
-
-      - name: Upload D017 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=17
-
-      - name: Upload D018 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=18
-
-      - name: Upload D027 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=27
-
-      - name: Upload D028 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=28
-
-      - name: Upload D029 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=29
-
-      - name: Upload D030 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=30
-
-      - name: Upload D031 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=31
-
-      - name: Upload D032 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=32
-
-      - name: Upload D033 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=33
-
-      - name: Upload D034 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=34
-
-      - name: Upload D035 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=35
-
-      - name: Upload D036 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=36
-
-      - name: Upload D037 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=37
-
-      - name: Upload D040 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=40
-
-      - name: Upload D041 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=41
-
-      - name: Upload D042 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=42
-
-      - name: Upload D043 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=43
-
-      - name: Upload D044 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=44
-
-      - name: Upload D045 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=45
-
-      - name: Upload D047 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=47
-
-      - name: Upload D048 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=48
-
-      - name: Upload D066 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=66
-
-      - name: Upload D067 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=67
-
-      - name: Upload D053 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=53
-
-      - name: Upload D062 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=62
-
-      - name: Upload D068 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=68
-
-      - name: Upload D060 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=60
-
-      - name: Upload D059 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=59
-
-      - name: Upload D022 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=22
-
-      - name: Upload D024 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=24
-
-      - name: Upload D025 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=25
-
-      - name: Upload D026 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=26
-
-      - name: Upload D020 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=20
-
-      - name: Upload D015 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=15
-
-      - name: Upload D058 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=58
-
-      - name: Upload D052 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=52
-
-      - name: Upload D049 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=49
-
-      - name: Upload D055 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=55
-
-      - name: Upload D050 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=50
-
-      - name: Upload D051 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=51
-
-      - name: Upload D056 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=56
-
-      - name: Upload D057 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=57
-
-      - name: Upload D054 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=54
-
-      - name: Upload D063 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=63
-
-      - name: Upload D064 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=64
-
-      - name: Upload D039 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=39
-
-      - name: Upload Dasakam 46 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=46
-
-      - name: Upload Dasakam 65 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=65
-
-      - name: Upload D072 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=72
-
-      - name: Upload Dasakam 95 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=95
-
-      - name: Upload D094 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=94
-
-      - name: Upload D099 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=99
-
-      - name: Upload D097 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=97
-
-      - name: Upload D098 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=98
-
-      - name: Upload Dasakam 100 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=100
-
-      - name: Upload awaiting-painting reference photos to R2
-        run: node review-site/scripts/upload.mjs --awaiting
-
-      - name: Upload D023 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=23
-
-      - name: Upload D016 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=16
-
-      - name: Upload D021 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=21
-
-      - name: Upload D019 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=19
-
-      - name: Upload D061 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=61
+      - name: Download last deployed review bundle
+        id: baseline
+        if: ${{ !inputs.full_upload }}
+        run: |
+          previous_sha="$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/deploy-review.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].head_sha // empty')"
+          if [ -z "$previous_sha" ]; then
+            echo 'No successful review deployment exists; the media upload will include every asset.'
+            echo 'baseline_dir=' >> "$GITHUB_OUTPUT"
+          else
+            mkdir -p artifacts/previous-review-bundle
+            gh release download "review-bundle-${previous_sha}" --pattern review-site-bundle.zip --pattern review-site-bundle.zip.sha256 --dir artifacts/previous-review-bundle
+            ( cd "$GITHUB_WORKSPACE/artifacts/previous-review-bundle" && sha256sum --check review-site-bundle.zip.sha256 )
+            unzip -q artifacts/previous-review-bundle/review-site-bundle.zip -d artifacts/previous-review-site
+            echo 'baseline_dir=artifacts/previous-review-site' >> "$GITHUB_OUTPUT"
+          fi
+
+      # The old full upload took about 26 minutes in per-chapter and awaiting-photo steps.
+      - name: Upload new or changed review media to R2
+        env:
+          BASELINE_DIR: ${{ steps.baseline.outputs.baseline_dir }}
+          FULL_UPLOAD: ${{ inputs.full_upload }}
+        run: |
+          if [ "$FULL_UPLOAD" = "true" ] || [ -z "$BASELINE_DIR" ]; then
+            node review-site/scripts/upload.mjs
+          else
+            node review-site/scripts/upload.mjs "--delta-from=$BASELINE_DIR"
+          fi
 
       - name: Apply review D1 migrations
         run: npx wrangler d1 migrations apply narayaneeyam-feedback --remote --config review-site/wrangler.jsonc
