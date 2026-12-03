@@ -110,6 +110,21 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 69\\/${sloka}\\/matte\\/${version}`));
   }
+  const d071Residuals=[
+   [4,"artifacts/d071/s004/landscape/candidate-v005.png","v005","8d1a5882887e53c3d6ec6ffe20f8d6f2496a28233aa51472b5e13af0e863a95d","content-touchup-standing-rule-20261129","The selected image omits the plan-required return beat; the final localized attempt turned Keśī back but detached the hoof held by Krishna, so v005 remains the best connected-action version."],
+   [6,"artifacts/d071/s006/landscape/candidate-v005.png","v005","abbb81dfddddb59fecb09c135cb4c13fe26a3bcc0966a6a905433118b133bb88","skin-forehead-standing-rule-20261129","The central deva’s exposed skin reads pale beige/peach rather than warm brown; independent review E measured median RGB (158,106,69), R−B 89 on a cheek patch."],
+   [7,"artifacts/d071/s007/landscape/candidate-v007.png","v007","88ae89acb9494fbd0f215dc45c8f94375854120c6631824746450b946eee1078","skin-forehead-standing-rule-20261129","After two localized edits, Nārada’s forehead is clean and Krishna’s allowed namam remains, but Nārada’s exposed arm and torso retain an amber/copper cast; skin-only medians are R−B 136 on the arm and 142 on the torso (cheek 116). Final skin-only residual; Firstmate instructed no further review round for skin-only acceptance."],
+   [9,"artifacts/d071/s009/landscape/candidate-v004.png","v004","53d3a279760e87089bbba6cdb7e5378b4d3bd55476681e7515db9159a2db1ed6","skin-forehead-standing-rule-20261129","Vyomāsura’s skin reads copper-orange, with independent skin-only medians R−B 153 at the cheek and 155 at the upper arm."],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d071Residuals){
+   const fixture={daskam_id:71,plan_sha256:"e119780bebe09a17b3bc0ba9c47a39b50b913dca2845382448867d948f0ebad1",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,'Historical review material — not cleared for final publication. Captain-accepted residual per decision '+decision_id+': '+flaw+'.');
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp('Missing or stale visual inspection: 71\\/'+sloka+'\\/matte\\/'+version));
+  }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
    [2,'artifacts/d024/s002/landscape/candidate-v006.png','v006','c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668',"Hiraṇyakaśipu's skin reads copper-orange (R−B 160)"],
