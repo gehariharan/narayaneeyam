@@ -68,8 +68,8 @@ using the `CLOUDFLARE_API_TOKEN` environment secret. It downloads the release bu
 of the last successful deploy run, verifies its checksum, and runs
 `node review-site/scripts/upload.mjs --delta-from=<that bundle>`, which uploads only
 media keys that are absent from that bundle's `data.json` or whose `sha256` or byte
-size differ. Media keys are content-addressed, so unchanged keys are already in R2;
-existing bucket objects are never deleted. With no earlier successful deploy it
+size differ. Media keys are content-addressed, so keys a delta deploy already
+uploaded stay in R2; existing bucket objects are never deleted. With no earlier successful deploy it
 uploads every asset. A new dasakam needs no workflow edit: its keys are new, so
 they are in the delta.
 
@@ -77,6 +77,11 @@ If R2 is missing objects (for example after a failed or manual bucket change), o
 the last deploy's `review-bundle-<sha>` release has been deleted (the baseline
 download then fails), dispatch the workflow with the `full_upload` input to upload
 every asset: `gh workflow run deploy-review.yml --ref "review-bundle-$sha" -f full_upload=true`.
+
+Transition: the first deploy after delta uploads land must use `-f full_upload=true`.
+The earlier per-chapter workflow never uploaded the selected D004, D038 and D096
+derivatives, but its last bundle lists them, so a delta against it would skip them
+permanently.
 
 Build creates a standalone index and chapter HTML reviews under `artifacts/review-site/`
 and WebP derivatives from an explicit list of local images. Originals remain
