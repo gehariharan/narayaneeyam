@@ -76,9 +76,6 @@ jobs:
             node review-site/scripts/upload.mjs "--delta-from=$BASELINE_DIR"
           fi
 
-      - name: Upload D070 review candidates to R2
-        run: node review-site/scripts/upload.mjs --daskam=70
-
       - name: Apply review D1 migrations
         run: npx wrangler d1 migrations apply narayaneeyam-feedback --remote --config review-site/wrangler.jsonc
 

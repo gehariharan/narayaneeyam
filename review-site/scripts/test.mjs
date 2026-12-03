@@ -877,9 +877,10 @@ for(const row of full70.rows){
  const selected=selected70.rows.find(r=>r.n===row.n);assert.ok(selected);assert.ok(selected.candidate_status);
  const stanza=content70.stanzas.find(s=>s.n===row.n);assert.ok(stanza);
  assert.equal(row.commentary,stanza.commentary_en);
- assert.equal(row.commentarySource,`intake/D070/photo-captions.txt#${row.n}`);
- assert.equal(stanza.commentary_source,`intake/D070/photo-captions.txt#${row.n}`);
- assert.equal(selected.caption_source,`intake/D070/photo-captions.txt#${row.n}`);
+ const captionSource=row.n===9?'content/sources/d070/photo-captions.txt#9':`intake/D070/photo-captions.txt#${row.n}`;
+ assert.equal(row.commentarySource,captionSource);
+ assert.equal(stanza.commentary_source,captionSource);
+ assert.equal(selected.caption_source,captionSource);
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  for(const role of ['reference','matte'])assert.equal(provenance70.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
  const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);
