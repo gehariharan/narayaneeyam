@@ -1,0 +1,607 @@
+{
+  "schema_version": 1,
+  "daskam_id": 61,
+  "slug": "d061",
+  "chapter_label": "Dasakam 61 — Viprapatnyanugraham",
+  "review_status": "needs-review",
+  "continuity": {
+    "anchor_character": "krishna-vrindavan-youth",
+    "recurring_characters": [
+      "Krishna as the Vrindavan cowherd youth",
+      "young cowherd boys",
+      "Brahmin wives",
+      "Brahmin ritualists"
+    ],
+    "locations": [
+      "Vraja forest path",
+      "forest yajna site",
+      "Brahmin households"
+    ],
+    "narrative_arc": "Krishna sends hungry cowherd boys to sacrificial Brahmins, whose wives answer with food and devotion; Krishna blesses the women, returns them to the yajna, and the Brahmins recognize their error.",
+    "rendering_references": [
+      "artifacts/d001/s004/landscape/master.png",
+      "artifacts/d001/s008/landscape/master.png"
+    ],
+    "palette_arc": "Matte mineral ochre, warm cream, deep maroon, muted olive and deep indigo-blue Krishna; people have warm-brown skin.",
+    "reference_mapping": "Canonical count: ten stanzas, 61-1 through 61-10, as recorded in the existing Stotra Nidhi source record. The ten numbered photos each have an unpadded #N caption and map one-to-one to that same-numbered canonical stanza. Caption-to-verse checking is recorded per stanza: 1 adds Balarama and cattle; 3 omits the boys' request; 4 only partly depicts the return; 5 omits the boys' request and food; 7 substitutes a flute portrait for the arm-over-friend moment; 8 substitutes a reclining devotional pose for the restrained wife's meditation; 9 adds bodily desire/abandoned-home phrasing beyond the Sanskrit and its photo omits the return; 10 photo depicts food offering rather than Brahmin praise. Captions 2 and 6 align. There are no second pictures, no caption gaps and no missing canonical stanzas. The four nostanza photos are uncaptioned: nostanza-01 and nostanza-02 are Tamil scripture pages, nostanza-03 is another Tamil text page, and nostanza-04 is a photograph of a Tamil devotional book/song page; none is a scene reference and all remain unmapped. Raw intake file hashes are in content/sources/d061/intake-copy-manifest.json.",
+    "unmapped_references": [
+      {
+        "path": "intake/D061/nostanza-01.jpg",
+        "reason": "Tamil scripture text page with multiple stanza text; not a scene picture."
+      },
+      {
+        "path": "intake/D061/nostanza-02.jpg",
+        "reason": "Tamil scripture text page with multiple stanza text; not a scene picture."
+      },
+      {
+        "path": "intake/D061/nostanza-03.jpg",
+        "reason": "Tamil scripture text page with multiple stanza text; not a scene picture."
+      },
+      {
+        "path": "intake/D061/nostanza-04.jpg",
+        "reason": "Tamil devotional book/song page with no stanza-number caption; not a scene picture."
+      }
+    ],
+    "missing_photos": [],
+    "second_pictures": [],
+    "generation_reference_policy": "Maximum five ordered ImageGen references per call. For all scenes with human skin, place the D049 warm-brown anchor first. If Krishna appears, follow with the stanza photo, D001 S004, and D066 S002/S010 identity references; D001 S008 remains a textual style anchor. For stanza 3, where Krishna is absent, use the mapped photo and D001 S004/S008 after D049.",
+    "series_bible_ref": "art/bible/series-amendment-v001.json"
+  },
+  "character_bible_refs": [
+    "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+    "art/bible/characters/d057-vraja-boys/character.json",
+    "art/bible/characters/brahmins/character.json",
+    "art/bible/characters/gopikas/character.json"
+  ],
+  "series_bible_ref": "art/bible/series-amendment-v001.json",
+  "character_bible_bindings": {
+    "krishna-vrindavan-youth": "art/bible/characters/krishna-vrindavan-youth/character-v002.json"
+  },
+  "stanzas": [
+    {
+      "n": 1,
+      "concept_id": "d061-s001",
+      "characters": [
+        "krishna-vrindavan-youth",
+        "d057-vraja-boys"
+      ],
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Krishna walks with a small, distinct group of young cowherd boys through a Vraja forest path, farther from Vrindavan; quiet woodland and open pasture mark the journey.",
+          "Compose an independent full-bleed native 16:9 landscape with safe margins around faces, hands and feet; the Facebook photo is story context only, not a style or pose template."
+        ],
+        "composition": "Krishna walks with a small, distinct group of cowherd boys through a Vraja forest path, farther from Vrindavan; quiet woodland and open pasture mark the journey.",
+        "tone": "Warm, restrained devotional narrative; calm expressions, distinct people and clear connected anatomy.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative outer border.",
+          "No glossy skin, photorealism, reflective metallic gold, cinematic illumination, light beams, rays or shafts.",
+          "Human skin must visibly read as warm brown; target skin-only patch median R−B 110–130, with orange/copper appearance or values above about 145 treated as a defect. Krishna skin is deep matte indigo-blue with blue-minus-red at least 40.",
+          "Krishna is a youthful cowherd with ordinary two-arm, two-leg anatomy, one face, yellow dhoti, muted red-orange shawl, long dark curls, one simple low gold band and one upright peacock feather; his forehead may be bare or carry only a small traditional U-shaped namam. Any other mark is a defect.",
+          "No extra, fused, detached or duplicated people or limbs. Clearly visible open hands have a thumb and four fingers; show feet only where toe counts remain clear.",
+          "No copy of reference poses, framing, ornamental marks, style rendering or details that conflict with the verse or the bound character contracts."
+        ]
+      },
+      "alt": "Krishna and the cowherd boys move together along a forest path away from Vrindavan.",
+      "reference_paths": [
+        "artifacts/d061/references/shared/d049-s009-landscape-candidate-v009.png",
+        "intake/D061/001.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d061/references/shared/d066-s002-candidate-v004.png",
+        "artifacts/d061/references/shared/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered ImageGen references: D049 warm-brown anchor first; stanza-numbered Facebook photo for story/cast context only; D001 S004 for matte rendering; D066 S002 and S010 for Krishna identity only. The five-reference cap leaves D001 S008 as a textual style anchor. Recompose the canonical scene and do not copy reference framing or mismatched details.",
+      "caption_anchor": "intake/D061/photo-captions.txt#1",
+      "canonical_alignment": "The verse says Krishna went into the forest with cowherd groups. Caption #1 adds Balarama and cows; the photo shows Krishna, Balarama, cows and gopas. Balarama and cows are contextual caption additions, not required by the verse, so this composition omits them.",
+      "reference_assessment": "The primary photo is numbered #1 and broadly fits the forest journey, but includes Balarama and prominent cattle beyond the canonical wording.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Create an independent full 16:9 landscape composition at the highest available native resolution; never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d061/s001/landscape/candidate-v002.png",
+          "prompt_path": "artifacts/d061/s001/landscape/edit-prompt-v001.txt",
+          "provenance_path": "artifacts/d061/s001/landscape/native-return-v002.json",
+          "arguments_path": "artifacts/d061/s001/landscape/arguments-edit-v001.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait production paused",
+          "composition_override": "Do not generate portrait in this batch."
+        }
+      }
+    },
+    {
+      "n": 2,
+      "concept_id": "d061-s002",
+      "characters": [
+        "krishna-vrindavan-youth",
+        "d057-vraja-boys",
+        "brahmins"
+      ],
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "In a forest clearing, tired and thirsty young cowherd boys gather around Krishna; he calmly points them toward a nearby sacrificial fire and the learned Brahmins beyond it.",
+          "Compose an independent full-bleed native 16:9 landscape with safe margins around faces, hands and feet; the Facebook photo is story context only, not a style or pose template."
+        ],
+        "composition": "In a forest clearing, tired and thirsty cowherd boys gather around Krishna; he calmly points them toward a nearby sacrificial fire and the learned Brahmins beyond it.",
+        "tone": "Warm, restrained devotional narrative; calm expressions, distinct people and clear connected anatomy.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative outer border.",
+          "No glossy skin, photorealism, reflective metallic gold, cinematic illumination, light beams, rays or shafts.",
+          "Human skin must visibly read as warm brown; target skin-only patch median R−B 110–130, with orange/copper appearance or values above about 145 treated as a defect. Krishna skin is deep matte indigo-blue with blue-minus-red at least 40.",
+          "Krishna is a youthful cowherd with ordinary two-arm, two-leg anatomy, one face, yellow dhoti, muted red-orange shawl, long dark curls, one simple low gold band and one upright peacock feather; his forehead may be bare or carry only a small traditional U-shaped namam. Any other mark is a defect.",
+          "No extra, fused, detached or duplicated people or limbs. Clearly visible open hands have a thumb and four fingers; show feet only where toe counts remain clear.",
+          "No copy of reference poses, framing, ornamental marks, style rendering or details that conflict with the verse or the bound character contracts."
+        ]
+      },
+      "alt": "Hungry, thirsty cowherd boys listen as Krishna directs them toward the nearby sacrificial Brahmins.",
+      "reference_paths": [
+        "artifacts/d061/references/shared/d049-s009-landscape-candidate-v009.png",
+        "intake/D061/002.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d061/references/shared/d066-s002-candidate-v004.png",
+        "artifacts/d061/references/shared/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered ImageGen references: D049 warm-brown anchor first; stanza-numbered Facebook photo for story/cast context only; D001 S004 for matte rendering; D066 S002 and S010 for Krishna identity only. The five-reference cap leaves D001 S008 as a textual style anchor. Recompose the canonical scene and do not copy reference framing or mismatched details.",
+      "caption_anchor": "intake/D061/photo-captions.txt#2",
+      "canonical_alignment": "Verse 2 says Krishna sees the young group hungry and thirsty and sends them to nearby Brahmins performing a sacrifice to beg for food. The #2 caption matches. The photo shows Krishna and boys near a wooded waterside, but its water reflection and exact grouping are not binding.",
+      "reference_assessment": "Caption #2 aligns with the verse; its primary photo supplies a forest-and-water setting but does not clearly show the hunger, thirst or sending action.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Create an independent full 16:9 landscape composition at the highest available native resolution; never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d061/s002/landscape/candidate-v002.png",
+          "prompt_path": "artifacts/d061/s002/landscape/edit-prompt-v001.txt",
+          "provenance_path": "artifacts/d061/s002/landscape/native-return-v002.json",
+          "arguments_path": "artifacts/d061/s002/landscape/arguments-edit-v001.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait production paused",
+          "composition_override": "Do not generate portrait in this batch."
+        }
+      }
+    },
+    {
+      "n": 3,
+      "concept_id": "d061-s003",
+      "characters": [
+        "d057-vraja-boys",
+        "brahmins"
+      ],
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "At a modest forest yajna, two young cowherd boys politely ask distinct Brahmin priests for food in Krishna's name; the priests remain absorbed in ritual and do not answer.",
+          "Compose an independent full-bleed native 16:9 landscape with safe margins around faces, hands and feet; the Facebook photo is story context only, not a style or pose template."
+        ],
+        "composition": "At a modest forest yajna, two cowherd boys politely ask distinct Brahmin priests for food in Krishna's name; the priests remain absorbed in ritual and do not answer.",
+        "tone": "Warm, restrained devotional narrative; calm expressions, distinct people and clear connected anatomy.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative outer border.",
+          "No glossy skin, photorealism, reflective metallic gold, cinematic illumination, light beams, rays or shafts.",
+          "Human skin must visibly read as warm brown; target skin-only patch median R−B 110–130, with orange/copper appearance or values above about 145 treated as a defect. Krishna skin is deep matte indigo-blue with blue-minus-red at least 40.",
+          "No extra, fused, detached or duplicated people or limbs. Clearly visible open hands have a thumb and four fingers; show feet only where toe counts remain clear.",
+          "No copy of reference poses, framing, ornamental marks, style rendering or details that conflict with the verse or the bound character contracts."
+        ]
+      },
+      "alt": "Two cowherd messengers address focused Brahmin priests beside a small sacrificial fire; the priests do not respond.",
+      "reference_paths": [
+        "artifacts/d061/references/shared/d049-s009-landscape-candidate-v009.png",
+        "intake/D061/003.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Ordered ImageGen references: D049 warm-brown anchor first; photo 003 for story context only; D001 S004 and S008 for matte mural rendering. Krishna is not visible in stanza 3 and no Krishna identity image is included. Recompose the canonical request-and-refusal scene; do not copy reference framing.",
+      "caption_anchor": "intake/D061/photo-captions.txt#3",
+      "canonical_alignment": "Verse 3 says the boys state Krishna's name and ask for food, while learned Brahmins hear but ignore them. Caption #3 matches. The photo shows only the ritual priests and fire, not the boys' request or the rejection.",
+      "reference_assessment": "Caption #3 aligns. Photo 003 is a yajna scene but omits the boys and their unanswered request.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Create an independent full 16:9 landscape composition at the highest available native resolution; never crop or extend another image.",
+          "candidate_version": "v003",
+          "candidate_path": "artifacts/d061/s003/landscape/candidate-v003.png",
+          "prompt_path": "artifacts/d061/s003/landscape/edit-prompt-v001.txt",
+          "provenance_path": "artifacts/d061/s003/landscape/native-return-v003.json",
+          "arguments_path": "artifacts/d061/s003/landscape/arguments-edit-v001.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait production paused",
+          "composition_override": "Do not generate portrait in this batch."
+        }
+      }
+    },
+    {
+      "n": 4,
+      "concept_id": "d061-s004",
+      "characters": [
+        "krishna-vrindavan-youth",
+        "d057-vraja-boys"
+      ],
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "The young cowherd boys return to Krishna from the yajna grove with subdued, disappointed expressions; Krishna listens calmly among the trees.",
+          "Compose an independent full-bleed native 16:9 landscape with safe margins around faces, hands and feet; the Facebook photo is story context only, not a style or pose template."
+        ],
+        "composition": "The cowherd boys return to Krishna from the yajna grove with subdued, disappointed expressions; Krishna listens calmly among the trees.",
+        "tone": "Warm, restrained devotional narrative; calm expressions, distinct people and clear connected anatomy.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative outer border.",
+          "No glossy skin, photorealism, reflective metallic gold, cinematic illumination, light beams, rays or shafts.",
+          "Human skin must visibly read as warm brown; target skin-only patch median R−B 110–130, with orange/copper appearance or values above about 145 treated as a defect. Krishna skin is deep matte indigo-blue with blue-minus-red at least 40.",
+          "Krishna is a youthful cowherd with ordinary two-arm, two-leg anatomy, one face, yellow dhoti, muted red-orange shawl, long dark curls, one simple low gold band and one upright peacock feather; his forehead may be bare or carry only a small traditional U-shaped namam. Any other mark is a defect.",
+          "No extra, fused, detached or duplicated people or limbs. Clearly visible open hands have a thumb and four fingers; show feet only where toe counts remain clear.",
+          "No copy of reference poses, framing, ornamental marks, style rendering or details that conflict with the verse or the bound character contracts."
+        ]
+      },
+      "alt": "Disappointed cowherd boys return from the sacrificial grove to Krishna.",
+      "reference_paths": [
+        "artifacts/d061/references/shared/d049-s009-landscape-candidate-v009.png",
+        "intake/D061/004.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d061/references/shared/d066-s002-candidate-v004.png",
+        "artifacts/d061/references/shared/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered ImageGen references: D049 warm-brown anchor first; stanza-numbered Facebook photo for story/cast context only; D001 S004 for matte rendering; D066 S002 and S010 for Krishna identity only. The five-reference cap leaves D001 S008 as a textual style anchor. Recompose the canonical scene and do not copy reference framing or mismatched details.",
+      "caption_anchor": "intake/D061/photo-captions.txt#4",
+      "canonical_alignment": "Verse 4 explains that the boys return saddened after being disregarded and reflects that the Brahmins' lack of devotion made the refusal unsurprising. Caption #4 matches. The photo shows Krishna and boys beneath a tree with surrounding gopis and offerings, only partly matching the return.",
+      "reference_assessment": "Caption #4 matches the return and disappointment. Photo 004 is a broader Krishna gathering and does not clearly depict the boys returning from the priests.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Create an independent full 16:9 landscape composition at the highest available native resolution; never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d061/s004/landscape/candidate-v002.png",
+          "prompt_path": "artifacts/d061/s004/landscape/edit-prompt-v001.txt",
+          "provenance_path": "artifacts/d061/s004/landscape/native-return-v002.json",
+          "arguments_path": "artifacts/d061/s004/landscape/arguments-edit-v001.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait production paused",
+          "composition_override": "Do not generate portrait in this batch."
+        }
+      }
+    },
+    {
+      "n": 5,
+      "concept_id": "d061-s005",
+      "characters": [
+        "krishna-vrindavan-youth",
+        "d057-vraja-boys",
+        "gopikas"
+      ],
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Krishna smiles gently and sends the young cowherd boys to the Brahmin households to ask the women for food, confident in their compassion; show the boys approaching modest village homes where women listen.",
+          "Compose an independent full-bleed native 16:9 landscape with safe margins around faces, hands and feet; the Facebook photo is story context only, not a style or pose template."
+        ],
+        "composition": "Krishna smiles gently and sends the cowherd boys to the Brahmin households to ask the women for food, confident in their compassion; show the boys approaching modest village homes where women listen.",
+        "tone": "Warm, restrained devotional narrative; calm expressions, distinct people and clear connected anatomy.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative outer border.",
+          "No glossy skin, photorealism, reflective metallic gold, cinematic illumination, light beams, rays or shafts.",
+          "Human skin must visibly read as warm brown; target skin-only patch median R−B 110–130, with orange/copper appearance or values above about 145 treated as a defect. Krishna skin is deep matte indigo-blue with blue-minus-red at least 40.",
+          "Krishna is a youthful cowherd with ordinary two-arm, two-leg anatomy, one face, yellow dhoti, muted red-orange shawl, long dark curls, one simple low gold band and one upright peacock feather; his forehead may be bare or carry only a small traditional U-shaped namam. Any other mark is a defect.",
+          "No extra, fused, detached or duplicated people or limbs. Clearly visible open hands have a thumb and four fingers; show feet only where toe counts remain clear.",
+          "No copy of reference poses, framing, ornamental marks, style rendering or details that conflict with the verse or the bound character contracts."
+        ]
+      },
+      "alt": "Krishna directs the cowherd boys toward the Brahmin households, where compassionate women receive their request.",
+      "reference_paths": [
+        "artifacts/d061/references/shared/d049-s009-landscape-candidate-v009.png",
+        "intake/D061/005.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d061/references/shared/d066-s002-candidate-v004.png",
+        "artifacts/d061/references/shared/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered ImageGen references: D049 warm-brown anchor first; stanza-numbered Facebook photo for story/cast context only; D001 S004 for matte rendering; D066 S002 and S010 for Krishna identity only. The five-reference cap leaves D001 S008 as a textual style anchor. Recompose the canonical scene and do not copy reference framing or mismatched details.",
+      "caption_anchor": "intake/D061/photo-captions.txt#5",
+      "canonical_alignment": "Verse 5 says Krishna tells the boys to approach the household women, who will compassionately give food. Caption #5 matches. Photo 005 shows women carrying vessels, not the boys asking; it is context only.",
+      "reference_assessment": "Caption #5 aligns. The photo suggests village women carrying vessels, but does not show the request and does not clearly show food.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Create an independent full 16:9 landscape composition at the highest available native resolution; never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d061/s005/landscape/candidate-v002.png",
+          "prompt_path": "artifacts/d061/s005/landscape/edit-prompt-v001.txt",
+          "provenance_path": "artifacts/d061/s005/landscape/native-return-v002.json",
+          "arguments_path": "artifacts/d061/s005/landscape/arguments-edit-v001.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait production paused",
+          "composition_override": "Do not generate portrait in this batch."
+        }
+      }
+    },
+    {
+      "n": 6,
+      "concept_id": "d061-s006",
+      "characters": [
+        "krishna-vrindavan-youth",
+        "gopikas",
+        "brahmins"
+      ],
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Several distinct Brahmin wives, fully and modestly dressed, hurry through a forest path carrying covered dishes of four kinds of food after hearing Krishna's name; one or two husbands remain at the household edge trying to restrain them without force.",
+          "Compose an independent full-bleed native 16:9 landscape with safe margins around faces, hands and feet; the Facebook photo is story context only, not a style or pose template."
+        ],
+        "composition": "Several distinct Brahmin wives, fully and modestly dressed, hurry through a forest path carrying covered dishes of four kinds of food after hearing Krishna's name; one or two husbands remain at the household edge trying to restrain them without force.",
+        "tone": "Warm, restrained devotional narrative; calm expressions, distinct people and clear connected anatomy.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative outer border.",
+          "No glossy skin, photorealism, reflective metallic gold, cinematic illumination, light beams, rays or shafts.",
+          "Human skin must visibly read as warm brown; target skin-only patch median R−B 110–130, with orange/copper appearance or values above about 145 treated as a defect. Krishna skin is deep matte indigo-blue with blue-minus-red at least 40.",
+          "Krishna is a youthful cowherd with ordinary two-arm, two-leg anatomy, one face, yellow dhoti, muted red-orange shawl, long dark curls, one simple low gold band and one upright peacock feather; his forehead may be bare or carry only a small traditional U-shaped namam. Any other mark is a defect.",
+          "No extra, fused, detached or duplicated people or limbs. Clearly visible open hands have a thumb and four fingers; show feet only where toe counts remain clear.",
+          "No copy of reference poses, framing, ornamental marks, style rendering or details that conflict with the verse or the bound character contracts."
+        ]
+      },
+      "alt": "Brahmin wives carry food toward Krishna despite their husbands' objections.",
+      "reference_paths": [
+        "artifacts/d061/references/shared/d049-s009-landscape-candidate-v009.png",
+        "intake/D061/006.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d061/references/shared/d066-s002-candidate-v004.png",
+        "artifacts/d061/references/shared/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered ImageGen references: D049 warm-brown anchor first; stanza-numbered Facebook photo for story/cast context only; D001 S004 for matte rendering; D066 S002 and S010 for Krishna identity only. The five-reference cap leaves D001 S008 as a textual style anchor. Recompose the canonical scene and do not copy reference framing or mismatched details.",
+      "caption_anchor": "intake/D061/photo-captions.txt#6",
+      "canonical_alignment": "Verse 6 says the women, long eager to see Krishna, bring four kinds of food and come quickly despite being restrained by their own people. Caption #6 matches. Photo 006 shows women carrying offerings toward Krishna and broadly fits, though the exact four kinds are not specified visually.",
+      "reference_assessment": "Caption #6 aligns. Photo 006 shows a group carrying food toward Krishna; its number of dishes is not a canonical count.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Create an independent full 16:9 landscape composition at the highest available native resolution; never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d061/s006/landscape/candidate-v002.png",
+          "prompt_path": "artifacts/d061/s006/landscape/edit-prompt-v001.txt",
+          "provenance_path": "artifacts/d061/s006/landscape/native-return-v002.json",
+          "arguments_path": "artifacts/d061/s006/landscape/arguments-edit-v001.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait production paused",
+          "composition_override": "Do not generate portrait in this batch."
+        }
+      }
+    },
+    {
+      "n": 7,
+      "concept_id": "d061-s007",
+      "characters": [
+        "krishna-vrindavan-youth",
+        "d057-vraja-boys",
+        "gopikas"
+      ],
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "The Brahmin wives gaze at youthful Krishna, whose single peacock feather, loose curls, gently swinging earrings and bright eyes are visible; Krishna stands beside one distinct young cowherd friend with one arm resting naturally across that friend's shoulder.",
+          "Compose an independent full-bleed native 16:9 landscape with safe margins around faces, hands and feet; the Facebook photo is story context only, not a style or pose template."
+        ],
+        "composition": "The Brahmin wives gaze at youthful Krishna, whose single peacock feather, loose curls, gently swinging earrings and bright eyes are visible; Krishna stands beside one distinct cowherd friend with one arm resting naturally across that friend's shoulder.",
+        "tone": "Warm, restrained devotional narrative; calm expressions, distinct people and clear connected anatomy.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative outer border.",
+          "No glossy skin, photorealism, reflective metallic gold, cinematic illumination, light beams, rays or shafts.",
+          "Human skin must visibly read as warm brown; target skin-only patch median R−B 110–130, with orange/copper appearance or values above about 145 treated as a defect. Krishna skin is deep matte indigo-blue with blue-minus-red at least 40.",
+          "Krishna is a youthful cowherd with ordinary two-arm, two-leg anatomy, one face, yellow dhoti, muted red-orange shawl, long dark curls, one simple low gold band and one upright peacock feather; his forehead may be bare or carry only a small traditional U-shaped namam. Any other mark is a defect.",
+          "No extra, fused, detached or duplicated people or limbs. Clearly visible open hands have a thumb and four fingers; show feet only where toe counts remain clear.",
+          "No copy of reference poses, framing, ornamental marks, style rendering or details that conflict with the verse or the bound character contracts."
+        ]
+      },
+      "alt": "The Brahmin wives behold Krishna standing with one arm around a cowherd friend's shoulder.",
+      "reference_paths": [
+        "artifacts/d061/references/shared/d049-s009-landscape-candidate-v009.png",
+        "intake/D061/007.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d061/references/shared/d066-s002-candidate-v004.png",
+        "artifacts/d061/references/shared/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered ImageGen references: D049 warm-brown anchor first; stanza-numbered Facebook photo for story/cast context only; D001 S004 for matte rendering; D066 S002 and S010 for Krishna identity only. The five-reference cap leaves D001 S008 as a textual style anchor. Recompose the canonical scene and do not copy reference framing or mismatched details.",
+      "caption_anchor": "intake/D061/photo-captions.txt#7",
+      "canonical_alignment": "Verse 7 describes Krishna's peacock feather, bright earrings and eyes, and his arm resting on a friend's shoulder. Caption #7 aligns. Photo 007 is a close portrait of Krishna playing a flute; it omits the friend and shoulder gesture and includes an elaborate forehead mark/headwear absent from the binding character contract.",
+      "reference_assessment": "Caption #7 aligns. Photo 007 does not depict the canonical friend-and-shoulder moment; its flute pose, ornate crown and forehead mark are not to be copied.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Create an independent full 16:9 landscape composition at the highest available native resolution; never crop or extend another image.",
+          "candidate_version": "v004",
+          "candidate_path": "artifacts/d061/s007/landscape/candidate-v004.png",
+          "prompt_path": "artifacts/d061/s007/landscape/edit-prompt-v003.txt",
+          "provenance_path": "artifacts/d061/s007/landscape/native-return-v004.json",
+          "arguments_path": "artifacts/d061/s007/landscape/arguments-edit-v003.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait production paused",
+          "composition_override": "Do not generate portrait in this batch."
+        }
+      }
+    },
+    {
+      "n": 8,
+      "concept_id": "d061-s008",
+      "characters": [
+        "krishna-vrindavan-youth",
+        "gopikas",
+        "brahmins"
+      ],
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "At the threshold of a forest-side home, one Brahmin husband gently holds his wife's hand as she yearns to go to Krishna; with her other hand near her heart and eyes closed, she meditates on one serene Krishna seen inwardly as a small devotional vision, not as a second physical body.",
+          "Compose an independent full-bleed native 16:9 landscape with safe margins around faces, hands and feet; the Facebook photo is story context only, not a style or pose template."
+        ],
+        "composition": "At the threshold of a forest-side home, one Brahmin husband gently holds his wife's hand as she yearns to go to Krishna; with her other hand near her heart and eyes closed, she meditates on one serene Krishna seen inwardly as a small devotional vision, not as a second physical body.",
+        "tone": "Warm, restrained devotional narrative; calm expressions, distinct people and clear connected anatomy.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative outer border.",
+          "No glossy skin, photorealism, reflective metallic gold, cinematic illumination, light beams, rays or shafts.",
+          "Human skin must visibly read as warm brown; target skin-only patch median R−B 110–130, with orange/copper appearance or values above about 145 treated as a defect. Krishna skin is deep matte indigo-blue with blue-minus-red at least 40.",
+          "Krishna is a youthful cowherd with ordinary two-arm, two-leg anatomy, one face, yellow dhoti, muted red-orange shawl, long dark curls, one simple low gold band and one upright peacock feather; his forehead may be bare or carry only a small traditional U-shaped namam. Any other mark is a defect.",
+          "No extra, fused, detached or duplicated people or limbs. Clearly visible open hands have a thumb and four fingers; show feet only where toe counts remain clear.",
+          "No copy of reference poses, framing, ornamental marks, style rendering or details that conflict with the verse or the bound character contracts."
+        ]
+      },
+      "alt": "A wife held back by her husband turns inward in meditation on Krishna and attains liberation.",
+      "reference_paths": [
+        "artifacts/d061/references/shared/d049-s009-landscape-candidate-v009.png",
+        "intake/D061/008.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d061/references/shared/d066-s002-candidate-v004.png",
+        "artifacts/d061/references/shared/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered ImageGen references: D049 warm-brown anchor first; stanza-numbered Facebook photo for story/cast context only; D001 S004 for matte rendering; D066 S002 and S010 for Krishna identity only. The five-reference cap leaves D001 S008 as a textual style anchor. Recompose the canonical scene and do not copy reference framing or mismatched details.",
+      "caption_anchor": "intake/D061/photo-captions.txt#8",
+      "canonical_alignment": "Verse 8 says a wife eager to approach Krishna is held by her husband, then immediately meditates on Krishna and attains kaivalya. Caption #8 aligns. Photo 008 shows a woman reclining at Krishna's feet and does not depict the restraint, meditation or liberation; do not reproduce this pose.",
+      "reference_assessment": "Caption #8 aligns. Photo 008 is a reclining devotional image rather than the canonical held-hand meditation scene.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Create an independent full 16:9 landscape composition at the highest available native resolution; never crop or extend another image.",
+          "candidate_version": "v005",
+          "candidate_path": "artifacts/d061/s008/landscape/candidate-v005.png",
+          "prompt_path": "artifacts/d061/s008/landscape/edit-prompt-v003.txt",
+          "provenance_path": "artifacts/d061/s008/landscape/native-return-v005.json",
+          "arguments_path": "artifacts/d061/s008/landscape/arguments-edit-v003.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait production paused",
+          "composition_override": "Do not generate portrait in this batch."
+        }
+      }
+    },
+    {
+      "n": 9,
+      "concept_id": "d061-s009",
+      "characters": [
+        "krishna-vrindavan-youth",
+        "gopikas",
+        "brahmins"
+      ],
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Krishna accepts the women's food and blesses them, then gently directs them back toward the yajna household; their husbands wait in the distance, listening as Krishna asks them not to reproach their wives.",
+          "Compose an independent full-bleed native 16:9 landscape with safe margins around faces, hands and feet; the Facebook photo is story context only, not a style or pose template."
+        ],
+        "composition": "Krishna accepts the women's food and blesses them, then gently directs them back toward the yajna household; their husbands wait in the distance, listening as Krishna asks them not to reproach their wives.",
+        "tone": "Warm, restrained devotional narrative; calm expressions, distinct people and clear connected anatomy.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative outer border.",
+          "No glossy skin, photorealism, reflective metallic gold, cinematic illumination, light beams, rays or shafts.",
+          "Human skin must visibly read as warm brown; target skin-only patch median R−B 110–130, with orange/copper appearance or values above about 145 treated as a defect. Krishna skin is deep matte indigo-blue with blue-minus-red at least 40.",
+          "Krishna is a youthful cowherd with ordinary two-arm, two-leg anatomy, one face, yellow dhoti, muted red-orange shawl, long dark curls, one simple low gold band and one upright peacock feather; his forehead may be bare or carry only a small traditional U-shaped namam. Any other mark is a defect.",
+          "No extra, fused, detached or duplicated people or limbs. Clearly visible open hands have a thumb and four fingers; show feet only where toe counts remain clear.",
+          "No copy of reference poses, framing, ornamental marks, style rendering or details that conflict with the verse or the bound character contracts."
+        ]
+      },
+      "alt": "Krishna accepts the food, blesses the women and sends them back to the yajna with their husbands instructed not to blame them.",
+      "reference_paths": [
+        "artifacts/d061/references/shared/d049-s009-landscape-candidate-v009.png",
+        "intake/D061/009.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d061/references/shared/d066-s002-candidate-v004.png",
+        "artifacts/d061/references/shared/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered ImageGen references: D049 warm-brown anchor first; stanza-numbered Facebook photo for story/cast context only; D001 S004 for matte rendering; D066 S002 and S010 for Krishna identity only. The five-reference cap leaves D001 S008 as a textual style anchor. Recompose the canonical scene and do not copy reference framing or mismatched details.",
+      "caption_anchor": "intake/D061/photo-captions.txt#9",
+      "canonical_alignment": "Verse 9 says Krishna takes the food, blesses the women, sends them home for the yajna, and makes their husbands free of blame toward them. Caption #9 matches the main arc but adds that the women abandoned their homes and desired bodily union; neither addition overrides the canonical wording or will be depicted. Photo 009 shows offerings gathered around Krishna, not the return or instruction to the husbands.",
+      "reference_assessment": "Caption #9 aligns on food, blessing and return, but its bodily-desire and abandoned-home phrasing goes beyond the Sanskrit. Photo 009 shows the offering only, not the return or husband instruction.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Create an independent full 16:9 landscape composition at the highest available native resolution; never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d061/s009/landscape/candidate-v002.png",
+          "prompt_path": "artifacts/d061/s009/landscape/edit-prompt-v001.txt",
+          "provenance_path": "artifacts/d061/s009/landscape/native-return-v002.json",
+          "arguments_path": "artifacts/d061/s009/landscape/arguments-edit-v001.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait production paused",
+          "composition_override": "Do not generate portrait in this batch."
+        }
+      }
+    },
+    {
+      "n": 10,
+      "concept_id": "d061-s010",
+      "characters": [
+        "krishna-vrindavan-youth",
+        "brahmins",
+        "gopikas"
+      ],
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "A small group of distinct Brahmin elders and their wives, recognizing their error and the women’s devotion, bow in praise before serene Krishna beneath the forest trees; no written prayer, separate Bhattathiri figure, or extra deity form is shown.",
+          "Compose an independent full-bleed native 16:9 landscape with safe margins around faces, hands and feet; the Facebook photo is story context only, not a style or pose template."
+        ],
+        "composition": "A small group of distinct Brahmin elders and their wives, recognizing their error and the women’s devotion, bow in praise before serene Krishna beneath the forest trees; no written prayer, separate Bhattathiri figure, or extra deity form is shown.",
+        "tone": "Warm, restrained devotional narrative; calm expressions, distinct people and clear connected anatomy.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative outer border.",
+          "No glossy skin, photorealism, reflective metallic gold, cinematic illumination, light beams, rays or shafts.",
+          "Human skin must visibly read as warm brown; target skin-only patch median R−B 110–130, with orange/copper appearance or values above about 145 treated as a defect. Krishna skin is deep matte indigo-blue with blue-minus-red at least 40.",
+          "Krishna is a youthful cowherd with ordinary two-arm, two-leg anatomy, one face, yellow dhoti, muted red-orange shawl, long dark curls, one simple low gold band and one upright peacock feather; his forehead may be bare or carry only a small traditional U-shaped namam. Any other mark is a defect.",
+          "No extra, fused, detached or duplicated people or limbs. Clearly visible open hands have a thumb and four fingers; show feet only where toe counts remain clear.",
+          "No copy of reference poses, framing, ornamental marks, style rendering or details that conflict with the verse or the bound character contracts."
+        ]
+      },
+      "alt": "Brahmin elders recognize their error and praise Krishna while their wives stand quietly behind them.",
+      "reference_paths": [
+        "artifacts/d061/references/shared/d049-s009-landscape-candidate-v009.png",
+        "intake/D061/010.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d061/references/shared/d066-s002-candidate-v004.png",
+        "artifacts/d061/references/shared/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered ImageGen references: D049 warm-brown anchor first; stanza-numbered Facebook photo for story/cast context only; D001 S004 for matte rendering; D066 S002 and S010 for Krishna identity only. The five-reference cap leaves D001 S008 as a textual style anchor. Recompose the canonical scene and do not copy reference framing or mismatched details.",
+      "caption_anchor": "intake/D061/photo-captions.txt#10",
+      "canonical_alignment": "Verse 10 says the Brahmins discern their own failing, recognize devotion among the women and praise the awakened Lord; Bhattathiri's closing appeal is part of the stanza's devotional frame. Caption #10 matches the reflection and praise. Photo 010 shows women serving Krishna and cattle, not Brahmins praising him.",
+      "reference_assessment": "Caption #10 aligns with the Brahmins' realization and praise. Photo 010 depicts women offering food and cattle, a different moment; canonical praise governs the new composition.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Create an independent full 16:9 landscape composition at the highest available native resolution; never crop or extend another image.",
+          "candidate_version": "v002",
+          "candidate_path": "artifacts/d061/s010/landscape/candidate-v002.png",
+          "prompt_path": "artifacts/d061/s010/landscape/edit-prompt-v001.txt",
+          "provenance_path": "artifacts/d061/s010/landscape/native-return-v002.json",
+          "arguments_path": "artifacts/d061/s010/landscape/arguments-edit-v001.json"
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait production paused",
+          "composition_override": "Do not generate portrait in this batch."
+        }
+      }
+    }
+  ]
+}
