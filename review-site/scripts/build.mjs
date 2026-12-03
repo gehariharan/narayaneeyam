@@ -80,7 +80,7 @@ chapters.sort((a, b) => a.id - b.id);
 // Dasakams with content but no selected batch yet: awaiting-painting cards (see awaiting.mjs).
 const awaiting = [];
 for (const id of awaitingIds(await contentDasakams(root), batches)) awaiting.push(await awaitingChapter(root, id, { asset }));
-const dataset = { revision: crypto.createHash('sha256').update(JSON.stringify([chapters, awaiting])).digest('hex').slice(0, 16), chapters, awaiting, assets };
+const dataset = { revision: crypto.createHash('sha256').update(JSON.stringify([chapters, awaiting])).digest('hex').slice(0, 16), media_upload_strategy: 'delta-v1', chapters, awaiting, assets };
 await fs.writeFile(path.join(dest, 'data.json'), JSON.stringify(dataset));
 await fs.writeFile(path.join(dest, 'asset-provenance.json'), JSON.stringify(provenance, null, 2));
 await fs.writeFile(path.join(dest, 'index.html'), renderIndex(dataset, './', false));
