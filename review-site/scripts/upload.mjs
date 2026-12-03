@@ -1,6 +1,6 @@
 import { validateBundle } from '../image-review.mjs';
 import { validateAwaiting } from '../awaiting.mjs';
-import { computeMediaDelta } from './media-delta.mjs';
+import { computeMediaDelta, supportsMediaDelta } from './media-delta.mjs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
@@ -15,8 +15,9 @@ let deltaKeys=null;
 if(deltaArg){
  const baselineRoot=path.resolve(root,deltaArg.slice('--delta-from='.length));
  const previous=JSON.parse(await fs.readFile(path.join(baselineRoot,'data.json'),'utf8'));
- deltaKeys=new Set(computeMediaDelta(data.assets,previous.assets||{}));
- console.log(`Media delta: ${deltaKeys.size} of ${Object.keys(data.assets).length} assets need upload.`);
+ deltaKeys=new Set(computeMediaDelta(data.assets,previous.assets||{},previous));
+ const baselineMode=supportsMediaDelta(previous)?'delta-aware baseline':'baseline lacks delta marker; uploading every asset';
+ console.log(`Media delta: ${deltaKeys.size} of ${Object.keys(data.assets).length} assets need upload (${baselineMode}).`);
 }
 const chapterArg=process.argv.find(a=>a.startsWith('--daskam='));
 const chapterId=chapterArg?Number(chapterArg.split('=')[1]):null;
