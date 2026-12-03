@@ -303,7 +303,7 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// D002 S002-S006/S009/S010, D015, D016, D017, D018 S005/S008/S009, D019 S005/S007/S009/S010, D020 S001/S004, D021 S005/S012, D022 S002/S004/S006/S007/S009, D023 S001/S002/S004-S011, D024 S001/S002/S004/S008/S009, D025 S001/S002/S003/S006/S008/S010, D026 S001/S005/S009/S010, D030 S006 v015, D052, D055, D059 S001/S002/S005/S007/S010, D060 S003/S006/S011, D061 S001/S003/S005/S006/S008, D068 S009/S010, D069 S001/S004/S007/S008, D071 S002/S007/S008/S009, D094 S004 v005, and D001 S001/S002/S005/S006 include exact captain-accepted historical selections. The merged-main-plus-D060-plus-D001-plus-D026-plus-D061-plus-D059-plus-D068-plus-D069-plus-D071 build contains 164 historical selections.
+// D002 S002-S006/S009/S010, D015, D016, D017, D018 S005/S008/S009, D019 S005/S007/S009/S010, D020 S001/S004, D021 S005/S012, D022 S002/S004/S006/S007/S009, D023 S001/S002/S004-S011, D024 S001/S002/S004/S008/S009, D025 S001/S002/S003/S006/S008/S010, D026 S001/S005/S009/S010, D030 S006 v015, D052, D055, D059 S001/S002/S005/S007/S010, D060 S003/S006/S011, D061 S001/S003/S005/S006/S008, D068 S009/S010, D069 S001/S004/S007/S008, D071 S003/S004/S006/S009, D094 S004 v005, and D001 S001/S002/S005/S006 include exact captain-accepted historical selections. The merged-main-plus-D060-plus-D001-plus-D026-plus-D061-plus-D059-plus-D068-plus-D069-plus-D071 build contains 164 historical selections.
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,164);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-164);
 const d11=data.chapters.find(c=>c.id===11);
@@ -800,7 +800,7 @@ assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400)
 
 const full71=data.chapters.find(c=>c.id===71);assert.ok(full71);assert.deepEqual(full71.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content71=JSON.parse(await fs.readFile(new URL('../../content/daskams/d071.json',import.meta.url)));
-const selected71=JSON.parse(await fs.readFile(new URL('../../art/batches/d071-comparison-v002.json',import.meta.url)));
+const selected71=JSON.parse(await fs.readFile(new URL('../../art/batches/d071-comparison-v003.json',import.meta.url)));
 const provenance71=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected71.rows.length,10);assert.equal(selected71.review_status,'needs-review');assert.ok(full71.reviewNotice.toLowerCase().includes('unapproved'));
 for(const row of full71.rows){
@@ -810,8 +810,8 @@ for(const row of full71.rows){
  const selected=selected71.rows.find(r=>r.n===row.n);
  for(const role of ['reference','matte'])assert.equal(provenance71.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
  const matte=row.images.find(i=>i.role==='matte');
- assert.equal(matte.inspectionStatus,[2,7,8,9].includes(row.n)?'historical':'inspected');
- if([2,7,8,9].includes(row.n))assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));
+ assert.equal(matte.inspectionStatus,[3,4,6,9].includes(row.n)?'historical':'inspected');
+ if([3,4,6,9].includes(row.n))assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));
  else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
 }
 assert.equal((await feedback(req({...good,daskam:71,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
