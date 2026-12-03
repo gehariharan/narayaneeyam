@@ -749,9 +749,11 @@ assert.equal(selected68.rows.length,10);assert.equal(selected68.review_status,'n
 assert.equal(selected68.plan_sha256,createHash('sha256').update(plan68Bytes).digest('hex'));assert.equal(selected68.candidate_history.length,26);assert.deepEqual(sourceMap68.missing_stanzas,[]);assert.deepEqual(sourceMap68.unmapped,[]);assert.equal(sourceMap68.stanza_corrections[0].stanzas[0],8);
 assert.equal(selected68.rows.find(r=>r.n===8).reference.file,'intake/D068/010.jpg');assert.equal(selected68.rows.find(r=>r.n===10).reference.file,'intake/D068/010-2.jpg');
 for(const row of full68.rows){
- assert.equal(row.commentarySource,`intake/D068/photo-captions.txt#${row.n}`);
- const stanza=content68.stanzas.find(s=>s.n===row.n);assert.equal(row.commentary,stanza.commentary_en);assert.equal(stanza.commentary_source,`intake/D068/photo-captions.txt#${row.n}`);
+ const captionSource=row.n===8?'content/sources/d068/photo-captions.txt#8':`intake/D068/photo-captions.txt#${row.n}`;
+ assert.equal(row.commentarySource,captionSource);
+ const stanza=content68.stanzas.find(s=>s.n===row.n);assert.equal(row.commentary,stanza.commentary_en);assert.equal(stanza.commentary_source,captionSource);
  const selected=selected68.rows.find(r=>r.n===row.n);assert.ok(selected);
+ assert.equal(selected.caption_source,captionSource);
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  const expected=[selected.reference,selected.matte];
  for(const [index,item] of expected.entries()){const image=row.images[index];assert.equal(provenance68.find(p=>p.key===image.key).sourceHash,item.sha256);if(image.role==='alternate')assert.equal(image.version,item.version);}
