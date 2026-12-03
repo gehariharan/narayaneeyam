@@ -857,7 +857,17 @@ art approval.
 
 ## Dasakam 70
 
-D070 pairs one checksum-pinned landscape candidate with each canonical Stotra Nidhi stanza in `art/batches/d070-comparison-v003.json`; the frozen visual plan is `art/plans/d070.json`. The numbered Facebook caption in each source picture determines the mapping. Photo `005-2.jpg` maps to stanza 9 despite its download index and earlier caption label; the Facebook read-back correction and all source hashes are recorded in `content/sources/d070/reference-map.json`. The two `nostanza` pictures remain unmapped because all stanzas have numbered photos. Selected candidates and inspection notes are copied byte-exact beside the intake pictures as `mural-sNNN-landscape-vNNN.png`, with checksums in `content/sources/d070/comparison-copy-provenance-v001.json`. Producer reports are separate under `art/reviews/d070-s*-producer-review-v*.md`; S005 retains its disclosed toe-detail uncertainty. Independent exact-checksum reviews passed S006–S008 and S010. Review G found S001 v003 needs-fix for orange/copper skin (skin-only median R−B 142, 136 and 138) and three prominent women outside the stanza-1 planned cast; Firstmate directed no more repaints, so those deviations are labelled residuals. S002–S005 have accepted forehead-only residuals, and S009 has an accepted ornate-crown content residual; all are labelled historical in the comparison batch. The chapter remains unapproved, and portraits are paused. Upload only D070 review derivatives with `node review-site/scripts/upload.mjs --daskam=70` after independent review, release-bundle validation and deployment checks are complete.
+D070 is an unapproved reference-versus-candidate landscape comparison chapter.
+The [comparison batch](../art/batches/d070-comparison-v003.json) owns the selected
+versions, checksums, review status and residual disclosures; consult its
+`review_notice` and each row's `candidate_status` before reviewing. The
+[reference map](../content/sources/d070/reference-map.json) owns the photo-to-stanza
+mapping and stanza 9 correction. The
+[visual plan](../art/plans/d070.json) owns scene and character requirements.
+The [comparison-copy provenance](../content/sources/d070/comparison-copy-provenance-v001.json)
+records the initial v001 batch's intake copies, not the current selection.
+Follow [Build and publish](#build-and-publish) for publication. Publishing does
+not grant art approval.
 
 ## Dasakam 40
 
