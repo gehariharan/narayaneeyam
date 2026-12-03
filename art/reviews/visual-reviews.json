@@ -108609,6 +108609,74 @@
         }
       },
       "findings": []
+    },
+    {
+      "chapter": 71,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d071/s007/landscape/candidate-v007.png",
+      "version": "v007",
+      "sha256": "88ae89acb9494fbd0f215dc45c8f94375854120c6631824746450b946eee1078",
+      "reviewer": "Independent reviewer (D071 review F)",
+      "inspected_at": "2026-12-03T14:49:26Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Nārada and Krishna are distinct, coherent two-armed figures with natural connected limbs. No extra, missing, fused or duplicated body parts are visible; both faces are coherent.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d071.json",
+          "sha256": "e119780bebe09a17b3bc0ba9c47a39b50b913dca2845382448867d948f0ebad1"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d071-independent-review-f-v001.md",
+          "sha256": "bb5c7d1469eca38eaf6580ca91cfefcdc5f67aec97db48c96d44f7852a27e10d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Krishna’s open upturned hand shows five digits; his lap hand and visible foot each show five. Nārada’s joined prayer hands form a natural gesture and his visible foot shows five toes; no visible digit error."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Both figures have natural connected proportions and safe frame margins; no key extremity is cut off."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Nārada is calm and attentive; Krishna has a coherent youthful face with no malformed or duplicated features."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Only the two plan-required figures are present. No duplicated or fused body parts are visible; the veena remains distinct."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark appears in the full frame, ground, foliage or corners."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "The scene follows the planned quiet forest meeting and disclosed mismatch with the radiant four-armed deity in reference 007.jpg. Nārada’s skin-only sample has median R−B 120 and reads natural warm brown. Krishna remains deep matte blue with the permitted small U-shaped namam. No rays, beams, halo, extra divine figure or disallowed ornament is visible."
+        }
+      },
+      "findings": []
     }
   ]
 }
