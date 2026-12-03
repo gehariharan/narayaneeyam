@@ -8,11 +8,11 @@ import { validateSelections, reviewFor, sha256 } from '../image-review.mjs';
 const project = fileURLToPath(new URL('../../', import.meta.url));
 const batch = JSON.parse(await fs.readFile(path.join(project, 'art/batches/d059-comparison-v002.json')));
 const residuals = new Map([
-  [1, 'Right gopika forearm reads copper-orange (R−B 188)'],
+  [1, 'Central gopika forearm reads copper-orange (R−B 174)'],
   [2, 'Foreground gopika forearm reads copper-orange (R−B 162)'],
   [5, 'Left apsara has a forehead streak'],
   [7, 'Apsara arm reads copper-orange (R−B 192) and two non-U forehead marks remain'],
-  [10, 'Bhattathiri cheek/arm reads copper-orange (R−B 153/154) and vignette gopika cheeks read copper-orange (R−B 186–194)']
+  [10, 'Bhattathiri upper arm reads copper-orange (R−B 149)']
 ]);
 
 test('D059 publishes exact accepted residuals as historical and passing reviews as inspected', async () => {
