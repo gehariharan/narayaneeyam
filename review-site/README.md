@@ -849,7 +849,7 @@ not grant art approval.
 ## Dasakam 71
 
 D071 replaces its awaiting-painting page with a reference-versus-candidate
-comparison chapter. The [selected batch](../art/batches/d071-comparison-v005.json)
+comparison chapter. The [selected batch](../art/batches/d071-comparison-v006.json)
 owns the stanza mappings, selected versions, checksums, review status and residual
 disclosures; consult its `review_notice` and row labels before reviewing.
 Publication follows the review-only inspection rules above and does not grant
