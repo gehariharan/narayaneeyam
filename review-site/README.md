@@ -354,8 +354,9 @@ the exact bundle: the awaiting list is exactly the content dasakams without a se
 batch, every stanza is shown, and every image is a mapped reference photo's current
 derivative. The build, `review-site/scripts/test.mjs`, `package-release.mjs`,
 `upload.mjs` and `npm run art:review:validate -- --bundle` all run it next to
-`validateBundle`. The deploy workflow uploads these derivatives with
-`node review-site/scripts/upload.mjs --awaiting`.
+`validateBundle`. The deploy workflow uploads these derivatives with the rest of the
+media delta (see "Delta media uploads"); locally,
+`node review-site/scripts/upload.mjs --awaiting` uploads only them.
 
 When the dasakam's batch is selected, the next build shows it as a normal painted
 chapter; nothing else changes. A Text issue saved on an awaiting card stays in the
