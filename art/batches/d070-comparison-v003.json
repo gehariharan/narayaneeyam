@@ -2,9 +2,9 @@
   "schema_version": 1,
   "daskam_id": 70,
   "review_status": "needs-review",
-  "visual_review_status": "Independent C found S001–S005 forehead findings; S001 v003 is producer-reviewed and awaits exact-checksum independent review. Firstmate accepted those forehead-only residuals under skin-forehead-standing-rule-20261129. Independent F passed S006 v005 and S010 v006; producer differences remain in their producer reports. Independent F found ornate Deva crowns on S009 v005; Firstmate accepted that content detail under content-touchup-standing-rule-20261129. S007–S008 passed D. No candidate is approved.",
+  "visual_review_status": "Independent G found S001 v003 needs-fix for orange/copper human skin (skin-only median R−B 142, 136 and 138) and three prominent women outside the stanza-1 planned cast; Firstmate directed no more repaints and accepted these as labelled residuals. G saw no forehead mark on S001. Independent C found forehead-only defects on S002–S005, accepted under skin-forehead-standing-rule-20261129. Independent D passed S007–S008; independent F passed S006 v005 and S010 v006 and found ornate Deva crowns on S009 v005, accepted under content-touchup-standing-rule-20261129. Producer differences remain in their producer reports. No candidate is approved.",
   "description": "Ten D070 caption-mapped native landscape candidates paired with their Facebook reference photos for unapproved comparison.",
-  "review_notice": "Unapproved D070 reference-versus-candidate comparison for artwork review only. Caption #N maps each image to its own canonical stanza; the photos supply story context while canonical Sanskrit controls scene interpretation. Firstmate accepted the S001–S005 forehead-only residuals and S009 ornate Deva crowns for display under their recorded standing decisions; S001 v003 exact-checksum independent review remains pending. Publishing does not approve artwork. Portraits remain paused.",
+  "review_notice": "Unapproved D070 reference-versus-candidate comparison for artwork review only. Caption #N maps each image to its own canonical stanza; the photos supply story context while canonical Sanskrit controls scene interpretation. S001 has accepted skin-tone and cast residuals, S002–S005 have accepted forehead-only residuals, and S009 has an accepted ornate Deva-crown residual, all labelled in the comparison batch under their recorded standing decisions. Publishing does not approve artwork. Portraits remain paused.",
   "caption_mapping": "Caption #N maps to canonical stanza N based on each image’s own Facebook caption. Photo 005-2.jpg maps to stanza 9 despite the downloaded filename/index and earlier raw caption #5; Facebook reread verified #9. No stanza gaps, second pictures or usable nostanza images.",
   "source_mapping_sha256": "b82dd725dafb795b73709b7fed262c71c98dd6f4cb0d7ac0c9ab64b12fc6271b",
   "plan_sha256": "fd3d215d85f0eac1862d49a5d62ba3106baa297a4195bcd94197f0f68fb0af55",
@@ -30,7 +30,7 @@
       },
       "alternates": [],
       "caption_source": "intake/D070/photo-captions.txt#1",
-      "candidate_status": "Producer review of v003 found one faint dark fleck on the first foreground Gopika forehead at approximately x=1274,y=241; the two other Gopika foreheads appear clear. This is the best version after the final localized forehead edit and is accepted under skin-forehead-standing-rule-20261129. Exact-checksum independent review of v003 is pending; candidate remains unapproved.",
+      "candidate_status": "Independent review G found warm-brown human skin reads saturated orange/copper: median R−B 142 on Nanda’s chest, 136 on a cowherd forearm, and 138 on a cowherd face. It also records three prominent women although the stanza-1 plan lists Krishna, Nandagopan, Gopas and Sudarshana. Review G saw no forehead fleck. Firstmate directed no more repaints; these skin and cast deviations remain labelled residuals under content-touchup-standing-rule-20261129. Candidate remains unapproved.",
       "producer_review": {
         "file": "art/reviews/d070-s001-landscape-v003-producer-review-v001.md",
         "sha256": "500c0168c0f8276a2494be824a6722ebd51d4b6461213c6d0a4717e1ba1d31db",
@@ -40,7 +40,18 @@
         "candidate_file": "artifacts/d070/s001/landscape/candidate-v003.png",
         "version": "v003"
       },
-      "independent_review_status": "pending exact-checksum review of this selected v003; earlier C review applies only to v002."
+      "independent_review_status": "needs-fix on exact checksum; Firstmate directed no more repaints; residuals are listed in residual-manifest-v003.json.",
+      "independent_review": {
+        "type": "independent exact-checksum review",
+        "reviewer": "Independent reviewer (D070 review G)",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-03T15:09:35Z",
+        "report": "art/reviews/d070-independent-review-g-v001.md",
+        "report_sha256": "de01368e74089f25f7013e4f1be261826c80724513c9db7993642276893ca7ce",
+        "candidate_sha256": "9d1f2592cf2793956aedabfa0ab38c916debcd1fdea92918df05dd130097495f",
+        "plan_sha256": "fd3d215d85f0eac1862d49a5d62ba3106baa297a4195bcd94197f0f68fb0af55"
+      },
+      "residual_decision_id": "content-touchup-standing-rule-20261129"
     },
     {
       "n": 2,
@@ -72,7 +83,19 @@
         "candidate_sha256": "298b328720db9be5bdea8235b3cf5d5ebb2aa9a966ed0ca7ce4cd16f093c115a",
         "candidate_file": "artifacts/d070/s002/landscape/candidate-v005.png",
         "version": "v005"
-      }
+      },
+      "independent_review": {
+        "type": "independent exact-checksum review",
+        "reviewer": "Independent reviewer (D070 review C)",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-03T13:31:06Z",
+        "report": "art/reviews/d070-independent-review-c-v001.md",
+        "report_sha256": "970273ea566e48daf374db755d98c64ac9ba9a9cfd48a9d4e9fdda98a12b22b4",
+        "candidate_sha256": "298b328720db9be5bdea8235b3cf5d5ebb2aa9a966ed0ca7ce4cd16f093c115a",
+        "plan_sha256": "fd3d215d85f0eac1862d49a5d62ba3106baa297a4195bcd94197f0f68fb0af55"
+      },
+      "independent_review_status": "needs-fix on exact checksum; accepted as a labelled forehead residual under skin-forehead-standing-rule-20261129.",
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
     },
     {
       "n": 3,
@@ -104,7 +127,19 @@
         "candidate_sha256": "d0a63495e20ac21c63069128891a59b55a08741487625a09e25947ef4955c2f3",
         "candidate_file": "artifacts/d070/s003/landscape/candidate-v003.png",
         "version": "v003"
-      }
+      },
+      "independent_review": {
+        "type": "independent exact-checksum review",
+        "reviewer": "Independent reviewer (D070 review C)",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-03T13:31:09Z",
+        "report": "art/reviews/d070-independent-review-c-v001.md",
+        "report_sha256": "970273ea566e48daf374db755d98c64ac9ba9a9cfd48a9d4e9fdda98a12b22b4",
+        "candidate_sha256": "d0a63495e20ac21c63069128891a59b55a08741487625a09e25947ef4955c2f3",
+        "plan_sha256": "fd3d215d85f0eac1862d49a5d62ba3106baa297a4195bcd94197f0f68fb0af55"
+      },
+      "independent_review_status": "needs-fix on exact checksum; accepted as a labelled forehead residual under skin-forehead-standing-rule-20261129.",
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
     },
     {
       "n": 4,
@@ -136,7 +171,19 @@
         "candidate_sha256": "9961c7b6c6160bd8d6f95aa4bf8e1ea4339dd5716e640c07866752261779a2f1",
         "candidate_file": "artifacts/d070/s004/landscape/candidate-v003.png",
         "version": "v003"
-      }
+      },
+      "independent_review": {
+        "type": "independent exact-checksum review",
+        "reviewer": "Independent reviewer (D070 review C)",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-03T13:31:14Z",
+        "report": "art/reviews/d070-independent-review-c-v001.md",
+        "report_sha256": "970273ea566e48daf374db755d98c64ac9ba9a9cfd48a9d4e9fdda98a12b22b4",
+        "candidate_sha256": "9961c7b6c6160bd8d6f95aa4bf8e1ea4339dd5716e640c07866752261779a2f1",
+        "plan_sha256": "fd3d215d85f0eac1862d49a5d62ba3106baa297a4195bcd94197f0f68fb0af55"
+      },
+      "independent_review_status": "needs-fix on exact checksum; accepted as a labelled forehead residual under skin-forehead-standing-rule-20261129.",
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
     },
     {
       "n": 5,
@@ -168,7 +215,19 @@
         "candidate_sha256": "19464d03f0a53755cd8a68674bde886d1f2b2b357ca523f3605bbf0e7889f77c",
         "candidate_file": "artifacts/d070/s005/landscape/candidate-v002.png",
         "version": "v002"
-      }
+      },
+      "independent_review": {
+        "type": "independent exact-checksum review",
+        "reviewer": "Independent reviewer (D070 review C)",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-03T13:31:20Z",
+        "report": "art/reviews/d070-independent-review-c-v001.md",
+        "report_sha256": "970273ea566e48daf374db755d98c64ac9ba9a9cfd48a9d4e9fdda98a12b22b4",
+        "candidate_sha256": "19464d03f0a53755cd8a68674bde886d1f2b2b357ca523f3605bbf0e7889f77c",
+        "plan_sha256": "fd3d215d85f0eac1862d49a5d62ba3106baa297a4195bcd94197f0f68fb0af55"
+      },
+      "independent_review_status": "needs-fix on exact checksum; accepted as a labelled forehead residual under skin-forehead-standing-rule-20261129.",
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
     },
     {
       "n": 6,
@@ -243,7 +302,18 @@
         "candidate_sha256": "9b0112cdfcd3f49f4fa46a376387d66bd49d7a288b50e5b2978c99a5c1ac80f2",
         "candidate_file": "artifacts/d070/s007/landscape/candidate-v002.png",
         "version": "v002"
-      }
+      },
+      "independent_review": {
+        "type": "independent exact-checksum review",
+        "reviewer": "Independent reviewer (D070 review D)",
+        "outcome": "pass",
+        "inspected_at": "2026-12-03T13:27:23Z",
+        "report": "art/reviews/d070-independent-review-d-v001.md",
+        "report_sha256": "e6988f31c1775e6c8a13745817f155a7433fb36922b5b380b8b349aad9998d75",
+        "candidate_sha256": "9b0112cdfcd3f49f4fa46a376387d66bd49d7a288b50e5b2978c99a5c1ac80f2",
+        "plan_sha256": "fd3d215d85f0eac1862d49a5d62ba3106baa297a4195bcd94197f0f68fb0af55"
+      },
+      "independent_review_status": "passed exact checksum in independent review D; candidate remains unapproved."
     },
     {
       "n": 8,
@@ -275,7 +345,18 @@
         "candidate_sha256": "e3d0f6b620138106cebef784f29547bf6a9bda8369baf8f2c1d2f2ebb2493b4a",
         "candidate_file": "artifacts/d070/s008/landscape/candidate-v005.png",
         "version": "v005"
-      }
+      },
+      "independent_review": {
+        "type": "independent exact-checksum review",
+        "reviewer": "Independent reviewer (D070 review D)",
+        "outcome": "pass",
+        "inspected_at": "2026-12-03T13:27:31Z",
+        "report": "art/reviews/d070-independent-review-d-v001.md",
+        "report_sha256": "e6988f31c1775e6c8a13745817f155a7433fb36922b5b380b8b349aad9998d75",
+        "candidate_sha256": "e3d0f6b620138106cebef784f29547bf6a9bda8369baf8f2c1d2f2ebb2493b4a",
+        "plan_sha256": "fd3d215d85f0eac1862d49a5d62ba3106baa297a4195bcd94197f0f68fb0af55"
+      },
+      "independent_review_status": "passed exact checksum in independent review D; candidate remains unapproved."
     },
     {
       "n": 9,
