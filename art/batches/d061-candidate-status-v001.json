@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "daskam_id": 61,
-  "status": "producer-review-complete-pending-independent-exact-checksum-review",
+  "status": "independent-exact-checksum-reviews-complete-five-pass-five-captain-accepted-residuals-disclosed",
   "plan_sha256": "164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948",
   "reference_map_sha256": "02bf4967fc469af5409987b3f2da10317cd73381a851baa6a260f5c8d9f942bd",
   "skin_anchor": {
@@ -26,45 +26,62 @@
   "selected": [
     {
       "stanza": 1,
-      "version": "v002",
-      "candidate_path": "artifacts/d061/s001/landscape/candidate-v002.png",
-      "candidate_sha256": "92079a104061c20d7a6ae874d2f1bbb741eff105b76d31fa307668f533e4360c",
+      "version": "v004",
+      "candidate_path": "artifacts/d061/s001/landscape/candidate-v004.png",
+      "candidate_sha256": "c4eeb23d5d9a064600c1db0e1871eaf94dc390757eb0537692bf0dfb00e2eea9",
       "native_dimensions": "1672x941",
-      "prompt_path": "artifacts/d061/s001/landscape/edit-prompt-v001.txt",
-      "prompt_sha256": "f06ea70c9f0edfb1d6bb83e0f9a1b4fc1c677d6dff8d642c8255b18b106d8f77",
-      "arguments_path": "artifacts/d061/s001/landscape/arguments-edit-v001.json",
-      "arguments_sha256": "4f100306b0e798b0d1473286f01052fd20d5698657cef0a92b6c6772ad8c07b5",
-      "native_return_record": "artifacts/d061/s001/landscape/native-return-v002.json",
-      "native_return_record_sha256": "1cf98e63e0c3a96b5cf95fcbaa609029acf8ac2866da28113413382af62c6b35",
+      "prompt_path": "artifacts/d061/s001/landscape/edit-prompt-v002.txt",
+      "prompt_sha256": "e4929763f7359d3db19d5c51d9271695ffad3e109d1acc695ae05d03891a4a28",
+      "arguments_path": "artifacts/d061/s001/landscape/arguments-edit-v002.json",
+      "arguments_sha256": "8dd296e3d4d1c6d9a0c21a7a16139edef22e48c96e51884d534d10f18dbf4989",
+      "native_return_record": "artifacts/d061/s001/landscape/native-return-v004.json",
+      "native_return_record_sha256": "bbc1056811491baad714b9db53f1ea2823f5222381d80e0e942fdeb1e071313d",
       "producer_review": {
-        "file": "art/reviews/d061-s001-landscape-v002-producer.md",
-        "sha256": "9e01d5f73918dd7b42722f9516c4a2a7c7c5b8da34f368c71e644eb2586a5131",
-        "inspected_at": "2026-12-03T00:56:49.399Z",
-        "verdict": "pass"
+        "file": "art/reviews/d061-s001-landscape-v004-producer.md",
+        "sha256": "770e133f0f5f959c73ae0c9baa033f4a41d61a4f925dde34ba3bfa3b61feb9d3",
+        "inspected_at": "2026-12-03T02:16:04Z",
+        "verdict": "needs-fix"
       },
-      "independent_review": "pending",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer (D061 review C)",
+        "inspected_at": "2026-12-03T02:26:00Z",
+        "report": "art/reviews/d061-independent-review-c-v001.md",
+        "report_sha256": "6fa4a51c6c881978681b7690c81b4c3a53d33bf4dce36195539fd0b0d1a1723e",
+        "candidate_sha256": "c4eeb23d5d9a064600c1db0e1871eaf94dc390757eb0537692bf0dfb00e2eea9"
+      },
       "crop_evidence": [
         {
-          "path": "artifacts/d061/review-crops/s1-detail.png",
-          "sha256": "51ce0fed7dea07c90b9b4b59b14a5818e869a52341f0cc9658c87a24e958fbea"
+          "path": "artifacts/d061/review-crops/s1-v004-skin.png",
+          "sha256": "aba875e722630b95034f0e4fcd120fd176b1b4c1f661421d62ed137932ff21c0"
         },
         {
-          "path": "artifacts/d061/review-crops/s1-gesture.png",
-          "sha256": "596502c92b0465b5ae68a8caf6c6007e2439e24be362a491516be43ff303e81a"
+          "path": "artifacts/d061/review-crops/s1-v004-faces-detail.png",
+          "sha256": "a57de92c949f83be3badbf18d80733ffb4633543cfc8a61faa523279544b5bcb"
         },
         {
-          "path": "artifacts/d061/review-crops/s1-feet.png",
-          "sha256": "c8db73ca080e0fd9d3e6c0d8e337f90679ef054bf64ebb2e6834ac288cae1d4b"
+          "path": "artifacts/d061/review-crops/s1-v004-open-hands.png",
+          "sha256": "7ebcfa3a794ea59573934dbcc7016e566c4b0fb23c439d6cdab9375432152b37"
         },
         {
-          "path": "artifacts/d061/review-crops/s1-krishna-face.png",
-          "sha256": "199d4460f72b33e1eb4fa2b855ce20a0c3d42468b16d9704ad4528415f5002a6"
+          "path": "artifacts/d061/review-crops/s1-v004-feet.png",
+          "sha256": "d47e6e7c95c71ca69cb34dd3f3ad866e9442c073652bf10bfaec2e6f7b87a417"
         },
         {
-          "path": "artifacts/d061/review-crops/s1-low-hand.png",
-          "sha256": "3c059a852fbd39fb24bc07b2ae4d6cba69bc0736216291a0453ba6bb9e71ef48"
+          "path": "artifacts/d061/review-crops/s1-v004-krishna-forehead-detail.png",
+          "sha256": "36f2aa3fe4119cb1f1a759f7c0bfd793fff6f6871a1f231f61315158c3d36534"
         }
-      ]
+      ],
+      "independent_review_status": "review C needs-fix for orange/copper skin only; captain-accepted residual disclosed",
+      "selection_status": "review C needs-fix for orange/copper skin only; selected as captain-accepted residual under skin-forehead-standing-rule-20261129; unapproved",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948",
+        "file": "artifacts/d061/s001/landscape/candidate-v004.png",
+        "sha256": "c4eeb23d5d9a064600c1db0e1871eaf94dc390757eb0537692bf0dfb00e2eea9",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "The boys’ visibly orange/copper skin violates the warm-brown contract; independent skin-only patches measure R−B 149, 145 and 144."
+      }
     },
     {
       "stanza": 2,
@@ -84,7 +101,14 @@
         "inspected_at": "2026-12-03T00:57:02.774Z",
         "verdict": "pass"
       },
-      "independent_review": "pending",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer (D061 review A)",
+        "inspected_at": "2026-12-03T01:28:40Z",
+        "report": "art/reviews/d061-independent-review-a-v001.md",
+        "report_sha256": "11d4d58c8e6c6f04983559ca9299713809e15bdb42998efa33fe68b6cc26f884",
+        "candidate_sha256": "c7b9e986b3c253aacec8cb338775e4c5e5e851febe753c2b254fb751821519ea"
+      },
       "crop_evidence": [
         {
           "path": "artifacts/d061/review-crops/s2-people.png",
@@ -102,7 +126,8 @@
           "path": "artifacts/d061/review-crops/s2-rest-hand.png",
           "sha256": "79b04c5f92fdbaa29c05f714bbacad107a3ee11e7edcd22c4b94da146800dfe7"
         }
-      ]
+      ],
+      "independent_review_status": "review A pass"
     },
     {
       "stanza": 3,
@@ -122,7 +147,14 @@
         "inspected_at": "2026-12-03T00:57:13.825Z",
         "verdict": "pass"
       },
-      "independent_review": "pending",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer (D061 review A)",
+        "inspected_at": "2026-12-03T01:28:40Z",
+        "report": "art/reviews/d061-independent-review-a-v001.md",
+        "report_sha256": "11d4d58c8e6c6f04983559ca9299713809e15bdb42998efa33fe68b6cc26f884",
+        "candidate_sha256": "abdee1346d9c6eec42a6283b552a71a5f13e51ee6a41a5b770e651d03b7a090d"
+      },
       "crop_evidence": [
         {
           "path": "artifacts/d061/review-crops/s3-people.png",
@@ -136,7 +168,17 @@
           "path": "artifacts/d061/review-crops/s3-feet.png",
           "sha256": "5bbd6574299ff11e734deda30d18c064b9fb578dae424e1af18c45db71ccde7a"
         }
-      ]
+      ],
+      "independent_review_status": "Independent review A needs-fix; captain-accepted residual disclosed",
+      "selection_status": "captain-accepted residual under skin-forehead-standing-rule-20261129; disclosed; unapproved",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948",
+        "file": "artifacts/d061/s003/landscape/candidate-v003.png",
+        "sha256": "abdee1346d9c6eec42a6283b552a71a5f13e51ee6a41a5b770e651d03b7a090d",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "The central priest has three undeclared white horizontal tripundra strokes at approximately x=930–985, y=155–195."
+      }
     },
     {
       "stanza": 4,
@@ -156,7 +198,14 @@
         "inspected_at": "2026-12-03T00:57:22.637Z",
         "verdict": "pass"
       },
-      "independent_review": "pending",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer (D061 review A)",
+        "inspected_at": "2026-12-03T01:28:40Z",
+        "report": "art/reviews/d061-independent-review-a-v001.md",
+        "report_sha256": "11d4d58c8e6c6f04983559ca9299713809e15bdb42998efa33fe68b6cc26f884",
+        "candidate_sha256": "4bfcbc4810c402942a6b086cce23c27314eeecf724cfce6e725adccec910a1dd"
+      },
       "crop_evidence": [
         {
           "path": "artifacts/d061/review-crops/s4-detail.png",
@@ -174,7 +223,8 @@
           "path": "artifacts/d061/review-crops/s4-krishna-hands.png",
           "sha256": "7790431d18ad13f64bf3bb4b4404f3ad712f75e21ca557f0b668c1810507aed2"
         }
-      ]
+      ],
+      "independent_review_status": "review A pass"
     },
     {
       "stanza": 5,
@@ -194,7 +244,14 @@
         "inspected_at": "2026-12-03T00:57:31.020Z",
         "verdict": "pass"
       },
-      "independent_review": "pending",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer (D061 review A)",
+        "inspected_at": "2026-12-03T01:28:40Z",
+        "report": "art/reviews/d061-independent-review-a-v001.md",
+        "report_sha256": "11d4d58c8e6c6f04983559ca9299713809e15bdb42998efa33fe68b6cc26f884",
+        "candidate_sha256": "ed9d231cc87195659c74bd73066cc980a8ad392add7324abe4e1731093fd01cb"
+      },
       "crop_evidence": [
         {
           "path": "artifacts/d061/review-crops/s5-people.png",
@@ -216,49 +273,76 @@
           "path": "artifacts/d061/review-crops/s5-krishna-hands.png",
           "sha256": "f6bd38971982f56a5e9fc7d1931c2d49f6f038c811e5179fe63d8b87818cf4b7"
         }
-      ]
+      ],
+      "independent_review_status": "Independent review A needs-fix; captain-accepted residual disclosed",
+      "selection_status": "captain-accepted residual under skin-forehead-standing-rule-20261129; disclosed; unapproved",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948",
+        "file": "artifacts/d061/s005/landscape/candidate-v002.png",
+        "sha256": "ed9d231cc87195659c74bd73066cc980a8ad392add7324abe4e1731093fd01cb",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "A small dark bindi-like dot remains on the red-sari doorway gopika’s forehead at approximately x=1505–1530, y=155–190."
+      }
     },
     {
       "stanza": 6,
-      "version": "v002",
-      "candidate_path": "artifacts/d061/s006/landscape/candidate-v002.png",
-      "candidate_sha256": "5295aa7aa8054e65d4845c1f0e2ee3cdab4761e6edee867f2b122fa325118a22",
+      "version": "v004",
+      "candidate_path": "artifacts/d061/s006/landscape/candidate-v004.png",
+      "candidate_sha256": "bcfb2356204a2b6017ec0b0c314cdaa58bddfdd03a5416ba690930dc9577ac4c",
       "native_dimensions": "1672x941",
-      "prompt_path": "artifacts/d061/s006/landscape/edit-prompt-v001.txt",
-      "prompt_sha256": "06379e426c780570870bbab49f2d2890280d3d2a54fcd60fb6a61e449af699eb",
-      "arguments_path": "artifacts/d061/s006/landscape/arguments-edit-v001.json",
-      "arguments_sha256": "c037a3650314dbe9734e0c07c288b8c7af0ad15a18b47f30980e2cd5a23b8050",
-      "native_return_record": "artifacts/d061/s006/landscape/native-return-v002.json",
-      "native_return_record_sha256": "18aed95a5026203298a0745e9a2a4b92e6b28a8e56a815f1c97be9b976faac15",
+      "prompt_path": "artifacts/d061/s006/landscape/prompt-v004.txt",
+      "prompt_sha256": "1ccf923da8844c05454d179f1c9f168d0455e34e2abd208f9d452ddaeec00388",
+      "arguments_path": "artifacts/d061/s006/landscape/arguments-v004.json",
+      "arguments_sha256": "404fd32be69dacb2a776f5bbc3e95262a14f6a65f0ccc40d8d68b20481ecf44b",
+      "native_return_record": "artifacts/d061/s006/landscape/native-return-v004.json",
+      "native_return_record_sha256": "227554bae4bb61d845a8627740bd50ec36639206a9b734aa771975bd7f2291af",
       "producer_review": {
-        "file": "art/reviews/d061-s006-landscape-v002-producer.md",
-        "sha256": "05c8cecb6b2002e137ac0e4069ce03d28de09e16f8e84daca4818de171709754",
-        "inspected_at": "2026-12-03T00:57:43.962Z",
-        "verdict": "pass"
+        "file": "art/reviews/d061-s006-landscape-v004-producer.md",
+        "sha256": "3e8dde0b93c8e1c5c31c1f2755b8ae1c42096ba6583514584ab154a6c560f655",
+        "inspected_at": "2026-12-03T01:54:44Z",
+        "verdict": "needs-fix"
       },
-      "independent_review": "pending",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer (D061 review B)",
+        "inspected_at": "2026-12-03T02:04:33Z",
+        "report": "art/reviews/d061-independent-review-b-v001.md",
+        "report_sha256": "86d48acea85066e5ab2732435a4d04c92e6a3e2008b1a53962643f0b170e2b37",
+        "candidate_sha256": "bcfb2356204a2b6017ec0b0c314cdaa58bddfdd03a5416ba690930dc9577ac4c"
+      },
       "crop_evidence": [
         {
-          "path": "artifacts/d061/review-crops/s6-detail.png",
-          "sha256": "728200346cdd3047f18a14852359a428c6da00037aa8db0f8dcc754025009572"
+          "path": "artifacts/d061/review-crops/s6-v004-men.png",
+          "sha256": "e826fb1d46f6b201241cc1dc539e3bd2187b2a66566290d8cc3681529dfaa636"
         },
         {
-          "path": "artifacts/d061/review-crops/s6-gesture.png",
-          "sha256": "2abe79cc8452314f029d09012609cd800eb4a5a149a4d6a7dd8f8ea798c5b69a"
+          "path": "artifacts/d061/review-crops/s6-v004-women.png",
+          "sha256": "1e74870955065268a674f1a651a629860c52a169f67871b3a6bc14f2c3e15e99"
         },
         {
-          "path": "artifacts/d061/review-crops/s6-feet.png",
-          "sha256": "72394c352ba778f6ab17c29e3e38b783a64f9797ed32240fc0c4731a39121f00"
+          "path": "artifacts/d061/review-crops/s6-v004-krishna_head.png",
+          "sha256": "9d06b72671f019610f061fabf0dbc1115a940bb32bc28b9c65126541e16ac620"
         },
         {
-          "path": "artifacts/d061/review-crops/s6-restraint.png",
-          "sha256": "2a4ab565afb9b33bf323732275821e6c3378bce1aead621d318de793b89a6dda"
+          "path": "artifacts/d061/review-crops/s6-v004-hands.png",
+          "sha256": "1a05c8099b4a1363814bc937dd5088416a77e7a160faf1bce8e827ded630e9b1"
         },
         {
-          "path": "artifacts/d061/review-crops/s6-krishna-face.png",
-          "sha256": "eed0aabd1dd289af6923110cfc9c2857c5ed704780be71d41bcd057ff961a06d"
+          "path": "artifacts/d061/review-crops/s6-v004-feet.png",
+          "sha256": "c8d351febf366cf0d33f5ba1d89965e039a450610ee298890f7089c4e95008f4"
         }
-      ]
+      ],
+      "independent_review_status": "review B needs-fix for human skin only; captain-accepted residual disclosed",
+      "selection_status": "captain-accepted residual under skin-forehead-standing-rule-20261129; disclosed; unapproved",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948",
+        "file": "artifacts/d061/s006/landscape/candidate-v004.png",
+        "sha256": "bcfb2356204a2b6017ec0b0c314cdaa58bddfdd03a5416ba690930dc9577ac4c",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "Human skin remains visibly orange/copper: men measure R−B 146–147 and wives measure R−B 159–160."
+      }
     },
     {
       "stanza": 7,
@@ -278,7 +362,14 @@
         "inspected_at": "2026-12-03T00:53:45.148Z",
         "verdict": "pass"
       },
-      "independent_review": "pending",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer (D061 review A)",
+        "inspected_at": "2026-12-03T01:28:40Z",
+        "report": "art/reviews/d061-independent-review-a-v001.md",
+        "report_sha256": "11d4d58c8e6c6f04983559ca9299713809e15bdb42998efa33fe68b6cc26f884",
+        "candidate_sha256": "40c0e89524e592ae574c331bfb2aa48f68c451682f0e5e7e831ff639bf382a1e"
+      },
       "crop_evidence": [
         {
           "path": "artifacts/d061/review-crops/s7-v004-faces.png",
@@ -300,7 +391,8 @@
           "path": "artifacts/d061/review-crops/s7-v004-forehead.png",
           "sha256": "c123ba12aba092cbeb09e31aaa155433a8e2a07fa67a817f15294f35e630a7d4"
         }
-      ]
+      ],
+      "independent_review_status": "review A pass"
     },
     {
       "stanza": 8,
@@ -320,7 +412,14 @@
         "inspected_at": "2026-12-03T00:53:46.148Z",
         "verdict": "uncertain"
       },
-      "independent_review": "pending",
+      "independent_review": {
+        "outcome": "needs-fix",
+        "reviewer": "Independent reviewer (D061 review A)",
+        "inspected_at": "2026-12-03T01:28:40Z",
+        "report": "art/reviews/d061-independent-review-a-v001.md",
+        "report_sha256": "11d4d58c8e6c6f04983559ca9299713809e15bdb42998efa33fe68b6cc26f884",
+        "candidate_sha256": "82031fdabe7e8001fb387c5c28ecb52e7ea67575dac9b27e6982a88dc8ab02ae"
+      },
       "crop_evidence": [
         {
           "path": "artifacts/d061/review-crops/s8-v005-faces.png",
@@ -342,7 +441,17 @@
           "path": "artifacts/d061/review-crops/s8-v005-krishna.png",
           "sha256": "17b31d657a32e0b595e7a4a6ecccc4e45510da7adc9e77789491ad8d314c1402"
         }
-      ]
+      ],
+      "independent_review_status": "Independent review A needs-fix; captain-accepted residual disclosed",
+      "selection_status": "captain-accepted residual under skin-forehead-standing-rule-20261129; disclosed; unapproved",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948",
+        "file": "artifacts/d061/s008/landscape/candidate-v005.png",
+        "sha256": "82031fdabe7e8001fb387c5c28ecb52e7ea67575dac9b27e6982a88dc8ab02ae",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "The wife has an undeclared short orange forehead stroke at approximately x=745–780, y=235–270."
+      }
     },
     {
       "stanza": 9,
@@ -362,7 +471,14 @@
         "inspected_at": "2026-12-03T00:57:51.190Z",
         "verdict": "pass"
       },
-      "independent_review": "pending",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer (D061 review A)",
+        "inspected_at": "2026-12-03T01:28:40Z",
+        "report": "art/reviews/d061-independent-review-a-v001.md",
+        "report_sha256": "11d4d58c8e6c6f04983559ca9299713809e15bdb42998efa33fe68b6cc26f884",
+        "candidate_sha256": "402521dd868920d478af017b61d649b55d49e0c64253d91154715af434985a1c"
+      },
       "crop_evidence": [
         {
           "path": "artifacts/d061/review-crops/s9-people.png",
@@ -372,7 +488,8 @@
           "path": "artifacts/d061/review-crops/s9-gesture.png",
           "sha256": "febe49229f506bcbee36dd6e599b5c187e495b7852ded34d66a45faf1887b161"
         }
-      ]
+      ],
+      "independent_review_status": "review A pass"
     },
     {
       "stanza": 10,
@@ -392,7 +509,14 @@
         "inspected_at": "2026-12-03T00:58:00.324Z",
         "verdict": "pass"
       },
-      "independent_review": "pending",
+      "independent_review": {
+        "outcome": "pass",
+        "reviewer": "Independent reviewer (D061 review A)",
+        "inspected_at": "2026-12-03T01:28:40Z",
+        "report": "art/reviews/d061-independent-review-a-v001.md",
+        "report_sha256": "11d4d58c8e6c6f04983559ca9299713809e15bdb42998efa33fe68b6cc26f884",
+        "candidate_sha256": "8c78f86f90160f83b8c4dc4f41d95ee3aa3754fea34b43568b34e9ae74d4039b"
+      },
       "crop_evidence": [
         {
           "path": "artifacts/d061/review-crops/s10-detail.png",
@@ -410,13 +534,55 @@
           "path": "artifacts/d061/review-crops/s10-krishna-rest-hand.png",
           "sha256": "35d95223db25ff97c052708db956ed399259be0d8df37395d973535edebf3601"
         }
-      ]
+      ],
+      "independent_review_status": "review A pass"
     }
   ],
   "remaining_deviations": [
     {
-      "scope": "S008 joined-hand digit count",
-      "details": "Candidate v005 has husband-wife hand contact partly occluded; producer review is uncertain because a complete digit count cannot be confirmed. Candidate is not marked as producer pass; independent exact-checksum review is requested."
+      "scope": "S001 human skin",
+      "file": "artifacts/d061/s001/landscape/candidate-v004.png",
+      "sha256": "c4eeb23d5d9a064600c1db0e1871eaf94dc390757eb0537692bf0dfb00e2eea9",
+      "plan_sha256": "164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948",
+      "details": "The boys’ visibly orange/copper skin violates the warm-brown contract; independent skin-only patches measure R−B 149, 145 and 144.",
+      "decision_id": "skin-forehead-standing-rule-20261129",
+      "disposition": "captain-accepted for unapproved comparison; flaw disclosed"
+    },
+    {
+      "scope": "S003 priest forehead mark",
+      "file": "artifacts/d061/s003/landscape/candidate-v003.png",
+      "sha256": "abdee1346d9c6eec42a6283b552a71a5f13e51ee6a41a5b770e651d03b7a090d",
+      "plan_sha256": "164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948",
+      "details": "Independent review A found undeclared tripundra: three white horizontal strokes on central priest at approximately x930–985,y155–195.",
+      "decision_id": "skin-forehead-standing-rule-20261129",
+      "disposition": "captain-accepted for unapproved comparison; flaw disclosed"
+    },
+    {
+      "scope": "S005 gopika forehead mark",
+      "file": "artifacts/d061/s005/landscape/candidate-v002.png",
+      "sha256": "ed9d231cc87195659c74bd73066cc980a8ad392add7324abe4e1731093fd01cb",
+      "plan_sha256": "164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948",
+      "details": "Independent review A found a small dark bindi-like dot on the red-sari doorway gopika at approximately x1505–1530,y155–190; v003 edit introduced a conspicuous pale streak and was rejected.",
+      "decision_id": "skin-forehead-standing-rule-20261129",
+      "disposition": "captain-accepted for unapproved comparison; flaw disclosed"
+    },
+    {
+      "scope": "S006 human skin",
+      "file": "artifacts/d061/s006/landscape/candidate-v004.png",
+      "sha256": "bcfb2356204a2b6017ec0b0c314cdaa58bddfdd03a5416ba690930dc9577ac4c",
+      "plan_sha256": "164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948",
+      "details": "Men skin medians R−B 146–147 and wives 159–160 visibly read orange/copper; both men’s forehead stripes are absent in inspected v004; independent review requested for v004.",
+      "decision_id": "skin-forehead-standing-rule-20261129",
+      "disposition": "captain-accepted for unapproved comparison; flaw disclosed"
+    },
+    {
+      "scope": "S008 gopika forehead mark",
+      "file": "artifacts/d061/s008/landscape/candidate-v005.png",
+      "sha256": "82031fdabe7e8001fb387c5c28ecb52e7ea67575dac9b27e6982a88dc8ab02ae",
+      "plan_sha256": "164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948",
+      "details": "Independent review A found an undeclared short orange forehead stroke on the wife at approximately x745–780,y235–270; report confirms joined hands have five visible fingers.",
+      "decision_id": "skin-forehead-standing-rule-20261129",
+      "disposition": "captain-accepted for unapproved comparison; flaw disclosed"
     }
   ],
   "other_candidates": "All non-selected native versions and their prompt, argument, reference and return hashes are pinned in art/batches/d061-candidate-versions-v001.json. They are retained under artifacts/ and are not shown in the comparison chapter."
