@@ -5,10 +5,9 @@
 //
 // 1. Selects the dasakam's batch in review-site/selections.mjs (by default its highest
 //    art/batches/dNNN-comparison-vNNN.json; a newer batch replaces the one already selected).
-// 2. Adds the dasakam's chapter-scoped R2 upload step to .github/workflows/deploy-review.yml.
-// 3. Builds the review site and runs the existing checks: the build's selection and bundle
+// 2. Builds the review site and runs the existing checks: the build's selection and bundle
 //    validation, review-site/scripts/test.mjs, and `npm run art:review:validate -- --bundle`.
-//    If any fails, both edits are undone and nothing is left selected.
+//    If any fails, the selection edit is undone and nothing is left selected.
 // With its batch selected, the dasakam's awaiting-painting cards become the normal painted cards.
 // Committing, shipping, packaging and deploying stay manual (review-site/README.md).
 // It needs an asset-bearing checkout (intake and artifacts), like the build itself.
@@ -19,8 +18,6 @@ import { pathToFileURL } from 'node:url';
 
 const pad = n => String(n).padStart(3, '0');
 const SELECTIONS = 'review-site/selections.mjs';
-const WORKFLOW = '.github/workflows/deploy-review.yml';
-const WORKFLOW_ANCHOR = '      - name: Apply review D1 migrations\n';
 
 // The highest-versioned comparison batch for a dasakam among the art/batches file names.
 export function latestBatch(names, id) {
@@ -51,13 +48,6 @@ export function withSelection(source, file) {
   return source.replace(match[0], `export const selectionFiles = [${list}];`);
 }
 
-// The deploy workflow with a chapter-scoped R2 upload step for the dasakam, before the D1 migrations.
-export function withUploadStep(workflow, id) {
-  if (new RegExp(`node review-site/scripts/upload\\.mjs --daskam=${id}\\s*$`, 'm').test(workflow)) return workflow;
-  if (workflow.split(WORKFLOW_ANCHOR).length !== 2) throw new Error(`${WORKFLOW} has no single "Apply review D1 migrations" step`);
-  return workflow.replace(WORKFLOW_ANCHOR, `      - name: Upload D${pad(id)} review candidates to R2\n        run: node review-site/scripts/upload.mjs --daskam=${id}\n\n${WORKFLOW_ANCHOR}`);
-}
-
 function parse(argv) {
   const args = {};
   for (const arg of argv) {
@@ -81,23 +71,22 @@ async function main() {
   const batch = JSON.parse(await fs.readFile(path.join(root, 'art/batches', file), 'utf8'));
   if ((batch.daskam_id ?? batch.daskam) !== id || !Array.isArray(batch.rows) || !batch.rows.length) throw new Error(`art/batches/${file} is not a batch of rows for D${pad(id)}`);
 
-  const originals = { [SELECTIONS]: await fs.readFile(path.join(root, SELECTIONS), 'utf8'), [WORKFLOW]: await fs.readFile(path.join(root, WORKFLOW), 'utf8') };
-  const updated = { [SELECTIONS]: withSelection(originals[SELECTIONS], file), [WORKFLOW]: withUploadStep(originals[WORKFLOW], id) };
-  for (const [name, text] of Object.entries(updated)) if (text !== originals[name]) await fs.writeFile(path.join(root, name), text);
-  console.log(`${SELECTIONS}: ${updated[SELECTIONS] === originals[SELECTIONS] ? 'already selects' : 'now selects'} ${file}`);
-  console.log(`${WORKFLOW}: ${updated[WORKFLOW] === originals[WORKFLOW] ? 'already uploads' : 'now uploads'} ${d} review derivatives`);
+  const original = await fs.readFile(path.join(root, SELECTIONS), 'utf8');
+  const updated = withSelection(original, file);
+  if (updated !== original) await fs.writeFile(path.join(root, SELECTIONS), updated);
+  console.log(`${SELECTIONS}: ${updated === original ? 'already selects' : 'now selects'} ${file}`);
 
   const steps = [['review-site/scripts/build.mjs'], ['review-site/scripts/test.mjs'], ['scripts/validate-image-reviews.mjs', '--bundle']];
   for (const step of steps) {
     console.log(`\n$ node ${step.join(' ')}`);
     const result = spawnSync(process.execPath, step, { cwd: root, stdio: 'inherit' });
     if (result.status !== 0) {
-      for (const [name, text] of Object.entries(originals)) await fs.writeFile(path.join(root, name), text);
-      throw new Error(`node ${step.join(' ')} failed; ${SELECTIONS} and ${WORKFLOW} are restored, but artifacts/review-site now holds a stale bundle built with ${d} selected; rebuild it (node review-site/scripts/build.mjs) before packaging. Fix the batch or its review evidence, then run this again.`);
+      await fs.writeFile(path.join(root, SELECTIONS), original);
+      throw new Error(`node ${step.join(' ')} failed; ${SELECTIONS} is restored, but artifacts/review-site now holds a stale bundle built with ${d} selected; rebuild it (node review-site/scripts/build.mjs) before packaging. Fix the batch or its review evidence, then run this again.`);
     }
   }
   console.log(`\nD${pad(id)} is ready to ship with ${file}. Next (review-site/README.md, "Add a newly painted dasakam"):
-  1. Commit ${SELECTIONS} and ${WORKFLOW} with the batch and its review evidence, and ship them through no-mistakes.
+  1. Commit ${SELECTIONS} with the batch and its review evidence, and ship them through no-mistakes.
   2. On the landed commit, in an asset-bearing checkout: node review-site/scripts/build.mjs && node review-site/scripts/test.mjs && node review-site/scripts/package-release.mjs
   3. Release that bundle and dispatch the deploy workflow (gh release create review-bundle-<sha> …; gh workflow run deploy-review.yml --ref review-bundle-<sha>).`);
 }

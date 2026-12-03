@@ -8,7 +8,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { parse as parseYaml } from 'yaml';
 import { renderChapter, renderIndex } from '../review-site/views.mjs';
 import { awaitingIds, awaitingChapter, validateAwaiting, referenceLabel, vettedCommentary, commentaryGaps } from '../review-site/awaiting.mjs';
-import { latestBatch, withSelection, withUploadStep } from '../review-site/scripts/add-dasakam.mjs';
+import { latestBatch, withSelection } from '../review-site/scripts/add-dasakam.mjs';
 import { selectionFiles } from '../review-site/selections.mjs';
 
 // A dasakam with content but no selected batch shows as awaiting-painting cards: reference photos,
@@ -300,7 +300,7 @@ test('awaiting validation refuses paintings, stale sources, stale derivatives an
   await assert.rejects(awaitingChapter(root, 15, made), /needs an intake\/D015\/ path/);
 });
 
-test('review:add-dasakam selects the batch in dasakam order and adds its upload step once', () => {
+test('review:add-dasakam selects the batch in dasakam order', () => {
   assert.equal(latestBatch(['d015-comparison-v001.json', 'd015-comparison-v012.json', 'd015-comparison-v002.json', 'd016-comparison-v099.json', 'd015-candidate-versions-v020.json'], 15), 'd015-comparison-v012.json');
   assert.equal(latestBatch(['d016-comparison-v001.json'], 15), null);
   const source = "import fs from 'node:fs/promises';\nexport const selectionFiles = [\n  'd001-comparison-v001.json', 'd014-comparison-v001.json', 'd027-comparison-v001.json', 'd100-comparison-v001.json'\n];\nexport async function loadSelections() {}\n";
@@ -313,35 +313,20 @@ test('review:add-dasakam selects the batch in dasakam order and adds its upload 
   assert.equal(withSelection(source, 'd027-comparison-v001.json'), source);
   assert.throws(() => withSelection(source.replace("'d001-comparison-v001.json'", "`d001`"), 'd015-comparison-v001.json'), /something other than quoted file names/);
   assert.throws(() => withSelection(source, '../d015.json'), /Not a batch file name/);
-  const workflow = "      - name: Upload D100 review candidates to R2\n        run: node review-site/scripts/upload.mjs --daskam=100\n\n      - name: Apply review D1 migrations\n        run: npx wrangler d1 migrations apply\n";
-  const added = withUploadStep(workflow, 15);
-  assert.ok(added.includes('      - name: Upload D015 review candidates to R2\n        run: node review-site/scripts/upload.mjs --daskam=15\n\n      - name: Apply review D1 migrations\n'));
-  assert.equal(withUploadStep(added, 15), added);
-  assert.equal(withUploadStep(workflow, 100), workflow);
-  // --daskam=1 is not the --daskam=100 step.
-  assert.ok(withUploadStep(workflow, 1).includes('upload.mjs --daskam=1\n'));
 });
 
-test('the real selections list, workflow and package script accept the add-dasakam edits', async () => {
+test('the real selections list and package script accept add-dasakam, and the workflow uploads media once before migrations', async () => {
   const selections = await fs.readFile(new URL('../review-site/selections.mjs', import.meta.url), 'utf8');
   const workflow = await fs.readFile(new URL('../.github/workflows/deploy-review.yml', import.meta.url), 'utf8');
-  const deploySteps = text => Object.values(parseYaml(text).jobs).flatMap(job => job.steps ?? []);
-  const runsBeforeMigrations = (text, run) => {
-    const steps = deploySteps(text);
-    const at = steps.findIndex(step => step.run === run);
-    const migrations = steps.findIndex(step => step.name === 'Apply review D1 migrations');
-    return at !== -1 && migrations !== -1 && at < migrations;
-  };
-  const upload = id => `node review-site/scripts/upload.mjs --daskam=${id}`;
-  const runs = new Set(deploySteps(workflow).map(step => step.run));
+  const steps = Object.values(parseYaml(workflow).jobs).flatMap(job => job.steps ?? []);
+  const uploads = steps.map((step, at) => [step, at]).filter(([step]) => /review-site\/scripts\/upload\.mjs/.test(step.run ?? ''));
+  const migrations = steps.findIndex(step => step.name === 'Apply review D1 migrations');
+  assert.equal(uploads.length, 1);
+  assert.ok(migrations !== -1 && uploads[0][1] < migrations);
+  assert.ok(!/--daskam=|--awaiting/.test(uploads[0][0].run));
   const id = Array.from({ length: 100 }, (_, i) => i + 1)
-    .find(n => !runs.has(upload(n)) && !selectionFiles.some(name => name.startsWith(`d${String(n).padStart(3, '0')}-`)));
-  assert.ok(runsBeforeMigrations(workflow, 'node review-site/scripts/upload.mjs --awaiting'));
-  if (id !== undefined) {
-    const batch = `d${String(id).padStart(3, '0')}-comparison-v001.json`;
-    assert.notEqual(withSelection(selections, batch), selections);
-    assert.ok(runsBeforeMigrations(withUploadStep(workflow, id), upload(id)));
-  }
+    .find(n => !selectionFiles.some(name => name.startsWith(`d${String(n).padStart(3, '0')}-`)));
+  if (id !== undefined) assert.notEqual(withSelection(selections, `d${String(id).padStart(3, '0')}-comparison-v001.json`), selections);
   const pkg = JSON.parse(await fs.readFile(new URL('../package.json', import.meta.url), 'utf8'));
   assert.equal(pkg.scripts['review:add-dasakam'], 'node review-site/scripts/add-dasakam.mjs');
 });
