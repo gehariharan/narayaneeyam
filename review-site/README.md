@@ -849,11 +849,13 @@ not grant art approval.
 ## Dasakam 71
 
 D071 replaces its awaiting-painting page with a reference-versus-candidate
-comparison chapter. The [selected batch](../art/batches/d071-comparison-v005.json)
-owns the stanza mappings, selected versions, checksums, review status and residual
-disclosures; consult its `review_notice` and row labels before reviewing.
-Publication follows the review-only inspection rules above and does not grant
-art approval.
+comparison chapter. The [selected batch](../art/batches/d071-comparison-v006.json)
+owns the stanza mappings, selected versions, checksums and review disclosures.
+On the chapter page, open Studio details for the review notice and each stanza’s
+Studio details for its candidate label and inspection status. For the full
+residual disclosures, see `review_notice` and `matte.label` in the selected
+batch. Follow the review-only inspection rules above when publishing. The
+candidates remain unapproved.
 
 ## Dasakam 70
 
