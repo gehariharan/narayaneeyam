@@ -2,9 +2,9 @@
   "schema_version": 1,
   "daskam_id": 68,
   "description": "Ten mapped D068 native landscape candidates pinned to Facebook scene references, versions and checksums for unapproved comparison.",
-  "review_notice": "Unapproved landscape candidates for comparison only. Independent exact-checksum review-b passed S001–S004 and S006–S008. S005 v004 is pending the requested single-image independent re-check after its targeted forehead repair. S009 and S010 retain captain-accepted measured warm-brown skin residuals after their repair allowances under skin-forehead-standing-rule-20261129; see candidate_status. Stanza 8 maps to intake/D068/010.jpg by the Facebook read-back caption #8 in content/sources/d068/photo-captions.txt; the original intake caption labels 010.jpg #10 and that mismatch is preserved. Stanza 10 maps to second #10 image 010-2.jpg. Publishing does not approve artwork.",
+  "review_notice": "Unapproved landscape candidates for comparison only. Independent exact-checksum review-b passed S001–S004 and S006–S008; review-c passed S005 v004 after its targeted forehead repair. S009 and S010 retain captain-accepted measured warm-brown skin residuals after their repair allowances under skin-forehead-standing-rule-20261129; see candidate_status. Stanza 8 maps to intake/D068/010.jpg by the Facebook read-back caption #8 in content/sources/d068/photo-captions.txt; the original intake caption labels 010.jpg #10 and that mismatch is preserved. Stanza 10 maps to second #10 image 010-2.jpg. Publishing does not approve artwork.",
   "review_status": "needs-review",
-  "visual_review_status": "needs-review",
+  "visual_review_status": "Independent exact-checksum review passed S001–S008, including S005 v004. S009 and S010 retain captain-accepted skin-only residuals under skin-forehead-standing-rule-20261129. All selected artwork remains unapproved.",
   "plan_path": "art/plans/d068.json",
   "plan_sha256": "9f3bd9b046dafcbf3726dd573434073f258e6f928a935d347c5233f63640f7a4",
   "source_mapping_sha256": "b4b90e9ad7853ace7ab6674ad0fe8ace655123d3a2a339ac841bd396606b7ed9",
@@ -142,6 +142,15 @@
           "verdict": "pass",
           "inspected_at": "2026-12-03T07:52:52.850377501Z"
         }
+      },
+      "independent_review": {
+        "reviewer": "d068-review-c (independent)",
+        "outcome": "pass",
+        "candidate_sha256": "2716e0db5c35aa6603bf941a10b52599d467637c0ce438918cb3e20ffbb67448",
+        "plan_sha256": "9f3bd9b046dafcbf3726dd573434073f258e6f928a935d347c5233f63640f7a4",
+        "report": "art/reviews/d068-independent-review-c-v001.md",
+        "report_sha256": "0a059d06c739f0ce2930b89871d94c8260c25711bcaeb3a2974bfe0b28f8f60f",
+        "inspected_at": "2026-12-03T08:07:02Z"
       }
     },
     {
@@ -282,7 +291,7 @@
       }
     }
   ],
-  "candidate_status": "All ten selected files are native landscape candidates at their listed versions and SHA-256 values; portraits are paused. Independent review-b passed S001–S004 and S006–S008. S005 v003 was rejected by review-b for an undisclosed red forehead dot and separate dark fleck; targeted edit v004 removes both in the producer view, reads warm brown (R-B median 129), and is pending its single-image independent re-check. S009 retains captain-accepted orange/copper skin residuals with independent median patches R-B 149 and 164.5; S010 retains captain-accepted orange/copper skin residuals with independent medians R-B 154–160.5. Both residuals are bound to skin-forehead-standing-rule-20261129 after their repair allowances. All candidates remain unapproved.",
+  "candidate_status": "All ten selected files are native landscape candidates at their listed versions and SHA-256 values; portraits are paused. Independent exact-checksum review-b passed S001–S004 and S006–S008; review-c passed S005 v004 after its targeted forehead repair. S005 v003 remains an excluded needs-fix version. S009 retains captain-accepted orange/copper skin residuals with independent median patches R-B 149 and 164.5; S010 retains captain-accepted orange/copper skin residuals with independent medians R-B 154–160.5. Both residuals are bound to skin-forehead-standing-rule-20261129 after their repair allowances. All candidates remain unapproved.",
   "producer_review_status": "complete-per-version; selected S001-S008 pass producer review, S009-S010 needs-fix for disclosed skin residuals; all generated versions reviewed individually",
   "candidate_history": [
     {
