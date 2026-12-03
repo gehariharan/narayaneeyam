@@ -124,6 +124,23 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp('Missing or stale visual inspection: 71\\/'+sloka+'\\/matte\\/'+version));
   }
+  const d070Residuals=[
+   [1,"artifacts/d070/s001/landscape/candidate-v003.png","v003","9d1f2592cf2793956aedabfa0ab38c916debcd1fdea92918df05dd130097495f","content-touchup-standing-rule-20261129","Human skin reads saturated orange/copper: median R−B is 142 on Nanda’s chest, 136 on a cowherd forearm and 138 on a cowherd face. Three prominent women appear although the stanza-1 plan lists Krishna, Nandagopan, Gopas and Sudarshana. Independent review G saw no forehead fleck."],
+   [2,"artifacts/d070/s002/landscape/candidate-v005.png","v005","298b328720db9be5bdea8235b3cf5d5ebb2aa9a966ed0ca7ce4cd16f093c115a","skin-forehead-standing-rule-20261129","A separate white curved forehead stroke is visible on the emerging Sudarshana at approximately x=766–791,y=216–232; it is not disclosed by the plan or Sudarshana contract."],
+   [3,"artifacts/d070/s003/landscape/candidate-v003.png","v003","d0a63495e20ac21c63069128891a59b55a08741487625a09e25947ef4955c2f3","skin-forehead-standing-rule-20261129","One small orange forehead stroke appears on Sudarshana at approximately x=1048–1067,y=147–165 and is not disclosed by the plan or his contract."],
+   [4,"artifacts/d070/s004/landscape/candidate-v003.png","v003","9961c7b6c6160bd8d6f95aa4bf8e1ea4339dd5716e640c07866752261779a2f1","skin-forehead-standing-rule-20261129","One orange non-U forehead stroke is visible on Krishna at approximately x=727–742,y=157–174; the plan permits only a bare forehead or small traditional U-shaped namam."],
+   [5,"artifacts/d070/s005/landscape/candidate-v002.png","v002","19464d03f0a53755cd8a68674bde886d1f2b2b357ca523f3605bbf0e7889f77c","skin-forehead-standing-rule-20261129","Three small dark forehead flecks remain on the distant Gopikas at approximately x=1210–1222,y=137–150; x=1333–1345,y=110–123; and x=1485–1497,y=75–88."],
+   [9,"artifacts/d070/s009/landscape/candidate-v005.png","v005","2daaace9e853503e19732b039ecce15b17cc3c794b434f8122608c0baceae182","content-touchup-standing-rule-20261129","Each of the three Devas at approximately candidate pixels x=1015–1450, y=8–100 wears a tall stacked, highly ornamented gold crown; the repeated tiered headpieces read as elaborate palace-like regalia, beyond the Devas contract's modest crowns."]
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d070Residuals){
+   const fixture={daskam_id:70,plan_sha256:"fd3d215d85f0eac1862d49a5d62ba3106baa297a4195bcd94197f0f68fb0af55",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 70\/${sloka}\/matte\/${version}`));
+  }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
    [2,'artifacts/d024/s002/landscape/candidate-v006.png','v006','c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668',"Hiraṇyakaśipu's skin reads copper-orange (R−B 160)"],
