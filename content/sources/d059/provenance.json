@@ -33,5 +33,99 @@
     }
   ],
   "intake_manifest": "content/sources/d059/reference-map.json",
-  "note": "Prepared for painting production: canonical text, caption commentary and reference mapping only. No art plan, candidate, review or approval exists yet. Editorial review remains pending."
+  "note": "Canonical Sanskrit and IAST, verbatim source captions, Facebook reference mapping, D059 landscape plan, and versioned unapproved candidate review records are now present. Editorial review and independent exact-checksum visual review remain pending; no art approval exists.",
+  "intake_copy": {
+    "source_directory": "/home/gehariharan/Projects/narayaneeyam/intake/D059",
+    "destination_directory": "intake/D059",
+    "copy_method": "cp -a; pre-existing matching numbered photos were hash-verified and only missing files copied",
+    "byte_exact": true,
+    "file_count": 15,
+    "sha256_manifest": "content/sources/d059/intake-sha256.txt",
+    "files": [
+      {
+        "name": "001.jpg",
+        "bytes": 117075,
+        "sha256": "29045f10c37282c0328a16e2682bf805a73cad7181c646e7a085978734f26310"
+      },
+      {
+        "name": "002.jpg",
+        "bytes": 95777,
+        "sha256": "9530c78a882099579ee6cb2fc233aca82f17ba8839b1e691dd12cdce62a074a0"
+      },
+      {
+        "name": "003.jpg",
+        "bytes": 185681,
+        "sha256": "aff97c01600e39942304f3d66971944ee0ad0f724611da0055b2a1c23ced98d1"
+      },
+      {
+        "name": "004.jpg",
+        "bytes": 300897,
+        "sha256": "f05a53f4b023f4a662938ca21bd6727c6749c37f1b44880a31819f335b130e1d"
+      },
+      {
+        "name": "005.jpg",
+        "bytes": 211691,
+        "sha256": "8971fa8d8dc1119d3d783ab197f2f912959656062f0a69f64b55dce20f7a3600"
+      },
+      {
+        "name": "006.jpg",
+        "bytes": 163869,
+        "sha256": "b07b98871d64c3a42e7cb6ad7c531b1d4815980b869104b823b3529de520cd12"
+      },
+      {
+        "name": "007.jpg",
+        "bytes": 153130,
+        "sha256": "e20a45b5302c2bbd9d9169978e8591a1a19d338a9197a6b44ffd50088125bdd7"
+      },
+      {
+        "name": "008.jpg",
+        "bytes": 198784,
+        "sha256": "c1e8b57fc131213754e7cc2b96315f28336f60b1b3e5bec37165c65ec8eca0ce"
+      },
+      {
+        "name": "009.jpg",
+        "bytes": 87538,
+        "sha256": "7205df0a298d08e2aa05028b69960d00e6739425586e71f44dac179a1b534bb4"
+      },
+      {
+        "name": "010.jpg",
+        "bytes": 164380,
+        "sha256": "d390ea6396665dd06fe2ca7636b2dab425f3307201e40d59230d0482de55c7a4"
+      },
+      {
+        "name": "facebook-post-caption.txt",
+        "bytes": 660,
+        "sha256": "b47ac2df258adc15cb82f7168cceedb2c794f73811d827215cd8bd1b05db6fee"
+      },
+      {
+        "name": "facebook-source.json",
+        "bytes": 11474,
+        "sha256": "5076e335dcc45a490d5cfb052db7b889abb0b71cb8726ca43b1680357ff80b01"
+      },
+      {
+        "name": "nostanza-01.jpg",
+        "bytes": 117590,
+        "sha256": "1b6253bed66372bdd319a9979f7fe2184f19f4c35dc89a308ccfd31da7426f12"
+      },
+      {
+        "name": "nostanza-02.jpg",
+        "bytes": 117241,
+        "sha256": "46e639409c60185628a6b91b655fb1060b722bc73097e5bd1fbab83c3545a0ee"
+      },
+      {
+        "name": "photo-captions.txt",
+        "bytes": 3582,
+        "sha256": "c6f71d3c8c39b5dd0d573239e8dc237c42195cb046840a6cd5d53a2e3ddfbbf4"
+      }
+    ]
+  },
+  "canonical_verification": {
+    "verified_at": "2026-12-02",
+    "publisher": "Stotra Nidhi",
+    "sanskrit_url": "https://stotranidhi.com/hi/narayaneeyam-dasakam-59-in-sanskrit/",
+    "romanization_url": "https://stotranidhi.com/en/narayaneeyam-dasakam-59-in-english/",
+    "canonical_count": 10,
+    "completion_marker": "iti ekonaṣaṣṭitamadaśakaṃ samāptam |",
+    "verification_note": "The publisher pages each show ten numbered stanzas 59-1 through 59-10 and the closing marker; existing content/daskams/d059.json text was checked without rewriting."
+  }
 }
