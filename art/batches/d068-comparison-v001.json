@@ -2,7 +2,7 @@
   "schema_version": 1,
   "daskam_id": 68,
   "description": "Ten mapped D068 native landscape candidates pinned to Facebook scene references, versions and checksums for unapproved comparison.",
-  "review_notice": "Unapproved landscape candidates for comparison only. A fresh independent exact-checksum visual review is pending for the ten final proposed leads; producer reviews are separate. S001 has an uncertain curved forehead mark and needs an independent single-image tiebreak. S009 retains captain-accepted measured skin and gopika-forehead residuals after its repair allowance under decision skin-forehead-standing-rule-20261129; S010 retains its captain-accepted measured skin residual under the same decision. Stanza 8 maps to intake/D068/010.jpg by the Facebook read-back caption #8 in content/sources/d068/photo-captions.txt; the original intake caption labels 010.jpg #10 and that mismatch is preserved. Stanza 10 maps to second #10 image 010-2.jpg. Publishing does not approve artwork.",
+  "review_notice": "Unapproved landscape candidates for comparison only. Independent exact-checksum review-b passed S001–S004 and S006–S008. S005 v004 is pending the requested single-image independent re-check after its targeted forehead repair. S009 and S010 retain captain-accepted measured warm-brown skin residuals after their repair allowances under skin-forehead-standing-rule-20261129; see candidate_status. Stanza 8 maps to intake/D068/010.jpg by the Facebook read-back caption #8 in content/sources/d068/photo-captions.txt; the original intake caption labels 010.jpg #10 and that mismatch is preserved. Stanza 10 maps to second #10 image 010-2.jpg. Publishing does not approve artwork.",
   "review_status": "needs-review",
   "visual_review_status": "needs-review",
   "plan_path": "art/plans/d068.json",
@@ -130,17 +130,17 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d068/s005/landscape/candidate-v003.png",
-        "sha256": "1ea0bc513bf12fe93e0639be9b5357b2e32c37bc90ba87f39de270b1e65e548e",
-        "version": "v003",
-        "label": "Landscape candidate v003",
-        "displayLabel": "Landscape candidate v003",
-        "dimensions_px": "1671x941",
+        "file": "artifacts/d068/s005/landscape/candidate-v004.png",
+        "sha256": "2716e0db5c35aa6603bf941a10b52599d467637c0ce438918cb3e20ffbb67448",
+        "version": "v004",
+        "label": "Landscape candidate v004",
+        "displayLabel": "Landscape candidate v004",
+        "dimensions_px": "1670x941",
         "producer_review": {
-          "file": "art/reviews/d068-s005-landscape-v003-producer-review-v002.md",
-          "sha256": "68271e2960708e14b56721b74bc4ba97c3dc8bae9fecb5170327955bd029c3b6",
+          "file": "art/reviews/d068-s005-landscape-v004-producer-review-v001.md",
+          "sha256": "7753bf2665f5c8a36afc3e0c56cac017a79a8b0c1bf521de659d81af03ff964a",
           "verdict": "pass",
-          "inspected_at": "2026-12-03T06:20:42.955746548Z"
+          "inspected_at": "2026-12-03T07:52:52.850377501Z"
         }
       }
     },
@@ -282,7 +282,7 @@
       }
     }
   ],
-  "candidate_status": "All ten selected files are native landscape candidates at their listed versions and SHA-256 values; portraits are paused. Producer inspection: S002–S008 pass at their repaired selected versions; S001 is uncertain only on the curved Krishna forehead mark and is submitted for an independent single-image tiebreak. S009 has captain-accepted skin and central gopika forehead residuals after two localized edits and one fresh generation under skin-forehead-standing-rule-20261129 (skin patch R-B median 166 at (1110,315); prior samples 157, 161 and 160). S010 has the captain-accepted skin-only residual after its repair allowance (prior six face patch medians R-B 118, 138, 155, 155, 157 and 162). S008 v004 was inspected and rejected; it is retained only in candidate_history because four face patches read orange/copper (R-B 167–184) and Krishna had a non-U forehead stroke. All selected versions remain unapproved.",
+  "candidate_status": "All ten selected files are native landscape candidates at their listed versions and SHA-256 values; portraits are paused. Independent review-b passed S001–S004 and S006–S008. S005 v003 was rejected by review-b for an undisclosed red forehead dot and separate dark fleck; targeted edit v004 removes both in the producer view, reads warm brown (R-B median 129), and is pending its single-image independent re-check. S009 retains captain-accepted orange/copper skin residuals with independent median patches R-B 149 and 164.5; S010 retains captain-accepted orange/copper skin residuals with independent medians R-B 154–160.5. Both residuals are bound to skin-forehead-standing-rule-20261129 after their repair allowances. All candidates remain unapproved.",
   "producer_review_status": "complete-per-version; selected S001-S008 pass producer review, S009-S010 needs-fix for disclosed skin residuals; all generated versions reviewed individually",
   "candidate_history": [
     {
@@ -633,6 +633,26 @@
         "sha256": "05279f5819d95ca1613e952f546e9096fa23604c85209b64d41406c396db607e",
         "verdict": "needs-fix",
         "inspected_at": "2026-12-03T07:06:48.987833262Z"
+      }
+    },
+    {
+      "n": 5,
+      "file": "artifacts/d068/s005/landscape/candidate-v003.png",
+      "sha256": "1ea0bc513bf12fe93e0639be9b5357b2e32c37bc90ba87f39de270b1e65e548e",
+      "version": "v003",
+      "dimensions_px": "1671x941",
+      "selection_note": "Superseded after independent review-b found an undisclosed red gopika forehead dot and separate dark fleck; v004 is the targeted repair and awaits its single-image independent re-check.",
+      "producer_review": {
+        "file": "art/reviews/d068-s005-landscape-v003-producer-review-v002.md",
+        "sha256": "68271e2960708e14b56721b74bc4ba97c3dc8bae9fecb5170327955bd029c3b6",
+        "verdict": "pass",
+        "inspected_at": "2026-12-03T06:20:42.955746548Z"
+      },
+      "independent_review": {
+        "file": "art/reviews/d068-independent-review-b-v001.md",
+        "sha256": "6d60aad16aa8cc16adfc51deef61a03aefcb35ccd5228f2575324b26819d562c",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-03T07:44:06Z"
       }
     }
   ]
