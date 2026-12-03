@@ -95,6 +95,21 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 68\\/${sloka}\\/matte\\/${version}`));
   }
+  const d069Residuals=[
+   [1, "artifacts/d069/s001/landscape/candidate-v004.png", "v004", "601ba2497a08e677db4d036732e30342bb6cbecfe8680974203a4ee5a3a98ff9", "skin-forehead-standing-rule-20261129", "Gopi skin-only patch at (305,235) has median R−B 147 and reads orange-copper; Krishna has a slanted non-U forehead stroke at (846,135)."],
+   [4, "artifacts/d069/s004/landscape/candidate-v006.png", "v006", "a48cf57c58eb576528c5d913c23804206e7448e188fb3f6d0b75c619315f664b", "skin-forehead-standing-rule-20261129", "Gopi skin broadly reads orange/copper (11×11 skin-only patch medians R−B 141, 145, 131 and 146; one exceeds 145); undisclosed gopi forehead marks remain at (500–506,219–224), (1059–1064,156–160), and (1376–1380,242–246). Independent review C confirms hand placement, anatomy and digits pass; repair budget is spent."],
+   [7, "artifacts/d069/s007/landscape/candidate-v002.png", "v002", "c1bb6594fcc54676c5ba9cb5f60287b2eac8e7c6188032797e6f29d26ea3128f", "skin-forehead-standing-rule-20261129", "Krishna has a curved non-U forehead stroke at approximately x=300–314, y=138–152 after the authorized repair allowance."],
+   [8, "artifacts/d069/s008/landscape/candidate-v003.png", "v003", "b610d55e312e08005dcf143ef1c2eeff6f4f14443dd86721581f40e082efd8fb", "skin-forehead-standing-rule-20261129", "Krishna has a curved non-U forehead stroke at approximately x=300–314, y=138–152 after the authorized repair allowance."],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d069Residuals){
+   const fixture={daskam_id:69,plan_sha256:"9c30e63fb34d2ed95235b7a0198399ee4f93e12e88f78538e2cf37b283d26d45",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 69\\/${sloka}\\/matte\\/${version}`));
+  }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
    [2,'artifacts/d024/s002/landscape/candidate-v006.png','v006','c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668',"Hiraṇyakaśipu's skin reads copper-orange (R−B 160)"],
