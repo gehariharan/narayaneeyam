@@ -750,7 +750,10 @@ for(const row of full59.rows){
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  const selected=selected59.rows.find(r=>r.n===row.n);
  for(const role of ['reference','matte'])assert.equal(provenance59.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
- assert.equal(row.images.find(i=>i.role==='matte').inspectionStatus,'inspected');
+ const matte=row.images.find(i=>i.role==='matte');
+ assert.equal(matte.inspectionStatus,[1,2,5,7,10].includes(row.n)?'historical':'inspected');
+ if([1,2,5,7,10].includes(row.n))assert.ok(matte.inspectionLabel.includes('Captain-accepted residual per decision skin-forehead-standing-rule-20261129'));
+ else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
 }
 assert.ok(selected59.review_notice.toLowerCase().includes('publishing is not art approval'));
 assert.equal((await feedback(req({...good,daskam:59,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
