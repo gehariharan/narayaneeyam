@@ -886,6 +886,25 @@ console.log('Passed: D053 has ten caption-mapped, exact-hash reference/candidate
 
 console.log('Passed: D062 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
 
+const full61=data.chapters.find(c=>c.id===61);assert.ok(full61);assert.deepEqual(full61.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content61=JSON.parse(await fs.readFile(new URL('../../content/daskams/d061.json',import.meta.url)));
+const selected61=JSON.parse(await fs.readFile(new URL('../../art/batches/d061-comparison-v001.json',import.meta.url)));
+assert.equal(selected61.rows.length,10);assert.equal(selected61.review_status,'needs-review');assert.ok(full61.reviewNotice.toLowerCase().includes('unapproved'));
+const residual61=new Set([1,3,5,6,8]);
+for(const row of full61.rows){
+ assert.equal(row.commentarySource,`intake/D061/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,content61.stanzas.find(s=>s.n===row.n).commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected61.rows.find(r=>r.n===row.n);
+ for(const role of ['reference','matte'])assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ const matte=row.images.find(i=>i.role==='matte');
+ assert.equal(matte.inspectionStatus,residual61.has(row.n)?'historical':'inspected');
+ if(residual61.has(row.n))assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));
+}
+assert.equal((await feedback(req({...good,daskam:61,sloka:10}),env)).status,201);
+assert.equal((await feedback(req({...good,daskam:61,sloka:11}),env)).status,400);
+console.log('Passed: D061 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
+
 const full60=data.chapters.find(c=>c.id===60);assert.ok(full60);assert.deepEqual(full60.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 const content60=JSON.parse(await fs.readFile(new URL('../../content/daskams/d060.json',import.meta.url)));
 const selected60=JSON.parse(await fs.readFile(new URL('../../art/batches/d060-comparison-v002.json',import.meta.url)));
