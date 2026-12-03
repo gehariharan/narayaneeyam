@@ -50,6 +50,38 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 26\\/${sloka}\\/matte\\/${version}`));
   }
+  const d059Residuals=[
+   [1,'artifacts/d059/s001/landscape/candidate-v006.png','v006','df4b4ebc716e39e67ecd37e0e28ac4490f0e5f30c4d8c6522e0a783b746f2a4e','skin-forehead-standing-rule-20261129','The right gopika forearm reads orange/copper; independent skin-only patch at x=1320–1349,y=390–419 is RGB [236,136,48], R−B 188.'],
+   [2,'artifacts/d059/s002/landscape/candidate-v005.png','v005','f854a0908083e28490dd131cce15a6685458045695c2b6b684bd3b3ddb7ad3c0','skin-forehead-standing-rule-20261129','The foreground gopika forearm reads orange/copper; independent skin-only patch at x=100–116,y=520–536 is RGB [205,117,43], R−B 162.'],
+   [5,'artifacts/d059/s005/landscape/candidate-v003.png','v003','20d924edbfb494b71db291adbb0484e62368efe469fc39a6b02f93232dcced40','skin-forehead-standing-rule-20261129','A thin white diagonal streak remains on the left apsara forehead at approximately x=1235–1244,y=195–206; independent review measured adjacent skin at R−B 141.'],
+   [7,'artifacts/d059/s007/landscape/candidate-v005.png','v005','2f2824ceaa0c41bd8e5279d3f053d183fd36e08acb4fc2e07f7b8e819b2b3196','skin-forehead-standing-rule-20261129','The left apsara arm reads orange/copper at R−B 192, and both apsara foreheads show small non-U marks.'],
+   [10,'artifacts/d059/s010/landscape/candidate-v005.png','v005','ebff0f7b29a9c4eea92bf2394299b29e92588a44a9cebe450d90c64936d966b3','skin-forehead-standing-rule-20261129','Bhattathiri skin reads copper-orange (independent cheek and arm medians R−B 153 and 154); three vignette gopika cheek medians are R−B 186–194.'],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d059Residuals){
+   const fixture={daskam_id:59,plan_sha256:'3219f4b4754fcb04ada8d5a100ce95040b878119407127875f04f1779ef05c55',rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 59\\/${sloka}\\/matte\\/${version}`));
+  }
+  const d061Residuals=[
+   [1,'artifacts/d061/s001/landscape/candidate-v004.png','v004','c4eeb23d5d9a064600c1db0e1871eaf94dc390757eb0537692bf0dfb00e2eea9','skin-forehead-standing-rule-20261129','The boys’ visibly orange/copper skin violates the warm-brown contract; independent skin-only patches measure R−B 149, 145 and 144.'],
+   [3,'artifacts/d061/s003/landscape/candidate-v003.png','v003','abdee1346d9c6eec42a6283b552a71a5f13e51ee6a41a5b770e651d03b7a090d','skin-forehead-standing-rule-20261129','The central priest has three undeclared white horizontal tripundra strokes at approximately x=930–985, y=155–195.'],
+   [5,'artifacts/d061/s005/landscape/candidate-v002.png','v002','ed9d231cc87195659c74bd73066cc980a8ad392add7324abe4e1731093fd01cb','skin-forehead-standing-rule-20261129','A small dark bindi-like dot remains on the red-sari doorway gopika’s forehead at approximately x=1505–1530, y=155–190.'],
+   [6,'artifacts/d061/s006/landscape/candidate-v004.png','v004','bcfb2356204a2b6017ec0b0c314cdaa58bddfdd03a5416ba690930dc9577ac4c','skin-forehead-standing-rule-20261129','Human skin remains visibly orange/copper: men measure R−B 146–147 and wives measure R−B 159–160.'],
+   [8,'artifacts/d061/s008/landscape/candidate-v005.png','v005','82031fdabe7e8001fb387c5c28ecb52e7ea67575dac9b27e6982a88dc8ab02ae','skin-forehead-standing-rule-20261129','The wife has an undeclared short orange forehead stroke at approximately x=745–780, y=235–270.'],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d061Residuals){
+   const fixture={daskam_id:61,plan_sha256:'164573d77c2c2f7d0bd9d658cce8e92261cd6d185d734b390418de3a2e09c948',rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 61\\/${sloka}\\/matte\\/${version}`));
+  }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
    [2,'artifacts/d024/s002/landscape/candidate-v006.png','v006','c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668',"Hiraṇyakaśipu's skin reads copper-orange (R−B 160)"],
