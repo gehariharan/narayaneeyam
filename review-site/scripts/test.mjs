@@ -746,7 +746,7 @@ const plan68Bytes=await fs.readFile(new URL('../../art/plans/d068.json',import.m
 const sourceMap68=JSON.parse(await fs.readFile(new URL('../../content/sources/d068/reference-map.json',import.meta.url)));
 const provenance68=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected68.rows.length,10);assert.equal(selected68.review_status,'needs-review');assert.ok(full68.reviewNotice.toLowerCase().includes('unapproved'));
-assert.equal(selected68.plan_sha256,createHash('sha256').update(plan68Bytes).digest('hex'));assert.equal(selected68.candidate_history.length,18);assert.deepEqual(sourceMap68.missing_stanzas,[]);assert.deepEqual(sourceMap68.unmapped,[]);assert.equal(sourceMap68.stanza_corrections[0].stanzas[0],8);
+assert.equal(selected68.plan_sha256,createHash('sha256').update(plan68Bytes).digest('hex'));assert.equal(selected68.candidate_history.length,25);assert.deepEqual(sourceMap68.missing_stanzas,[]);assert.deepEqual(sourceMap68.unmapped,[]);assert.equal(sourceMap68.stanza_corrections[0].stanzas[0],8);
 assert.equal(selected68.rows.find(r=>r.n===8).reference.file,'intake/D068/010.jpg');assert.equal(selected68.rows.find(r=>r.n===10).reference.file,'intake/D068/010-2.jpg');
 for(const row of full68.rows){
  assert.equal(row.commentarySource,`intake/D068/photo-captions.txt#${row.n}`);
