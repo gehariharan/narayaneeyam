@@ -361,7 +361,7 @@ const selected42=JSON.parse(await fs.readFile(new URL('../../art/batches/d042-co
 const provenance42=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 for(const row of d42.rows){const selected=selected42.rows.find(r=>r.n===row.n);assert.equal(row.commentarySource,`intake/D042/photo-captions.txt#${String(row.n).padStart(3,'0')}`);for(const role of ['reference','matte'])assert.equal(provenance42.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);}
 assert.equal((await feedback(req({...good,daskam:42,sloka:11}),env)).status,201);
-console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (163 historical, ${expectedGenerated-163} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072 and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
+console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (163 historical, ${expectedGenerated-163} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072 and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
 const pages=[...data.chapters,...(data.awaiting||[])].sort((a,b)=>a.id-b.id);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
 assert.match(indexHtml,/<header><a href="\/narayaneeyam\/">Narayaneeyam<\/a><\/header>/);
@@ -1030,6 +1030,28 @@ assert.equal((await feedback(req({...good,daskam:53,sloka:11}),env)).status,400)
 console.log('Passed: D053 has ten caption-mapped, exact-hash reference/candidate pairs with independent inspections or disclosed captain-accepted historical selections, unapproved status, and stanza-bounded feedback.');
 
 console.log('Passed: D062 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
+
+const full70=data.chapters.find(c=>c.id===70);assert.ok(full70);assert.deepEqual(full70.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content70=JSON.parse(await fs.readFile(new URL('../../content/daskams/d070.json',import.meta.url)));
+const selected70=JSON.parse(await fs.readFile(new URL('../../art/batches/d070-comparison-v001.json',import.meta.url)));
+const sourceMap70=JSON.parse(await fs.readFile(new URL('../../content/sources/d070/reference-map.json',import.meta.url)));
+assert.equal(selected70.rows.length,10);assert.equal(selected70.review_status,'needs-review');assert.match(full70.reviewNotice,/unapproved/i);assert.match(full70.reviewNotice,/publishing does not approve artwork/i);
+assert.equal(selected70.source_mapping_sha256,createHash('sha256').update(await fs.readFile(new URL('../../content/sources/d070/reference-map.json',import.meta.url))).digest('hex'));
+assert.deepEqual(sourceMap70.missing_stanzas,[]);assert.equal(selected70.rows.find(r=>r.n===9).reference.file,'intake/D070/005-2.jpg');
+for(const row of full70.rows){
+ const selected=selected70.rows.find(r=>r.n===row.n);assert.ok(selected);
+ const stanza=content70.stanzas.find(s=>s.n===row.n);
+ assert.equal(row.commentary,stanza.commentary_en);
+ assert.equal(row.commentarySource,`intake/D070/photo-captions.txt#${row.n}`);
+ assert.equal(stanza.commentary_source,`intake/D070/photo-captions.txt#${row.n}`);
+ assert.equal(selected.caption_source,`intake/D070/photo-captions.txt#${row.n}`);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ for(const role of ['reference','matte'])assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.equal(matte.inspectionStatus,'inspected');assert.match(matte.inspectionLabel,/not art approval/i);
+}
+assert.equal((await feedback(req({...good,daskam:70,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:70,sloka:11}),env)).status,400);
+console.log('Passed: D070 has ten caption-mapped, exact-hash reference/candidate pairs with independent inspected, unapproved selections and stanza-bounded feedback.');
 
 const full61=data.chapters.find(c=>c.id===61);assert.ok(full61);assert.deepEqual(full61.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content61=JSON.parse(await fs.readFile(new URL('../../content/daskams/d061.json',import.meta.url)));
