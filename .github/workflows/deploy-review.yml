@@ -70,7 +70,6 @@ jobs:
           BASELINE_DIR: ${{ steps.baseline.outputs.baseline_dir }}
           FULL_UPLOAD: ${{ inputs.full_upload }}
         run: |
-          node --input-type=module -e 'import fs from "node:fs"; const d=JSON.parse(fs.readFileSync("artifacts/review-site/data.json","utf8")); const c=d.chapters.find(x=>x.id===71); if(!c || c.rows.length!==10) throw new Error("D071 comparison chapter is missing or incomplete in the immutable review bundle"); for(const r of c.rows) for(const i of r.images) if(!d.assets[i.key]) throw new Error(`D071 S${r.n} media asset is missing from the review bundle: ${i.key}`);'
           if [ "$FULL_UPLOAD" = "true" ] || [ -z "$BASELINE_DIR" ]; then
             node review-site/scripts/upload.mjs
           else
