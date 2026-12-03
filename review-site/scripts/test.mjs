@@ -51,11 +51,11 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 26\\/${sloka}\\/matte\\/${version}`));
   }
   const d059Residuals=[
-   [1,'artifacts/d059/s001/landscape/candidate-v006.png','v006','df4b4ebc716e39e67ecd37e0e28ac4490f0e5f30c4d8c6522e0a783b746f2a4e','skin-forehead-standing-rule-20261129','The right gopika forearm reads orange/copper; independent skin-only patch at x=1320–1349,y=390–419 is RGB [236,136,48], R−B 188.'],
-   [2,'artifacts/d059/s002/landscape/candidate-v005.png','v005','f854a0908083e28490dd131cce15a6685458045695c2b6b684bd3b3ddb7ad3c0','skin-forehead-standing-rule-20261129','The foreground gopika forearm reads orange/copper; independent skin-only patch at x=100–116,y=520–536 is RGB [205,117,43], R−B 162.'],
-   [5,'artifacts/d059/s005/landscape/candidate-v003.png','v003','20d924edbfb494b71db291adbb0484e62368efe469fc39a6b02f93232dcced40','skin-forehead-standing-rule-20261129','A thin white diagonal streak remains on the left apsara forehead at approximately x=1235–1244,y=195–206; independent review measured adjacent skin at R−B 141.'],
-   [7,'artifacts/d059/s007/landscape/candidate-v005.png','v005','2f2824ceaa0c41bd8e5279d3f053d183fd36e08acb4fc2e07f7b8e819b2b3196','skin-forehead-standing-rule-20261129','The left apsara arm reads orange/copper at R−B 192, and both apsara foreheads show small non-U marks.'],
-   [10,'artifacts/d059/s010/landscape/candidate-v005.png','v005','ebff0f7b29a9c4eea92bf2394299b29e92588a44a9cebe450d90c64936d966b3','skin-forehead-standing-rule-20261129','Bhattathiri skin reads copper-orange (independent cheek and arm medians R−B 153 and 154); three vignette gopika cheek medians are R−B 186–194.'],
+   [1,'artifacts/d059/s001/landscape/candidate-v006.png','v006','df4b4ebc716e39e67ecd37e0e28ac4490f0e5f30c4d8c6522e0a783b746f2a4e','skin-forehead-standing-rule-20261129','Central gopika forearm reads copper-orange (R−B 174)'],
+   [2,'artifacts/d059/s002/landscape/candidate-v005.png','v005','f854a0908083e28490dd131cce15a6685458045695c2b6b684bd3b3ddb7ad3c0','skin-forehead-standing-rule-20261129','Foreground gopika forearm reads copper-orange (R−B 162)'],
+   [5,'artifacts/d059/s005/landscape/candidate-v003.png','v003','20d924edbfb494b71db291adbb0484e62368efe469fc39a6b02f93232dcced40','skin-forehead-standing-rule-20261129','Left apsara has a forehead streak'],
+   [7,'artifacts/d059/s007/landscape/candidate-v005.png','v005','2f2824ceaa0c41bd8e5279d3f053d183fd36e08acb4fc2e07f7b8e819b2b3196','skin-forehead-standing-rule-20261129','Apsara arm reads copper-orange (R−B 192) and two non-U forehead marks remain'],
+   [10,'artifacts/d059/s010/landscape/candidate-v005.png','v005','ebff0f7b29a9c4eea92bf2394299b29e92588a44a9cebe450d90c64936d966b3','skin-forehead-standing-rule-20261129','Bhattathiri upper arm reads copper-orange (R−B 149)'],
   ];
   for(const [sloka,file,version,sha256,decision_id,flaw] of d059Residuals){
    const fixture={daskam_id:59,plan_sha256:'3219f4b4754fcb04ada8d5a100ce95040b878119407127875f04f1779ef05c55',rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
