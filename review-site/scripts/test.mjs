@@ -769,7 +769,7 @@ assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400)
 
 const full73=data.chapters.find(c=>c.id===73);assert.ok(full73);assert.deepEqual(full73.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content73=JSON.parse(await fs.readFile(new URL('../../content/daskams/d073.json',import.meta.url)));
-const selected73=JSON.parse(await fs.readFile(new URL('../../art/batches/d073-comparison-v005.json',import.meta.url)));
+const selected73=JSON.parse(await fs.readFile(new URL('../../art/batches/d073-comparison-v006.json',import.meta.url)));
 const provenance73=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected73.rows.length,10);assert.equal(selected73.review_status,'needs-review');assert.ok(full73.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full73.reviewNotice.toLowerCase().includes('publishing is not art approval'));assert.ok(selected73.review_notice.toLowerCase().includes('unapproved'));assert.ok(selected73.review_notice.toLowerCase().includes('publishing is not art approval'));
 for(const row of full73.rows){
