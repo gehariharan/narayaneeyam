@@ -857,6 +857,21 @@ residual disclosures, see `review_notice` and `matte.label` in the selected
 batch. Follow the review-only inspection rules above when publishing. The
 candidates remain unapproved.
 
+## Dasakam 76
+
+D076 replaces its awaiting-painting card with a landscape reference-versus-candidate
+comparison chapter. The selected files, exact hashes, approval state, portrait
+status, and image-specific findings and decisions are owned by
+[the comparison batch](../art/batches/d076-comparison-v004.json); attempt history
+is in [the candidate inventory](../art/batches/d076-candidate-versions-v004.json).
+See [the source map](../content/sources/d076/reference-map.json) for caption
+mapping and scene deviations, and [the frozen plan](../art/plans/d076.json)
+for the canonical verse-led compositions. The batch links the preserved independent
+reports; [the S003 producer sampling correction](../art/reviews/d076-s003-sampling-correction-v001.md)
+explains the invalid skin sample without amending the original report or verdict.
+Follow the [review-only publication rules](#build-and-publish); publishing is not
+art approval.
+
 ## Dasakam 70
 
 D070 is an unapproved reference-versus-candidate landscape comparison chapter.
