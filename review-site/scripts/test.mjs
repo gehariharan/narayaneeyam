@@ -156,6 +156,23 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 70\/${sloka}\/matte\/${version}`));
   }
+  const d075Residuals=[
+   [1,"artifacts/d075/s001/landscape/candidate-v008.png","v008","a4aca1b9d2bd621df6c652134d610b708566937e11aa7ce1c68f7e6963e28ca9","skin-forehead-standing-rule-20261129","Independent review G: Balarama reads orange/copper; skin-only chest R−B 145, upper arm 147 and face 147."],
+   [2,"artifacts/d075/s002/landscape/candidate-v009.png","v009","3f97aff2424c822a45901a3fd88aed94892cb3a2c0835836631df17a88b50821","skin-forehead-standing-rule-20261129","Independent review D: prominent foreground gopa reads orange/copper; skin-only patch R−B 170."],
+   [5,"artifacts/d075/s005/landscape/candidate-v003.png","v003","b88b9b1478d2bc24a296240395e5b0495371f7d64db5abcb64fbf410390639cf","skin-forehead-standing-rule-20261129","Independent review B: prominent crowd skin reads copper/orange; cheek patch R−B 151."],
+   [7,"artifacts/d075/s007/landscape/candidate-v007.png","v007","8410492d288b122fa024584899ab6ed813728d039d195c89ce600104abb58c71","content-touchup-standing-rule-20261129","Independent review G: Mushtika’s distinct lower-right floor hand shows four fingers and no visible thumb; Balarama reads orange/copper with chest and upper-arm skin patches R−B 148."],
+   [9,"artifacts/d075/s009/landscape/candidate-v006.png","v006","b65ccbdcd90ab386a35e8892290a11ad9e1c8a1e5c52431fd0c595ae79473d74","skin-forehead-standing-rule-20261129","Independent review E: Kamsa chest reads copper/orange at R−B 163; deva upper chest reads yellow-orange at R−B 152."],
+   [10,"artifacts/d075/s010/landscape/candidate-v006.png","v006","2a0b8a5fa65184854a5943c92f43c25d40beac72e2ccaf7169238f6664e6a8a6","skin-forehead-standing-rule-20261129","Independent review E: Devaki, Vasudeva and Ugrasena read orange/copper at R−B 155, 152 and 144; Devaki’s dot with vertical streak and Vasudeva’s horizontal/slanted strokes do not match their contracts."],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d075Residuals){
+   const fixture={daskam_id:75,plan_sha256:"387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",rows:[{n:sloka,matte:{role:"matte",file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,"historical");
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==="a"?"b":"a");
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 75\\/${sloka}\\/matte\\/${version}`));
+  }
   const d074Residuals=[
    [1,"artifacts/d074/s001/landscape/candidate-v007.png","v007","01ead955e5d3b62a877334f799128e26e53615a9ba66e3ad86c992ea1df61b7b","skin-forehead-standing-rule-20261129","Independent Review C measured companion exposed-arm skin patches R−B 149.5 and 147; enlarged patches read orange/copper above the warm-brown limit."],
    [2,"artifacts/d074/s002/landscape/candidate-v005.png","v005","a811121c9bc322a348ab0246560f9cb2147f21e69001117bb3f5a8281be39cc2","skin-forehead-standing-rule-20261129","Leftmost woman cheek skin-only patch median R−B 149, above warm-brown limit; selected version retains a copper reading."],
@@ -172,6 +189,22 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 74\\/${sloka}\\/matte\\/${version}`));
+  }
+  const d076Residuals=[
+   [1,"artifacts/d076/s001/landscape/candidate-v003.png","v003","32ce4449f236524111293842fdaf23b92e4e93e25e012b29a7fb7196ff3b17ef","skin-forehead-standing-rule-20261129","Pale slanted stroke on Krishna\u2019s forehead at x=904\u2013925,y=128\u2013148 and three bright horizontal strokes on the revived young man\u2019s forehead at x=247\u2013296,y=257\u2013282; neither mark is disclosed by the plan or bound character contracts."],
+   [3,"artifacts/d076/s003/landscape/candidate-v007.png","v007","f1c057b9a42c8da441d59dc8ef7fbfd5edbefea09922cea6a22940b1cd732880","skin-forehead-standing-rule-20261129","Uddhava upper-arm patch at x=1270,y=330 measured median RGB (205,122,44), R\u2212B 161, visibly orange/copper and above the warm-brown limit."],
+   [4,"artifacts/d076/s004/landscape/candidate-v003.png","v003","ba06d001fe18567d6dd414ee20839b00696ced0167d4783c927ff138975a3303","skin-forehead-standing-rule-20261129","Uddhava chest patch median RGB (165,58,43), R\u2212B 120, and foreground gopika cheek patch median RGB (174,98,42), R\u2212B 129, both visibly read saturated copper-orange despite their numeric values."],
+   [6,"artifacts/d076/s006/landscape/candidate-v003.png","v003","3fdbfe15715fbf8b3210595e08d0db8c9dc531b0ce34d40c089c0f28676da403","skin-forehead-standing-rule-20261129","Upper-left gopika forearm patch at x=870\u2013879,y=405\u2013414 measures R\u2212B 147 and reads orange/copper; an undisclosed red forehead dot remains near x=230\u2013236,y=140\u2013146."],
+   [11,"artifacts/d076/s011/landscape/candidate-v001.png","v001","e54c34114d7884c2d4daec5f913cfded0c84c153eb06eb6002ef5b709b968232","content-touchup-standing-rule-20261129","Uddhava\u2019s visible foot at x=1380\u20131455,y=845\u2013878 has only four separately drawn toes."],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d076Residuals){
+   const fixture={daskam_id:76,plan_sha256:"bf5c51e212cb1acdec29d37a06b416ea8896bf75ad0d16ef72bf5bc518797617",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 76/${sloka}/matte/${version}`));
   }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
