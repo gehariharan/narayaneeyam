@@ -948,14 +948,15 @@ console.log('Passed: D074 has ten unpadded caption-keyed exact-hash reference/ca
 const full75=data.chapters.find(c=>c.id===75);assert.ok(full75);assert.deepEqual(full75.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content75=JSON.parse(await fs.readFile(new URL('../../content/daskams/d075.json',import.meta.url)));
 const selected75=JSON.parse(await fs.readFile(new URL('../../art/batches/d075-comparison-v001.json',import.meta.url)));
+const {reviews:reviews75}=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url)));
 const provenance75=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected75.rows.length,10);
 assert.equal(selected75.plan_sha256,createHash('sha256').update(await fs.readFile(new URL('../../art/plans/d075.json',import.meta.url))).digest('hex'));
 const page75=renderChapter(full75,full75.revision,'/narayaneeyam/',true,data.chapters);
 assert.match(page75,/unapproved/i);assert.match(page75,/publishing is not art approval/i);
 assert.match(page75,/caption #3 says the elephant dies[\s\S]*canonical Sanskrit says the tusk is removed while it is alive/i);assert.match(page75,/four nostanza photos remain unmapped/i);
+assert.match(page75,/photo #10 shows an embrace and omits Ugrasena and Uddhava\. The candidate follows the canonical salutation and Mathura hall scene/i);
 const residual75=new Map([[1,'skin-forehead-standing-rule-20261129'],[2,'skin-forehead-standing-rule-20261129'],[3,'skin-forehead-standing-rule-20261129'],[4,'content-touchup-standing-rule-20261129'],[5,'skin-forehead-standing-rule-20261129'],[7,'content-touchup-standing-rule-20261129'],[9,'skin-forehead-standing-rule-20261129'],[10,'skin-forehead-standing-rule-20261129']]);
-const outcomes75=new Map([[1,'needs-fix'],[2,'needs-fix'],[3,'needs-fix'],[4,'needs-fix'],[5,'needs-fix'],[6,'pass'],[7,'needs-fix'],[8,'pass'],[9,'needs-fix'],[10,'needs-fix']]);
 for(const row of full75.rows){
  assert.equal(row.commentarySource,`intake/D075/photo-captions.txt#${row.n}`);
  const stanza=content75.stanzas.find(s=>s.n===row.n);assert.equal(row.commentary,stanza.commentary_en);assert.equal(stanza.commentary_source,row.commentarySource);
@@ -965,7 +966,10 @@ for(const row of full75.rows){
  const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);
  const stanzaPage=page75.split(`<section class="sloka" id="s${String(row.n).padStart(3,'0')}">`)[1]?.split('</section>')[0];
  assert.ok(stanzaPage?.includes(escapeHtml(matte.inspectionLabel)),`D075 S${row.n} is missing its rendered inspection disclosure`);
- assert.ok(selected.independent_review);assert.equal(selected.independent_review.candidate_sha256,selected.matte.sha256);assert.equal(selected.independent_review.plan_sha256,selected75.plan_sha256);assert.equal(selected.independent_review.outcome,outcomes75.get(row.n));
+ const review=reviews75.find(review=>review.chapter===75&&review.sloka===row.n&&review.role==='matte'&&review.file===selected.matte.file&&review.version===selected.matte.version&&review.sha256===selected.matte.sha256);
+ assert.ok(review,`D075 S${row.n} is missing its exact canonical review`);
+ assert.equal(review.outcome,residual75.has(row.n)?'needs-fix':'pass');
+ assert.ok(selected.independent_review);assert.equal(selected.independent_review.candidate_sha256,review.sha256);assert.equal(selected.independent_review.plan_sha256,selected75.plan_sha256);assert.equal(selected.independent_review.outcome,review.outcome);
  if(residual75.has(row.n)){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.equal(selected.residual_decision_id,residual75.get(row.n));}
  else {assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
 }
