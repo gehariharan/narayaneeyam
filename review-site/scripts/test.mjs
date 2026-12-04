@@ -1581,7 +1581,7 @@ const full76=data.chapters.find(c=>c.id===76);assert.ok(full76);assert.deepEqual
 const content76=JSON.parse(await fs.readFile(new URL('../../content/daskams/d076.json',import.meta.url)));
 const map76=JSON.parse(await fs.readFile(new URL('../../content/sources/d076/reference-map.json',import.meta.url)));
 const plan76=JSON.parse(await fs.readFile(new URL('../../art/plans/d076.json',import.meta.url)));
-const selected76=JSON.parse(await fs.readFile(new URL('../../art/batches/d076-comparison-v002.json',import.meta.url)));
+const selected76=JSON.parse(await fs.readFile(new URL('../../art/batches/d076-comparison-v003.json',import.meta.url)));
 const provenance76=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected76.rows.length,11);assert.equal(selected76.review_status,'needs-review');assert.equal(selected76.plan_sha256,createHash('sha256').update(await fs.readFile(new URL('../../art/plans/d076.json',import.meta.url))).digest('hex'));assert.match(full76.reviewNotice,/unapproved/i);assert.match(full76.reviewNotice,/publishing is not art approval/i);
 for(const row of full76.rows){
@@ -1595,7 +1595,7 @@ for(const row of full76.rows){
  assert.equal(matte.inspectionStatus,row.n===3?'historical':'inspected');
  if(row.n===3)assert.match(matte.inspectionLabel,/Captain-accepted residual/);else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
 }
-assert.match(selected76.rows.find(r=>r.n===3).candidate_status,/R−B 147/);
+assert.match(selected76.rows.find(r=>r.n===3).candidate_status,/R−B 147/);assert.match(selected76.rows.find(r=>r.n===4).candidate_status,/four toes/i);assert.match(selected76.rows.find(r=>r.n===11).candidate_status,/four toes/i);assert.equal(selected76.rows.find(r=>r.n===4).matte.version,'v003');assert.equal(selected76.rows.find(r=>r.n===8).matte.version,'v002');assert.equal(selected76.rows.find(r=>r.n===9).matte.version,'v003');
 assert.equal((await feedback(req({...good,daskam:76,sloka:11}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:76,sloka:12}),env)).status,400);
 console.log('Passed: D076 has eleven unpadded caption-keyed, provenance-backed landscape pairs with exact versions, unapproved status, disclosed residual and stanza-bounded feedback.');
