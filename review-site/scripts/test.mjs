@@ -110,6 +110,21 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 69\\/${sloka}\\/matte\\/${version}`));
   }
+  const d073Residuals=[
+   [4,"artifacts/d073/s004/landscape/candidate-v006.png","v006","736709922a7b37b3baa2be0c30e207b1f3bb6b062c2718bb066211cc6f7aa023","skin-forehead-standing-rule-20261129","Messenger torso patch RGB (185,109,44), R-B 141, visibly reads orange/copper in the independent review."],
+   [5,"artifacts/d073/s005/landscape/candidate-v005.png","v005","4fe5d8807984ba6b89d00ab3ddf9a808bb4c72770299fa3295832061d894ab95","skin-forehead-standing-rule-20261129","Balarama upper-arm patch RGB (210,127,63), R-B 147, and Gopika face patch RGB (212,127,40), R-B 172, visibly read orange/copper in the independent review."],
+   [8,"artifacts/d073/s008/landscape/candidate-v004.png","v004","42a4d6d60ae2262b1f9cdea3bde768d7520b05af8a92b20dfcb8f3b2abbbcc3e","skin-forehead-standing-rule-20261129","Akrura upper-arm patch RGB (184,102,37), R-B 147, visibly reads orange/copper in the independent review."],
+   [9,"artifacts/d073/s009/landscape/candidate-v006.png","v006","a8fba77a867ed6b56d446bd26e84e6194f0e3238c47bcdc2c6d34d37e08b12e7","skin-forehead-standing-rule-20261129","Akrura upper-arm patch RGB (215,117,52), R-B 163, visibly reads orange/copper in the independent review."],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d073Residuals){
+   const fixture={daskam_id:73,plan_sha256:"e24dbdb9b33b8edf07ed6486802896919a11d03ba1e3a0e49126f66260b76916",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 73\\/${sloka}\\/matte\\/${version}`));
+  }
   const d071Residuals=[
    [4,"artifacts/d071/s004/landscape/candidate-v005.png","v005","8d1a5882887e53c3d6ec6ffe20f8d6f2496a28233aa51472b5e13af0e863a95d","content-touchup-standing-rule-20261129","The selected image omits the plan-required return beat; the final localized attempt turned Keśī back but detached the hoof held by Krishna, so v005 remains the best connected-action version."],
    [6,"artifacts/d071/s006/landscape/candidate-v005.png","v005","abbb81dfddddb59fecb09c135cb4c13fe26a3bcc0966a6a905433118b133bb88","skin-forehead-standing-rule-20261129","The central deva’s exposed skin reads pale beige/peach rather than warm brown; independent review E measured median RGB (158,106,69), R−B 89 on a cheek patch."],
