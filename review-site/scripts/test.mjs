@@ -933,7 +933,8 @@ const selected75=JSON.parse(await fs.readFile(new URL('../../art/batches/d075-co
 const provenance75=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected75.rows.length,10);assert.equal(selected75.review_status,'needs-review');assert.equal(selected75.artwork_approval,'not-approved');assert.equal(selected75.approval_manifest_updated,false);assert.ok(full75.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full75.reviewNotice.toLowerCase().includes('publishing is not art approval'));
 assert.equal(selected75.plan_sha256,createHash('sha256').update(await fs.readFile(new URL('../../art/plans/d075.json',import.meta.url))).digest('hex'));
-assert.match(selected75.review_notice,/caption #3 says the elephant dies[\s\S]*canonical Sanskrit says the tusk is removed while it is alive/i);assert.match(selected75.review_notice,/four nostanza photos remain unmapped/i);
+const page75=renderChapter(full75,full75.revision,'/narayaneeyam/',true,data.chapters);
+assert.match(page75,/caption #3 says the elephant dies[\s\S]*canonical Sanskrit says the tusk is removed while it is alive/i);assert.match(page75,/four nostanza photos remain unmapped/i);
 const residual75=new Map([[1,'skin-forehead-standing-rule-20261129'],[2,'skin-forehead-standing-rule-20261129'],[3,'skin-forehead-standing-rule-20261129'],[4,'content-touchup-standing-rule-20261129'],[5,'skin-forehead-standing-rule-20261129'],[7,'content-touchup-standing-rule-20261129'],[9,'skin-forehead-standing-rule-20261129'],[10,'skin-forehead-standing-rule-20261129']]);
 const outcomes75=new Map([[1,'needs-fix'],[2,'needs-fix'],[3,'needs-fix'],[4,'needs-fix'],[5,'needs-fix'],[6,'pass'],[7,'needs-fix'],[8,'pass'],[9,'needs-fix'],[10,'needs-fix']]);
 for(const row of full75.rows){
