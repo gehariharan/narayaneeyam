@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "daskam_id": 75,
+  "description": "Kaṃsavadha — the arena entry, Kuvalayapida, wrestling, Kamsa’s defeat and the Mathura hall aftermath.",
+  "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+  "plan_recheck": {
+    "path": "art/reviews/d075-plan-recheck-v003.md",
+    "sha256": "1b58433f0a287bd5c784043925c122dbecbac16755d32116188ff75d1f69a04e"
+  },
+  "source_mapping_sha256": "0eb70781dfeae98ada6ba54894b1bea46dcaf127716fbe5cbb87d14f006381f3",
+  "candidate_versions": "art/batches/d075-candidate-versions-v001.json",
+  "review_status": "needs-review",
+  "visual_review_status": "Independent exact-checksum reviews cover all ten selected landscape candidates: S006 and S008 pass. S001–S005, S007, S009 and S010 have image-specific needs-fix residuals disclosed in candidate_status and accepted under their recorded standing decisions. All ten candidates remain unapproved.",
+  "artwork_approval": "not-approved",
+  "approval_manifest_updated": false,
+  "portrait_status": "paused",
+  "review_notice": "This Dasakam 75 chapter is for artwork review only; all ten landscape candidates remain unapproved and art/approved/ is unchanged. Independent exact-checksum reviews pass S006 and S008. Eight visible residuals remain and are labeled as captain-accepted for this comparison: S001 Balarama orange/copper skin; S002 foreground gopa orange/copper skin; S003: The prominent right-side gopa's exposed upper arm at x=1605–1624, y=420–439 measures median R−B 149 and visibly reads copper/orange at full-image scale. S004: Balarama's skin reads orange/copper (face R−B 142, neck 149, arm 151, other arm 144); Krishna has a visible non-U orange forehead stroke at x=849–862, y=165–178; smooth shading and bright skin highlights depart from the matte series contract. S005 crowd orange/copper skin; S007 Mushtika’s floor hand lacks a visible thumb and Balarama skin reads orange/copper; S009 Kamsa and deva skin read orange/copper/yellow-orange; S010 Devaki, Vasudeva and Ugrasena skin reads orange/copper and Devaki/Vasudeva forehead marks do not match their contracts. Caption #3 says the elephant dies; canonical Sanskrit says the tusk is removed while it is alive. Photo #10 shows an embrace and omits Ugrasena and Uddhava. The candidate follows the canonical salutation and Mathura hall scene, with Krishna bowing to his parents, Ugrasena enthroned, Yadavas receiving gifts, and Uddhava nearby. Four nostanza photos remain unmapped because the numbered stanza photos cover all ten stanzas. The canonical photo mapping and disclosed reference deviations are in the frozen plan. Portraits remain paused; publishing is not art approval.",
+  "rows": [
+    {
+      "n": 1,
+      "concept_id": "d075-s001",
+      "scene": "A wide Mathura arena gateway: the single elephant occupies the threshold; Krishna and Balarama stand together before it with calm readiness, while Kamsa is a small figure at the distant balcony. A few distinct city spectators stay secondary.",
+      "reference": {
+        "file": "intake/D075/001.jpg",
+        "sha256": "50a3b030cff9b9c6d0674eafb1968272db3f63e9dbc567b23147c07d58546d6b",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d075/s001/landscape/candidate-v008.png",
+        "sha256": "a4aca1b9d2bd621df6c652134d610b708566937e11aa7ce1c68f7e6963e28ca9",
+        "version": "v008",
+        "label": "Landscape candidate v008",
+        "displayLabel": "Landscape candidate v008",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 75",
+      "candidate_status": "Independent review G (exact v008 checksum) finds Balarama skin orange/copper: skin-only R−B 145 on chest and 147 on upper arm and face. Accepted residual under skin-forehead-standing-rule-20261129; remains visibly unapproved.",
+      "commentarySource": "intake/D075/photo-captions.txt#1",
+      "producer_review": {
+        "file": "art/reviews/d075-s001-landscape-v008-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "a4aca1b9d2bd621df6c652134d610b708566937e11aa7ce1c68f7e6963e28ca9",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-g-v004.md",
+        "report_sha256": "bf91e71922383da1e8a37fe4b5138a48f385d97b25f484c4dcfceae02622b53e",
+        "reviewer": "Independent reviewer (D075 review G)",
+        "inspected_at": "2026-12-04T11:58:47Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
+    },
+    {
+      "n": 2,
+      "concept_id": "d075-s002",
+      "scene": "Show one clear instant beneath the elephant: Krishna moves between its four legs as the trunk swings past, while the elephant remains one natural living animal. Do not show a mahout or goad because neither is named in the Sanskrit.",
+      "reference": {
+        "file": "intake/D075/002.jpg",
+        "sha256": "7b568c40a903b4e18232770d7b709f7e1b1ff31205d9050d8a996699e311838e",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d075/s002/landscape/candidate-v009.png",
+        "sha256": "3f97aff2424c822a45901a3fd88aed94892cb3a2c0835836631df17a88b50821",
+        "version": "v009",
+        "label": "Landscape candidate v009",
+        "displayLabel": "Landscape candidate v009",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 75",
+      "candidate_status": "Independent review D (exact v009 checksum) finds foreground gopa skin orange/copper, skin-only R−B 170. Accepted residual under skin-forehead-standing-rule-20261129; remains visibly unapproved. Producer also noted patterned elephant pad, which D did not flag.",
+      "commentarySource": "intake/D075/photo-captions.txt#2",
+      "producer_review": {
+        "file": "art/reviews/d075-s002-landscape-v009-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "3f97aff2424c822a45901a3fd88aed94892cb3a2c0835836631df17a88b50821",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-d-v002.md",
+        "report_sha256": "3fa7d7b8e82405fd33fde101a4e46d7dba4065c244afb75ace4c9e47bb86c904",
+        "reviewer": "Independent reviewer (D075 review D)",
+        "inspected_at": "2026-12-04T11:05:09Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
+    },
+    {
+      "n": 3,
+      "concept_id": "d075-s003",
+      "scene": "Krishna stands beside the still-living elephant, holding one uprooted tusk; its root and a few pearls are visible, and two distinct cowherd friends watch nearby. The elephant remains upright and clearly alive.",
+      "reference": {
+        "file": "intake/D075/003.jpg",
+        "sha256": "9d7a8dcbaf93cf773ffd1f5040d67ccedb01ec892b5cf9b1d7b7460f00774e4a",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d075/s003/landscape/candidate-v008.png",
+        "sha256": "375186c03bc10851d3103599923d9fa72ddfff1d81f71aec20fb3aa7c2f839b4",
+        "version": "v008",
+        "label": "Landscape candidate v008",
+        "displayLabel": "Landscape candidate v008",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 75",
+      "candidate_status": "Independent review H (exact v008 checksum) finds this needs-fix residual: The prominent right-side gopa's exposed upper arm at x=1605–1624, y=420–439 measures median R−B 149 and visibly reads copper/orange at full-image scale. Captain-accepted under skin-forehead-standing-rule-20261129. Candidate remains unapproved.",
+      "commentarySource": "intake/D075/photo-captions.txt#3",
+      "producer_review": {
+        "file": "art/reviews/d075-s003-landscape-v008-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "375186c03bc10851d3103599923d9fa72ddfff1d81f71aec20fb3aa7c2f839b4",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-h-v001.md",
+        "report_sha256": "043cb0ca7e39becb7028764191ba6fef40f9282523caf57886a5373a1a228b8e",
+        "reviewer": "Independent reviewer (D075 review H)",
+        "inspected_at": "2026-12-04T13:17:53Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
+    },
+    {
+      "n": 4,
+      "concept_id": "d075-s004",
+      "scene": "Krishna and Balarama enter side by side through the arena gate; the tusk rests securely across Krishna’s shoulder. A small varied crowd watches with admiration; the brothers are the clear focus.",
+      "reference": {
+        "file": "intake/D075/004.jpg",
+        "sha256": "79c505c11d1ad451f902597f7e50abd2bddd3105cec283ed6da34406fe25fb3d",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d075/s004/landscape/candidate-v006.png",
+        "sha256": "f0cb83593a8f6a62f717c1ad1b3d74289e6a96f076cc880cbf376b9a28f12d02",
+        "version": "v006",
+        "label": "Landscape candidate v006",
+        "displayLabel": "Landscape candidate v006",
+        "dimensions_px": "1671x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 75",
+      "candidate_status": "Independent review I (exact v006 checksum) finds this needs-fix residual: Balarama's skin reads orange/copper (face R−B 142, neck 149, arm 151, other arm 144); Krishna has a visible non-U orange forehead stroke at x=849–862, y=165–178; smooth shading and bright skin highlights depart from the matte series contract. Captain-accepted under content-touchup-standing-rule-20261129. Candidate remains unapproved.",
+      "commentarySource": "intake/D075/photo-captions.txt#4",
+      "producer_review": {
+        "file": "art/reviews/d075-s004-landscape-v006-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "f0cb83593a8f6a62f717c1ad1b3d74289e6a96f076cc880cbf376b9a28f12d02",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-i-v001.md",
+        "report_sha256": "4f3261f62b7df40082dbf2ffc30d1a81223c99ce43bc77a5540b6723c9b38ac2",
+        "reviewer": "Independent reviewer (D075 review I)",
+        "inspected_at": "2026-12-04T13:38:59Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "content-touchup-standing-rule-20261129"
+    },
+    {
+      "n": 5,
+      "concept_id": "d075-s005",
+      "scene": "One Krishna stands quietly among a compact group of distinct arena visitors; changed expressions and joined hands convey recognition and joy. A restrained lotus or floor motif can carry sacred meaning; no rays or second divine body.",
+      "reference": {
+        "file": "intake/D075/005.jpg",
+        "sha256": "319b91745a6e8bd20d8805189cba9ad7e20981e32791937d6a4e1b7d3bef1460",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d075/s005/landscape/candidate-v003.png",
+        "sha256": "b88b9b1478d2bc24a296240395e5b0495371f7d64db5abcb64fbf410390639cf",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 75",
+      "candidate_status": "Independent review B (exact v003 checksum) finds prominent crowd skin reads copper/orange; cheek patch R−B 151. Accepted residual under skin-forehead-standing-rule-20261129; remains visibly unapproved.",
+      "commentarySource": "intake/D075/photo-captions.txt#5",
+      "producer_review": {
+        "file": "art/reviews/d075-s005-landscape-v003-producer-recheck-v002.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "b88b9b1478d2bc24a296240395e5b0495371f7d64db5abcb64fbf410390639cf",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-b-v001.md",
+        "report_sha256": "0f6cc4bd55756ff7a91559c57a422bd87b55dce7d0736ab2e0852ddc385d6660",
+        "reviewer": "Independent reviewer (D075 review B)",
+        "inspected_at": "2026-12-04T09:46:34Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
+    },
+    {
+      "n": 6,
+      "concept_id": "d075-s006",
+      "scene": "Two distinct pairs grapple in the arena: Chanoora with Krishna and Mushtika with Balarama. Keep all four bodies and connected limbs legible; show athletic contact without injury.",
+      "reference": {
+        "file": "intake/D075/006.jpg",
+        "sha256": "3df5ad413d81325b437e336068bbd80283ae3889f58502119e0448b7d2866fa0",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d075/s006/landscape/candidate-v006.png",
+        "sha256": "32e40bddb6a3e5469756e19ee448e42400206f8611964a5ccfaacd6e5590c7f9",
+        "version": "v006",
+        "label": "Landscape candidate v006",
+        "displayLabel": "Landscape candidate v006",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 75",
+      "candidate_status": "Independent review D (exact v006 checksum) passes. Wrestling pairs and connected limbs are legible; candidate remains unapproved.",
+      "commentarySource": "intake/D075/photo-captions.txt#6",
+      "producer_review": {
+        "file": "art/reviews/d075-s006-landscape-v006-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "32e40bddb6a3e5469756e19ee448e42400206f8611964a5ccfaacd6e5590c7f9",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-d-v002.md",
+        "report_sha256": "3fa7d7b8e82405fd33fde101a4e46d7dba4065c244afb75ace4c9e47bb86c904",
+        "reviewer": "Independent reviewer (D075 review D)",
+        "inspected_at": "2026-12-04T11:05:16Z",
+        "outcome": "pass"
+      }
+    },
+    {
+      "n": 7,
+      "concept_id": "d075-s007",
+      "scene": "One coherent arena moment shows Krishna bringing Chanoora down without graphic injury while Balarama stands over defeated Mushtika; a few distinct wrestlers withdraw in the background and spectators react.",
+      "reference": {
+        "file": "intake/D075/007.jpg",
+        "sha256": "48ae363e7201cdc670fa0caba2fded7f426408ebfb16875a03ed9032cec01ed2",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d075/s007/landscape/candidate-v007.png",
+        "sha256": "8410492d288b122fa024584899ab6ed813728d039d195c89ce600104abb58c71",
+        "version": "v007",
+        "label": "Landscape candidate v007",
+        "displayLabel": "Landscape candidate v007",
+        "dimensions_px": "1671x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 75",
+      "candidate_status": "Independent review G (exact v007 checksum) finds Mushtika’s distinct lower-right floor hand has four fingers and no visible thumb; Balarama skin reads orange/copper with chest and upper-arm R−B 148. Accepted residual under content-touchup-standing-rule-20261129; remains visibly unapproved.",
+      "commentarySource": "intake/D075/photo-captions.txt#7",
+      "producer_review": {
+        "file": "art/reviews/d075-s007-landscape-v007-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "8410492d288b122fa024584899ab6ed813728d039d195c89ce600104abb58c71",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-g-v004.md",
+        "report_sha256": "bf91e71922383da1e8a37fe4b5138a48f385d97b25f484c4dcfceae02622b53e",
+        "reviewer": "Independent reviewer (D075 review G)",
+        "inspected_at": "2026-12-04T12:01:12Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "content-touchup-standing-rule-20261129"
+    },
+    {
+      "n": 8,
+      "concept_id": "d075-s008",
+      "scene": "Show the movement from arena floor to the raised royal platform: Krishna firmly grasps Kamsa as the sword is held away from bodies. Distant elders and court suggest the order; no injury or second Krishna.",
+      "reference": {
+        "file": "intake/D075/008.jpg",
+        "sha256": "59a9f7a79cf2800c14899268fb69d24a60541bbaf77cf68fb52d2a39fd8369ff",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d075/s008/landscape/candidate-v005.png",
+        "sha256": "1daa6a17515958dd706c7d7dec89ee9fc4efc335ccbc16cb2d65a0e2e1a39163",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
+        "dimensions_px": "1671x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 75",
+      "candidate_status": "Independent review F (exact v005 checksum) passes. Kamsa skin patch R−B 130 reads warm brown; candidate remains unapproved.",
+      "commentarySource": "intake/D075/photo-captions.txt#8",
+      "producer_review": {
+        "file": "art/reviews/d075-s008-landscape-v005-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "1daa6a17515958dd706c7d7dec89ee9fc4efc335ccbc16cb2d65a0e2e1a39163",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-f-v003.md",
+        "report_sha256": "b79ee3fc6fdc65d7be9e0b5274bcd11659fd9ab61aa2f27993c10c1f7f9967cb",
+        "reviewer": "Independent reviewer (D075 review F)",
+        "inspected_at": "2026-12-04T11:45:55Z",
+        "outcome": "pass"
+      }
+    },
+    {
+      "n": 9,
+      "concept_id": "d075-s009",
+      "scene": "A restrained arena scene shows Krishna above fallen Kamsa, with no visible injury; a few devas scatter flower petals. Suggest Kamsa’s focused mind through his gaze only, without a prior-birth scene or light rays.",
+      "reference": {
+        "file": "intake/D075/009.jpg",
+        "sha256": "2d276ddc23bf88e650a1c3f64f0893f67e9ab7b6982abc532fb46a4af34125a6",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d075/s009/landscape/candidate-v006.png",
+        "sha256": "b65ccbdcd90ab386a35e8892290a11ad9e1c8a1e5c52431fd0c595ae79473d74",
+        "version": "v006",
+        "label": "Landscape candidate v006",
+        "displayLabel": "Landscape candidate v006",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 75",
+      "candidate_status": "Independent review E (exact v006 checksum) finds Kamsa skin R−B 163 orange/copper and deva skin R−B 152 yellow-orange. Accepted residual under skin-forehead-standing-rule-20261129; remains visibly unapproved.",
+      "commentarySource": "intake/D075/photo-captions.txt#9",
+      "producer_review": {
+        "file": "art/reviews/d075-s009-landscape-v006-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "b65ccbdcd90ab386a35e8892290a11ad9e1c8a1e5c52431fd0c595ae79473d74",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-e-v002.md",
+        "report_sha256": "ea64c789f039b8b23ffb3e6cc5636a767ecf672ac65effaea76df2df16c9c62d",
+        "reviewer": "Independent reviewer (D075 review E)",
+        "inspected_at": "2026-12-04T11:09:00Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
+    },
+    {
+      "n": 10,
+      "concept_id": "d075-s010",
+      "scene": "A single Mathura hall scene centers Krishna bowing before Devaki and Vasudeva; Ugrasena sits on a modest royal seat behind them, with Uddhava nearby as a distinct friend. A few Yadavas receive simple gifts; show no bodies from the prior fight.",
+      "reference": {
+        "file": "intake/D075/010.jpg",
+        "sha256": "634b629c2a8986ea448c4e30fa91d2c38011b695b2420fcbe31c48b072310666",
+        "version": "source",
+        "label": "Original scene reference",
+        "displayLabel": "Original reference"
+      },
+      "matte": {
+        "file": "artifacts/d075/s010/landscape/candidate-v006.png",
+        "sha256": "2a0b8a5fa65184854a5943c92f43c25d40beac72e2ccaf7169238f6664e6a8a6",
+        "version": "v006",
+        "label": "Landscape candidate v006",
+        "displayLabel": "Landscape candidate v006",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 75",
+      "candidate_status": "Independent review E (exact v006 checksum) finds Devaki/Vasudeva/Ugrasena skin orange/copper (R−B 155/152/144) and Devaki/Vasudeva forehead marks inconsistent with their contracts. Accepted residual under skin-forehead-standing-rule-20261129; remains visibly unapproved.",
+      "commentarySource": "intake/D075/photo-captions.txt#10",
+      "producer_review": {
+        "file": "art/reviews/d075-s010-landscape-v006-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "2a0b8a5fa65184854a5943c92f43c25d40beac72e2ccaf7169238f6664e6a8a6",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-e-v002.md",
+        "report_sha256": "ea64c789f039b8b23ffb3e6cc5636a767ecf672ac65effaea76df2df16c9c62d",
+        "reviewer": "Independent reviewer (D075 review E)",
+        "inspected_at": "2026-12-04T11:04:28Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
+    }
+  ],
+  "candidate_versions_sha256": "c41f370f2d768e6f744df05412e13c3ebf62c98cfa44e33d3a1b364a46396495"
+}
