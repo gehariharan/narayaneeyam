@@ -834,6 +834,7 @@ const full73=data.chapters.find(c=>c.id===73);assert.ok(full73);assert.deepEqual
 const content73=JSON.parse(await fs.readFile(new URL('../../content/daskams/d073.json',import.meta.url)));
 const selected73=JSON.parse(await fs.readFile(new URL('../../art/batches/d073-comparison-v006.json',import.meta.url)));
 const provenance73=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+const acceptedResiduals73=[4,5,8,9];
 assert.equal(selected73.rows.length,10);assert.equal(selected73.review_status,'needs-review');assert.ok(full73.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full73.reviewNotice.toLowerCase().includes('publishing is not art approval'));assert.ok(selected73.review_notice.toLowerCase().includes('unapproved'));assert.ok(selected73.review_notice.toLowerCase().includes('publishing is not art approval'));
 for(const row of full73.rows){
  assert.equal(row.commentarySource,`intake/D073/photo-captions.txt#${row.n}`);
@@ -841,7 +842,10 @@ for(const row of full73.rows){
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  const selected=selected73.rows.find(r=>r.n===row.n);assert.ok(selected);
  for(const role of ['reference','matte'])assert.equal(provenance73.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
- const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);
+ assert.equal(matte.inspectionStatus,acceptedResiduals73.includes(row.n)?'historical':'inspected');
+ if(acceptedResiduals73.includes(row.n)){assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.includes('skin-forehead-standing-rule-20261129'));}
+ else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
  assert.equal(selected.candidate_status.toLowerCase().includes('residual'),[4,5,8,9].includes(row.n));
 }
 assert.equal((await feedback(req({...good,daskam:73,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
