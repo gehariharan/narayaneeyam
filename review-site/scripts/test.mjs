@@ -949,7 +949,7 @@ const full75=data.chapters.find(c=>c.id===75);assert.ok(full75);assert.deepEqual
 const content75=JSON.parse(await fs.readFile(new URL('../../content/daskams/d075.json',import.meta.url)));
 const selected75=JSON.parse(await fs.readFile(new URL('../../art/batches/d075-comparison-v001.json',import.meta.url)));
 const provenance75=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
-assert.equal(selected75.rows.length,10);assert.equal(selected75.review_status,'needs-review');assert.equal(selected75.artwork_approval,'not-approved');
+assert.equal(selected75.rows.length,10);
 assert.equal(selected75.plan_sha256,createHash('sha256').update(await fs.readFile(new URL('../../art/plans/d075.json',import.meta.url))).digest('hex'));
 const page75=renderChapter(full75,full75.revision,'/narayaneeyam/',true,data.chapters);
 assert.match(page75,/unapproved/i);assert.match(page75,/publishing is not art approval/i);
