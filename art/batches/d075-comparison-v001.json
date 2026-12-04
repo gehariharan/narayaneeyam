@@ -10,12 +10,12 @@
   "source_mapping_sha256": "0eb70781dfeae98ada6ba54894b1bea46dcaf127716fbe5cbb87d14f006381f3",
   "candidate_versions": "art/batches/d075-candidate-versions-v001.json",
   "review_status": "needs-review",
-  "visual_review_status": "Final independent review F passed exact selected hashes S001 v008, S007 v007 and S008 v005. Producer/independent discrepancies on S001 Balarama skin and S007 Mushtika hand/Balarama skin are recorded in request v004; single-image tiebreaks are pending. Previously reviewed exact-hash skin/forehead residuals in S002, S005, S009 and S010 will be recorded under the standing captain decision after tie-break. All candidates remain unapproved.",
+  "visual_review_status": "Independent exact-checksum reviews cover all ten selected landscape candidates: S003, S004, S006 and S008 pass; S001, S002, S005, S007, S009 and S010 retain the image-specific needs-fix residuals listed in candidate_status and accepted under their recorded standing decisions. All ten candidates remain unapproved.",
   "artwork_approval": "not-approved",
   "approval_manifest_updated": false,
   "portrait_status": "paused",
-  "review_notice": "This Dasakam 75 chapter is for artwork review only; all ten landscape candidates remain unapproved and art/approved/ is unchanged. Final independent review F passed S001 v008, S007 v007 and S008 v005. Single-image tiebreaks are pending on producer observations that differ from F’s S001 Balarama skin reading and that identify a possible missing thumb on S007 Mushtika’s floor hand plus a different skin sample on S007 Balarama. Previously reviewed skin/forehead residuals remain in S002, S005, S009 and S010 and will be labeled under the standing captain decision after the tiebreaks. S003, S004 and S006 remain independently passed. The canonical photo mapping and disclosed reference deviations are in the frozen plan. Portraits remain paused.",
-  "review_request_id": "d075-independent-review-v004-tiebreak",
+  "review_notice": "This Dasakam 75 chapter is for artwork review only; all ten landscape candidates remain unapproved and art/approved/ is unchanged. Independent exact-checksum reviews pass S003, S004, S006 and S008. Six visible residuals remain and are labeled as captain-accepted for this comparison: S001 Balarama orange/copper skin; S002 foreground gopa orange/copper skin; S005 crowd orange/copper skin; S007 Mushtika’s floor hand lacks a visible thumb and Balarama skin reads orange/copper; S009 Kamsa and deva skin read orange/copper/yellow-orange; S010 Devaki, Vasudeva and Ugrasena skin reads orange/copper and Devaki/Vasudeva forehead marks do not match their contracts. caption #3 says the elephant dies; canonical Sanskrit says the tusk is removed while it is alive. four nostanza photos remain unmapped because the numbered stanza photos cover all ten stanzas. The canonical photo mapping and disclosed reference deviations are in the frozen plan. Portraits remain paused; publishing is not art approval.",
+  "review_request_id": "d075-independent-tiebreak-v004",
   "rows": [
     {
       "n": 1,
@@ -38,11 +38,21 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Final independent review F passed exact v008, measuring Balarama at x=240,y=450 (40×40) RGB (248,200,146), R−B 102, warm light-brown. Producer review of the same exact candidate measured a different skin-only patch at x=215,y=425 (70×70) RGB (212,124,64), R−B 148, orange/copper. A single-image tiebreak is requested to resolve the skin reading. Candidate remains unapproved.",
+      "candidate_status": "Independent review G (exact v008 checksum) finds Balarama skin orange/copper: skin-only R−B 145 on chest and 147 on upper arm and face. Accepted residual under skin-forehead-standing-rule-20261129; remains visibly unapproved.",
       "commentarySource": "intake/D075/photo-captions.txt#1",
       "producer_review": {
         "file": "art/reviews/d075-s001-landscape-v008-producer.md"
-      }
+      },
+      "independent_review": {
+        "candidate_sha256": "a4aca1b9d2bd621df6c652134d610b708566937e11aa7ce1c68f7e6963e28ca9",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-g-v004.md",
+        "report_sha256": "cd7e9f701827f89072028cf218a3b2fd90f14b9eeca055f25a01085a1a9a7a58",
+        "reviewer": "Independent reviewer (D075 review G)",
+        "inspected_at": "2026-12-04T11:58:47Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
     },
     {
       "n": 2,
@@ -65,11 +75,21 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Producer inspection at 2026-12-04T10:49:29.538789Z: The living elephant has four attached legs and Krishna passes beneath its body with attached limbs. Enlarged view shows Krishna’s visible hand with a thumb and four fingers, and five toes on the visible feet. The final touch-up reduced the blanket to a smaller pad and harness, but the red pad still has a decorative pattern after the allowed content touch-up. Gopa chest patch median RGB (224,125,54), R−B 170, orange/copper. Krishna blue-skin ROI median RGB (97,109,147), B−R 50. Producer outcome needs-fix; Producer residuals: orange/copper gopa skin, R−B 170; patterned red back pad remains. Independent exact-checksum review pending where applicable; unapproved.",
+      "candidate_status": "Independent review D (exact v009 checksum) finds foreground gopa skin orange/copper, skin-only R−B 170. Accepted residual under skin-forehead-standing-rule-20261129; remains visibly unapproved. Producer also noted patterned elephant pad, which D did not flag.",
       "commentarySource": "intake/D075/photo-captions.txt#2",
       "producer_review": {
         "file": "art/reviews/d075-s002-landscape-v009-producer.md"
-      }
+      },
+      "independent_review": {
+        "candidate_sha256": "3f97aff2424c822a45901a3fd88aed94892cb3a2c0835836631df17a88b50821",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-d-v002.md",
+        "report_sha256": "3fa7d7b8e82405fd33fde101a4e46d7dba4065c244afb75ace4c9e47bb86c904",
+        "reviewer": "Independent reviewer (D075 review D)",
+        "inspected_at": "2026-12-04T11:05:09Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
     },
     {
       "n": 3,
@@ -92,10 +112,19 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Producer inspection at 2026-12-04T10:49:29.552632Z: The elephant stands alive. The removed ivory tusk has a visible cut root and three pearls at the base; two distinct gopas watch. Krishna’s forehead crop shows a small gold U-shaped namam allowed by the shared contract, with no other stroke or fleck. No malformed limbs, duplicate Krishna, face artifact, readable text, ray or beam observed. The elephant covering is reduced to a small red pad and plain harness. Gopa chest patch median RGB (200,114,52), R−B 148, above the 145 ceiling. Krishna blue-skin ROI median RGB (78,106,157), B−R 79. Producer outcome needs-fix; Producer residual: gopa skin patch R−B 148, above the ceiling. Independent exact-checksum review pending where applicable; unapproved.",
+      "candidate_status": "Independent review D (exact v008 checksum) passes. Gopa skin patch R−B 143 reads warm brown; living elephant and tusk with pearls address the disclosed #3 source mismatch. Candidate remains unapproved.",
       "commentarySource": "intake/D075/photo-captions.txt#3",
       "producer_review": {
         "file": "art/reviews/d075-s003-landscape-v008-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "375186c03bc10851d3103599923d9fa72ddfff1d81f71aec20fb3aa7c2f839b4",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-d-v002.md",
+        "report_sha256": "3fa7d7b8e82405fd33fde101a4e46d7dba4065c244afb75ace4c9e47bb86c904",
+        "reviewer": "Independent reviewer (D075 review D)",
+        "inspected_at": "2026-12-04T11:05:13Z",
+        "outcome": "pass"
       }
     },
     {
@@ -119,10 +148,19 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Producer inspection at 2026-12-04T09:30:08Z UTC: No malformed limb, hand, foot, face, duplicated person or readable text observed. Balarama carries the clean ivory tusk on one shoulder. Krishna remains blue with peacock feather and yellow dhoti. Balarama skin patch R−B 145 reads warm brown at the permitted upper edge. No producer residual recorded. Independent exact-checksum review pending; unapproved.",
+      "candidate_status": "Independent review A (exact v005 checksum) passes. Balarama skin patch R−B 145 reads warm brown; candidate remains unapproved.",
       "commentarySource": "intake/D075/photo-captions.txt#4",
       "producer_review": {
         "file": "art/reviews/d075-s004-landscape-v005-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "25f6995dfd394046bed31243ed85678522cd21ade5ec4d3d7d892eccf6a03745",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-a-v001.md",
+        "report_sha256": "ebdb1024d7c2cc500d9e105c59ddbad69877cdba795d89666dc3b4deb3d2d1c6",
+        "reviewer": "Independent reviewer (D075 review A)",
+        "inspected_at": "2026-12-04T09:53:55Z",
+        "outcome": "pass"
       }
     },
     {
@@ -146,11 +184,21 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Producer inspection at 2026-12-04T10:51:28.486248Z: Exactly one physical Krishna stands among distinct visitors with varied expressions and joined hands. His two visible feet show five individually separated toes each; his small forehead mark is a gold U-shaped namam within the shared contract. No rays, duplicate Krishna, fused bodies, detached limbs, face artifact or readable text. Candidate v005 was also inspected as the one post-review fresh generation, but its sampled main male and woman skin patches were higher at R−B 161 and 183; v003 remains the lower-residual best version. Independent reviewer B already assessed this exact v003 checksum and found a skin-tone failure. Cowherd chest patch median RGB (190,102,38), R−B 152; nearby woman face median RGB (213,116,43), R−B 170. Both read orange/copper. Krishna blue-skin ROI median RGB (76,106,175), B−R 99. Producer outcome needs-fix; Producer residual: warm-brown skin remains orange/copper at R−B 152 and 170. Candidate v005 is unselected because its corresponding patches were higher. Independent exact-checksum review pending where applicable; unapproved.",
+      "candidate_status": "Independent review B (exact v003 checksum) finds prominent crowd skin reads copper/orange; cheek patch R−B 151. Accepted residual under skin-forehead-standing-rule-20261129; remains visibly unapproved.",
       "commentarySource": "intake/D075/photo-captions.txt#5",
       "producer_review": {
         "file": "art/reviews/d075-s005-landscape-v003-producer-recheck-v002.md"
-      }
+      },
+      "independent_review": {
+        "candidate_sha256": "b88b9b1478d2bc24a296240395e5b0495371f7d64db5abcb64fbf410390639cf",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-b-v001.md",
+        "report_sha256": "0f6cc4bd55756ff7a91559c57a422bd87b55dce7d0736ab2e0852ddc385d6660",
+        "reviewer": "Independent reviewer (D075 review B)",
+        "inspected_at": "2026-12-04T09:46:34Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
     },
     {
       "n": 6,
@@ -173,10 +221,19 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Producer inspection at 2026-12-04T10:51:28.492429Z: The arena shows two distinct grappling pairs: Krishna with Chanoora and Balarama with Mushtika. Balarama’s formerly cropped right foot is fully inside the frame with margin. The four bodies retain connected limbs and separate faces; no fused bodies, duplicate people, injury, readable text, rays or beams observed. Two wrestler chest patches: RGB (185,98,48), R−B 137; RGB (199,114,61), R−B 138, visibly warm brown. Krishna blue-skin ROI median RGB (70,101,168), B−R 98. Producer outcome pass; No producer residual. Independent exact-checksum review pending where applicable; unapproved.",
+      "candidate_status": "Independent review D (exact v006 checksum) passes. Wrestling pairs and connected limbs are legible; candidate remains unapproved.",
       "commentarySource": "intake/D075/photo-captions.txt#6",
       "producer_review": {
         "file": "art/reviews/d075-s006-landscape-v006-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "32e40bddb6a3e5469756e19ee448e42400206f8611964a5ccfaacd6e5590c7f9",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-d-v002.md",
+        "report_sha256": "3fa7d7b8e82405fd33fde101a4e46d7dba4065c244afb75ace4c9e47bb86c904",
+        "reviewer": "Independent reviewer (D075 review D)",
+        "inspected_at": "2026-12-04T11:05:16Z",
+        "outcome": "pass"
       }
     },
     {
@@ -200,11 +257,21 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Final independent review F passed exact v007 and counted five digits on Chanoora’s separate ground hand, but did not explicitly identify Mushtika’s floor hand. Producer’s enlarged crop of Mushtika’s hand shows four fingers and no visible thumb; producer also measured Balarama skin R−B 149 while F sampled Chanoora skin R−B 144. Single-image tiebreak requested for Mushtika’s hand and Balarama’s skin. Candidate remains unapproved.",
+      "candidate_status": "Independent review G (exact v007 checksum) finds Mushtika’s distinct lower-right floor hand has four fingers and no visible thumb; Balarama skin reads orange/copper with chest and upper-arm R−B 148. Accepted residual under content-touchup-standing-rule-20261129; remains visibly unapproved.",
       "commentarySource": "intake/D075/photo-captions.txt#7",
       "producer_review": {
         "file": "art/reviews/d075-s007-landscape-v007-producer.md"
-      }
+      },
+      "independent_review": {
+        "candidate_sha256": "8410492d288b122fa024584899ab6ed813728d039d195c89ce600104abb58c71",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-g-v004.md",
+        "report_sha256": "cd7e9f701827f89072028cf218a3b2fd90f14b9eeca055f25a01085a1a9a7a58",
+        "reviewer": "Independent reviewer (D075 review G)",
+        "inspected_at": "2026-12-04T12:01:12Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "content-touchup-standing-rule-20261129"
     },
     {
       "n": 8,
@@ -227,10 +294,19 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Final independent review F passed exact v005. Kamsa chest patch median RGB (171,92,41), R−B 130, reads warm brown; Krishna has the permitted small U-shaped namam and deep-blue skin. Candidate remains unapproved.",
+      "candidate_status": "Independent review F (exact v005 checksum) passes. Kamsa skin patch R−B 130 reads warm brown; candidate remains unapproved.",
       "commentarySource": "intake/D075/photo-captions.txt#8",
       "producer_review": {
         "file": "art/reviews/d075-s008-landscape-v005-producer.md"
+      },
+      "independent_review": {
+        "candidate_sha256": "1daa6a17515958dd706c7d7dec89ee9fc4efc335ccbc16cb2d65a0e2e1a39163",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-f-v003.md",
+        "report_sha256": "b79ee3fc6fdc65d7be9e0b5274bcd11659fd9ab61aa2f27993c10c1f7f9967cb",
+        "reviewer": "Independent reviewer (D075 review F)",
+        "inspected_at": "2026-12-04T11:45:55Z",
+        "outcome": "pass"
       }
     },
     {
@@ -254,11 +330,21 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Producer inspection at 2026-12-04T10:51:28.554384Z: One youthful Krishna holds down fallen Kamsa without visible injury. Distinct devas above scatter flower petals; no light beams or shafts. Kamsa’s visible foot shows five toes; Krishna’s visible foot shows five toes; Kamsa’s open hand has a thumb plus four fingers. All visible limbs are attached and faces are distinct; Krishna has only a small U-shaped namam. No duplicate Krishna, readable text or watermark observed. Kamsa chest patch median RGB (178,105,46), R−B 132, visibly warm brown. Krishna blue-skin ROI median RGB (97,114,147), B−R 50. Producer outcome pass; No producer residual. Independent exact-checksum review pending where applicable; unapproved.",
+      "candidate_status": "Independent review E (exact v006 checksum) finds Kamsa skin R−B 163 orange/copper and deva skin R−B 152 yellow-orange. Accepted residual under skin-forehead-standing-rule-20261129; remains visibly unapproved.",
       "commentarySource": "intake/D075/photo-captions.txt#9",
       "producer_review": {
         "file": "art/reviews/d075-s009-landscape-v006-producer.md"
-      }
+      },
+      "independent_review": {
+        "candidate_sha256": "b65ccbdcd90ab386a35e8892290a11ad9e1c8a1e5c52431fd0c595ae79473d74",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-e-v002.md",
+        "report_sha256": "ea64c789f039b8b23ffb3e6cc5636a767ecf672ac65effaea76df2df16c9c62d",
+        "reviewer": "Independent reviewer (D075 review E)",
+        "inspected_at": "2026-12-04T11:09:00Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
     },
     {
       "n": 10,
@@ -281,11 +367,21 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Producer inspection at 2026-12-04T10:51:28.572580Z: Krishna bows to Devaki and Vasudeva in the Mathura hall; Ugrasena sits behind them, Uddhava is distinct, and Yadavas receive cloth and food. The exposed Krishna foot has five separate toes; Vasudeva’s raised hand has a thumb and four fingers, and the visible parental hands are connected. Krishna’s forehead bears only a small U-shaped namam. No fighting bodies, duplicate Krishna, detached limbs, malformed face, rays, beams or readable text observed. Vasudeva cheek patch median RGB (205,119,53), R−B 152; Devaki cheek patch RGB (228,145,72), R−B 156. Both read orange/copper. Krishna blue-skin ROI median RGB (100,113,148), B−R 48. Producer outcome needs-fix; Producer residuals: Vasudeva cheek R−B 152 and Devaki cheek R−B 156, orange/copper. Independent exact-checksum review pending where applicable; unapproved.",
+      "candidate_status": "Independent review E (exact v006 checksum) finds Devaki/Vasudeva/Ugrasena skin orange/copper (R−B 155/152/144) and Devaki/Vasudeva forehead marks inconsistent with their contracts. Accepted residual under skin-forehead-standing-rule-20261129; remains visibly unapproved.",
       "commentarySource": "intake/D075/photo-captions.txt#10",
       "producer_review": {
         "file": "art/reviews/d075-s010-landscape-v006-producer.md"
-      }
+      },
+      "independent_review": {
+        "candidate_sha256": "2a0b8a5fa65184854a5943c92f43c25d40beac72e2ccaf7169238f6664e6a8a6",
+        "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+        "report": "art/reviews/d075-independent-review-e-v002.md",
+        "report_sha256": "ea64c789f039b8b23ffb3e6cc5636a767ecf672ac65effaea76df2df16c9c62d",
+        "reviewer": "Independent reviewer (D075 review E)",
+        "inspected_at": "2026-12-04T11:04:28Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
     }
   ],
   "candidate_versions_sha256": "9ecac2df5024ede0e43e2c0bd07018f0cbb10686994d9de6ed8994d9e8e92b0f"
