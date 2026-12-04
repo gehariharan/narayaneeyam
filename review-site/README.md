@@ -859,7 +859,19 @@ candidates remain unapproved.
 
 ## Dasakam 76
 
-D076 replaces its awaiting-painting card with eleven landscape reference-versus-candidate comparisons in `art/batches/d076-comparison-v004.json`, one for every canonical stanza. The numbered Facebook pictures map by their own captions to stanzas 1–11; four captioned nostanza pictures remain unmapped because all stanzas already have numbered references. Scene mismatches and canonical verse-led choices are recorded in the frozen plan and source map. All candidate versions and exact hashes are inventoried in `art/batches/d076-candidate-versions-v004.json`; producer inspection records remain separate from independent review. Independent exact-checksum reviews pass S002, S005, S007, S008, S009 and S010. Accepted residuals are S001 (undisclosed forehead marks), S003 (producer gopika upper-arm skin-only patch at x=112–127,y=322–337, median RGB (191,103,44), R−B 147, visibly orange/copper; the [sampling correction](../art/reviews/d076-s003-sampling-correction-v001.md) identifies independent review A’s point (1270,330) as chariot structure, invalidating its R−B 161 reading as a skin measurement while preserving the original report and needs-fix verdict), S004 (Uddhava chest and gopika cheek visibly copper-orange; all inspected feet show five toes), S006 (undisclosed gopika forehead dot and forearm R−B 147), and S011 (Uddhava foot has four separately drawn toes after the final localized touch-up). The exact image-specific findings and decisions are pinned in the batch and candidate-status records. Candidates remain unapproved, publishing is not art approval, and portrait production is paused.
+D076 replaces its awaiting-painting card with a landscape reference-versus-candidate
+comparison chapter. The selected files, exact hashes, approval state, portrait
+status, and image-specific findings and decisions are owned by
+[the comparison batch](../art/batches/d076-comparison-v004.json); attempt history
+is in [the candidate inventory](../art/batches/d076-candidate-versions-v004.json).
+See [the source map](../content/sources/d076/reference-map.json) for caption
+mapping and scene deviations, and [the frozen plan](../art/plans/d076.json)
+for the canonical verse-led compositions. The batch links the preserved independent
+reports; [the S003 producer sampling correction](../art/reviews/d076-s003-sampling-correction-v001.md)
+explains the invalid skin sample without amending the original report or verdict.
+Follow the [review-only publication rules](#build-and-publish); publishing is not
+art approval.
+
 ## Dasakam 70
 
 D070 is an unapproved reference-versus-candidate landscape comparison chapter.
