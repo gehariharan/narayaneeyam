@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "request_id": "d075-independent-review-v004-tiebreak",
+  "daskam_id": 75,
+  "orientation": "landscape",
+  "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
+  "review_only": true,
+  "do_not_regenerate": true,
+  "artwork_approval": "not-approved",
+  "tiebreaks": [
+    {
+      "sloka": 1,
+      "candidate": "artifacts/d075/s001/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "a4aca1b9d2bd621df6c652134d610b708566937e11aa7ce1c68f7e6963e28ca9",
+      "producer_report": "art/reviews/d075-s001-landscape-v008-producer.md",
+      "final_review_report": "art/reviews/d075-independent-review-f-v003.md",
+      "question": "Resolve the skin appearance reading on Balarama. Producer sample: 70x70 at x=215,y=425, RGB median (212,124,64), R−B 148, reading orange/copper. Final independent reviewer F sample: 40x40 at x=240,y=450, RGB median (248,200,146), R−B 102, reading warm light-brown; verdict pass. Inspect multiple skin-only regions on this exact image and state whether the prominent exposed skin reads warm-brown or orange/copper; give your own patch location, median and visual reading."
+    },
+    {
+      "sloka": 7,
+      "candidate": "artifacts/d075/s007/landscape/candidate-v007.png",
+      "version": "v007",
+      "sha256": "8410492d288b122fa024584899ab6ed813728d039d195c89ce600104abb58c71",
+      "producer_report": "art/reviews/d075-s007-landscape-v007-producer.md",
+      "final_review_report": "art/reviews/d075-independent-review-f-v003.md",
+      "question": "Resolve two producer observations on this exact image. First, the floor hand on the right-side fallen wrestler Mushtika (candidate region about x=1300–1429,y=720–839; enlarged producer crop artifacts/d075/review-crops/final-candidate-review-v001/d075-s007-v007-mushtika-hand.png, SHA-256 01ae24a4541167f3a18707fef8f0a02aea3448a0f985184c0c5d65172c0fcbc1) appears to show four fingers and no visible thumb; report F passed overall and counted Chanoora’s separate open hand, without naming Mushtika’s hand. Count the visible digits on Mushtika’s hand specifically. Second, producer measured Balarama chest at 70x70 x=1090,y=270, RGB median (212,123,63), R−B 149, reading orange/copper; review F sampled Chanoora instead at R−B 144 and read warm-brown. Inspect Balarama’s exact skin appearance and provide your own skin-only patch location, median and visual reading."
+    }
+  ],
+  "purpose": "Single-image tiebreaks for producer/independent differences after the final review. Do not regenerate or alter candidates, plan, or selection. Each verdict must bind to the stated exact checksum and record actual inspection time and image-specific findings."
+}
