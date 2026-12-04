@@ -117,7 +117,7 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    [9,"artifacts/d073/s009/landscape/candidate-v006.png","v006","a8fba77a867ed6b56d446bd26e84e6194f0e3238c47bcdc2c6d34d37e08b12e7","skin-forehead-standing-rule-20261129","Akrura upper-arm patch RGB (215,117,52), R-B 163, visibly reads orange/copper in the independent review."],
   ];
   for(const [sloka,file,version,sha256,decision_id,flaw] of d073Residuals){
-   const fixture={daskam_id:73,plan_sha256:"e24dbdb9b33b8edf07ed6486802896919a11d03ba1e3a0e49126f66260b76916",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const fixture={daskam_id:73,plan_sha256:"234febca56360251f563371e92b90851cfd105e2a9a429bd3d1f157f5e7c30ec",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
    const exactResidual=await validateSelections(root,[fixture]);
    const exactImage=exactResidual.images[0];
    assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
@@ -834,8 +834,16 @@ const full73=data.chapters.find(c=>c.id===73);assert.ok(full73);assert.deepEqual
 const content73=JSON.parse(await fs.readFile(new URL('../../content/daskams/d073.json',import.meta.url)));
 const selected73=JSON.parse(await fs.readFile(new URL('../../art/batches/d073-comparison-v006.json',import.meta.url)));
 const provenance73=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
-const acceptedResiduals73=[4,5,8,9];
-assert.equal(selected73.rows.length,10);assert.equal(selected73.review_status,'needs-review');assert.ok(full73.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full73.reviewNotice.toLowerCase().includes('publishing is not art approval'));assert.ok(selected73.review_notice.toLowerCase().includes('unapproved'));assert.ok(selected73.review_notice.toLowerCase().includes('publishing is not art approval'));
+const residualMeasurements73=new Map([
+ [4,['RGB (185,109,44), R-B 141']],
+ [5,['RGB (210,127,63), R-B 147','RGB (212,127,40), R-B 172']],
+ [8,['RGB (184,102,37), R-B 147']],
+ [9,['RGB (215,117,52), R-B 163']],
+]);
+const page73=renderChapter(full73);
+const notice73=page73.match(/<p class="review-notice">([^<]+)<\/p>/i)?.[1];
+assert.equal(selected73.rows.length,10);assert.equal(selected73.review_status,'needs-review');
+assert.match(notice73,/unapproved/i);assert.match(notice73,/publishing is not art approval/i);
 for(const row of full73.rows){
  assert.equal(row.commentarySource,`intake/D073/photo-captions.txt#${row.n}`);
  const stanza=content73.stanzas.find(s=>s.n===row.n);assert.equal(row.commentary,stanza.commentary_en);assert.equal(stanza.commentary_source,row.commentarySource);
@@ -843,10 +851,14 @@ for(const row of full73.rows){
  const selected=selected73.rows.find(r=>r.n===row.n);assert.ok(selected);
  for(const role of ['reference','matte'])assert.equal(provenance73.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
  const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);
- assert.equal(matte.inspectionStatus,acceptedResiduals73.includes(row.n)?'historical':'inspected');
- if(acceptedResiduals73.includes(row.n)){assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.includes('skin-forehead-standing-rule-20261129'));}
- else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
- assert.equal(selected.candidate_status.toLowerCase().includes('residual'),[4,5,8,9].includes(row.n));
+ const measurements=residualMeasurements73.get(row.n);
+ assert.equal(matte.inspectionStatus,measurements?'historical':'inspected');
+ const card=page73.match(new RegExp('<section class="sloka" id="s'+String(row.n).padStart(3,'0')+'">[\\s\\S]*?</section>'))?.[0];
+ assert.ok(card,'Missing rendered D073 card for stanza '+row.n);
+ if(measurements){
+  assert.match(card,/captain-accepted residual per decision skin-forehead-standing-rule-20261129/i);
+  for(const measurement of measurements)assert.ok(card.includes(measurement),'Missing D073 stanza '+row.n+' measurement '+measurement);
+ }else assert.match(card,/visually inspected candidate .*not art approval/i);
 }
 assert.equal((await feedback(req({...good,daskam:73,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:73,sloka:11}),env)).status,400);
