@@ -368,9 +368,9 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// D002 S002-S006/S009/S010, D015, D016, D017, D018 S005/S008/S009, D019 S005/S007/S009/S010, D020 S001/S004, D021 S005/S012, D022 S002/S004/S006/S007/S009, D023 S001/S002/S004-S011, D024 S001/S002/S004/S008/S009, D025 S001/S002/S003/S006/S008/S010, D026 S001/S005/S009/S010, D030 S006 v015, D052, D055, D059 S001/S002/S005/S007/S010, D060 S003/S006/S011, D061 S001/S003/S005/S006/S008, D068 S009/S010, D069 S001/S004/S007/S008, D070 S001-S005/S009, D071 S004/S006/S009, D073 S004/S005/S008/S009, D074 S001-S003/S007/S009/S010, D077 S001-S008, D094 S004 v005, and D001 S001/S002/S005/S006 include exact captain-accepted historical selections. The merged-main-plus-D060-plus-D001-plus-D026-plus-D061-plus-D059-plus-D068-plus-D069-plus-D070-plus-D071-plus-D073-plus-D074-plus-D077 build contains 187 historical selections.
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,187);
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-187);
+// D002 S002-S006/S009/S010, D015, D016, D017, D018 S005/S008/S009, D019 S005/S007/S009/S010, D020 S001/S004, D021 S005/S012, D022 S002/S004/S006/S007/S009, D023 S001/S002/S004-S011, D024 S001/S002/S004/S008/S009, D025 S001/S002/S003/S006/S008/S010, D026 S001/S005/S009/S010, D030 S006 v015, D052, D055, D059 S001/S002/S005/S007/S010, D060 S003/S006/S011, D061 S001/S003/S005/S006/S008, D068 S009/S010, D069 S001/S004/S007/S008, D070 S001-S005/S009, D071 S004/S006/S009, D073 S004/S005/S008/S009, D074 S001-S003/S007/S009/S010, D077 S001, S004-S009, S011, S012, D094 S004 v005, and D001 S001/S002/S005/S006 include exact captain-accepted historical selections. The merged-main-plus-D060-plus-D001-plus-D026-plus-D061-plus-D059-plus-D068-plus-D069-plus-D070-plus-D071-plus-D073-plus-D074-plus-D077 build contains 188 historical selections.
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,188);
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-188);
 const d11=data.chapters.find(c=>c.id===11);
 assert.deepEqual(d11.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 assert.ok(d11.rows.every(r=>r.images.filter(i=>i.role==='reference').length===1&&r.images.filter(i=>i.role==='matte').length===1));
@@ -426,7 +426,7 @@ const selected42=JSON.parse(await fs.readFile(new URL('../../art/batches/d042-co
 const provenance42=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 for(const row of d42.rows){const selected=selected42.rows.find(r=>r.n===row.n);assert.equal(row.commentarySource,`intake/D042/photo-captions.txt#${String(row.n).padStart(3,'0')}`);for(const role of ['reference','matte'])assert.equal(provenance42.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);}
 assert.equal((await feedback(req({...good,daskam:42,sloka:11}),env)).status,201);
-console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (187 historical, ${expectedGenerated-187} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 77, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074 and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
+console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (188 historical, ${expectedGenerated-188} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 77, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074 and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
 const pages=[...data.chapters,...(data.awaiting||[])].sort((a,b)=>a.id-b.id);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
 assert.match(indexHtml,/<header><a href="\/narayaneeyam\/">Narayaneeyam<\/a><\/header>/);
@@ -865,7 +865,7 @@ assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400)
 
 const full77=data.chapters.find(c=>c.id===77);assert.ok(full77);assert.deepEqual(full77.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11,12]);
 const content77=JSON.parse(await fs.readFile(new URL('../../content/daskams/d077.json',import.meta.url)));
-const selected77=JSON.parse(await fs.readFile(new URL('../../art/batches/d077-comparison-v004.json',import.meta.url)));
+const selected77=JSON.parse(await fs.readFile(new URL('../../art/batches/d077-comparison-v006.json',import.meta.url)));
 assert.equal(selected77.rows.length,12);assert.equal(selected77.review_status,'needs-review');assert.ok(full77.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full77.reviewNotice.toLowerCase().includes('publishing is not art approval'));
 for(const row of full77.rows){
  assert.equal(row.commentarySource,`intake/D077/photo-captions.txt#${row.n}`);
@@ -874,12 +874,13 @@ for(const row of full77.rows){
  const selected=selected77.rows.find(r=>r.n===row.n);assert.ok(selected);
  for(const role of ['reference','matte'])assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
  const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`);assert.ok(selected.candidate_status);
- if(row.n<=8){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.includes('skin-forehead-standing-rule-20261129'));}
- else {assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
+ const residualDecision=({1:'skin-forehead-standing-rule-20261129',4:'skin-forehead-standing-rule-20261129',5:'skin-forehead-standing-rule-20261129',6:'skin-forehead-standing-rule-20261129',7:'skin-forehead-standing-rule-20261129',8:'skin-forehead-standing-rule-20261129',9:'skin-forehead-standing-rule-20261129',11:'skin-forehead-standing-rule-20261129',12:'content-touchup-standing-rule-20261129'})[row.n];
+ if(residualDecision){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.includes(residualDecision));}
+ else {assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('independent review pass'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
 }
 assert.equal((await feedback(req({...good,daskam:77,sloka:12}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:77,sloka:13}),env)).status,400);
-console.log('Passed: D077 has twelve unpadded caption-mapped, exact-hash reference/candidate pairs with provenance-backed references, eight disclosed captain-accepted residuals, four inspected unapproved landscapes, and stanza-bounded feedback.');
+console.log('Passed: D077 has twelve unpadded caption-mapped, exact-hash reference/candidate pairs with provenance-backed references, nine disclosed captain-accepted residuals and three independently passed unapproved landscapes, and stanza-bounded feedback.');
 
 const full73=data.chapters.find(c=>c.id===73);assert.ok(full73);assert.deepEqual(full73.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content73=JSON.parse(await fs.readFile(new URL('../../content/daskams/d073.json',import.meta.url)));
