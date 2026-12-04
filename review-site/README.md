@@ -857,6 +857,10 @@ residual disclosures, see `review_notice` and `matte.label` in the selected
 batch. Follow the review-only inspection rules above when publishing. The
 candidates remain unapproved.
 
+## Dasakam 76
+
+D076 replaces its awaiting-painting card with eleven landscape reference-versus-candidate comparisons in `art/batches/d076-comparison-v002.json`, one for every canonical stanza. The numbered Facebook pictures map by their own captions to stanzas 1–11; four captioned nostanza pictures remain unmapped because all stanzas already have numbered references. Scene mismatches and canonical verse-led choices are recorded in the plan and source map. All candidate versions and exact hashes are inventoried in `art/batches/d076-candidate-versions-v002.json`; producer inspection records remain separate from independent review. S003 discloses a measured skin-only R−B 147 orange/copper patch after its repair budget and awaits Firstmate decision. The candidates remain unapproved, publishing is not art approval, and portrait production is paused.
+
 ## Dasakam 70
 
 D070 is an unapproved reference-versus-candidate landscape comparison chapter.
