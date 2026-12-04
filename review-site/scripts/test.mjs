@@ -202,7 +202,7 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const exactResidual=await validateSelections(root,[fixture]);
    const exactImage=exactResidual.images[0];
    assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
-   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}`);
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 76\\/${sloka}\\/matte\\/${version}`));
   }
