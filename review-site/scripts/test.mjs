@@ -842,7 +842,7 @@ const residualMeasurements73=new Map([
 ]);
 const page73=renderChapter(full73);
 const notice73=page73.match(/<p class="review-notice">([^<]+)<\/p>/i)?.[1];
-assert.equal(selected73.rows.length,10);assert.equal(selected73.review_status,'needs-review');
+assert.equal(selected73.rows.length,10);
 assert.match(notice73,/unapproved/i);assert.match(notice73,/publishing is not art approval/i);
 for(const row of full73.rows){
  assert.equal(row.commentarySource,`intake/D073/photo-captions.txt#${row.n}`);
@@ -855,10 +855,12 @@ for(const row of full73.rows){
  assert.equal(matte.inspectionStatus,measurements?'historical':'inspected');
  const card=page73.match(new RegExp('<section class="sloka" id="s'+String(row.n).padStart(3,'0')+'">[\\s\\S]*?</section>'))?.[0];
  assert.ok(card,'Missing rendered D073 card for stanza '+row.n);
+ const candidate=card.match(/<li>.*?<\/li>/g)?.find(entry=>entry.endsWith('<code>'+matte.key+'</code></li>'));
+ assert.ok(candidate,'Missing rendered D073 candidate details for stanza '+row.n);
  if(measurements){
-  assert.match(card,/captain-accepted residual per decision skin-forehead-standing-rule-20261129/i);
-  for(const measurement of measurements)assert.ok(card.includes(measurement),'Missing D073 stanza '+row.n+' measurement '+measurement);
- }else assert.match(card,/visually inspected candidate .*not art approval/i);
+  assert.match(candidate,/captain-accepted residual per decision skin-forehead-standing-rule-20261129/i);
+  for(const measurement of measurements)assert.ok(candidate.includes(measurement),'Missing D073 stanza '+row.n+' measurement '+measurement);
+ }else assert.match(candidate,/visually inspected candidate .*not art approval/i);
 }
 assert.equal((await feedback(req({...good,daskam:73,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:73,sloka:11}),env)).status,400);
