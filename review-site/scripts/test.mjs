@@ -141,6 +141,23 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 70\/${sloka}\/matte\/${version}`));
   }
+  const d074Residuals=[
+   [1,"artifacts/d074/s001/landscape/candidate-v007.png","v007","01ead955e5d3b62a877334f799128e26e53615a9ba66e3ad86c992ea1df61b7b","skin-forehead-standing-rule-20261129","Independent Review C measured companion exposed-arm skin patches R−B 149.5 and 147; enlarged patches read orange/copper above the warm-brown limit."],
+   [2,"artifacts/d074/s002/landscape/candidate-v005.png","v005","a811121c9bc322a348ab0246560f9cb2147f21e69001117bb3f5a8281be39cc2","skin-forehead-standing-rule-20261129","Leftmost woman cheek skin-only patch median R−B 149, above warm-brown limit; selected version retains a copper reading."],
+   [3,"artifacts/d074/s003/landscape/candidate-v006.png","v006","07b7131de8c655f125f987abbeef131d8cd55cd89ffa3204ee01fb1808a1f3e4","skin-forehead-standing-rule-20261129","Washerman torso skin-only patch median R−B 156, above warm-brown limit; independent reviewer found orange/copper skin."],
+   [7,"artifacts/d074/s007/landscape/candidate-v006.png","v006","fddbe777659324823341d7b18a9ca9af8596860fbe2b38a63431350c2e31d16e","skin-forehead-standing-rule-20261129","Independent Review C measured Devaki’s cheek skin-only patch at (1490,310,20,20) as R−B 153, visibly orange/copper above the warm-brown limit; Kubja’s arm patch measured R−B 136 and reads warm brown."],
+   [9,"artifacts/d074/s009/landscape/candidate-v008.png","v008","0cede8aa2ac7ec0404b0ed1ebe2d8f666808e611f171b94d07a31a1eb2b480b3","skin-forehead-standing-rule-20261129","Independent Review C measured Kamsa’s chest at R−B 154 and a guard chest at 143 plus arm at 145; the exposed skin reads orange/copper, with Kamsa above the warm-brown limit."],
+   [10,"artifacts/d074/s010/landscape/candidate-v007.png","v007","c60fcc6ee704548063979af3a9184de5bd52f4f075a4e726bfeed87be14ee584","skin-forehead-standing-rule-20261129","Shridama cheek skin-only patch at (270,320,20,20) has measured median R−B 153 and reads orange/copper above the warm-brown limit."],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d074Residuals){
+   const fixture={daskam_id:74,plan_sha256:"db5b9ba5a57340c81a6e8d5c280d111916e061c14fd0308166eda86f582f408c",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 74\\/${sloka}\\/matte\\/${version}`));
+  }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
    [2,'artifacts/d024/s002/landscape/candidate-v006.png','v006','c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668',"Hiraṇyakaśipu's skin reads copper-orange (R−B 160)"],
