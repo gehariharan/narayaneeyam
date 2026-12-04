@@ -890,13 +890,16 @@ assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400)
 const full77=data.chapters.find(c=>c.id===77);assert.ok(full77);assert.deepEqual(full77.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11,12]);
 const content77=JSON.parse(await fs.readFile(new URL('../../content/daskams/d077.json',import.meta.url)));
 const selected77=JSON.parse(await fs.readFile(new URL('../../art/batches/d077-comparison-v006.json',import.meta.url)));
-assert.equal(selected77.rows.length,12);assert.ok(full77.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full77.reviewNotice.toLowerCase().includes('publishing is not art approval'));
+const map77=JSON.parse(await fs.readFile(new URL('../../content/sources/d077/reference-map.json',import.meta.url)));
+assert.ok(full77.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full77.reviewNotice.toLowerCase().includes('publishing is not art approval'));
 for(const row of full77.rows){
  assert.equal(row.commentarySource,`intake/D077/photo-captions.txt#${row.n}`);
  assert.equal(row.commentary,content77.stanzas.find(s=>s.n===row.n).commentary_en);
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  const selected=selected77.rows.find(r=>r.n===row.n);assert.ok(selected);
- for(const role of ['reference','matte'])assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ const mapped=map77.images.find(i=>i.stanza===row.n&&i.role==='primary');assert.ok(mapped);
+ const reference=provenance.find(p=>p.key===row.images.find(i=>i.role==='reference').key);assert.ok(reference);assert.equal(reference.source,mapped.path);assert.equal(reference.sourceHash,mapped.sha256);
+ assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role==='matte').key).sourceHash,selected.matte.sha256);
  const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`);
  const residualDecision=({1:'skin-forehead-standing-rule-20261129',2:'skin-forehead-standing-rule-20261129',3:'skin-forehead-standing-rule-20261129',4:'skin-forehead-standing-rule-20261129',5:'skin-forehead-standing-rule-20261129',6:'skin-forehead-standing-rule-20261129',7:'skin-forehead-standing-rule-20261129',8:'skin-forehead-standing-rule-20261129',9:'skin-forehead-standing-rule-20261129',11:'skin-forehead-standing-rule-20261129',12:'content-touchup-standing-rule-20261129'})[row.n];
  if(residualDecision){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.includes(residualDecision));}
