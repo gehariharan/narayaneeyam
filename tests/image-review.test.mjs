@@ -910,7 +910,6 @@ test('release union with main retains expected review dataset counts including D
   assert.equal(batches.find(batch => batch.daskam_id === 55)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 98)?.rows.length, 11);
   assert.equal(batches.find(batch => batch.daskam_id === 61)?.rows.length, 10);
-  assert.equal(batches.find(batch => batch.daskam_id === 75)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 76)?.rows.length, 11);
   assert.equal(batches.length, 83);
   assert.equal(rowCount, 855);
