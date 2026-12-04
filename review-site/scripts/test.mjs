@@ -769,7 +769,7 @@ assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400)
 
 const full73=data.chapters.find(c=>c.id===73);assert.ok(full73);assert.deepEqual(full73.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content73=JSON.parse(await fs.readFile(new URL('../../content/daskams/d073.json',import.meta.url)));
-const selected73=JSON.parse(await fs.readFile(new URL('../../art/batches/d073-comparison-v004.json',import.meta.url)));
+const selected73=JSON.parse(await fs.readFile(new URL('../../art/batches/d073-comparison-v005.json',import.meta.url)));
 const provenance73=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected73.rows.length,10);assert.equal(selected73.review_status,'needs-review');assert.ok(full73.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full73.reviewNotice.toLowerCase().includes('publishing is not art approval'));assert.ok(selected73.review_notice.toLowerCase().includes('unapproved'));assert.ok(selected73.review_notice.toLowerCase().includes('publishing is not art approval'));
 for(const row of full73.rows){
@@ -779,7 +779,7 @@ for(const row of full73.rows){
  const selected=selected73.rows.find(r=>r.n===row.n);assert.ok(selected);
  for(const role of ['reference','matte'])assert.equal(provenance73.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
  const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
- assert.equal(selected.candidate_status.toLowerCase().includes('residual'),[4,5,9].includes(row.n));
+ assert.equal(selected.candidate_status.toLowerCase().includes('residual'),[4,5,8,9].includes(row.n));
 }
 assert.equal((await feedback(req({...good,daskam:73,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:73,sloka:11}),env)).status,400);
