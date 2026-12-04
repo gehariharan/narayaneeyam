@@ -846,6 +846,31 @@ disclosures; consult its `review_notice` and each row's `candidate_status` befor
 reviewing. Publication follows the review-only inspection rules above and does
 not grant art approval.
 
+## Dasakam 71
+
+D071 replaces its awaiting-painting page with a reference-versus-candidate
+comparison chapter. The [selected batch](../art/batches/d071-comparison-v006.json)
+owns the stanza mappings, selected versions, checksums and review disclosures.
+On the chapter page, open Studio details for the review notice and each stanza’s
+Studio details for its candidate label and inspection status. For the full
+residual disclosures, see `review_notice` and `matte.label` in the selected
+batch. Follow the review-only inspection rules above when publishing. The
+candidates remain unapproved.
+
+## Dasakam 70
+
+D070 is an unapproved reference-versus-candidate landscape comparison chapter.
+The [comparison batch](../art/batches/d070-comparison-v003.json) owns the selected
+versions, checksums, review status and residual disclosures; consult its
+`review_notice` and each row's `candidate_status` before reviewing. The
+[reference map](../content/sources/d070/reference-map.json) owns the photo-to-stanza
+mapping and stanza 9 correction. The
+[visual plan](../art/plans/d070.json) owns scene and character requirements.
+The [comparison-copy provenance](../content/sources/d070/comparison-copy-provenance-v001.json)
+records the initial v001 batch's intake copies, not the current selection.
+Follow [Build and publish](#build-and-publish) for publication. Publishing does
+not grant art approval.
+
 ## Dasakam 40
 
 D040 contains ten source-mapped landscape candidates in `art/batches/d040-comparison-v001.json`. Each row binds its numbered intake reference and selected native candidate version by SHA-256, and `art/plans/d040.json` pins the same versions with their native 1672 × 941 dimensions. The visible cast binds to the vasudeva, nandagopan, infant-krishna, gopikas and gopas contracts and to a new provisional, chapter-scoped `putana` contract. That contract keeps one recognizable Putana across her flower-adorned disguise (S004–S007) and her fallen giant true form (S008–S009). The independent managed review in `art/reviews/visual-reviews.json` and `art/reviews/d040-*-managed-review-v001.md` passes all ten selected leads. Native repairs S008 v003 and S009 v002 supersede S008 v002 and S009 v001, both recorded as needs-fix because the giant's far arm rooted mid-torso instead of at the shoulder. Their earlier pass reports stay as history. After each repair, every other selected frame was re-opened against the final plan. Superseded trials S002 v001, S008 v001, S008 v002 and S009 v001 stay preserved locally and are not published. Upload only D040's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=40` before any serialized Worker deployment. With D040 added, the union holds 20 chapters, 209 stanza rows, 424 review media inputs and 215 selected generated images (69 historical, 146 individually inspected). Candidates remain unapproved, portraits are paused, and English translations are absent.
