@@ -4,18 +4,17 @@
   "description": "Kaṃsavadha — the arena entry, Kuvalayapida, wrestling, Kamsa’s defeat and the Mathura hall aftermath.",
   "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
   "plan_recheck": {
-    "path": "art/reviews/d075-plan-recheck-v002.md",
-    "sha256": "2fa7c8fad9188d1d02b3839039f86d9fbbaaca76de8f70927d398c64c1388970"
+    "path": "art/reviews/d075-plan-recheck-v003.md",
+    "sha256": "1b58433f0a287bd5c784043925c122dbecbac16755d32116188ff75d1f69a04e"
   },
   "source_mapping_sha256": "0eb70781dfeae98ada6ba54894b1bea46dcaf127716fbe5cbb87d14f006381f3",
   "candidate_versions": "art/batches/d075-candidate-versions-v001.json",
   "review_status": "needs-review",
-  "visual_review_status": "Independent exact-checksum reviews cover all ten selected landscape candidates: S003, S004, S006 and S008 pass; S001, S002, S005, S007, S009 and S010 retain the image-specific needs-fix residuals listed in candidate_status and accepted under their recorded standing decisions. All ten candidates remain unapproved.",
+  "visual_review_status": "Independent exact-checksum reviews cover all ten selected landscape candidates: S006 and S008 pass. S001–S005, S007, S009 and S010 have image-specific needs-fix residuals disclosed in candidate_status and accepted under their recorded standing decisions. All ten candidates remain unapproved.",
   "artwork_approval": "not-approved",
   "approval_manifest_updated": false,
   "portrait_status": "paused",
-  "review_notice": "This Dasakam 75 chapter is for artwork review only; all ten landscape candidates remain unapproved and art/approved/ is unchanged. Independent exact-checksum reviews pass S003, S004, S006 and S008. Six visible residuals remain and are labeled as captain-accepted for this comparison: S001 Balarama orange/copper skin; S002 foreground gopa orange/copper skin; S005 crowd orange/copper skin; S007 Mushtika’s floor hand lacks a visible thumb and Balarama skin reads orange/copper; S009 Kamsa and deva skin read orange/copper/yellow-orange; S010 Devaki, Vasudeva and Ugrasena skin reads orange/copper and Devaki/Vasudeva forehead marks do not match their contracts. caption #3 says the elephant dies; canonical Sanskrit says the tusk is removed while it is alive. four nostanza photos remain unmapped because the numbered stanza photos cover all ten stanzas. The canonical photo mapping and disclosed reference deviations are in the frozen plan. Portraits remain paused; publishing is not art approval.",
-  "review_request_id": "d075-independent-tiebreak-v004",
+  "review_notice": "This Dasakam 75 chapter is for artwork review only; all ten landscape candidates remain unapproved and art/approved/ is unchanged. Independent exact-checksum reviews pass S006 and S008. Eight visible residuals remain and are labeled as captain-accepted for this comparison: S001 Balarama orange/copper skin; S002 foreground gopa orange/copper skin; S003: The prominent right-side gopa's exposed upper arm at x=1605–1624, y=420–439 measures median R−B 149 and visibly reads copper/orange at full-image scale. S004: Balarama's skin reads orange/copper (face R−B 142, neck 149, arm 151, other arm 144); Krishna has a visible non-U orange forehead stroke at x=849–862, y=165–178; smooth shading and bright skin highlights depart from the matte series contract. S005 crowd orange/copper skin; S007 Mushtika’s floor hand lacks a visible thumb and Balarama skin reads orange/copper; S009 Kamsa and deva skin read orange/copper/yellow-orange; S010 Devaki, Vasudeva and Ugrasena skin reads orange/copper and Devaki/Vasudeva forehead marks do not match their contracts. Caption #3 says the elephant dies; canonical Sanskrit says the tusk is removed while it is alive. Four nostanza photos remain unmapped because the numbered stanza photos cover all ten stanzas. The canonical photo mapping and disclosed reference deviations are in the frozen plan. Portraits remain paused; publishing is not art approval.",
   "rows": [
     {
       "n": 1,
@@ -112,7 +111,7 @@
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Independent review D (exact v008 checksum) passes. Gopa skin patch R−B 143 reads warm brown; living elephant and tusk with pearls address the disclosed #3 source mismatch. Candidate remains unapproved.",
+      "candidate_status": "Independent review H (exact v008 checksum) finds this needs-fix residual: The prominent right-side gopa's exposed upper arm at x=1605–1624, y=420–439 measures median R−B 149 and visibly reads copper/orange at full-image scale. Captain-accepted under skin-forehead-standing-rule-20261129. Candidate remains unapproved.",
       "commentarySource": "intake/D075/photo-captions.txt#3",
       "producer_review": {
         "file": "art/reviews/d075-s003-landscape-v008-producer.md"
@@ -120,12 +119,13 @@
       "independent_review": {
         "candidate_sha256": "375186c03bc10851d3103599923d9fa72ddfff1d81f71aec20fb3aa7c2f839b4",
         "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
-        "report": "art/reviews/d075-independent-review-d-v002.md",
-        "report_sha256": "3fa7d7b8e82405fd33fde101a4e46d7dba4065c244afb75ace4c9e47bb86c904",
-        "reviewer": "Independent reviewer (D075 review D)",
-        "inspected_at": "2026-12-04T11:05:13Z",
-        "outcome": "pass"
-      }
+        "report": "art/reviews/d075-independent-review-h-v001.md",
+        "report_sha256": "043cb0ca7e39becb7028764191ba6fef40f9282523caf57886a5373a1a228b8e",
+        "reviewer": "Independent reviewer (D075 review H)",
+        "inspected_at": "2026-12-04T13:17:53Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129"
     },
     {
       "n": 4,
@@ -139,29 +139,30 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d075/s004/landscape/candidate-v005.png",
-        "sha256": "25f6995dfd394046bed31243ed85678522cd21ade5ec4d3d7d892eccf6a03745",
-        "version": "v005",
-        "label": "Landscape candidate v005",
-        "displayLabel": "Landscape candidate v005",
-        "dimensions_px": "1672x941"
+        "file": "artifacts/d075/s004/landscape/candidate-v006.png",
+        "sha256": "f0cb83593a8f6a62f717c1ad1b3d74289e6a96f076cc880cbf376b9a28f12d02",
+        "version": "v006",
+        "label": "Landscape candidate v006",
+        "displayLabel": "Landscape candidate v006",
+        "dimensions_px": "1671x941"
       },
       "alternates": [],
       "chapter_label": "Dasakam 75",
-      "candidate_status": "Independent review A (exact v005 checksum) passes. Balarama skin patch R−B 145 reads warm brown; candidate remains unapproved.",
+      "candidate_status": "Independent review I (exact v006 checksum) finds this needs-fix residual: Balarama's skin reads orange/copper (face R−B 142, neck 149, arm 151, other arm 144); Krishna has a visible non-U orange forehead stroke at x=849–862, y=165–178; smooth shading and bright skin highlights depart from the matte series contract. Captain-accepted under content-touchup-standing-rule-20261129. Candidate remains unapproved.",
       "commentarySource": "intake/D075/photo-captions.txt#4",
       "producer_review": {
-        "file": "art/reviews/d075-s004-landscape-v005-producer.md"
+        "file": "art/reviews/d075-s004-landscape-v006-producer.md"
       },
       "independent_review": {
-        "candidate_sha256": "25f6995dfd394046bed31243ed85678522cd21ade5ec4d3d7d892eccf6a03745",
+        "candidate_sha256": "f0cb83593a8f6a62f717c1ad1b3d74289e6a96f076cc880cbf376b9a28f12d02",
         "plan_sha256": "387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",
-        "report": "art/reviews/d075-independent-review-a-v001.md",
-        "report_sha256": "ebdb1024d7c2cc500d9e105c59ddbad69877cdba795d89666dc3b4deb3d2d1c6",
-        "reviewer": "Independent reviewer (D075 review A)",
-        "inspected_at": "2026-12-04T09:53:55Z",
-        "outcome": "pass"
-      }
+        "report": "art/reviews/d075-independent-review-i-v001.md",
+        "report_sha256": "4f3261f62b7df40082dbf2ffc30d1a81223c99ce43bc77a5540b6723c9b38ac2",
+        "reviewer": "Independent reviewer (D075 review I)",
+        "inspected_at": "2026-12-04T13:38:59Z",
+        "outcome": "needs-fix"
+      },
+      "residual_decision_id": "content-touchup-standing-rule-20261129"
     },
     {
       "n": 5,
