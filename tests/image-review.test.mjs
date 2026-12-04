@@ -303,7 +303,12 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(labels.length - historicalLabels.length, 668);
+  assert.equal(labels.length - historicalLabels.length, 670);
+  const d075 = selectedImages(batches).filter(image => image.chapter === 75).map(image => ({ image, review: reviewFor(validation, image) }));
+  assert.equal(d075.length, 10);
+  assert.deepEqual(d075.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [1, 2, 3, 4, 5, 7, 9, 10]);
+  assert.deepEqual(d075.filter(item => item.review.status === 'inspected').map(item => item.image.sloka), [6, 8]);
+  assert.ok(d075.every(item => item.review.label.includes(item.review.status === 'historical' ? 'Captain-accepted residual' : 'not art approval')));
   const d071 = selectedImages(batches).filter(image => image.chapter === 71).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.deepEqual(d071.map(item => [item.image.sloka, item.image.version]), [[1, 'v002'], [2, 'v002'], [3, 'v004'], [4, 'v005'], [5, 'v001'], [6, 'v005'], [7, 'v007'], [8, 'v006'], [9, 'v004'], [10, 'v002']]);
   assert.deepEqual(d071.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [4, 6, 9]);
@@ -896,6 +901,7 @@ test('release union with main retains expected review dataset counts including D
   assert.equal(batches.find(batch => batch.daskam_id === 71)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 72)?.rows.length, 12);
   assert.equal(batches.find(batch => batch.daskam_id === 73)?.rows.length, 10);
+  assert.equal(batches.find(batch => batch.daskam_id === 75)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 94)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 95)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 99)?.rows.length, 10);
@@ -907,10 +913,10 @@ test('release union with main retains expected review dataset counts including D
   assert.equal(batches.find(batch => batch.daskam_id === 76)?.rows.length, 11);
   assert.equal(batches.find(batch => batch.daskam_id === 77)?.rows.length, 12);
   assert.equal(batches.length, 83);
-  assert.equal(rowCount, 857);
-  assert.equal(mediaInputCount, 1751);
-  assert.equal(selectedImages(batches).length, 863);
-  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 76, 77, 94, 95, 96, 97, 98, 99, 100]));
+  assert.equal(rowCount, 867);
+  assert.equal(mediaInputCount, 1771);
+  assert.equal(selectedImages(batches).length, 873);
+  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 94, 95, 96, 97, 98, 99, 100]));
 });
 
 test('art approval accepts a passing exact review recorded for a visible alternate, and any failing exact review blocks', async t => {
