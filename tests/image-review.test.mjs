@@ -303,7 +303,7 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(labels.length - historicalLabels.length, 661);
+  assert.equal(labels.length - historicalLabels.length, 667);
   const d071 = selectedImages(batches).filter(image => image.chapter === 71).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.deepEqual(d071.map(item => [item.image.sloka, item.image.version]), [[1, 'v002'], [2, 'v002'], [3, 'v004'], [4, 'v005'], [5, 'v001'], [6, 'v005'], [7, 'v007'], [8, 'v006'], [9, 'v004'], [10, 'v002']]);
   assert.deepEqual(d071.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [4, 6, 9]);
@@ -904,11 +904,12 @@ test('release union with main retains expected review dataset counts including D
   assert.equal(batches.find(batch => batch.daskam_id === 55)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 98)?.rows.length, 11);
   assert.equal(batches.find(batch => batch.daskam_id === 61)?.rows.length, 10);
-  assert.equal(batches.length, 81);
-  assert.equal(rowCount, 834);
-  assert.equal(mediaInputCount, 1705);
-  assert.equal(selectedImages(batches).length, 840);
-  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 94, 95, 96, 97, 98, 99, 100]));
+  assert.equal(batches.find(batch => batch.daskam_id === 76)?.rows.length, 11);
+  assert.equal(batches.length, 82);
+  assert.equal(rowCount, 845);
+  assert.equal(mediaInputCount, 1727);
+  assert.equal(selectedImages(batches).length, 851);
+  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 76, 94, 95, 96, 97, 98, 99, 100]));
 });
 
 test('art approval accepts a passing exact review recorded for a visible alternate, and any failing exact review blocks', async t => {
@@ -932,4 +933,25 @@ test('art approval accepts a passing exact review recorded for a visible alterna
   const approved = JSON.parse(await fs.readFile(path.join(f.root, 'art/approved/d001.json'), 'utf8'));
   assert.equal(approved.stanzas[0].landscape.status, 'approved');
   assert.equal(approved.stanzas[0].landscape.sha256, sha256(bytes));
+});
+
+
+test('D076 S003 emits the sampling correction while retaining its unapproved residual', async () => {
+  const root = fileURLToPath(new URL('..', import.meta.url));
+  const batch = (await loadSelections(root)).find(item => item.daskam_id === 76);
+  const row = batch.rows.find(item => item.n === 3);
+  const validation = await validateSelections(root, [{ ...batch, rows: [row] }]);
+  const state = reviewFor(validation, validation.images[0]);
+  assert.equal(state.status, 'historical');
+  assert.match(state.label, /not cleared for final publication/);
+  assert.match(state.label, /point \(1270,330\) as chariot structure, not Uddhava skin; its R−B 161 reading is invalid as a skin measurement/);
+  assert.match(state.label, /gopika upper-arm skin-only patch at x=112–127,y=322–337 has median RGB \(191,103,44\), R−B 147, and remains visibly orange\/copper/);
+  assert.match(state.label, /original independent report and needs-fix verdict remain unchanged/);
+  assert.ok(row.candidate_status.startsWith(state.label.split(': ').slice(1).join(': ')));
+  assert.equal(row.independent_review.outcome, 'needs-fix');
+  assert.equal(sha256(await fs.readFile(path.join(root, row.independent_review.report))), row.independent_review.report_sha256);
+  assert.equal(batch.artwork_approval, 'not-approved');
+  const inventory = JSON.parse(await fs.readFile(path.join(root, 'art/batches/d076-candidate-versions-v004.json'), 'utf8'));
+  const selected = inventory.candidate_versions.find(item => item.stanza === 3 && item.version === row.matte.version);
+  assert.equal(selected.accepted_residual.flaw, state.label.split(': ').slice(1).join(': '));
 });
