@@ -890,6 +890,26 @@ assert.equal((await feedback(req({...good,daskam:74,sloka:10}),env)).status,201)
 assert.equal((await feedback(req({...good,daskam:74,sloka:11}),env)).status,400);
 console.log('Passed: D074 has ten unpadded caption-keyed exact-hash reference/candidate pairs, disclosed skin and anatomy residuals, unapproved status and stanza-bounded feedback.');
 
+const full75=data.chapters.find(c=>c.id===75);assert.ok(full75);assert.deepEqual(full75.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content75=JSON.parse(await fs.readFile(new URL('../../content/daskams/d075.json',import.meta.url)));
+const selected75=JSON.parse(await fs.readFile(new URL('../../art/batches/d075-comparison-v001.json',import.meta.url)));
+const provenance75=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+assert.equal(selected75.rows.length,10);assert.equal(selected75.review_status,'needs-review');assert.equal(selected75.artwork_approval,'not-approved');assert.equal(selected75.approval_manifest_updated,false);assert.ok(full75.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full75.reviewNotice.toLowerCase().includes('publishing is not art approval'));
+assert.equal(selected75.plan_sha256,createHash('sha256').update(await fs.readFile(new URL('../../art/plans/d075.json',import.meta.url))).digest('hex'));
+assert.match(selected75.review_notice,/caption #3 says the elephant dies[\s\S]*canonical Sanskrit says the tusk is removed while it is alive/i);assert.match(selected75.review_notice,/four nostanza photos remain unmapped/i);
+for(const row of full75.rows){
+ assert.equal(row.commentarySource,`intake/D075/photo-captions.txt#${row.n}`);
+ const stanza=content75.stanzas.find(s=>s.n===row.n);assert.equal(row.commentary,stanza.commentary_en);assert.equal(stanza.commentary_source,row.commentarySource);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected75.rows.find(r=>r.n===row.n);assert.ok(selected);assert.ok(selected.candidate_status);assert.equal(selected.commentarySource,row.commentarySource);
+ for(const role of ['reference','matte'])assert.equal(provenance75.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);assert.ok(matte.inspectionLabel);assert.ok(/not art approval|captain-accepted residual/i.test(matte.inspectionLabel));
+ if(selected.independent_review){assert.equal(selected.independent_review.candidate_sha256,selected.matte.sha256);assert.equal(selected.independent_review.plan_sha256,selected75.plan_sha256);}
+}
+assert.equal((await feedback(req({...good,daskam:75,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:75,sloka:11}),env)).status,400);
+console.log('Passed: D075 has ten unpadded caption-keyed exact-hash reference/candidate pairs, unapproved status and stanza-bounded feedback.');
+
 const full71=data.chapters.find(c=>c.id===71);assert.ok(full71);assert.deepEqual(full71.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content71=JSON.parse(await fs.readFile(new URL('../../content/daskams/d071.json',import.meta.url)));
 const selected71=JSON.parse(await fs.readFile(new URL('../../art/batches/d071-comparison-v006.json',import.meta.url)));
