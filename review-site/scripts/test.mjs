@@ -160,7 +160,7 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    [1,"artifacts/d074/s001/landscape/candidate-v007.png","v007","01ead955e5d3b62a877334f799128e26e53615a9ba66e3ad86c992ea1df61b7b","skin-forehead-standing-rule-20261129","Independent Review C measured companion exposed-arm skin patches R−B 149.5 and 147; enlarged patches read orange/copper above the warm-brown limit."],
    [2,"artifacts/d074/s002/landscape/candidate-v005.png","v005","a811121c9bc322a348ab0246560f9cb2147f21e69001117bb3f5a8281be39cc2","skin-forehead-standing-rule-20261129","Leftmost woman cheek skin-only patch median R−B 149, above warm-brown limit; selected version retains a copper reading."],
    [3,"artifacts/d074/s003/landscape/candidate-v006.png","v006","07b7131de8c655f125f987abbeef131d8cd55cd89ffa3204ee01fb1808a1f3e4","skin-forehead-standing-rule-20261129","Washerman torso skin-only patch median R−B 156, above warm-brown limit; independent reviewer found orange/copper skin."],
-   [7,"artifacts/d074/s007/landscape/candidate-v006.png","v006","fddbe777659324823341d7b18a9ca9af8596860fbe2b38a63431350c2e31d16e","skin-forehead-standing-rule-20261129","Independent Review C measured Devaki’s cheek skin-only patch at (1490,310,20,20) as R−B 153, visibly orange/copper above the warm-brown limit; Kubja’s arm patch measured R−B 136 and reads warm brown."],
+   [7,"artifacts/d074/s007/landscape/candidate-v006.png","v006","fddbe777659324823341d7b18a9ca9af8596860fbe2b38a63431350c2e31d16e","skin-forehead-standing-rule-20261129","The exact-checksum producer report found Kubja’s cheek orange/copper at R−B 155. Independent Review C measured Devaki’s cheek skin-only patch at (1490,310,20,20) as R−B 153, visibly orange/copper above the warm-brown limit, and Kubja’s arm at R−B 136, reading warm brown; its verdict remains needs-fix."],
    [9,"artifacts/d074/s009/landscape/candidate-v008.png","v008","0cede8aa2ac7ec0404b0ed1ebe2d8f666808e611f171b94d07a31a1eb2b480b3","skin-forehead-standing-rule-20261129","Independent Review C measured Kamsa’s chest at R−B 154 and a guard chest at 143 plus arm at 145; the exposed skin reads orange/copper, with Kamsa above the warm-brown limit."],
    [10,"artifacts/d074/s010/landscape/candidate-v007.png","v007","c60fcc6ee704548063979af3a9184de5bd52f4f075a4e726bfeed87be14ee584","skin-forehead-standing-rule-20261129","Shridama cheek skin-only patch at (270,320,20,20) has measured median R−B 153 and reads orange/copper above the warm-brown limit."],
   ];
@@ -870,6 +870,7 @@ const content74=JSON.parse(await fs.readFile(new URL('../../content/daskams/d074
 const selected74=JSON.parse(await fs.readFile(new URL('../../art/batches/d074-comparison-v003.json',import.meta.url)));
 const provenance74=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected74.rows.length,10);assert.equal(selected74.review_status,'needs-review');assert.ok(full74.reviewNotice.toLowerCase().includes('unapproved'));
+assert.ok(full74.reviewNotice.includes('Stanza 10: the reference photo is shown for comparison only; it was not used as a generation input because it does not match the stanza.'));
 const residual74=new Set([1,2,3,7,9,10]);
 for(const row of full74.rows){
  assert.equal(row.commentarySource,`intake/D074/photo-captions.txt#${row.n}`);
