@@ -947,6 +947,7 @@ console.log('Passed: D074 has ten unpadded caption-keyed exact-hash reference/ca
 
 const full75=data.chapters.find(c=>c.id===75);assert.ok(full75);assert.deepEqual(full75.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content75=JSON.parse(await fs.readFile(new URL('../../content/daskams/d075.json',import.meta.url)));
+const referenceMap75=JSON.parse(await fs.readFile(new URL('../../content/sources/d075/reference-map.json',import.meta.url)));
 const selected75=JSON.parse(await fs.readFile(new URL('../../art/batches/d075-comparison-v001.json',import.meta.url)));
 const {reviews:reviews75}=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url)));
 const provenance75=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
@@ -963,8 +964,16 @@ for(const row of full75.rows){
  const stanza=content75.stanzas.find(s=>s.n===row.n);assert.equal(row.commentary,stanza.commentary_en);assert.equal(stanza.commentary_source,row.commentarySource);
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  const selected=selected75.rows.find(r=>r.n===row.n);assert.ok(selected);assert.equal(selected.commentarySource,row.commentarySource);
- for(const role of ['reference','matte'])assert.equal(provenance75.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
- const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);
+ const [reference,matte]=row.images;
+ const primary=referenceMap75.images.find(photo=>photo.stanza===row.n&&photo.role==='primary');
+ assert.ok(primary,`D075 S${row.n} is missing its mapped primary reference`);
+ const referenceProvenance=provenance75.find(asset=>asset.key===reference.key);
+ assert.equal(referenceProvenance?.source,primary.path,`D075 S${row.n} reference source path`);
+ assert.equal(referenceProvenance.sourceHash,primary.sha256,`D075 S${row.n} reference source hash`);
+ const candidateProvenance=provenance75.find(asset=>asset.key===matte.key);
+ assert.equal(candidateProvenance?.source,selected.matte.file,`D075 S${row.n} candidate source path`);
+ assert.equal(candidateProvenance.sourceHash,selected.matte.sha256,`D075 S${row.n} candidate source hash`);
+ assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);
  const stanzaPage=page75.split(`<section class="sloka" id="s${String(row.n).padStart(3,'0')}">`)[1]?.split('</section>')[0];
  assert.ok(stanzaPage?.includes(escapeHtml(matte.inspectionLabel)),`D075 S${row.n} is missing its rendered inspection disclosure`);
  const review=reviews75.find(review=>review.chapter===75&&review.sloka===row.n&&review.role==='matte'&&review.file===selected.matte.file&&review.version===selected.matte.version&&review.sha256===selected.matte.sha256);
