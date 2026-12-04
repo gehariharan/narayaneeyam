@@ -82,7 +82,8 @@ never a prose waiver. Keep old findings in the earlier versioned report.
 Run `npm run art:review:validate` and `npm test` before no-mistakes. The builder
 checks source bytes; `npm run art:review:validate -- --bundle` also checks every
 bundled generated image, alternate, source-provenance binding, derivative checksum
-and inspection label. Packaging, uploading and the deployment dataset test call
+and inspection label, and requires each bundled chapter's review notice to match
+its selected batch. Packaging, uploading and the deployment dataset test call
 that same consumer, so an old bundle or missing alternate fails before upload.
 The shared selection loader includes D002's previously hardcoded versions.
 
