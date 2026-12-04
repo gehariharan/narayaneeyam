@@ -192,7 +192,7 @@ import { verifyLivePages } from './verify-live-pages.mjs';
   }
   const d076Residuals=[
    [1,"artifacts/d076/s001/landscape/candidate-v003.png","v003","32ce4449f236524111293842fdaf23b92e4e93e25e012b29a7fb7196ff3b17ef","skin-forehead-standing-rule-20261129","Pale slanted stroke on Krishna\u2019s forehead at x=904\u2013925,y=128\u2013148 and three bright horizontal strokes on the revived young man\u2019s forehead at x=247\u2013296,y=257\u2013282; neither mark is disclosed by the plan or bound character contracts."],
-   [3,"artifacts/d076/s003/landscape/candidate-v007.png","v007","f1c057b9a42c8da441d59dc8ef7fbfd5edbefea09922cea6a22940b1cd732880","skin-forehead-standing-rule-20261129","Uddhava upper-arm patch at x=1270,y=330 measured median RGB (205,122,44), R\u2212B 161, visibly orange/copper and above the warm-brown limit."],
+   [3,"artifacts/d076/s003/landscape/candidate-v007.png","v007","f1c057b9a42c8da441d59dc8ef7fbfd5edbefea09922cea6a22940b1cd732880","skin-forehead-standing-rule-20261129","Independent review A measured Uddhava’s upper-arm patch at (1270,330) with median RGB (205,122,44), R−B 161, visibly orange/copper and above the warm-brown limit. The producer measured a gopika upper-arm patch at (108,317) with median RGB (173,93,26), R−B 147, also visibly orange/copper."],
    [4,"artifacts/d076/s004/landscape/candidate-v003.png","v003","ba06d001fe18567d6dd414ee20839b00696ced0167d4783c927ff138975a3303","skin-forehead-standing-rule-20261129","Uddhava chest patch median RGB (165,58,43), R\u2212B 120, and foreground gopika cheek patch median RGB (174,98,42), R\u2212B 129, both visibly read saturated copper-orange despite their numeric values."],
    [6,"artifacts/d076/s006/landscape/candidate-v003.png","v003","3fdbfe15715fbf8b3210595e08d0db8c9dc531b0ce34d40c089c0f28676da403","skin-forehead-standing-rule-20261129","Upper-left gopika forearm patch at x=870\u2013879,y=405\u2013414 measures R\u2212B 147 and reads orange/copper; an undisclosed red forehead dot remains near x=230\u2013236,y=140\u2013146."],
    [11,"artifacts/d076/s011/landscape/candidate-v001.png","v001","e54c34114d7884c2d4daec5f913cfded0c84c153eb06eb6002ef5b709b968232","content-touchup-standing-rule-20261129","Uddhava\u2019s visible foot at x=1380\u20131455,y=845\u2013878 has only four separately drawn toes."],
@@ -1632,7 +1632,12 @@ for(const row of full76.rows){
  const review=visualReviews76.reviews.find(r=>r.chapter===76&&r.sloka===row.n&&r.role==='matte'&&r.file===selected.matte.file&&r.version===selected.matte.version&&r.sha256===selected.matte.sha256);assert.ok(review);assert.equal(review.outcome,independent.outcome);assert.equal(independent.inspected_at,review.inspected_at);assert.ok(review.contracts.some(c=>c.path==='art/plans/d076.json'&&c.sha256===selected76.plan_sha256));
  assert.equal(independent.report,review.evidence[0].path);const reportBytes=await fs.readFile(new URL('../../'+independent.report,import.meta.url));assert.equal(createHash('sha256').update(reportBytes).digest('hex'),independent.report_sha256);assert.equal(independent.report_sha256,review.evidence[0].sha256);
 }
-assert.match(selected76.rows.find(r=>r.n===3).candidate_status,/R−B 161/);assert.match(selected76.rows.find(r=>r.n===4).candidate_status,/five toes/i);assert.match(selected76.rows.find(r=>r.n===4).candidate_status,/copper-orange/i);assert.match(selected76.rows.find(r=>r.n===11).candidate_status,/four separately drawn toes/i);
+const inspectionLabel76=n=>full76.rows.find(row=>row.n===n).images.find(image=>image.role==='matte').inspectionLabel;
+assert.match(inspectionLabel76(3),/independent review A measured Uddhava’s upper-arm patch[^.]+R−B 161/i);
+assert.match(inspectionLabel76(3),/the producer measured a gopika upper-arm patch[^.]+R−B 147/i);
+assert.match(inspectionLabel76(4),/copper-orange/i);
+assert.match(full76.reviewNotice,/S004 v003 has five toes on both Uddhava feet and the foreground gopika foot/i);
+assert.match(inspectionLabel76(11),/four separately drawn toes/i);
 assert.equal(selected76.rows.find(r=>r.n===4).matte.version,'v003');assert.equal(selected76.rows.find(r=>r.n===8).matte.version,'v002');assert.equal(selected76.rows.find(r=>r.n===9).matte.version,'v003');
 assert.equal((await feedback(req({...good,daskam:76,sloka:11}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:76,sloka:12}),env)).status,400);
