@@ -950,8 +950,9 @@ const content75=JSON.parse(await fs.readFile(new URL('../../content/daskams/d075
 const selected75=JSON.parse(await fs.readFile(new URL('../../art/batches/d075-comparison-v001.json',import.meta.url)));
 const {reviews:reviews75}=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url)));
 const provenance75=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+const planPath75='art/plans/d075.json';
 assert.equal(selected75.rows.length,10);
-assert.equal(selected75.plan_sha256,createHash('sha256').update(await fs.readFile(new URL('../../art/plans/d075.json',import.meta.url))).digest('hex'));
+assert.equal(selected75.plan_sha256,createHash('sha256').update(await fs.readFile(new URL(`../../${planPath75}`,import.meta.url))).digest('hex'));
 const page75=renderChapter(full75,full75.revision,'/narayaneeyam/',true,data.chapters);
 assert.match(page75,/unapproved/i);assert.match(page75,/publishing is not art approval/i);
 assert.match(page75,/caption #3 says the elephant dies[\s\S]*canonical Sanskrit says the tusk is removed while it is alive/i);assert.match(page75,/four nostanza photos remain unmapped/i);
@@ -969,7 +970,20 @@ for(const row of full75.rows){
  const review=reviews75.find(review=>review.chapter===75&&review.sloka===row.n&&review.role==='matte'&&review.file===selected.matte.file&&review.version===selected.matte.version&&review.sha256===selected.matte.sha256);
  assert.ok(review,`D075 S${row.n} is missing its exact canonical review`);
  assert.equal(review.outcome,residual75.has(row.n)?'needs-fix':'pass');
- assert.ok(selected.independent_review);assert.equal(selected.independent_review.candidate_sha256,review.sha256);assert.equal(selected.independent_review.plan_sha256,selected75.plan_sha256);assert.equal(selected.independent_review.outcome,review.outcome);
+ const independent=selected.independent_review;
+ assert.ok(independent);
+ assert.equal(independent.candidate_sha256,review.sha256);
+ assert.equal(independent.outcome,review.outcome);
+ assert.equal(independent.reviewer,review.reviewer);
+ assert.equal(independent.inspected_at,review.inspected_at);
+ assert.equal(independent.plan_sha256,selected75.plan_sha256);
+ assert.equal(review.contracts.find(contract=>contract.path===planPath75)?.sha256,independent.plan_sha256);
+ const report=review.evidence[0];
+ assert.ok(report,`D075 S${row.n} is missing its independent report binding`);
+ assert.equal(independent.report,report.path);
+ assert.equal(independent.report_sha256,report.sha256);
+ const reportBytes=await fs.readFile(new URL(`../../${report.path}`,import.meta.url));
+ assert.equal(createHash('sha256').update(reportBytes).digest('hex'),report.sha256);
  if(residual75.has(row.n)){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.equal(selected.residual_decision_id,residual75.get(row.n));}
  else {assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
 }

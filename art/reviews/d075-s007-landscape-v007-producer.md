@@ -12,7 +12,7 @@
 - Bound contracts:
 - `art/bible/series.json` SHA-256 `cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa`
 - `art/bible/series-amendment-v001.json` SHA-256 `1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476`
-- `art/bible/characters/chanoora/character.json` SHA-256 `995d1d5552270ce7d9da235826dc80390e22053d2aab43975511c9b24002c120`
+- `art/bible/characters/d075-chanoora/character.json` SHA-256 `995d1d5552270ce7d9da235826dc80390e22053d2aab43975511c9b24002c120`
 - `art/bible/characters/krishna-vrindavan-youth/character-v002.json` SHA-256 `eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454`
 - `art/bible/characters/d072-balarama-vraja-youth/character.json` SHA-256 `d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc`
 - `art/bible/characters/d075-mushtika/character.json` SHA-256 `84ea9e293f5623f4613294237f314ea9a15c789f2bf66c36f06b80fe578b947e`
