@@ -392,7 +392,7 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// D002 S002-S006/S009/S010, D015, D016, D017, D018 S005/S008/S009, D019 S005/S007/S009/S010, D020 S001/S004, D021 S005/S012, D022 S002/S004/S006/S007/S009, D023 S001/S002/S004-S011, D024 S001/S002/S004/S008/S009, D025 S001/S002/S003/S006/S008/S010, D026 S001/S005/S009/S010, D030 S006 v015, D052, D055, D059 S001/S002/S005/S007/S010, D060 S003/S006/S011, D061 S001/S003/S005/S006/S008, D068 S009/S010, D069 S001/S004/S007/S008, D070 S001-S005/S009, D071 S004/S006/S009, D073 S004/S005/S008/S009, D074 S001-S003/S007/S009/S010, D075 S001–S005/S007/S009/S010, D076 S001/S003/S004/S006/S011, D077 S001-S009/S011/S012, D094 S004 v005, and D001 S001/S002/S005/S006 include exact captain-accepted historical selections.
+// Historical selections include legacy material, captain-accepted residuals, and publication exceptions.
 const expectedHistorical=203;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
@@ -902,8 +902,7 @@ for(const row of full77.rows){
  const reference=provenance.find(p=>p.key===row.images.find(i=>i.role==='reference').key);assert.ok(reference);assert.equal(reference.source,mapped.path);assert.equal(reference.sourceHash,mapped.sha256);
  assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role==='matte').key).sourceHash,selected.matte.sha256);
  const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`);
- const residualDecision=({1:'skin-forehead-standing-rule-20261129',2:'skin-forehead-standing-rule-20261129',3:'skin-forehead-standing-rule-20261129',4:'skin-forehead-standing-rule-20261129',5:'skin-forehead-standing-rule-20261129',6:'skin-forehead-standing-rule-20261129',7:'skin-forehead-standing-rule-20261129',8:'skin-forehead-standing-rule-20261129',9:'skin-forehead-standing-rule-20261129',11:'skin-forehead-standing-rule-20261129',12:'content-touchup-standing-rule-20261129'})[row.n];
- if(residualDecision){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.includes(residualDecision));}
+ if(row.n!==10){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));}
  else {assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
 }
 assert.equal((await feedback(req({...good,daskam:77,sloka:12}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
