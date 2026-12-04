@@ -160,7 +160,7 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    [1,"artifacts/d074/s001/landscape/candidate-v007.png","v007","01ead955e5d3b62a877334f799128e26e53615a9ba66e3ad86c992ea1df61b7b","skin-forehead-standing-rule-20261129","Independent Review C measured companion exposed-arm skin patches R−B 149.5 and 147; enlarged patches read orange/copper above the warm-brown limit."],
    [2,"artifacts/d074/s002/landscape/candidate-v005.png","v005","a811121c9bc322a348ab0246560f9cb2147f21e69001117bb3f5a8281be39cc2","skin-forehead-standing-rule-20261129","Leftmost woman cheek skin-only patch median R−B 149, above warm-brown limit; selected version retains a copper reading."],
    [3,"artifacts/d074/s003/landscape/candidate-v006.png","v006","07b7131de8c655f125f987abbeef131d8cd55cd89ffa3204ee01fb1808a1f3e4","skin-forehead-standing-rule-20261129","Washerman torso skin-only patch median R−B 156, above warm-brown limit; independent reviewer found orange/copper skin."],
-   [7,"artifacts/d074/s007/landscape/candidate-v006.png","v006","fddbe777659324823341d7b18a9ca9af8596860fbe2b38a63431350c2e31d16e","skin-forehead-standing-rule-20261129","Independent Review C measured Devaki’s cheek skin-only patch at (1490,310,20,20) as R−B 153, visibly orange/copper above the warm-brown limit; Kubja’s arm patch measured R−B 136 and reads warm brown."],
+   [7,"artifacts/d074/s007/landscape/candidate-v006.png","v006","fddbe777659324823341d7b18a9ca9af8596860fbe2b38a63431350c2e31d16e","skin-forehead-standing-rule-20261129","The exact-checksum producer report found Kubja’s cheek orange/copper at R−B 155. Independent Review C measured Devaki’s cheek skin-only patch at (1490,310,20,20) as R−B 153, visibly orange/copper above the warm-brown limit, and Kubja’s arm at R−B 136, reading warm brown; its verdict remains needs-fix."],
    [9,"artifacts/d074/s009/landscape/candidate-v008.png","v008","0cede8aa2ac7ec0404b0ed1ebe2d8f666808e611f171b94d07a31a1eb2b480b3","skin-forehead-standing-rule-20261129","Independent Review C measured Kamsa’s chest at R−B 154 and a guard chest at 143 plus arm at 145; the exposed skin reads orange/copper, with Kamsa above the warm-brown limit."],
    [10,"artifacts/d074/s010/landscape/candidate-v007.png","v007","c60fcc6ee704548063979af3a9184de5bd52f4f075a4e726bfeed87be14ee584","skin-forehead-standing-rule-20261129","Shridama cheek skin-only patch at (270,320,20,20) has measured median R−B 153 and reads orange/copper above the warm-brown limit."],
   ];
@@ -335,9 +335,9 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// D002 S002-S006/S009/S010, D015, D016, D017, D018 S005/S008/S009, D019 S005/S007/S009/S010, D020 S001/S004, D021 S005/S012, D022 S002/S004/S006/S007/S009, D023 S001/S002/S004-S011, D024 S001/S002/S004/S008/S009, D025 S001/S002/S003/S006/S008/S010, D026 S001/S005/S009/S010, D030 S006 v015, D052, D055, D059 S001/S002/S005/S007/S010, D060 S003/S006/S011, D061 S001/S003/S005/S006/S008, D068 S009/S010, D069 S001/S004/S007/S008, D070 S001-S005/S009, D071 S004/S006/S009, D073 S004/S005/S008/S009, D094 S004 v005, and D001 S001/S002/S005/S006 include exact captain-accepted historical selections. The merged-main-plus-D060-plus-D001-plus-D026-plus-D061-plus-D059-plus-D068-plus-D069-plus-D070-plus-D071 build contains 173 historical selections.
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,173);
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-173);
+// D002 S002-S006/S009/S010, D015, D016, D017, D018 S005/S008/S009, D019 S005/S007/S009/S010, D020 S001/S004, D021 S005/S012, D022 S002/S004/S006/S007/S009, D023 S001/S002/S004-S011, D024 S001/S002/S004/S008/S009, D025 S001/S002/S003/S006/S008/S010, D026 S001/S005/S009/S010, D030 S006 v015, D052, D055, D059 S001/S002/S005/S007/S010, D060 S003/S006/S011, D061 S001/S003/S005/S006/S008, D068 S009/S010, D069 S001/S004/S007/S008, D070 S001-S005/S009, D071 S004/S006/S009, D073 S004/S005/S008/S009, D074 S001-S003/S007/S009/S010, D094 S004 v005, and D001 S001/S002/S005/S006 include exact captain-accepted historical selections. The merged-main-plus-D060-plus-D001-plus-D026-plus-D061-plus-D059-plus-D068-plus-D069-plus-D070-plus-D071-plus-D073-plus-D074 build contains 179 historical selections.
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,179);
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-179);
 const d11=data.chapters.find(c=>c.id===11);
 assert.deepEqual(d11.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 assert.ok(d11.rows.every(r=>r.images.filter(i=>i.role==='reference').length===1&&r.images.filter(i=>i.role==='matte').length===1));
@@ -393,7 +393,7 @@ const selected42=JSON.parse(await fs.readFile(new URL('../../art/batches/d042-co
 const provenance42=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 for(const row of d42.rows){const selected=selected42.rows.find(r=>r.n===row.n);assert.equal(row.commentarySource,`intake/D042/photo-captions.txt#${String(row.n).padStart(3,'0')}`);for(const role of ['reference','matte'])assert.equal(provenance42.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);}
 assert.equal((await feedback(req({...good,daskam:42,sloka:11}),env)).status,201);
-console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (173 historical, ${expectedGenerated-173} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073 and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
+console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (179 historical, ${expectedGenerated-179} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074 and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
 const pages=[...data.chapters,...(data.awaiting||[])].sort((a,b)=>a.id-b.id);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
 assert.match(indexHtml,/<header><a href="\/narayaneeyam\/">Narayaneeyam<\/a><\/header>/);
@@ -865,6 +865,30 @@ for(const row of full73.rows){
 assert.equal((await feedback(req({...good,daskam:73,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:73,sloka:11}),env)).status,400);
 console.log('Passed: D073 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections, disclosed residuals, and stanza-bounded feedback.');
+const full74=data.chapters.find(c=>c.id===74);assert.ok(full74);assert.deepEqual(full74.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content74=JSON.parse(await fs.readFile(new URL('../../content/daskams/d074.json',import.meta.url)));
+const selected74=JSON.parse(await fs.readFile(new URL('../../art/batches/d074-comparison-v003.json',import.meta.url)));
+const provenance74=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+assert.equal(selected74.rows.length,10);assert.equal(selected74.review_status,'needs-review');assert.ok(full74.reviewNotice.toLowerCase().includes('unapproved'));
+assert.ok(full74.reviewNotice.includes('Stanza 10: the reference photo is shown for comparison only; it was not used as a generation input because it does not match the stanza.'));
+const residual74=new Set([1,2,3,7,9,10]);
+for(const row of full74.rows){
+ assert.equal(row.commentarySource,`intake/D074/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,content74.stanzas.find(s=>s.n===row.n).commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected74.rows.find(r=>r.n===row.n);
+ assert.ok(selected);assert.ok(selected.candidate_status);
+ for(const role of ['reference','matte'])assert.equal(provenance74.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);
+ assert.equal(matte.inspectionStatus,residual74.has(row.n)?'historical':'inspected');
+ if(residual74.has(row.n)){assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.equal(selected.independent_review.candidate_sha256,selected.matte.sha256);assert.equal(selected.independent_review.plan_sha256,selected74.plan_sha256);assert.equal(selected.independent_review.outcome,row.n===2?'pass':'needs-fix');assert.equal(selected.residual_decision_id,'skin-forehead-standing-rule-20261129');}
+ else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
+ if(selected.independent_review){assert.equal(selected.independent_review.candidate_sha256,selected.matte.sha256);assert.equal(selected.independent_review.plan_sha256,selected74.plan_sha256);}
+}
+assert.deepEqual(selected74.rows.map(row=>row.matte.version),['v007','v005','v006','v004','v006','v004','v006','v003','v008','v007']);
+assert.equal((await feedback(req({...good,daskam:74,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:74,sloka:11}),env)).status,400);
+console.log('Passed: D074 has ten unpadded caption-keyed exact-hash reference/candidate pairs, disclosed skin and anatomy residuals, unapproved status and stanza-bounded feedback.');
 
 const full71=data.chapters.find(c=>c.id===71);assert.ok(full71);assert.deepEqual(full71.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content71=JSON.parse(await fs.readFile(new URL('../../content/daskams/d071.json',import.meta.url)));

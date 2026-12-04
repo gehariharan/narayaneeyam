@@ -190,6 +190,23 @@ test('extra bundled selections and false clearance labels cannot pass the consum
   await assert.rejects(validateBundle(g.root, g.directory), /Unexpected\/duplicate/);
 });
 
+test('bundled chapter notices must preserve the selected D074 exception disclosure', async t => {
+  const f = await fixture(t);
+  const disclosure = 'Stanza 10: the reference photo is shown for comparison only; it was not used as a generation input because it does not match the stanza.';
+  const notice = `Unapproved comparison material. ${disclosure}`;
+  f.batch.review_notice = notice;
+  await f.write(`art/batches/${selectionFiles[0]}`, f.batch);
+  f.data.chapters[0].reviewNotice = notice;
+  await f.bundle();
+  await validateBundle(f.root, f.directory);
+
+  for (const staleNotice of ['Unapproved comparison material.', '', undefined]) {
+    f.data.chapters[0].reviewNotice = staleNotice;
+    await f.bundle();
+    await assert.rejects(validateBundle(f.root, f.directory), /Missing\/stale bundled chapter notice: 1/);
+  }
+});
+
 test('strict final clearance never exempts historical images', async t => {
   const f = await fixture(t);
   await f.write('art/reviews/historical-selection.json', { schema_version: 1, images: [f.image] });
@@ -286,7 +303,7 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(labels.length - historicalLabels.length, 657);
+  assert.equal(labels.length - historicalLabels.length, 661);
   const d071 = selectedImages(batches).filter(image => image.chapter === 71).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.deepEqual(d071.map(item => [item.image.sloka, item.image.version]), [[1, 'v002'], [2, 'v002'], [3, 'v004'], [4, 'v005'], [5, 'v001'], [6, 'v005'], [7, 'v007'], [8, 'v006'], [9, 'v004'], [10, 'v002']]);
   assert.deepEqual(d071.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [4, 6, 9]);
@@ -887,11 +904,11 @@ test('release union with main retains expected review dataset counts including D
   assert.equal(batches.find(batch => batch.daskam_id === 55)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 98)?.rows.length, 11);
   assert.equal(batches.find(batch => batch.daskam_id === 61)?.rows.length, 10);
-  assert.equal(batches.length, 80);
-  assert.equal(rowCount, 824);
-  assert.equal(mediaInputCount, 1685);
-  assert.equal(selectedImages(batches).length, 830);
-  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 94, 95, 96, 97, 98, 99, 100]));
+  assert.equal(batches.length, 81);
+  assert.equal(rowCount, 834);
+  assert.equal(mediaInputCount, 1705);
+  assert.equal(selectedImages(batches).length, 840);
+  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 94, 95, 96, 97, 98, 99, 100]));
 });
 
 test('art approval accepts a passing exact review recorded for a visible alternate, and any failing exact review blocks', async t => {
