@@ -934,3 +934,24 @@ test('art approval accepts a passing exact review recorded for a visible alterna
   assert.equal(approved.stanzas[0].landscape.status, 'approved');
   assert.equal(approved.stanzas[0].landscape.sha256, sha256(bytes));
 });
+
+
+test('D076 S003 emits the sampling correction while retaining its unapproved residual', async () => {
+  const root = fileURLToPath(new URL('..', import.meta.url));
+  const batch = (await loadSelections(root)).find(item => item.daskam_id === 76);
+  const row = batch.rows.find(item => item.n === 3);
+  const validation = await validateSelections(root, [{ ...batch, rows: [row] }]);
+  const state = reviewFor(validation, validation.images[0]);
+  assert.equal(state.status, 'historical');
+  assert.match(state.label, /not cleared for final publication/);
+  assert.match(state.label, /point \(1270,330\) as chariot structure, not Uddhava skin; its R−B 161 reading is invalid as a skin measurement/);
+  assert.match(state.label, /gopika upper-arm skin-only patch at x=112–127,y=322–337 has median RGB \(191,103,44\), R−B 147, and remains visibly orange\/copper/);
+  assert.match(state.label, /original independent report and needs-fix verdict remain unchanged/);
+  assert.ok(row.candidate_status.startsWith(state.label.split(': ').slice(1).join(': ')));
+  assert.equal(row.independent_review.outcome, 'needs-fix');
+  assert.equal(sha256(await fs.readFile(path.join(root, row.independent_review.report))), row.independent_review.report_sha256);
+  assert.equal(batch.artwork_approval, 'not-approved');
+  const inventory = JSON.parse(await fs.readFile(path.join(root, 'art/batches/d076-candidate-versions-v004.json'), 'utf8'));
+  const selected = inventory.candidate_versions.find(item => item.stanza === 3 && item.version === row.matte.version);
+  assert.equal(selected.accepted_residual.flaw, state.label.split(': ').slice(1).join(': '));
+});
