@@ -208,6 +208,26 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 76/${sloka}/matte/${version}`));
   }
+  const d077Residuals=[
+   [1,"artifacts/d077/s001/landscape/candidate-v003.png","v003","3f0daabaf7311866edaf563e3418e8612cd1e76bc2ee5977d5a0bc632865c4e3","skin-forehead-standing-rule-20261129","Uddhava and Kubja skin reads orange/copper (skin-only median R−B 150 and 187); Krishna has a short gold forehead dash and Kubja an undisclosed gold forehead dot/stroke."],
+   [4,"artifacts/d077/s004/landscape/candidate-v003.png","v003","a9cafb2210d9ee3f56663de3a1cf7433d5033abf3258add4767ef13c40330729","skin-forehead-standing-rule-20261129","Kubja (R−B 184) and Upaśloka (R−B 166) skin reads orange/copper; Nārada’s face reads copper-toned and has three undisclosed horizontal white forehead stripes."],
+   [5,"artifacts/d077/s005/landscape/candidate-v003.png","v003","939a9ff7824e207a8040894009c81c80940ce14007e361f02a346d42e239dd3f","skin-forehead-standing-rule-20261129","Akrūra, Balarāma and Uddhava skin reads orange/copper (R−B 153, 157 and 151); Akrūra, Balarāma and Uddhava also have undisclosed forehead marks."],
+   [6,"artifacts/d077/s006/landscape/candidate-v003.png","v003","f613b8bf392105a29588ee3b8d410c0916dbd7b2e3c85802c97b058dac4fc882","skin-forehead-standing-rule-20261129","Jarāsandha skin reads orange/copper (R−B 157), and he has three undisclosed bright horizontal forehead stripes."],
+   [7,"artifacts/d077/s007/landscape/candidate-v003.png","v003","abde6eb4e49a846a5186f09679944f83989529f1023ef8fed3698f9d3ff8447c","skin-forehead-standing-rule-20261129","Jarāsandha skin reads orange/copper (skin-only median R−B 151)."],
+   [8,"artifacts/d077/s008/landscape/candidate-v003.png","v003","99c050038691dbb5ee96667fcae7506d04f4c716b74d5dc2dbdb0373f90906f0","skin-forehead-standing-rule-20261129","Balarāma and Jarāsandha skin reads orange/copper (skin-only median R−B 148 and 150)."],
+   [9,"artifacts/d077/s009/landscape/candidate-v003.png","v003","8ca877a5eebc70a5f95089fbee3b30c1c47c8175072a7a1b0987b48d6bcce65a","skin-forehead-standing-rule-20261129","A foreground resident reads brown-orange (R−B 135), and Tvaṣṭṛ skin reads orange/copper (R−B 147)."],
+   [11,"artifacts/d077/s011/landscape/candidate-v002.png","v002","4d17745173a2fd7e3003e4e1fb4d256f1094e865eb4a59c98e1792d892122fa4","skin-forehead-standing-rule-20261129","Muchukunda skin reads copper/orange; independent re-review measured R−B 151 after the crown was corrected."],
+   [12,"artifacts/d077/s012/landscape/candidate-v004.png","v004","67f1a64b9042057ae0e062eaae6615e43e56b9157be0d6e984f1dde942338500","content-touchup-standing-rule-20261129","Jarasandha skin reads copper/orange (R−B 162), and his right foot resolves into only three distinct toe forms, reading as malformed anatomy."],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d077Residuals){
+   const fixture={daskam_id:77,plan_sha256:"225c38782583426835788e854e6ab5bf856314a0323fd8eb2fc053e5b32f717b",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 77\/${sloka}\/matte\/${version}`));
+  }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
    [2,'artifacts/d024/s002/landscape/candidate-v006.png','v006','c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668',"Hiraṇyakaśipu's skin reads copper-orange (R−B 160)"],
