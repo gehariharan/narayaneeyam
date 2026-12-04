@@ -314,6 +314,10 @@ export async function validateBundle(root, directory, options = {}) {
   const validation = await validateSelections(root, batches, options);
   const data = JSON.parse(await fs.readFile(path.join(directory, 'data.json'), 'utf8'));
   const provenance = JSON.parse(await fs.readFile(path.join(directory, 'asset-provenance.json'), 'utf8'));
+  for (const chapter of data.chapters) {
+    const batch = batches.find(batch => batch.daskam_id === chapter.id);
+    if (!batch || (chapter.reviewNotice || '') !== (batch.review_notice || '')) throw new Error(`Missing/stale bundled chapter notice: ${chapter.id}`);
+  }
   const references = batches.flatMap(batch => batch.rows.flatMap(row => (row.references || (row.reference ? [row.reference] : [])).map(item => ({ ...item, chapter: batch.daskam_id, sloka: row.n, role: 'reference' }))));
   const expected = new Map([...validation.images, ...references].map(image => [slot(image), image]));
   const seen = new Set();

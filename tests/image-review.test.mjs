@@ -190,6 +190,23 @@ test('extra bundled selections and false clearance labels cannot pass the consum
   await assert.rejects(validateBundle(g.root, g.directory), /Unexpected\/duplicate/);
 });
 
+test('bundled chapter notices must preserve the selected D074 exception disclosure', async t => {
+  const f = await fixture(t);
+  const disclosure = 'Stanza 10: the reference photo is shown for comparison only; it was not used as a generation input because it does not match the stanza.';
+  const notice = `Unapproved comparison material. ${disclosure}`;
+  f.batch.review_notice = notice;
+  await f.write(`art/batches/${selectionFiles[0]}`, f.batch);
+  f.data.chapters[0].reviewNotice = notice;
+  await f.bundle();
+  await validateBundle(f.root, f.directory);
+
+  for (const staleNotice of ['Unapproved comparison material.', '', undefined]) {
+    f.data.chapters[0].reviewNotice = staleNotice;
+    await f.bundle();
+    await assert.rejects(validateBundle(f.root, f.directory), /Missing\/stale bundled chapter notice: 1/);
+  }
+});
+
 test('strict final clearance never exempts historical images', async t => {
   const f = await fixture(t);
   await f.write('art/reviews/historical-selection.json', { schema_version: 1, images: [f.image] });
