@@ -1,0 +1,12 @@
+# D077 S004 v003 producer visual review
+
+- Verdict: **needs-fix** (producer review; independent exact-checksum review pending).
+- Inspected at: `2026-12-04T13:39:50Z`.
+- Candidate: `artifacts/d077/s004/landscape/candidate-v003.png`; SHA-256 `a9cafb2210d9ee3f56663de3a1cf7433d5033abf3258add4767ef13c40330729`; native dimensions `1672x941`.
+- Plan SHA-256: `225c38782583426835788e854e6ab5bf856314a0323fd8eb2fc053e5b32f717b`.
+- Character contract hashes: `art/bible/characters/krishna-vrindavan-youth/character-v002.json` `eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454`; `art/bible/characters/kubja-mathura-woman/character-v001.json` `21eb1960f2c303a10682b1f104d6423121ced800c6d36edde5670ee56e50f727`; `art/bible/characters/d077-upashloka/character-v001.json` `5d91d1c7ace7f217397aeb003fb378f65a19ab935915fc33c88ee5eb8a5945d0`; `art/bible/characters/narada/character.json` `841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806`.
+- Focused detail crops: `s004-child-face.png` SHA-256 `c3c20ee3647367792f2ae8541f36619013d0d1febcb8298de313099c3bca09f9`; `s004-child-feet.png` SHA-256 `35557d9ff01834e8e6d86421f442b9cc298b3cc28e82a8c6678925c211226c42`; `s004-krishna-feet.png` SHA-256 `c64f8095c9a2de9a4cd3a28a827ae6b7ac27368f37a53bd813d9093f5a0e7f1c`; `s004-narada-face-hands.png` SHA-256 `fed82b069da69f8c9cf8af139d0d7e61e8d0fddb40d9e5d6830e13290ed31245`; `s004-v003-narada.png` SHA-256 `c14574c7dcb5e86a12259373acae4fdc1be581bb3c2454cdbe1a9f9351e84016`; `s004-v003-upashloka.png` SHA-256 `e6910a3bbf995e48919906275ed21ccc6737f2894a9b259e02ec1777e6491ebd`; `s004-v003-sairandhri-face-recheck.png` SHA-256 `f3a9f8ab771b0b9377c3c6d42ea770cff19119f7c35fa26650dd24b8552ebd4a`.
+- Scene/anatomy findings: The outdoor meeting with Upashloka and Narada matches #4 and the canonical stanza. Krishna has a small U-shaped namam; Narada’s open hand shows thumb plus four fingers, and visible Krishna toes are countable. Child’s foot is partly occluded by the seated pose. No duplicated people, detached limbs, readable text or watermark. Human skin is a standing-rule residual.
+- Human skin-only patch medians: Upashloka RGB (203,115,41), R−B 162; Narada RGB (222,127,46), R−B 176; Sairandhrī RGB (234,141,53), R−B 181; all visibly orange/copper.
+- Krishna skin-only patch: RGB (83,101,148), B−R 65 at (220,295); meets B−R ≥ 40.
+- Independent review remains pending. Candidate and comparison derivative are unapproved; art/approved/d077.json was not changed.
