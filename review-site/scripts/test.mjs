@@ -2224,3 +2224,33 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
+
+
+// Exact-checksum D081 captain-accepted residual labels remain available before the chapter selection lands.
+{
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d081-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  const residuals=[
+   [1,"artifacts/d081/s001/landscape/candidate-v004.png","v004","1dfcf66caea53d9574978ebf8013cc2ab8c55a7bf60d993ffabdd1cb9cac7eb8","skin-forehead-standing-rule-20261129","Satyabhāmā’s cheek patch at x=420–439, y=300–319 has median RGB (202,109,39), R−B 163; her face and exposed arm read orange/copper."],
+   [2,"artifacts/d081/s002/landscape/candidate-v004.png","v004","e60fd670672cd9c2186efaab3d7e32d89d7c4ccf4aa389fbb71aac496a152c9b","skin-forehead-standing-rule-20261129","A thin pale vertical streak on Krishna's forehead at x=535–541, y=162–176 is neither bare skin nor the contract's small U-shaped namam; Balarāma's torso patch at x=845–868, y=340–363 has median RGB (180,94,37), R−B 143 and reads copper/orange, not warm brown."],
+   [3,"artifacts/d081/s003/landscape/candidate-v003.png","v003","e4f66985de7dd2c87d02f0214e17bb26d36644c987a27e3803e6b04a4c28c794","skin-forehead-standing-rule-20261129","Mitravindā’s cheek patch at x=700–713, y=305–318 has median RGB (181,101,42), R−B 139.5; her face and other exposed human skin read orange/copper in the full image."],
+   [4,"artifacts/d081/s004/landscape/candidate-v004.png","v004","ba82d3e34584349f59814234f192f586dc4951b8e6d709a4009b87c52c3e5998","skin-forehead-standing-rule-20261129","Satyā’s skin-only cheek patch at x=128–147, y=415–434 has median RGB (207,117,42), R−B 165; her face reads orange/copper and exceeds the approximately 145 ceiling in the Nagnajiti character contract."],
+   [9,"artifacts/d081/s009/landscape/candidate-v005.png","v005","dc25ce861520d84b7b0012bca8d80f7a99afe3a3037001e137783f9e9f0f6771","skin-forehead-standing-rule-20261129","Satyabhāmā’s skin-only cheek patch at native pixels (x=180,y=225,w=18,h=18) has median RGB (196,111,47), R−B 149; the clean cheek reads orange/copper and exceeds the warm-brown contract limit of about 145."]
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of residuals){
+   const fixture={daskam_id:81,plan_sha256:"5945aa259f79ce6d3b910bf6cdf064d48337eb33595f6a03b74e3577dcb7d267",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,'Historical review material — not cleared for final publication. Captain-accepted residual per decision '+decision_id+': '+flaw+'.');
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp('Missing or stale visual inspection: 81/'+sloka+'/matte/'+version));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
