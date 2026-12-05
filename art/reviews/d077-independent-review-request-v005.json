@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "request_id": "d077-independent-review-v005",
+  "reviewer_scope": "independent exact-checksum review of the two directed v004 touch-ups only; producer evidence is not independent evidence",
+  "plan": {
+    "file": "art/plans/d077.json",
+    "sha256": "225c38782583426835788e854e6ab5bf856314a0323fd8eb2fc053e5b32f717b",
+    "frozen": true
+  },
+  "batch": {
+    "comparison_file": "art/batches/d077-comparison-v007.json",
+    "comparison_sha256": "5261eb0d9f2487393c65bcb014e8647baefea9269a541052b6bdf0393a8dcc6f",
+    "candidate_versions_file": "art/batches/d077-candidate-versions-v005.json",
+    "candidate_versions_sha256": "e9dc88e5eae875f7a0059e2a6db6a7900043e9429e219559cde60f298bec3e73"
+  },
+  "candidates": [
+    {
+      "stanza": 5,
+      "version": "v004",
+      "file": "artifacts/d077/s005/landscape/candidate-v004.png",
+      "sha256": "207e9b01714ffe13f3ef33d4c5ab1089a1c82ab2609aa7e31ce222b89aa8dc68",
+      "native_dimensions": "1672x941",
+      "producer_review": {
+        "file": "art/reviews/d077-s005-landscape-v004-producer-v001.md",
+        "sha256": "7f51141799fe084212ef1e9e032bca57a806da23ba607b007194d2ee734b776c"
+      },
+      "focused_review_crops": [
+        "artifacts/d077/s005/landscape/review-crops/s005-v004-akrura-head-v001.png",
+        "artifacts/d077/s005/landscape/review-crops/s005-v004-krishna-forehead-v001.png",
+        "artifacts/d077/s005/landscape/review-crops/s005-v004-krishna-open-hand-zoom-v002.png",
+        "artifacts/d077/s005/landscape/review-crops/s005-v004-krishna-feet-zoom-v001.png",
+        "artifacts/d077/s005/landscape/review-crops/s005-v004-akrura-prayer-hands-zoom-v001.png"
+      ],
+      "focus": "Verify Akrura's high bun is corrected to the contract's short or simply tied style. Independently inspect the exact candidate for all anatomy, faces, duplicate figures, content, and text artifacts. Confirm skin and forehead observations from the candidate itself; the producer measured orange/copper skin at R-B 166/161/166 for Akrura/Balarama/Uddhava and recorded overlapping Akrura prayer fingertips."
+    },
+    {
+      "stanza": 9,
+      "version": "v004",
+      "file": "artifacts/d077/s009/landscape/candidate-v004.png",
+      "sha256": "7a71ba6813bff6ad44341dcff9fe591d9e1500fe3b8eb42e7402ef07933c73be",
+      "native_dimensions": "1672x941",
+      "producer_review": {
+        "file": "art/reviews/d077-s009-landscape-v004-producer-v001.md",
+        "sha256": "4550b7be82844c292d4a88dbee04e177a4c68eef0e6fab6ed6cbf52a4a5ee38b"
+      },
+      "focused_review_crops": [
+        "artifacts/d077/s009/landscape/review-crops/s009-v004-foreground-residents-v001.png",
+        "artifacts/d077/s009/landscape/review-crops/s009-v004-gate-residents-v001.png",
+        "artifacts/d077/s009/landscape/review-crops/s009-v004-gate-residents-zoom-v001.png",
+        "artifacts/d077/s009/landscape/review-crops/s009-v004-krishna-forehead-v001.png",
+        "artifacts/d077/s009/landscape/review-crops/s009-v004-krishna-open-hand-zoom-v002.png",
+        "artifacts/d077/s009/landscape/review-crops/s009-v004-krishna-feet-zoom-v001.png",
+        "artifacts/d077/s009/landscape/review-crops/s009-v004-tvashta-v001.png",
+        "artifacts/d077/s009/landscape/review-crops/s009-v004-tvashta-open-hand-zoom-v002.png"
+      ],
+      "focus": "Verify the three gate residents are now distinct from the foreground family, with no duplicate residents or other duplicated people. Independently inspect anatomy and small figures; the gate residents' digits are small. Confirm skin and forehead observations from the candidate itself; the producer measured orange/copper skin at R-B 153/154/148/148 for the foreground man/woman/child/Tvashta and recorded that gate face and digit detail remains difficult to judge at native resolution."
+    }
+  ],
+  "shared_contracts": [
+    { "file": "art/bible/series.json", "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa" },
+    { "file": "art/bible/series-amendment-v001.json", "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476" },
+    { "file": "art/bible/characters/krishna-vrindavan-youth/character-v002.json", "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454" },
+    { "file": "art/bible/characters/d072-balarama-vraja-youth/character.json", "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc" },
+    { "file": "art/bible/characters/uddhava/character.json", "sha256": "97924a85d0def63e4b0de7d0ee8e6573269324a3796e6faed859b3fd25560ab9" },
+    { "file": "art/bible/characters/d072-akrura/character.json", "sha256": "87842eebf4afd622f33f2002063e478737b79627ecdf5daab7003ce57f638e16" },
+    { "file": "art/bible/characters/d077-tvashta/character-v001.json", "sha256": "5e4bd922ad207f902bae28cb46ef78e42f34a46a956575f597d37237316885ee" }
+  ],
+  "approval_state": "unapproved",
+  "requested_action": "Inspect each exact selected PNG independently, create truthful per-image independent reports and current visual-reviews.json records with separate real inspection times, then return the verdicts. Do not edit the frozen plan or infer clearance from producer notes."
+}

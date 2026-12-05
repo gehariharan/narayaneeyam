@@ -1,0 +1,563 @@
+{
+  "schema_version": 1,
+  "daskam_id": 78,
+  "slug": "d078",
+  "title": "Dvārakā and Rukmiṇī's message",
+  "review_status": "needs-review",
+  "source": {
+    "canonical": "content/sources/d078/source.json",
+    "reference_map": "content/sources/d078/reference-map.json",
+    "facebook_captions": "intake/D078/photo-captions.txt",
+    "mapping_rule": "Use each numbered picture only for its own #N captioned stanza. Keep nostanza-01.jpg and nostanza-02.jpg unmapped because every stanza already has a direct numbered reference."
+  },
+  "continuity": {
+    "anchor_character": "d078-krishna-dwaraka",
+    "recurring_characters": [
+      "d078-krishna-dwaraka",
+      "rukmini",
+      "d078-brahmin-messenger"
+    ],
+    "locations": [
+      "Dvārakā rising from the sea",
+      "Vidarbha royal court",
+      "Krishna's Dvārakā chamber",
+      "road to Kuṇḍina"
+    ],
+    "narrative_arc": "Krishna's presence gives Dvārakā its splendor; a joyful Balarama–Revati wedding gives way to Rukmini's forced-marriage crisis, her message reaches Krishna, and he leaves at once for Kuṇḍina with the messenger.",
+    "palette_arc": "Full-bleed flat matte mineral painting: warm cream, ochre, deep maroon, muted olive, deep indigo-blue for Krishna, and calm sea green-blue. No metallic shine, gloss, beams, purple storm drift, outer frame, or text.",
+    "caption_discrepancies": [
+      "Stanza 2 caption calls Revata 'Revathan's son' and says he gave his daughter; the canonical verse names King Revata as the giver of Revati to Balarama. Plan the canonical event and retain the caption verbatim as commentary.",
+      "Stanza 1 caption names Vishwakarma and divine gifts; the canonical stanza says a divine architect's skill and the gods' wealth built the city, then Krishna beautifies it. Treat named details as caption context, not a canonical claim."
+    ],
+    "unmapped_references": [
+      "intake/D078/nostanza-01.jpg",
+      "intake/D078/nostanza-02.jpg"
+    ],
+    "batch_selection": "art/batches/d078-comparison-v001.json",
+    "reference_mapping_policy": "Each numbered Facebook picture's own photo-captions.txt #N maps to canonical D078 stanza N and to intake/D078/NNN.jpg. Every stanza 1–10 has one direct matching picture; there are no missing photos and no second pictures. nostanza-01.jpg and nostanza-02.jpg have no #N caption and remain unmapped because all canonical stanzas already have direct numbered references.",
+    "mapping_audit": {
+      "canonical_stanza_count": 10,
+      "direct_numbered_photos": 10,
+      "captioned_stanza_gaps": [],
+      "second_pictures": [],
+      "caption_number_mismatches": [
+        {
+          "stanza": 2,
+          "photo": "intake/D078/002.jpg",
+          "note": "Caption #2 incorrectly calls Revata 'Revathan's son'; the canonical verse names King Revata as the giver. The plan depicts the canonical relation and retains the caption verbatim."
+        },
+        {
+          "stanza": 1,
+          "photo": "intake/D078/001.jpg",
+          "note": "Caption #1 names Vishwakarma and the gods; these are explanatory caption details, while the canonical verse speaks of divine architect skill and divine wealth."
+        },
+        {
+          "stanza": 10,
+          "photo": "intake/D078/010.jpg",
+          "note": "Caption #10 includes Bhattathiri's devotional closing prayer after describing the journey; the image depicts only the canonical chariot departure, not the added prayer."
+        }
+      ],
+      "unmapped_photos": [
+        {
+          "path": "intake/D078/nostanza-01.jpg",
+          "reason": "No stanza number in its own caption; all stanzas already have direct numbered references."
+        },
+        {
+          "path": "intake/D078/nostanza-02.jpg",
+          "reason": "No stanza number in its own caption; all stanzas already have direct numbered references."
+        }
+      ]
+    }
+  },
+  "character_bible_bindings": {
+    "d078-krishna-dwaraka": "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+    "rukmini": "art/bible/characters/rukmini/character-v001.json",
+    "d078-brahmin-messenger": "art/bible/characters/d078-brahmin-messenger/character-v001.json",
+    "balarama": "art/bible/characters/balarama/character-v002.json",
+    "revati": "art/bible/characters/revati/character-v001.json",
+    "yadavas": "art/bible/characters/yadavas/character-v001.json",
+    "rukmi": "art/bible/characters/rukmi/character-v001.json",
+    "shishupala": "art/bible/characters/shishupala/character-v001.json"
+  },
+  "stanzas": [
+    {
+      "n": 1,
+      "concept_id": "d078-s001",
+      "characters": [
+        "d078-krishna-dwaraka"
+      ],
+      "scene_brief": {
+        "mode": "narrative",
+        "must_show": [
+          "Krishna's radiant presence beautifies newly built Dvārakā rising from the middle of the sea.",
+          "Show Krishna as the city’s living focal point, with broad sea, seawall and orderly new buildings; do not add a literal halo or beams."
+        ],
+        "composition": "Wide coastal cityscape, low skyline and calm sea opening around Krishna, who is distinct and central without luminous rays.",
+        "tone": "New-city splendor, serene",
+        "avoid": [
+          "No readable text, caption, signature, logo, watermark, outer border, gloss, reflective gold, beams, or extra limbs."
+        ]
+      },
+      "alt": "Krishna's presence beautifies Dvārakā in the sea",
+      "reference_paths": [
+        "intake/D078/001.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Caption #1 names Vishwakarma and the gods; these are explanatory caption details, while the canonical verse speaks of divine architect skill and divine wealth.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose independently across a wide 16:9 frame; keep Krishna and the sea-city legible."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json"
+      ],
+      "caption_anchor": "intake/D078/photo-captions.txt#1",
+      "canonical_alignment": "Stanza 78-1 says the sea city is adorned by Krishna's presence after divine architecture and prosperity have made it splendid.",
+      "reference_assessment": "Caption #1 names Vishwakarma and the gods; these are explanatory caption details, while the canonical verse speaks of divine architect skill and divine wealth.",
+      "caption_discrepancy": "Caption names Vishwakarma and divine gifts; the canonical verse uses a divine architect's skill and divine wealth without naming them."
+    },
+    {
+      "n": 2,
+      "concept_id": "d078-s002",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "balarama",
+        "revati",
+        "yadavas"
+      ],
+      "scene_brief": {
+        "mode": "narrative",
+        "must_show": [
+          "King Revata gives Revati in marriage to adult Balarama; Krishna and a small joyful Yadava gathering celebrate.",
+          "Keep the marriage blessing dignified and communal, with Balarama and Revati clearly distinct."
+        ],
+        "composition": "Place Balarama and Revati together as the central married pair, with Krishna and a few distinct Yadavas celebrating around them.",
+        "tone": "Joyful wedding celebration",
+        "avoid": [
+          "Do not depict Revata as Revati's brother or son; no readable text, gloss, metallic gold, extra limbs or duplicated people."
+        ]
+      },
+      "alt": "Balarama and Revati are celebrated by Krishna and the Yadavas",
+      "reference_paths": [
+        "intake/D078/002.jpg",
+        "intake/D078/002.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Caption #2 incorrectly calls Revata 'Revathan's son'; the canonical verse names King Revata as the giver. The plan depicts the canonical relation and retains the caption verbatim.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose a wide, balanced wedding celebration with visible faces and hands."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/balarama/character-v002.json",
+        "art/bible/characters/revati/character-v001.json",
+        "art/bible/characters/yadavas/character-v001.json"
+      ],
+      "caption_anchor": "intake/D078/photo-captions.txt#2",
+      "canonical_alignment": "Stanza 78-2 says King Revata gives his daughter Revati to Balarama under Brahma's instruction, followed by a joyful Yadava celebration.",
+      "reference_assessment": "Caption #2 incorrectly calls Revata 'Revathan's son'; the canonical verse names King Revata as the giver. The plan depicts the canonical relation and retains the caption verbatim.",
+      "caption_discrepancy": "Caption says 'Revathan's son'; canonical Sanskrit names King Revata as Revati's giver. Scene follows the canonical text."
+    },
+    {
+      "n": 3,
+      "concept_id": "d078-s003",
+      "characters": [
+        "rukmini",
+        "rukmi",
+        "shishupala"
+      ],
+      "scene_brief": {
+        "mode": "narrative",
+        "must_show": [
+          "Rukmini's brother Rukmi arranges to give her to the Chedi king Shishupala despite her love for Krishna.",
+          "Rukmini remains the emotional focus; Rukmi's alliance with Shishupala is clear without depicting violence."
+        ],
+        "composition": "Three figures in a restrained Vidarbha court: Rukmini set apart, Rukmi negotiating with Shishupala; no Krishna shown physically.",
+        "tone": "Tense, controlled court intrigue",
+        "avoid": [
+          "No coercive physical contact, bridal ceremony, readable text, gloss, or duplicated people."
+        ]
+      },
+      "alt": "Rukmi negotiates Rukmini's unwanted marriage to Shishupala",
+      "reference_paths": [
+        "intake/D078/003.jpg",
+        "intake/D078/003.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Caption #3 names Rukmini, Rukmi and Shishupala and matches the canonical court conflict.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Use a wide court composition with separated figures and clear faces."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/rukmini/character-v001.json",
+        "art/bible/characters/rukmi/character-v001.json",
+        "art/bible/characters/shishupala/character-v001.json"
+      ],
+      "caption_anchor": "intake/D078/photo-captions.txt#3",
+      "canonical_alignment": "Stanza 78-3 says Rukmini loves Krishna, while her brother gives her to the Chedi king and follows unrighteousness.",
+      "reference_assessment": "Caption #3 names Rukmini, Rukmi and Shishupala and matches the canonical court conflict."
+    },
+    {
+      "n": 4,
+      "concept_id": "d078-s004",
+      "characters": [
+        "rukmini",
+        "d078-brahmin-messenger"
+      ],
+      "scene_brief": {
+        "mode": "narrative",
+        "must_show": [
+          "Rukmini, distressed by the threatened marriage, entrusts her message to a Brahmin messenger for Krishna.",
+          "Show the act of entrusting the message through a small sealed palm-leaf packet without readable marks."
+        ],
+        "composition": "Rukmini and the messenger meet discreetly in a palace garden or quiet chamber; hands and the packet remain visible and anatomically clear.",
+        "tone": "Private urgency and trust",
+        "avoid": [
+          "No readable writing on the message, erotic framing, extra fingers, or duplicated people."
+        ]
+      },
+      "alt": "Rukmini entrusts her plea to a Brahmin messenger",
+      "reference_paths": [
+        "intake/D078/004.jpg",
+        "intake/D078/004.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Caption #4 describes the distress and messenger; the photo supplies direct context for the messenger scene.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Recompose as a legible, intimate wide scene with two figures."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/rukmini/character-v001.json",
+        "art/bible/characters/d078-brahmin-messenger/character-v001.json"
+      ],
+      "caption_anchor": "intake/D078/photo-captions.txt#4",
+      "canonical_alignment": "Stanza 78-4 says Rukmini has long loved Krishna, becomes distressed, and sends a Brahmin to report her anguish.",
+      "reference_assessment": "Caption #4 describes the distress and messenger; the photo supplies direct context for the messenger scene."
+    },
+    {
+      "n": 5,
+      "concept_id": "d078-s005",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "d078-brahmin-messenger"
+      ],
+      "scene_brief": {
+        "mode": "narrative",
+        "must_show": [
+          "The Brahmin messenger arrives in Dvārakā and Krishna welcomes and honors him personally.",
+          "Show respectful hospitality in an open palace courtyard, with a simple seat and water vessel."
+        ],
+        "composition": "Krishna rises or gestures welcome toward the seated messenger; both remain distinct and fully connected.",
+        "tone": "Warm reception and relief",
+        "avoid": [
+          "No evil figures, supernatural barrier, text, extra limbs, or duplicated people."
+        ]
+      },
+      "alt": "Krishna welcomes and honors the messenger in Dvārakā",
+      "reference_paths": [
+        "intake/D078/005.jpg",
+        "intake/D078/005.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Caption #5 describes the messenger's swift arrival and Krishna's respectful welcome; it aligns with the canonical action.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose a spacious palace reception across the wide frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/d078-brahmin-messenger/character-v001.json"
+      ],
+      "caption_anchor": "intake/D078/photo-captions.txt#5",
+      "canonical_alignment": "Stanza 78-5 says the Brahmin messenger quickly reaches Krishna's difficult-to-reach city and rejoices when Krishna personally honors him.",
+      "reference_assessment": "Caption #5 describes the messenger's swift arrival and Krishna's respectful welcome; it aligns with the canonical action."
+    },
+    {
+      "n": 6,
+      "concept_id": "d078-s006",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "d078-brahmin-messenger"
+      ],
+      "scene_brief": {
+        "mode": "narrative",
+        "must_show": [
+          "The messenger tells Krishna that Rukmini of Kuṇḍina sent him because she is eagerly in love with Krishna.",
+          "Krishna listens attentively while the messenger speaks; Rukmini is not physically present."
+        ],
+        "composition": "A focused two-person exchange in a quiet Dvārakā chamber, with a clear speaking gesture and attentive response.",
+        "tone": "Confidential, attentive",
+        "avoid": [
+          "No written message, duplicate Rukmini, text, or malformed hands."
+        ]
+      },
+      "alt": "The messenger tells Krishna of Rukmini's love",
+      "reference_paths": [
+        "intake/D078/006.jpg",
+        "intake/D078/006.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Caption #6 describes the messenger conveying Rukmini's eager love; it aligns with the canonical report.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Use a calm, legible two-person conversation in a broad composition."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/d078-brahmin-messenger/character-v001.json"
+      ],
+      "caption_anchor": "intake/D078/photo-captions.txt#6",
+      "canonical_alignment": "Stanza 78-6 says the messenger tells Krishna that Rukmini of Kuṇḍina eagerly sent him and has lost her composure.",
+      "reference_assessment": "Caption #6 aligns with the canonical report, but photo 006.jpg shows Rukmini looking toward Krishna visions and contains no messenger. The candidate follows the canonical messenger report and uses the photo only as episode context.",
+      "reference_visual_mismatch": "The caption describes the messenger telling Krishna of Rukmini’s love; the supplied picture instead depicts Rukmini and multiple Krishna visions, without the messenger."
+    },
+    {
+      "n": 7,
+      "concept_id": "d078-s007",
+      "characters": [
+        "rukmini",
+        "shishupala"
+      ],
+      "scene_brief": {
+        "mode": "narrative",
+        "must_show": [
+          "Rukmini pleads to Krishna, 'protect me,' as Shishupala's claim threatens her.",
+          "Show Rukmini's appeal through a prayerful gesture and a distant, non-contact court silhouette suggesting the threat; Krishna need not appear physically."
+        ],
+        "composition": "Rukmini foregrounded in a palace shrine alcove, a small distant court procession visible through an arch.",
+        "tone": "Urgent supplication",
+        "avoid": [
+          "No written speech, coercive contact, erotic framing, beams, or duplicated people."
+        ]
+      },
+      "alt": "Rukmini pleads for Krishna's protection",
+      "reference_paths": [
+        "intake/D078/007.jpg",
+        "intake/D078/007.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Caption #7 describes Rukmini's plea for protection; the canonical verse controls the scene details.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose Rukmini as the close focal figure in a wide palace setting."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/rukmini/character-v001.json",
+        "art/bible/characters/shishupala/character-v001.json"
+      ],
+      "caption_anchor": "intake/D078/photo-captions.txt#7",
+      "canonical_alignment": "Stanza 78-7 says Rukmini tells Krishna that his virtues had already won her heart and now asks him to protect her from the Chedi king.",
+      "reference_assessment": "Caption #7 describes Rukmini's plea for protection; the canonical verse controls the scene details."
+    },
+    {
+      "n": 8,
+      "concept_id": "d078-s008",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "d078-brahmin-messenger"
+      ],
+      "scene_brief": {
+        "mode": "narrative",
+        "must_show": [
+          "As the messenger relays Rukmini's desperate last appeal, Krishna's heart is visibly moved.",
+          "Keep Krishna's reaction restrained and compassionate, with the messenger delivering the message."
+        ],
+        "composition": "Close but spacious two-person scene; Krishna's softened expression and one open hand show concern, with no literal heart symbol.",
+        "tone": "Compassionate concern",
+        "avoid": [
+          "No visible written message, melodrama, duplicated figures, extra fingers or beams."
+        ]
+      },
+      "alt": "Krishna is moved by Rukmini's appeal",
+      "reference_paths": [
+        "intake/D078/008.jpg",
+        "intake/D078/008.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Caption #8 describes Rukmini's final warning and Krishna's emotional response; it aligns with the canonical verse.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose a quiet emotional exchange across a wide frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/d078-brahmin-messenger/character-v001.json"
+      ],
+      "caption_anchor": "intake/D078/photo-captions.txt#8",
+      "canonical_alignment": "Stanza 78-8 says Rukmini would give up her life if Krishna abandons her unprotected, moving his compassionate heart.",
+      "reference_assessment": "Caption #8 aligns with the verse, but photo 008.jpg shows Rukmini praying before a Krishna image, without the messenger. The candidate follows the canonical messenger-led exchange.",
+      "reference_visual_mismatch": "The caption describes the messenger relaying Rukmini’s warning to Krishna; the supplied picture depicts Rukmini praying before Krishna’s image, without the messenger."
+    },
+    {
+      "n": 9,
+      "concept_id": "d078-s009",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "d078-brahmin-messenger"
+      ],
+      "scene_brief": {
+        "mode": "narrative",
+        "must_show": [
+          "Krishna tells the messenger that his own longing is greater and vows to take Rukmini before the assembled kings.",
+          "Suggest the promise through Krishna's resolute gesture and a distant Vidarbha court motif, not a written message."
+        ],
+        "composition": "Krishna speaks with calm resolve to the messenger; a restrained architectural glimpse signals the future court journey.",
+        "tone": "Resolve and reciprocal love",
+        "avoid": [
+          "No battle, forced carrying, written text, extra limbs, or duplicated people."
+        ]
+      },
+      "alt": "Krishna vows to go to Vidarbha for Rukmini",
+      "reference_paths": [
+        "intake/D078/009.jpg",
+        "intake/D078/009.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Caption #9 discusses the future abduction; the canonical verse depicts Krishna's vow, so the plan shows the promise rather than the later event.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Use a wide, poised conversation with a clear forward-looking gesture."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/d078-brahmin-messenger/character-v001.json"
+      ],
+      "caption_anchor": "intake/D078/photo-captions.txt#9",
+      "canonical_alignment": "Stanza 78-9 says Krishna tells the messenger his own longing is greater and vows to take Rukmini before the assembled kings.",
+      "reference_assessment": "Caption #9 describes Krishna’s future vow and the photo is a Krishna–Rukmini portrait without messenger or assembled court. The canonical verse depicts Krishna telling the messenger of his resolve; the candidate shows that vow rather than the later abduction.",
+      "reference_visual_mismatch": "The supplied picture is a Krishna–Rukmini portrait, not the messenger exchange or assembled court described in the canonical stanza."
+    },
+    {
+      "n": 10,
+      "concept_id": "d078-s010",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "d078-brahmin-messenger"
+      ],
+      "scene_brief": {
+        "mode": "narrative",
+        "must_show": [
+          "Krishna sets out promptly for Kuṇḍina in a chariot with the delighted messenger beside him.",
+          "Show one coherent chariot, two distinct passengers, and a restrained road toward Vidarbha."
+        ],
+        "composition": "The chariot moves across a broad road from Dvārakā toward distant inland hills; keep both riders and wheel geometry clear.",
+        "tone": "Purposeful departure and hope",
+        "avoid": [
+          "No extra horses with fused anatomy, duplicated riders, text, or malformed wheels."
+        ]
+      },
+      "alt": "Krishna travels with the messenger toward Kuṇḍina",
+      "reference_paths": [
+        "intake/D078/010.jpg",
+        "intake/D078/010.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Caption #10 includes Bhattathiri's devotional closing prayer after describing the journey; the image depicts only the canonical chariot departure, not the added prayer.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose a moving chariot scene independently for a panoramic landscape."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/d078-brahmin-messenger/character-v001.json"
+      ],
+      "caption_anchor": "intake/D078/photo-captions.txt#10",
+      "canonical_alignment": "Stanza 78-10 says Krishna promptly departs by chariot with the delighted messenger.",
+      "reference_assessment": "Caption #10 includes Bhattathiri's devotional closing prayer after describing the journey; the image depicts only the canonical chariot departure, not the added prayer.",
+      "caption_discrepancy": "Caption adds a devotional closing prayer; scene follows the canonical chariot departure only."
+    }
+  ]
+}
