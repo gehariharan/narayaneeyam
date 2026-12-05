@@ -1448,6 +1448,9 @@ const {reviews:visualReviews81}=JSON.parse(await fs.readFile(new URL('../../art/
 assert.equal(selected81.review_status,'needs-review');assert.ok(full81.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full81.reviewNotice.toLowerCase().includes('publishing is not art approval'));
 assert.equal(full81.rows.find(r=>r.n===9).title,'Krishna returns the earrings to Aditi and takes the Pārijāta tree');
 const residual81=new Set([1,2,3,4,9]);
+const rendered81=[['/narayaneeyam/',true],['./',false]].map(([base,live])=>({
+ base,html:renderChapter(full81,full81.revision,base,live),
+}));
 for(const row of full81.rows){
  const stanza=content81.stanzas.find(s=>s.n===row.n);assert.ok(stanza);
  assert.equal(row.commentarySource,`content/sources/d081/photo-captions.txt#${row.n}`);
@@ -1456,12 +1459,20 @@ for(const row of full81.rows){
  const expectedReferences=references81.get(row.n);
  assert.ok(expectedReferences,`Missing canonical references for D081 stanza ${row.n}`);
  assert.deepEqual(row.images.map(i=>i.role),[...expectedReferences.map(()=> 'reference'),'matte']);
- const actualReferences=row.images.filter(i=>i.role==='reference').map(image=>{
+ const referenceImages=row.images.filter(i=>i.role==='reference');
+ const actualReferences=referenceImages.map(image=>{
   const asset=provenance.find(p=>p.key===image.key);
   assert.ok(asset,`Missing provenance for ${image.key}`);
   return {file:asset.source,sha256:asset.sourceHash};
  });
  assert.deepEqual(actualReferences,expectedReferences,`Reference provenance for D081 stanza ${row.n}`);
+ const stanzaId=`s${String(row.n).padStart(3,'0')}`;
+ for(const {base,html} of rendered81){
+  const section=html.split(`<section class="sloka" id="${stanzaId}">`)[1]?.split('</section>',1)[0];
+  assert.ok(section,`Missing rendered D081 stanza ${row.n} on ${base}`);
+  const imageSources=Array.from(section.matchAll(/<figure class="reference">\s*<a\b[^>]*>\s*<img\b[^>]*\bsrc="([^"]+)"/g),match=>match[1]);
+  assert.deepEqual(imageSources,referenceImages.map(image=>base+image.key),`Visible references for D081 stanza ${row.n} on ${base}`);
+ }
  const matte=row.images.at(-1);assert.equal(provenance.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);
  assert.equal(matte.version,selected.matte.version);
  const independent=selected.independent_review;assert.ok(independent);assert.equal(independent.candidate_sha256,selected.matte.sha256);assert.equal(independent.plan_sha256,selected81.plan_sha256);
