@@ -2006,3 +2006,29 @@ assert.equal(written,writesBefore,'lock verification must not persist feedback a
 const extended=structuredClone(data);const additional=structuredClone(extended.chapters.find(c=>c.id===8));additional.id=Math.max(...extended.chapters.map(c=>c.id))+1;additional.title=`Dasakam ${additional.id}`;extended.chapters.push(additional);
 await withLiveFixture(async base=>verifyLivePages(extended,{base,retryDelayMs:0}));
 console.log('Passed: anonymous live lock verifier accepts the locked Worker for every chapter, media and feedback, waits out a stale open deployment, and rejects open, leaking, cacheable or content-bearing locked responses.');
+
+// Exact-checksum D077 v004 residual labels remain available before the chapter selection lands.
+{
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d077-v004-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  const residuals=[
+   [5,'artifacts/d077/s005/landscape/candidate-v004.png','v004','207e9b01714ffe13f3ef33d4c5ab1089a1c82ab2609aa7e31ce222b89aa8dc68','Akrūra and Balarāma skin reads orange/copper at R−B 136.5 and 119.5 despite both patches below the numeric ceiling; Uddhava skin reads orange/copper at R−B 169. Akrūra retains three undisclosed short horizontal white forehead strokes, Balarāma an undisclosed white U, and Uddhava an undisclosed white stroke.'],
+   [9,'artifacts/d077/s009/landscape/candidate-v004.png','v004','7a71ba6813bff6ad44341dcff9fe591d9e1500fe3b8eb42e7402ef07933c73be','Child and Tvaṣṭṛ skin reads orange/copper at R−B 150 and 147, above the ceiling; foreground adult at R−B 133.5 and woman at 140 are at or near tolerance, while the wider human palette leans copper.']
+  ];
+  for(const [sloka,file,version,sha256,flaw] of residuals){
+   const fixture={daskam_id:77,plan_sha256:'225c38782583426835788e854e6ab5bf856314a0323fd8eb2fc053e5b32f717b',rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision skin-forehead-standing-rule-20261129: ${flaw}.`);
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 77/${sloka}/matte/${version}`));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
