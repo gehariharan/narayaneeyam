@@ -1429,6 +1429,27 @@ console.log('Passed: D053 has ten caption-mapped, exact-hash reference/candidate
 
 console.log('Passed: D062 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
 
+const full81=data.chapters.find(c=>c.id===81);assert.ok(full81);assert.deepEqual(full81.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content81=JSON.parse(await fs.readFile(new URL('../../content/daskams/d081.json',import.meta.url)));
+const selected81=JSON.parse(await fs.readFile(new URL('../../art/batches/d081-comparison-v001.json',import.meta.url)));
+assert.equal(selected81.rows.length,10);assert.equal(selected81.review_status,'needs-review');assert.ok(full81.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full81.reviewNotice.toLowerCase().includes('publishing is not art approval'));
+for(const row of full81.rows){
+ const stanza=content81.stanzas.find(s=>s.n===row.n);assert.ok(stanza);
+ assert.equal(row.commentarySource,`intake/D081/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,stanza.commentary_en);
+ const selected=selected81.rows.find(r=>r.n===row.n);assert.ok(selected);
+ const refs=selected.references||[selected.reference];
+ assert.deepEqual(row.images.map(i=>i.role),[...refs.map(()=> 'reference'),'matte']);
+ for(let i=0;i<refs.length;i++)assert.equal(provenance.find(p=>p.key===row.images[i].key).sourceHash,refs[i].sha256);
+ const matte=row.images.at(-1);assert.equal(provenance.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);
+ assert.equal(matte.version,selected.matte.version);
+}
+assert.equal(selected81.rows[2].references.length,2);assert.equal(selected81.rows[9].references.length,2);
+assert.deepEqual(selected81.rows.map(r=>r.matte.version),['v004','v004','v003','v004','v003','v003','v003','v003','v005','v003']);
+assert.equal((await feedback(req({...good,daskam:81,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:81,sloka:11}),env)).status,400);
+console.log('Passed: D081 has ten unpadded caption-keyed, provenance-backed landscape comparisons, including both S003 and S010 reference pairs, unapproved status and stanza-bounded feedback.');
+
 const full61=data.chapters.find(c=>c.id===61);assert.ok(full61);assert.deepEqual(full61.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content61=JSON.parse(await fs.readFile(new URL('../../content/daskams/d061.json',import.meta.url)));
 const selected61=JSON.parse(await fs.readFile(new URL('../../art/batches/d061-comparison-v001.json',import.meta.url)));
