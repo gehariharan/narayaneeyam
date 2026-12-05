@@ -3,12 +3,13 @@ import { validateAwaiting } from '../awaiting.mjs';
 import { loadSelections, selectedImages } from '../selections.mjs';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
-import { createHash } from 'node:crypto';
+import { createHash, Hash } from 'node:crypto';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { renderChapter, renderIndex, chapterSlug, escapeHtml } from '../views.mjs';
 import { createServer } from 'node:http';
+import { mock } from 'node:test';
 import { verifyLivePages } from './verify-live-pages.mjs';
 // Exact captain-accepted residual matching is exercised against an isolated fixture,
 // so this focused regression does not depend on gitignored candidate assets.
@@ -246,6 +247,46 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 78/${sloka}/matte/${version}`));
+  }
+  const d079Residuals=[
+   [1, "artifacts/d079/s001/landscape/candidate-v005.png", "v005", "07d5046bfd0ff6662ed55939d5864e57456e5c1ce133e7540298db425a8174c5", "skin-forehead-standing-rule-20261129", "Rukmini skin-only cheek patch at (895,495), 22×18 px, median RGB (239.5,138,46), R−B 193.5; reads orange/copper above the 145 ceiling."],
+   [3, "artifacts/d079/s003/landscape/candidate-v005.png", "v005", "e12f5f70e30ec30919c7fad2c4be0f87349d8bbe86f73d19f46fde63619f2160", "skin-forehead-standing-rule-20261129", "Rukmini skin-only forearm/face patch at (1010,380), 18×18 px, median RGB (203,111,54), R−B 149; it visibly reads orange/copper and exceeds the bound ceiling."],
+   [4, "artifacts/d079/s004/landscape/candidate-v005.png", "v005", "1eac5492fd68bcd7c82843f009c537011489380d140adc4513867ac47991616e", "skin-forehead-standing-rule-20261129", "Rukmini forearm skin-only patch at x=690–709,y=820–839, median RGB (212,107,45), R−B 167; it visibly reads orange/copper above the captain limit."],
+   [5, "artifacts/d079/s005/landscape/candidate-v005.png", "v005", "256fda6469cdfabfac28efc0b8941cb25350c92327f14cf4482caba5178750eb", "skin-forehead-standing-rule-20261129", "Rukmini skin-only cheek patch at (850,235), 18×18 px, median RGB (230,119,43), R−B 187; reads orange/copper at full-image scale."],
+   [6, "artifacts/d079/s006/landscape/candidate-v005.png", "v005", "6eccb088bfbba8fdf9257444ef7e84e74ecb195e5cc231993fb4a809b95f62b1", "skin-forehead-standing-rule-20261129", "Rukmini skin-only cheek patch at (270,205), 18×18 px, median RGB (222.5,111,36), R−B 185; it visibly reads orange/copper above the warm-brown requirement."],
+   [7, "artifacts/d079/s007/landscape/candidate-v004.png", "v004", "1ff6eca529ca498a03d8c6dac9b15320e6fb06bda8a925bc62c17729cf4a098c", "skin-forehead-standing-rule-20261129", "Rukmini skin-only patch at (535,390), 20×20 px, median RGB (212,113,43), R−B 169; visibly orange/copper and above the bound tolerance."],
+   [9, "artifacts/d079/s009/landscape/candidate-v005.png", "v005", "b998aaa19577ab2c47dcea8d38795c3b6d44fa7bb1f9de55bab252e82cba363c", "skin-forehead-standing-rule-20261129", "Rukmini upper-arm patch at (530,460), 20×20 px, median RGB (224,126,61), R−B 163, reads orange/copper; Balarama chest patch at (875,270), 20×20 px, median RGB (198,115,52), R−B 146, also reads copper-orange above the 145 ceiling."],
+   [10, "artifacts/d079/s010/landscape/candidate-v003.png", "v003", "acf9ff110be45598c7eb17580027f4957daf0c42ae422b5b7002dc3c08d119b8", "skin-forehead-standing-rule-20261129", "Rukmini cheek patch at (952,254), 20×20 px, median RGB (191,99,47), pixelwise median R−B 144; it reads copper-orange at full-image scale despite being below the numeric ceiling."],
+   [12, "artifacts/d079/s012/landscape/candidate-v004.png", "v004", "b842ccaac40cb3ea59b8005361cc61806a08e08f8d179b298ba7347353e81369", "skin-forehead-standing-rule-20261129", "Bhattathiri cheek patch at (390,390), 18×18 px, median RGB (191,99,43), R−B 148; it reads orange/copper above the bound ceiling."],
+  ];
+  const d079PlanHash='560d16da02500d0aad26585195cc41702f5b31f7d02f87434871c8d2819d1b9d';
+  const d079PlanFile=path.join(root,'art/plans/d079.json');
+  const d079Plan=JSON.stringify({stanzas:d079Residuals.map(([n])=>({n,scene_brief:'Fixture scene'}))});
+  const fixturePlanHash=createHash('sha256').update(d079Plan).digest('hex');
+  const digest=Hash.prototype.digest;
+  await fs.mkdir(path.dirname(d079PlanFile),{recursive:true});
+  const planDigestMock=mock.method(Hash.prototype,'digest',function(encoding){
+   const actual=digest.call(this,encoding);
+   return actual===fixturePlanHash?d079PlanHash:actual;
+  });
+  try{
+   for(const [sloka,file,version,sha256,decision_id,flaw] of d079Residuals){
+    const fixture={daskam_id:79,plan_sha256:d079PlanHash,rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+    const missingReview=new RegExp(`Missing or stale visual inspection: 79/${sloka}/matte/${version}`);
+    await assert.rejects(validateSelections(root,[fixture]),{code:'ENOENT',path:d079PlanFile});
+    await fs.writeFile(d079PlanFile,d079Plan);
+    const exactResidual=await validateSelections(root,[fixture]);
+    assert.deepEqual(reviewFor(exactResidual,exactResidual.images[0]),{
+     status:'historical',label:`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`
+    });
+    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+    await assert.rejects(validateSelections(root,[mismatchResidual]),missingReview);
+    await fs.writeFile(d079PlanFile,JSON.stringify({stanzas:[{n:sloka,scene_brief:'Revised scene'}]}));
+    await assert.rejects(validateSelections(root,[fixture]),missingReview);
+    await fs.rm(d079PlanFile);
+   }
+  }finally{
+   planDigestMock.mock.restore();
   }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],

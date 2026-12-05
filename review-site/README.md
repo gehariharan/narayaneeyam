@@ -94,9 +94,12 @@ defects and uncertainties; it is not a cleared final set. All new/revised
 selections must have passing inspection evidence, except the exact-checksum
 captain exceptions bound in [`image-review.mjs`](image-review.mjs), the authoritative
 inventory for the D030 S006 exception and captain-accepted residuals. Each pins
-file, version, SHA-256 and plan SHA-256; a match is labelled historical with its
-decision id and disclosed flaw, never a clean pass or final approval, and any
-mismatch falls back to the normal checks. Run `npm test`,
+the file, version, source SHA-256 and batch-declared plan SHA-256. For D079
+residuals, the current `art/plans/d079.json` must also be readable and match
+the pinned SHA-256. An unreadable plan stops validation of an otherwise matching
+D079 residual. A checksum mismatch sends the selection through the normal checks.
+Matching exceptions carry a historical label with the decision id and disclosed
+flaw. Final art approval requires separate passing evidence. Run `npm test`,
 `npm run art:review:validate`, and (after building)
 `npm run art:review:validate -- --bundle` before publication.
 
