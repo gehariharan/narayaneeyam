@@ -1,0 +1,7 @@
+# D077 stanza 11 landscape candidate v002 — producer review
+
+Inspection finished: 2026-12-04T14:18:02Z. Candidate SHA-256: `4d17745173a2fd7e3003e4e1fb4d256f1094e865eb4a59c98e1792d892122fa4`. Plan SHA-256: `225c38782583426835788e854e6ab5bf856314a0323fd8eb2fc053e5b32f717b`.
+
+I inspected the 1671 × 941 PNG at native size and enlarged crops of Muchukunda’s face and crown, Krishna’s face and both open hands, the paired figures, and visible feet. The formerly tall jeweled crown is replaced with a low plain ochre cloth band; Muchukunda’s beard, face, prayer pose and the cave-side scene remain distinct. Krishna remains a single youthful deep-blue figure with one small U-shaped namam. His two open hands each show one thumb and four fingers. The visible Krishna feet and Muchukunda’s visible feet show five toes; the limbs remain connected. No duplicate person, malformed face, readable text, signature, logo or watermark is visible.
+
+Skin-only sample medians: Muchukunda cheek at (410,350), 20 × 20 px, RGB (195,105,42), R−B 150; upper arm at (370,500), 24 × 24 px, RGB (189,103,43), R−B 146. Both still read orange/copper. Krishna torso at (850,300), 24 × 24 px, RGB (84,107,156), B−R 72, consistent with deep blue. The skin finding remains after this stanza’s one localized repair and is disclosed for the combined independent re-review under the standing skin/forehead rule. This is a producer review, not an independent review or art approval.
