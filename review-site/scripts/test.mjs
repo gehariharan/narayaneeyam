@@ -1,5 +1,5 @@
 import { validateBundle, validateSelections, reviewFor } from '../image-review.mjs';
-import { validateAwaiting } from '../awaiting.mjs';
+import { referenceMap, validateAwaiting } from '../awaiting.mjs';
 import { loadSelections, selectedImages } from '../selections.mjs';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
@@ -1443,9 +1443,9 @@ console.log('Passed: D062 has ten caption-mapped, exact-hash reference/candidate
 const full81=data.chapters.find(c=>c.id===81);assert.ok(full81);assert.deepEqual(full81.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content81=JSON.parse(await fs.readFile(new URL('../../content/daskams/d081.json',import.meta.url)));
 const selected81=JSON.parse(await fs.readFile(new URL('../../art/batches/d081-comparison-v001.json',import.meta.url)));
-const provenance81=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+const references81=await referenceMap(fileURLToPath(new URL('../../',import.meta.url)),81);
 const {reviews:visualReviews81}=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url)));
-assert.equal(selected81.rows.length,10);assert.equal(selected81.review_status,'needs-review');assert.ok(full81.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full81.reviewNotice.toLowerCase().includes('publishing is not art approval'));
+assert.equal(selected81.review_status,'needs-review');assert.ok(full81.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full81.reviewNotice.toLowerCase().includes('publishing is not art approval'));
 assert.equal(full81.rows.find(r=>r.n===9).title,'Krishna returns the earrings to Aditi and takes the Pārijāta tree');
 const residual81=new Set([1,2,3,4,9]);
 for(const row of full81.rows){
@@ -1453,17 +1453,24 @@ for(const row of full81.rows){
  assert.equal(row.commentarySource,`content/sources/d081/photo-captions.txt#${row.n}`);
  assert.equal(row.commentary,stanza.commentary_en);
  const selected=selected81.rows.find(r=>r.n===row.n);assert.ok(selected);
- assert.deepEqual(row.images.map(i=>i.role),[...selected.references.map(()=> 'reference'),'matte']);
- for(const [index,reference] of selected.references.entries())assert.equal(provenance81.find(p=>p.key===row.images[index].key).sourceHash,reference.sha256);
- const matte=row.images.at(-1);assert.equal(provenance81.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);
+ const expectedReferences=references81.get(row.n);
+ assert.ok(expectedReferences,`Missing canonical references for D081 stanza ${row.n}`);
+ assert.deepEqual(row.images.map(i=>i.role),[...expectedReferences.map(()=> 'reference'),'matte']);
+ const actualReferences=row.images.filter(i=>i.role==='reference').map(image=>{
+  const asset=provenance.find(p=>p.key===image.key);
+  assert.ok(asset,`Missing provenance for ${image.key}`);
+  return {file:asset.source,sha256:asset.sourceHash};
+ });
+ assert.deepEqual(actualReferences,expectedReferences,`Reference provenance for D081 stanza ${row.n}`);
+ const matte=row.images.at(-1);assert.equal(provenance.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);
  assert.equal(matte.version,selected.matte.version);
  const independent=selected.independent_review;assert.ok(independent);assert.equal(independent.candidate_sha256,selected.matte.sha256);assert.equal(independent.plan_sha256,selected81.plan_sha256);
  const exactReview=visualReviews81.find(r=>r.chapter===81&&r.sloka===row.n);assert.ok(exactReview);assert.equal(exactReview.file,selected.matte.file);assert.equal(exactReview.version,selected.matte.version);assert.equal(exactReview.sha256,selected.matte.sha256);assert.equal(exactReview.outcome,independent.outcome);assert.equal(exactReview.inspected_at,independent.inspected_at);assert.equal(independent.report_sha256,exactReview.evidence[0].sha256);
  if(residual81.has(row.n)){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.ok(matte.inspectionLabel.includes('skin-forehead-standing-rule-20261129'));assert.equal(independent.outcome,'needs-fix');assert.equal(selected.residual_decision_id,'skin-forehead-standing-rule-20261129');assert.equal(selected.standing_rule_acceptance.file,selected.matte.file);assert.equal(selected.standing_rule_acceptance.sha256,selected.matte.sha256);assert.equal(selected.standing_rule_acceptance.plan_sha256,selected81.plan_sha256);}
  else {assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));assert.equal(independent.outcome,'pass');}
 }
-assert.equal(selected81.rows[2].references.length,2);assert.equal(selected81.rows[9].references.length,2);
-assert.deepEqual(selected81.rows.map(r=>r.matte.version),['v004','v004','v003','v004','v003','v003','v003','v003','v005','v003']);
+assert.deepEqual(full81.rows.map(r=>r.images.filter(i=>i.role==='reference').length),[1,1,2,1,1,1,1,1,1,2]);
+assert.deepEqual(full81.rows.map(r=>r.images.find(i=>i.role==='matte').version),['v004','v004','v003','v004','v003','v003','v003','v003','v005','v003']);
 assert.equal((await feedback(req({...good,daskam:81,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:81,sloka:11}),env)).status,400);
 console.log('Passed: D081 has ten unpadded caption-keyed, provenance-backed landscape comparisons, five exact independent passes and five disclosed captain-accepted historical residuals, including both S003 and S010 reference pairs, unapproved status and stanza-bounded feedback.');
