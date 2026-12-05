@@ -450,7 +450,7 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-const expectedHistorical=198;
+const expectedHistorical=199;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
 const d11=data.chapters.find(c=>c.id===11);
@@ -955,7 +955,9 @@ const approval78=JSON.parse(await fs.readFile(new URL('../../art/approved/d078.j
  throw error;
 }));
 assert.match(full78.reviewNotice,/unapproved/i);assert.match(full78.reviewNotice,/publishing does not approve art/i);
-assert.deepEqual(full78.rows.filter(row=>row.images.some(i=>i.role==='matte'&&i.inspectionStatus==='historical')).map(row=>row.n),[1,3,4,7,9,10]);
+assert.match(full78.reviewNotice,/S002 v004 retains its accepted forehead residual/i);
+assert.match(full78.reviewNotice,/S003 v006.*permitted matte ochre hairline ornament/i);
+assert.deepEqual(full78.rows.filter(row=>row.images.some(i=>i.role==='matte'&&i.inspectionStatus==='historical')).map(row=>row.n),[1,2,3,4,7,9,10]);
 const page78=renderChapter(full78);
 for(const row of full78.rows){
  assert.equal(row.commentarySource,`intake/D078/photo-captions.txt#${row.n}`);
