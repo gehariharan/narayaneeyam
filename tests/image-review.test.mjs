@@ -303,7 +303,7 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(labels.length - historicalLabels.length, 675);
+  assert.equal(labels.length - historicalLabels.length, 680);
   const d075 = selectedImages(batches).filter(image => image.chapter === 75).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.equal(d075.length, 10);
   assert.deepEqual(d075.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [1, 2, 3, 4, 5, 7, 9, 10]);
@@ -914,11 +914,11 @@ test('release union with main retains expected review dataset counts including D
   assert.equal(batches.find(batch => batch.daskam_id === 77)?.rows.length, 12);
   assert.equal(batches.find(batch => batch.daskam_id === 78)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 79)?.rows.length, 12);
-  assert.equal(batches.length, 86);
-  assert.equal(rowCount, 889);
-  assert.equal(mediaInputCount, 1815);
-  assert.equal(selectedImages(batches).length, 895);
-  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 94, 95, 96, 97, 98, 99, 100]));
+  assert.equal(batches.length, 87);
+  assert.equal(rowCount, 899);
+  assert.equal(mediaInputCount, 1837);
+  assert.equal(selectedImages(batches).length, 905);
+  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 81, 94, 95, 96, 97, 98, 99, 100]));
 });
 
 test('art approval accepts a passing exact review recorded for a visible alternate, and any failing exact review blocks', async t => {
