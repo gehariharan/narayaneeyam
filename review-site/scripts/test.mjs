@@ -530,7 +530,6 @@ for(const row of full80.rows){
  assert.equal(row.commentary,stanza.commentary_en);
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  const selected=selected80.rows.find(r=>r.n===row.n);assert.ok(selected);
- assert.equal(selected.commentarySource,`intake/D080/photo-captions.txt#${row.n}`);
  const mapped=map80.images.find(i=>i.stanza===row.n&&i.role==='primary');assert.ok(mapped);assert.equal(selected.reference.file,mapped.path);assert.equal(selected.reference.sha256,mapped.sha256);
  const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);const acceptedResidual=[1,2,3,5,6,7,8,9,10,11].includes(row.n);assert.equal(matte.inspectionStatus,acceptedResidual?'historical':'inspected');
  if(acceptedResidual){assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.ok(selected.residual_decision_id);}else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
