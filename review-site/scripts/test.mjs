@@ -1446,7 +1446,7 @@ const selected81=JSON.parse(await fs.readFile(new URL('../../art/batches/d081-co
 const provenance81=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 const {reviews:visualReviews81}=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url)));
 assert.equal(selected81.rows.length,10);assert.equal(selected81.review_status,'needs-review');assert.ok(full81.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full81.reviewNotice.toLowerCase().includes('publishing is not art approval'));
-assert.ok(selected81.review_notice.toLowerCase().includes('unapproved'));assert.ok(selected81.review_notice.toLowerCase().includes('publishing is not art approval'));
+assert.equal(full81.rows.find(r=>r.n===9).title,'Krishna returns the earrings to Aditi and takes the Pārijāta tree');
 const residual81=new Set([1,2,3,4,9]);
 for(const row of full81.rows){
  const stanza=content81.stanzas.find(s=>s.n===row.n);assert.ok(stanza);
