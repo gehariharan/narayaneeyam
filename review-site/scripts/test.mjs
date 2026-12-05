@@ -509,8 +509,7 @@ const selected42=JSON.parse(await fs.readFile(new URL('../../art/batches/d042-co
 const provenance42=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 for(const row of d42.rows){const selected=selected42.rows.find(r=>r.n===row.n);assert.equal(row.commentarySource,`intake/D042/photo-captions.txt#${String(row.n).padStart(3,'0')}`);for(const role of ['reference','matte'])assert.equal(provenance42.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);}
 assert.equal((await feedback(req({...good,daskam:42,sloka:11}),env)).status,201);
-// Historical selections include legacy material, captain-accepted residuals, and publication exceptions.
-const expectedHistorical=225;
+console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (${expectedHistorical} historical, ${expectedGenerated-expectedHistorical} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074, D075, D076, D077, D078, D079 and D081, and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
 const pages=[...data.chapters,...(data.awaiting||[])].sort((a,b)=>a.id-b.id);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
 assert.match(indexHtml,/<header><a href="\/narayaneeyam\/">Narayaneeyam<\/a><\/header>/);
@@ -1441,12 +1440,11 @@ assert.ok(selected81.review_notice.toLowerCase().includes('unapproved'));assert.
 const residual81=new Set([1,2,3,4,9]);
 for(const row of full81.rows){
  const stanza=content81.stanzas.find(s=>s.n===row.n);assert.ok(stanza);
- assert.equal(row.commentarySource,`intake/D081/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentarySource,`content/sources/d081/photo-captions.txt#${row.n}`);
  assert.equal(row.commentary,stanza.commentary_en);
  const selected=selected81.rows.find(r=>r.n===row.n);assert.ok(selected);
- const refs=selected.references||[selected.reference];
- assert.deepEqual(row.images.map(i=>i.role),[...refs.map(()=> 'reference'),'matte']);
- for(let i=0;i<refs.length;i++)assert.equal(provenance81.find(p=>p.key===row.images[i].key).sourceHash,refs[i].sha256);
+ assert.deepEqual(row.images.map(i=>i.role),[...selected.references.map(()=> 'reference'),'matte']);
+ for(const [index,reference] of selected.references.entries())assert.equal(provenance81.find(p=>p.key===row.images[index].key).sourceHash,reference.sha256);
  const matte=row.images.at(-1);assert.equal(provenance81.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);
  assert.equal(matte.version,selected.matte.version);
  const independent=selected.independent_review;assert.ok(independent);assert.equal(independent.candidate_sha256,selected.matte.sha256);assert.equal(independent.plan_sha256,selected81.plan_sha256);
