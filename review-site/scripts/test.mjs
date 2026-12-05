@@ -948,12 +948,13 @@ assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400)
 const full78=data.chapters.find(c=>c.id===78);assert.ok(full78);assert.deepEqual(full78.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content78=JSON.parse(await fs.readFile(new URL('../../content/daskams/d078.json',import.meta.url)));
 const selected78=JSON.parse(await fs.readFile(new URL('../../art/batches/d078-comparison-v001.json',import.meta.url)));
+const referenceMap78=JSON.parse(await fs.readFile(new URL('../../content/sources/d078/reference-map.json',import.meta.url)));
 const provenance78=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 const approval78=JSON.parse(await fs.readFile(new URL('../../art/approved/d078.json',import.meta.url),'utf8').catch(error=>{
  if(error.code==='ENOENT')return 'null';
  throw error;
 }));
-assert.equal(selected78.rows.length,10);assert.match(full78.reviewNotice,/unapproved/i);assert.match(full78.reviewNotice,/publishing does not approve art/i);
+assert.match(full78.reviewNotice,/unapproved/i);assert.match(full78.reviewNotice,/publishing does not approve art/i);
 assert.deepEqual(full78.rows.filter(row=>row.images.some(i=>i.role==='matte'&&i.inspectionStatus==='historical')).map(row=>row.n),[1,3,4,7,9,10]);
 for(const row of full78.rows){
  assert.equal(row.commentarySource,`intake/D078/photo-captions.txt#${row.n}`);
@@ -963,8 +964,14 @@ for(const row of full78.rows){
  assert.ok(!approval78?.stanzas.some(({n,landscape})=>
   n===row.n&&landscape.sha256===selected.matte.sha256&&['approved','approved-legacy'].includes(landscape.status)
  ),`D078 S${row.n} selected landscape is art-approved`);
- for(const role of ['reference','matte'])assert.equal(provenance78.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
- const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);
+ const [reference,matte]=row.images;
+ const primary=referenceMap78.images.find(image=>image.stanza===row.n&&image.role==='primary');
+ assert.ok(primary,`D078 S${row.n} has no primary reference mapping`);
+ const shown=provenance78.find(p=>p.key===reference.key);
+ assert.equal(shown?.source,primary.path,`D078 S${row.n} reference path`);
+ assert.equal(shown.sourceHash,primary.sha256,`D078 S${row.n} reference SHA-256`);
+ assert.equal(provenance78.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);
+ assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);
  assert.ok(['inspected','historical'].includes(matte.inspectionStatus));assert.ok(matte.inspectionLabel);if(matte.inspectionStatus==='historical')assert.match(matte.inspectionLabel,/captain-accepted residual/i);else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
 }
 assert.equal((await feedback(req({...good,daskam:78,sloka:10}),env)).status,201);
