@@ -1033,6 +1033,20 @@ owns scene and character requirements, and
 photo-to-stanza mapping. Follow [Build and publish](#build-and-publish) for
 publication. Publishing does not grant art approval.
 
+## Dasakam 78
+
+For D078's unapproved comparison chapter, consult the
+[comparison batch](../art/batches/d078-comparison-v001.json) for selected versions,
+checksums, `review_notice` and per-row `candidate_status`. The
+[reference map](../content/sources/d078/reference-map.json) owns photo-to-stanza
+mapping, and the [visual plan](../art/plans/d078.json) owns scene and character
+requirements, subject to the versioned
+[S010 correction](../art/reviews/d078-s010-correction-v001.md).
+The [S002/S003 ruling](../art/reviews/d078-s002-s003-forehead-ruling-v001.md)
+records Firstmate's forehead determinations without replacing the original
+reports. Follow [Build and publish](#build-and-publish) for publication;
+publishing does not grant art approval.
+
 ## Dasakam 94
 
 D094 contains ten native landscape comparison candidates in `art/batches/d094-comparison-v016.json`, matched by SHA-256 to numbered source photos and captions 1–10 and pinned to the final plan `art/plans/d094.json`. Photos 011–014 are unmapped extras. Selected versions are S001 v001, S002 v004, S003 v016, S004 v005, S005 v017, S006 v014, S007 v004, S008 v010, S009 v010 and S010 v006; full candidate history is in `art/batches/d094-candidate-versions-v016.json`. S004 v005 is the captain's pick (decision `d094-s4-captain-pick`); its independent exact-checksum review (`art/reviews/d094-s004-landscape-v005-independent-review-v001.md`) is needs-fix for copper-orange Bhattathiri skin, Brahma's jewel-set crowns, heavy ornaments and forehead marks, and Bhagwan's oversized crown, so it is published as a captain-accepted residual and labelled historical, not a clean pass. Unselected S004 v034 and its reviews stay as history. The other nine selected images passed fresh independent exact-checksum review under request d094-independent-review-v022m; the versioned reports and per-image records are in `art/reviews/`. S009 v010's compact medallion is approximately 16% of width by 42% of height; the independent reviewer could not confidently count every small deity toe tip at full size but observed no missing-toe defect and passed the candidate. Producer measurements and accepted deviations remain disclosed in candidate status, including S003 v016 samples up to R-B 120, S005 v017 up to R-B 138, S006 v014 and S008 v010 continuous blue deity palms, and S009 v010 Bhattathiri skin samples R-B 110–129. Art remains unapproved and portraits paused. Upload only D094's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=94` before a serialized Worker deployment.
