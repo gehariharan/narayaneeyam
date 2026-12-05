@@ -3,12 +3,13 @@ import { validateAwaiting } from '../awaiting.mjs';
 import { loadSelections, selectedImages } from '../selections.mjs';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
-import { createHash } from 'node:crypto';
+import { createHash, Hash } from 'node:crypto';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 import { renderChapter, renderIndex, chapterSlug, escapeHtml } from '../views.mjs';
 import { createServer } from 'node:http';
+import { mock } from 'node:test';
 import { verifyLivePages } from './verify-live-pages.mjs';
 // Exact captain-accepted residual matching is exercised against an isolated fixture,
 // so this focused regression does not depend on gitignored candidate assets.
@@ -260,26 +261,32 @@ import { verifyLivePages } from './verify-live-pages.mjs';
   ];
   const d079PlanHash='560d16da02500d0aad26585195cc41702f5b31f7d02f87434871c8d2819d1b9d';
   const d079PlanFile=path.join(root,'art/plans/d079.json');
-  const d079Plan=await fs.readFile(new URL('../../art/plans/d079.json',import.meta.url)).catch(error=>{
-   if(error.code!=='ENOENT')throw error;
-  });
+  const d079Plan=JSON.stringify({stanzas:d079Residuals.map(([n])=>({n,scene_brief:'Fixture scene'}))});
+  const fixturePlanHash=createHash('sha256').update(d079Plan).digest('hex');
+  const digest=Hash.prototype.digest;
   await fs.mkdir(path.dirname(d079PlanFile),{recursive:true});
-  for(const [sloka,file,version,sha256,decision_id,flaw] of d079Residuals){
-   const fixture={daskam_id:79,plan_sha256:d079PlanHash,rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
-   await assert.rejects(validateSelections(root,[fixture]),{code:'ENOENT',path:d079PlanFile});
-   await fs.writeFile(d079PlanFile,JSON.stringify({stanzas:[{n:sloka,scene_brief:'Revised scene'}]}));
-   const missingReview=new RegExp(`Missing or stale visual inspection: 79/${sloka}/matte/${version}`);
-   await assert.rejects(validateSelections(root,[fixture]),missingReview);
-   if(d079Plan&&createHash('sha256').update(d079Plan).digest('hex')===d079PlanHash){
+  const planDigestMock=mock.method(Hash.prototype,'digest',function(encoding){
+   const actual=digest.call(this,encoding);
+   return actual===fixturePlanHash?d079PlanHash:actual;
+  });
+  try{
+   for(const [sloka,file,version,sha256,decision_id,flaw] of d079Residuals){
+    const fixture={daskam_id:79,plan_sha256:d079PlanHash,rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+    const missingReview=new RegExp(`Missing or stale visual inspection: 79/${sloka}/matte/${version}`);
+    await assert.rejects(validateSelections(root,[fixture]),{code:'ENOENT',path:d079PlanFile});
     await fs.writeFile(d079PlanFile,d079Plan);
     const exactResidual=await validateSelections(root,[fixture]);
     assert.deepEqual(reviewFor(exactResidual,exactResidual.images[0]),{
      status:'historical',label:`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`
     });
+    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+    await assert.rejects(validateSelections(root,[mismatchResidual]),missingReview);
+    await fs.writeFile(d079PlanFile,JSON.stringify({stanzas:[{n:sloka,scene_brief:'Revised scene'}]}));
+    await assert.rejects(validateSelections(root,[fixture]),missingReview);
+    await fs.rm(d079PlanFile);
    }
-   await fs.rm(d079PlanFile);
-   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
-   await assert.rejects(validateSelections(root,[mismatchResidual]),missingReview);
+  }finally{
+   planDigestMock.mock.restore();
   }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
