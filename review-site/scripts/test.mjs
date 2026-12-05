@@ -230,6 +230,23 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 77\/${sloka}\/matte\/${version}`));
   }
+  const d078Residuals=[
+   [1, "artifacts/d078/s001/landscape/candidate-v004.png", "v004", "3334098ce6dd5f29fb80fb11684994263e257d82e51aebfb2e3d7bfa6797a5c1", "content-touchup-standing-rule-20261129", "Krishna’s screen-right side-view foot has only three distinct toe ends; the screen-left foot has five and both hands show five digits."],
+   [3, "artifacts/d078/s003/landscape/candidate-v006.png", "v006", "e776d24607caffdb093f3e9ffa669f19a80e79b026b1671d39e83a720507fa78", "skin-forehead-standing-rule-20261129", "Warm-brown skin departure: Rukmini cheek R−B 161, Rukmi torso R−B 148 and Shishupala cheek R−B 153; all three patches read orange/copper."],
+   [4, "artifacts/d078/s004/landscape/candidate-v005.png", "v005", "cebc0233ab7a3da28c23b02366511e21ba6e971c11570801ab463b6774c44c5b", "skin-forehead-standing-rule-20261129", "The messenger’s torso skin patch R−B 147 reads copper/orange above the limit; Rukmini’s cheek R−B 143 reads warm brown."],
+   [7, "artifacts/d078/s007/landscape/candidate-v006.png", "v006", "2049b61e54083ac24c7e9fb037261e070f5eeaeab24202d48c22cbbecb9a07b0", "skin-forehead-standing-rule-20261129", "Rukmini’s cheek skin patch R−B 155 reads orange/copper, above the 145 limit."],
+   [9, "artifacts/d078/s009/landscape/candidate-v007.png", "v007", "b284bb340031479e805502bda7e30d077b9da229e83fb54ff922512e8efad00e", "skin-forehead-standing-rule-20261129", "The messenger’s skin reads orange/copper: skin-only cheek patch R−B 168 (RGB 213,112,44), forehead patch R−B 158 (RGB 207,112,49), and the exposed upper arm shares the orange cast. Independent review found no pseudo-writing on the rug border."],
+   [10, "artifacts/d078/s010/landscape/candidate-v004.png", "v004", "9ac99c60b941091a134e907ad3a198156522c40201160e4e1626f1bae706f677", "skin-forehead-standing-rule-20261129", "The messenger’s skin reads copper-orange: face R−B 164 and torso R−B 161, both above the 145 limit."],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d078Residuals){
+   const fixture={daskam_id:78,plan_sha256:"28c6a137dca9114ce7faaf06e660d407e1bf3f660688dd8ae1d34f8034b649ae",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 78/${sloka}/matte/${version}`));
+  }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
    [2,'artifacts/d024/s002/landscape/candidate-v006.png','v006','c035ff130f606d2b576dbe624c825dd543355b6a4a53526517d82f2f01459668',"Hiraṇyakaśipu's skin reads copper-orange (R−B 160)"],
