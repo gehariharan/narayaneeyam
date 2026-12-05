@@ -258,14 +258,28 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    [10, "artifacts/d079/s010/landscape/candidate-v003.png", "v003", "acf9ff110be45598c7eb17580027f4957daf0c42ae422b5b7002dc3c08d119b8", "skin-forehead-standing-rule-20261129", "Rukmini cheek patch at (952,254), 20×20 px, median RGB (191,99,47), pixelwise median R−B 144; it reads copper-orange at full-image scale despite being below the numeric ceiling."],
    [12, "artifacts/d079/s012/landscape/candidate-v004.png", "v004", "b842ccaac40cb3ea59b8005361cc61806a08e08f8d179b298ba7347353e81369", "skin-forehead-standing-rule-20261129", "Bhattathiri cheek patch at (390,390), 18×18 px, median RGB (191,99,43), R−B 148; it reads orange/copper above the bound ceiling."],
   ];
+  const d079PlanHash='560d16da02500d0aad26585195cc41702f5b31f7d02f87434871c8d2819d1b9d';
+  const d079PlanFile=path.join(root,'art/plans/d079.json');
+  const d079Plan=await fs.readFile(new URL('../../art/plans/d079.json',import.meta.url)).catch(error=>{
+   if(error.code!=='ENOENT')throw error;
+  });
+  await fs.mkdir(path.dirname(d079PlanFile),{recursive:true});
   for(const [sloka,file,version,sha256,decision_id,flaw] of d079Residuals){
-   const fixture={daskam_id:79,plan_sha256:"560d16da02500d0aad26585195cc41702f5b31f7d02f87434871c8d2819d1b9d",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
-   const exactResidual=await validateSelections(root,[fixture]);
-   const exactImage=exactResidual.images[0];
-   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
-   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const fixture={daskam_id:79,plan_sha256:d079PlanHash,rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   await assert.rejects(validateSelections(root,[fixture]),{code:'ENOENT',path:d079PlanFile});
+   await fs.writeFile(d079PlanFile,JSON.stringify({stanzas:[{n:sloka,scene_brief:'Revised scene'}]}));
+   const missingReview=new RegExp(`Missing or stale visual inspection: 79/${sloka}/matte/${version}`);
+   await assert.rejects(validateSelections(root,[fixture]),missingReview);
+   if(d079Plan&&createHash('sha256').update(d079Plan).digest('hex')===d079PlanHash){
+    await fs.writeFile(d079PlanFile,d079Plan);
+    const exactResidual=await validateSelections(root,[fixture]);
+    assert.deepEqual(reviewFor(exactResidual,exactResidual.images[0]),{
+     status:'historical',label:`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`
+    });
+   }
+   await fs.rm(d079PlanFile);
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
-   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 79/${sloka}/matte/${version}`));
+   await assert.rejects(validateSelections(root,[mismatchResidual]),missingReview);
   }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],

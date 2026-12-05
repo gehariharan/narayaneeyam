@@ -268,11 +268,12 @@ async function validateImages(root, images, { final = false, publicationExceptio
       results.set(key, { status: 'historical', label: publicationExceptionLabel(exception) });
       continue;
     }
+    const planPath = `art/plans/d${String(image.chapter).padStart(3, '0')}.json`;
     const residual = !final && captainAcceptedResiduals.find(known =>
       batchPlanHashes.get(key) === known.plan_sha256
       && ['chapter', 'sloka', 'role', 'file', 'version', 'sha256'].every(field => image[field] === known[field])
     );
-    if (residual) {
+    if (residual && (image.chapter !== 79 || sha256(await fs.readFile(localPath(root, planPath))) === residual.plan_sha256)) {
       results.set(key, { status: 'historical', label: captainAcceptedResidualLabel(residual) });
       continue;
     }
@@ -289,7 +290,6 @@ async function validateImages(root, images, { final = false, publicationExceptio
     for (const check of reviewChecks) {
       if (review.checks?.[check]?.status !== 'pass' || !nonempty(review.checks[check].observations)) throw new Error(`Incomplete visual rubric ${check}: ${where}`);
     }
-    const planPath = `art/plans/d${String(image.chapter).padStart(3, '0')}.json`;
     const plan = await readJson(root, planPath);
     const scene = plan.stanzas.find(stanza => stanza.n === image.sloka);
     if (!scene) throw new Error(`Missing scene contract: ${where}`);
