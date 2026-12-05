@@ -956,6 +956,7 @@ const approval78=JSON.parse(await fs.readFile(new URL('../../art/approved/d078.j
 }));
 assert.match(full78.reviewNotice,/unapproved/i);assert.match(full78.reviewNotice,/publishing does not approve art/i);
 assert.deepEqual(full78.rows.filter(row=>row.images.some(i=>i.role==='matte'&&i.inspectionStatus==='historical')).map(row=>row.n),[1,3,4,7,9,10]);
+const page78=renderChapter(full78);
 for(const row of full78.rows){
  assert.equal(row.commentarySource,`intake/D078/photo-captions.txt#${row.n}`);
  const stanza=content78.stanzas.find(s=>s.n===row.n);assert.equal(row.commentary,stanza.commentary_en);assert.equal(stanza.commentary_source,row.commentarySource);
@@ -971,7 +972,11 @@ for(const row of full78.rows){
  assert.equal(shown?.source,primary.path,`D078 S${row.n} reference path`);
  assert.equal(shown.sourceHash,primary.sha256,`D078 S${row.n} reference SHA-256`);
  assert.equal(provenance78.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);
- assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);
+ const stanzaPage=page78.split(`<section class="sloka" id="s${String(row.n).padStart(3,'0')}">`)[1]?.split('</section>')[0];
+ assert.ok(stanzaPage?.includes(`src="/narayaneeyam/${reference.key}"`),`D078 S${row.n} is missing its rendered reference photo`);
+ assert.ok(stanzaPage.includes(`src="/narayaneeyam/${matte.key}"`),`D078 S${row.n} is missing its rendered painting`);
+ assert.equal(matte.version,selected.matte.version);
+ assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`,`D078 S${row.n} candidate version label`);
  assert.ok(['inspected','historical'].includes(matte.inspectionStatus));assert.ok(matte.inspectionLabel);if(matte.inspectionStatus==='historical')assert.match(matte.inspectionLabel,/captain-accepted residual/i);else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
 }
 assert.equal((await feedback(req({...good,daskam:78,sloka:10}),env)).status,201);
