@@ -7,7 +7,7 @@ import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { renderChapter, renderIndex, chapterSlug } from '../views.mjs';
+import { renderChapter, renderIndex, chapterSlug, escapeHtml } from '../views.mjs';
 import { createServer } from 'node:http';
 import { verifyLivePages } from './verify-live-pages.mjs';
 // Exact captain-accepted residual matching is exercised against an isolated fixture,
@@ -159,12 +159,12 @@ import { verifyLivePages } from './verify-live-pages.mjs';
   const d075Residuals=[
    [1,"artifacts/d075/s001/landscape/candidate-v008.png","v008","a4aca1b9d2bd621df6c652134d610b708566937e11aa7ce1c68f7e6963e28ca9","skin-forehead-standing-rule-20261129","Independent review G: Balarama reads orange/copper; skin-only chest R−B 145, upper arm 147 and face 147."],
    [2,"artifacts/d075/s002/landscape/candidate-v009.png","v009","3f97aff2424c822a45901a3fd88aed94892cb3a2c0835836631df17a88b50821","skin-forehead-standing-rule-20261129","Independent review D: prominent foreground gopa reads orange/copper; skin-only patch R−B 170."],
+   [3,"artifacts/d075/s003/landscape/candidate-v008.png","v008","375186c03bc10851d3103599923d9fa72ddfff1d81f71aec20fb3aa7c2f839b4","skin-forehead-standing-rule-20261129","The prominent right-side gopa's exposed upper arm at x=1605–1624, y=420–439 measures median R−B 149 and visibly reads copper/orange at full-image scale."],
+   [4,"artifacts/d075/s004/landscape/candidate-v006.png","v006","f0cb83593a8f6a62f717c1ad1b3d74289e6a96f076cc880cbf376b9a28f12d02","content-touchup-standing-rule-20261129","Balarama's skin reads orange/copper (face R−B 142, neck 149, arm 151, other arm 144); Krishna has a visible non-U orange forehead stroke at x=849–862, y=165–178; smooth shading and bright skin highlights depart from the matte series contract."],
    [5,"artifacts/d075/s005/landscape/candidate-v003.png","v003","b88b9b1478d2bc24a296240395e5b0495371f7d64db5abcb64fbf410390639cf","skin-forehead-standing-rule-20261129","Independent review B: prominent crowd skin reads copper/orange; cheek patch R−B 151."],
    [7,"artifacts/d075/s007/landscape/candidate-v007.png","v007","8410492d288b122fa024584899ab6ed813728d039d195c89ce600104abb58c71","content-touchup-standing-rule-20261129","Independent review G: Mushtika’s distinct lower-right floor hand shows four fingers and no visible thumb; Balarama reads orange/copper with chest and upper-arm skin patches R−B 148."],
    [9,"artifacts/d075/s009/landscape/candidate-v006.png","v006","b65ccbdcd90ab386a35e8892290a11ad9e1c8a1e5c52431fd0c595ae79473d74","skin-forehead-standing-rule-20261129","Independent review E: Kamsa chest reads copper/orange at R−B 163; deva upper chest reads yellow-orange at R−B 152."],
    [10,"artifacts/d075/s010/landscape/candidate-v006.png","v006","2a0b8a5fa65184854a5943c92f43c25d40beac72e2ccaf7169238f6664e6a8a6","skin-forehead-standing-rule-20261129","Independent review E: Devaki, Vasudeva and Ugrasena read orange/copper at R−B 155, 152 and 144; Devaki’s dot with vertical streak and Vasudeva’s horizontal/slanted strokes do not match their contracts."],
-   [3,"artifacts/d075/s003/landscape/candidate-v008.png","v008","375186c03bc10851d3103599923d9fa72ddfff1d81f71aec20fb3aa7c2f839b4","skin-forehead-standing-rule-20261129","The prominent right-side gopa's exposed upper arm at x=1605–1624, y=420–439 measures median R−B 149 and visibly reads copper/orange at full-image scale."],
-   [4,"artifacts/d075/s004/landscape/candidate-v006.png","v006","f0cb83593a8f6a62f717c1ad1b3d74289e6a96f076cc880cbf376b9a28f12d02","content-touchup-standing-rule-20261129","Balarama's skin reads orange/copper (face R−B 142, neck 149, arm 151, other arm 144); Krishna has a visible non-U orange forehead stroke at x=849–862, y=165–178; smooth shading and bright skin highlights depart from the matte series contract."],
   ];
   for(const [sloka,file,version,sha256,decision_id,flaw] of d075Residuals){
    const fixture={daskam_id:75,plan_sha256:"387bb9cadd0dc277280ded32b65681b550a5d2f05e17bb7b53617984e8941bf4",rows:[{n:sloka,matte:{role:"matte",file,version,sha256}}]};
@@ -218,6 +218,8 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    [9,"artifacts/d077/s009/landscape/candidate-v003.png","v003","8ca877a5eebc70a5f95089fbee3b30c1c47c8175072a7a1b0987b48d6bcce65a","skin-forehead-standing-rule-20261129","A foreground resident reads brown-orange (R−B 135), and Tvaṣṭṛ skin reads orange/copper (R−B 147)."],
    [11,"artifacts/d077/s011/landscape/candidate-v002.png","v002","4d17745173a2fd7e3003e4e1fb4d256f1094e865eb4a59c98e1792d892122fa4","skin-forehead-standing-rule-20261129","Muchukunda skin reads copper/orange; independent re-review measured R−B 151 after the crown was corrected."],
    [12,"artifacts/d077/s012/landscape/candidate-v004.png","v004","67f1a64b9042057ae0e062eaae6615e43e56b9157be0d6e984f1dde942338500","content-touchup-standing-rule-20261129","Jarasandha skin reads copper/orange (R−B 162), and his right foot resolves into only three distinct toe forms, reading as malformed anatomy."],
+   [2,"artifacts/d077/s002/landscape/candidate-v003.png","v003","471152f8613aba9590227513aeab37ab38fe0e1fbd8ca43563be23538c8efe7c","skin-forehead-standing-rule-20261129","Sairandhrī skin reads orange/copper; a focused skin-only 11×11 patch has median RGB (200,107,35), R−B 165, on the pinned candidate bytes."],
+   [3,"artifacts/d077/s003/landscape/candidate-v003.png","v003","2e981a88ffcc7dcfff4f590bc980064cdcbc50a9991d26cfaf3b73158cebed4d","skin-forehead-standing-rule-20261129","Sairandhrī skin reads orange/copper; a focused skin-only 11×11 patch has median RGB (201,119,53), R−B 148, above the warm-brown limit on the pinned candidate bytes."],
   ];
   for(const [sloka,file,version,sha256,decision_id,flaw] of d077Residuals){
    const fixture={daskam_id:77,plan_sha256:"225c38782583426835788e854e6ab5bf856314a0323fd8eb2fc053e5b32f717b",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
@@ -227,6 +229,23 @@ import { verifyLivePages } from './verify-live-pages.mjs';
    assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
    const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
    await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 77\/${sloka}\/matte\/${version}`));
+  }
+  const d078Residuals=[
+   [1, "artifacts/d078/s001/landscape/candidate-v004.png", "v004", "3334098ce6dd5f29fb80fb11684994263e257d82e51aebfb2e3d7bfa6797a5c1", "content-touchup-standing-rule-20261129", "Krishna’s screen-right side-view foot has only three distinct toe ends; the screen-left foot has five and both hands show five digits"],
+   [3, "artifacts/d078/s003/landscape/candidate-v006.png", "v006", "e776d24607caffdb093f3e9ffa669f19a80e79b026b1671d39e83a720507fa78", "skin-forehead-standing-rule-20261129", "Warm-brown skin departure: Rukmini cheek R−B 161, Rukmi torso R−B 148 and Shishupala cheek R−B 153; all three patches read orange/copper"],
+   [4, "artifacts/d078/s004/landscape/candidate-v005.png", "v005", "cebc0233ab7a3da28c23b02366511e21ba6e971c11570801ab463b6774c44c5b", "skin-forehead-standing-rule-20261129", "The messenger’s torso skin patch R−B 147 reads copper/orange above the limit; Rukmini’s cheek R−B 143 reads warm brown"],
+   [7, "artifacts/d078/s007/landscape/candidate-v006.png", "v006", "2049b61e54083ac24c7e9fb037261e070f5eeaeab24202d48c22cbbecb9a07b0", "skin-forehead-standing-rule-20261129", "Rukmini’s cheek skin patch R−B 155 reads orange/copper, above the 145 limit"],
+   [9, "artifacts/d078/s009/landscape/candidate-v007.png", "v007", "b284bb340031479e805502bda7e30d077b9da229e83fb54ff922512e8efad00e", "skin-forehead-standing-rule-20261129", "The messenger’s skin reads orange/copper: skin-only cheek patch R−B 168, forehead patch R−B 158 (RGB 207,112,49), and the exposed upper arm shares the orange cast. Independent review found no pseudo-writing on the rug border"],
+   [10, "artifacts/d078/s010/landscape/candidate-v004.png", "v004", "9ac99c60b941091a134e907ad3a198156522c40201160e4e1626f1bae706f677", "skin-forehead-standing-rule-20261129", "The messenger’s skin reads copper-orange: face R−B 164 and torso R−B 161, both above the 145 limit"],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of d078Residuals){
+   const fixture={daskam_id:78,plan_sha256:"28c6a137dca9114ce7faaf06e660d407e1bf3f660688dd8ae1d34f8034b649ae",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 78/${sloka}/matte/${version}`));
   }
   const d024Residuals=[
    [1,'artifacts/d024/s001/landscape/candidate-v005.png','v005','654aef23f482325426fcb43b2ca46282d209f4af6c71667ac284ea9231027083',"Hiraṇyakaśipu's skin reads copper-orange (R−B 166)"],
@@ -390,9 +409,9 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// D002 S002-S006/S009/S010, D015, D016, D017, D018 S005/S008/S009, D019 S005/S007/S009/S010, D020 S001/S004, D021 S005/S012, D022 S002/S004/S006/S007/S009, D023 S001/S002/S004-S011, D024 S001/S002/S004/S008/S009, D025 S001/S002/S003/S006/S008/S010, D026 S001/S005/S009/S010, D030 S006 v015, D052, D055, D059 S001/S002/S005/S007/S010, D060 S003/S006/S011, D061 S001/S003/S005/S006/S008, D068 S009/S010, D069 S001/S004/S007/S008, D070 S001-S005/S009, D071 S004/S006/S009, D073 S004/S005/S008/S009, D074 S001-S003/S007/S009/S010, D094 S004 v005, D001 S001/S002/S005/S006, and D076 S001/S003/S004/S006/S011 include exact captain-accepted historical selections. The merged-main-plus-D060-plus-D001-plus-D026-plus-D061-plus-D059-plus-D068-plus-D069-plus-D070-plus-D071-plus-D073-plus-D074-plus-D076 build contains 184 historical selections.
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,184);
-assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-184);
+// D002 S002-S006/S009/S010, D015, D016, D017, D018 S005/S008/S009, D019 S005/S007/S009/S010, D020 S001/S004, D021 S005/S012, D022 S002/S004/S006/S007/S009, D023 S001/S002/S004-S011, D024 S001/S002/S004/S008/S009, D025 S001/S002/S003/S006/S008/S010, D026 S001/S005/S009/S010, D030 S006 v015, D052, D055, D059 S001/S002/S005/S007/S010, D060 S003/S006/S011, D061 S001/S003/S005/S006/S008, D068 S009/S010, D069 S001/S004/S007/S008, D070 S001-S005/S009, D071 S004/S006/S009, D073 S004/S005/S008/S009, D074 S001-S003/S007/S009/S010, D075 S001–S005/S007/S009/S010, D076 S001/S003/S004/S006/S011, D094 S004 v005, and D001 S001/S002/S005/S006 include exact captain-accepted historical selections. The merged-main-plus-D060-plus-D001-plus-D026-plus-D061-plus-D059-plus-D068-plus-D069-plus-D070-plus-D071-plus-D073-plus-D074-plus-D075-plus-D076 build contains 192 historical selections.
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,192);
+assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-192);
 const d11=data.chapters.find(c=>c.id===11);
 assert.deepEqual(d11.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 assert.ok(d11.rows.every(r=>r.images.filter(i=>i.role==='reference').length===1&&r.images.filter(i=>i.role==='matte').length===1));
@@ -448,7 +467,7 @@ const selected42=JSON.parse(await fs.readFile(new URL('../../art/batches/d042-co
 const provenance42=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 for(const row of d42.rows){const selected=selected42.rows.find(r=>r.n===row.n);assert.equal(row.commentarySource,`intake/D042/photo-captions.txt#${String(row.n).padStart(3,'0')}`);for(const role of ['reference','matte'])assert.equal(provenance42.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);}
 assert.equal((await feedback(req({...good,daskam:42,sloka:11}),env)).status,201);
-console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (184 historical, ${expectedGenerated-184} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074 and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
+console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (192 historical, ${expectedGenerated-192} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074, D075 and D076, and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
 const pages=[...data.chapters,...(data.awaiting||[])].sort((a,b)=>a.id-b.id);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
 assert.match(indexHtml,/<header><a href="\/narayaneeyam\/">Narayaneeyam<\/a><\/header>/);
@@ -961,6 +980,61 @@ assert.deepEqual(selected74.rows.map(row=>row.matte.version),['v007','v005','v00
 assert.equal((await feedback(req({...good,daskam:74,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:74,sloka:11}),env)).status,400);
 console.log('Passed: D074 has ten unpadded caption-keyed exact-hash reference/candidate pairs, disclosed skin and anatomy residuals, unapproved status and stanza-bounded feedback.');
+
+const full75=data.chapters.find(c=>c.id===75);assert.ok(full75);assert.deepEqual(full75.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content75=JSON.parse(await fs.readFile(new URL('../../content/daskams/d075.json',import.meta.url)));
+const referenceMap75=JSON.parse(await fs.readFile(new URL('../../content/sources/d075/reference-map.json',import.meta.url)));
+const selected75=JSON.parse(await fs.readFile(new URL('../../art/batches/d075-comparison-v001.json',import.meta.url)));
+const {reviews:reviews75}=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url)));
+const provenance75=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+const planPath75='art/plans/d075.json';
+assert.equal(selected75.rows.length,10);
+assert.equal(selected75.plan_sha256,createHash('sha256').update(await fs.readFile(new URL(`../../${planPath75}`,import.meta.url))).digest('hex'));
+const page75=renderChapter(full75,full75.revision,'/narayaneeyam/',true,data.chapters);
+assert.match(page75,/unapproved/i);assert.match(page75,/publishing is not art approval/i);
+assert.match(page75,/caption #3 says the elephant dies[\s\S]*canonical Sanskrit says the tusk is removed while it is alive/i);assert.match(page75,/four nostanza photos remain unmapped/i);
+assert.match(page75,/photo #10 shows an embrace and omits Ugrasena and Uddhava\. The candidate follows the canonical salutation and Mathura hall scene/i);
+const residual75=new Map([[1,'skin-forehead-standing-rule-20261129'],[2,'skin-forehead-standing-rule-20261129'],[3,'skin-forehead-standing-rule-20261129'],[4,'content-touchup-standing-rule-20261129'],[5,'skin-forehead-standing-rule-20261129'],[7,'content-touchup-standing-rule-20261129'],[9,'skin-forehead-standing-rule-20261129'],[10,'skin-forehead-standing-rule-20261129']]);
+for(const row of full75.rows){
+ assert.equal(row.commentarySource,`intake/D075/photo-captions.txt#${row.n}`);
+ const stanza=content75.stanzas.find(s=>s.n===row.n);assert.equal(row.commentary,stanza.commentary_en);assert.equal(stanza.commentary_source,row.commentarySource);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected75.rows.find(r=>r.n===row.n);assert.ok(selected);assert.equal(selected.commentarySource,row.commentarySource);
+ const [reference,matte]=row.images;
+ const primary=referenceMap75.images.find(photo=>photo.stanza===row.n&&photo.role==='primary');
+ assert.ok(primary,`D075 S${row.n} is missing its mapped primary reference`);
+ const referenceProvenance=provenance75.find(asset=>asset.key===reference.key);
+ assert.equal(referenceProvenance?.source,primary.path,`D075 S${row.n} reference source path`);
+ assert.equal(referenceProvenance.sourceHash,primary.sha256,`D075 S${row.n} reference source hash`);
+ const candidateProvenance=provenance75.find(asset=>asset.key===matte.key);
+ assert.equal(candidateProvenance?.source,selected.matte.file,`D075 S${row.n} candidate source path`);
+ assert.equal(candidateProvenance.sourceHash,selected.matte.sha256,`D075 S${row.n} candidate source hash`);
+ assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);
+ const stanzaPage=page75.split(`<section class="sloka" id="s${String(row.n).padStart(3,'0')}">`)[1]?.split('</section>')[0];
+ assert.ok(stanzaPage?.includes(escapeHtml(matte.inspectionLabel)),`D075 S${row.n} is missing its rendered inspection disclosure`);
+ const review=reviews75.find(review=>review.chapter===75&&review.sloka===row.n&&review.role==='matte'&&review.file===selected.matte.file&&review.version===selected.matte.version&&review.sha256===selected.matte.sha256);
+ assert.ok(review,`D075 S${row.n} is missing its exact canonical review`);
+ assert.equal(review.outcome,residual75.has(row.n)?'needs-fix':'pass');
+ const independent=selected.independent_review;
+ assert.ok(independent);
+ assert.equal(independent.candidate_sha256,review.sha256);
+ assert.equal(independent.outcome,review.outcome);
+ assert.equal(independent.reviewer,review.reviewer);
+ assert.equal(independent.inspected_at,review.inspected_at);
+ assert.equal(independent.plan_sha256,selected75.plan_sha256);
+ assert.equal(review.contracts.find(contract=>contract.path===planPath75)?.sha256,independent.plan_sha256);
+ const report=review.evidence[0];
+ assert.ok(report,`D075 S${row.n} is missing its independent report binding`);
+ assert.equal(independent.report,report.path);
+ assert.equal(independent.report_sha256,report.sha256);
+ const reportBytes=await fs.readFile(new URL(`../../${report.path}`,import.meta.url));
+ assert.equal(createHash('sha256').update(reportBytes).digest('hex'),report.sha256);
+ if(residual75.has(row.n)){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.equal(selected.residual_decision_id,residual75.get(row.n));}
+ else {assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
+}
+assert.equal((await feedback(req({...good,daskam:75,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:75,sloka:11}),env)).status,400);
+console.log('Passed: D075 has ten unpadded caption-keyed exact-hash reference/candidate pairs, unapproved status and stanza-bounded feedback.');
 
 const full71=data.chapters.find(c=>c.id===71);assert.ok(full71);assert.deepEqual(full71.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content71=JSON.parse(await fs.readFile(new URL('../../content/daskams/d071.json',import.meta.url)));
@@ -1966,3 +2040,29 @@ assert.equal(written,writesBefore,'lock verification must not persist feedback a
 const extended=structuredClone(data);const additional=structuredClone(extended.chapters.find(c=>c.id===8));additional.id=Math.max(...extended.chapters.map(c=>c.id))+1;additional.title=`Dasakam ${additional.id}`;extended.chapters.push(additional);
 await withLiveFixture(async base=>verifyLivePages(extended,{base,retryDelayMs:0}));
 console.log('Passed: anonymous live lock verifier accepts the locked Worker for every chapter, media and feedback, waits out a stale open deployment, and rejects open, leaking, cacheable or content-bearing locked responses.');
+
+// Exact-checksum D077 v004 residual labels remain available before the chapter selection lands.
+{
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d077-v004-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  const residuals=[
+   [5,'artifacts/d077/s005/landscape/candidate-v004.png','v004','207e9b01714ffe13f3ef33d4c5ab1089a1c82ab2609aa7e31ce222b89aa8dc68','Akrūra and Balarāma skin reads orange/copper at R−B 136.5 and 119.5 despite both patches below the numeric ceiling; Uddhava skin reads orange/copper at R−B 169. Akrūra retains three undisclosed short horizontal white forehead strokes, Balarāma an undisclosed white U, and Uddhava an undisclosed white stroke.'],
+   [9,'artifacts/d077/s009/landscape/candidate-v004.png','v004','7a71ba6813bff6ad44341dcff9fe591d9e1500fe3b8eb42e7402ef07933c73be','Child and Tvaṣṭṛ skin reads orange/copper at R−B 150 and 147, above the ceiling; foreground adult at R−B 133.5 and woman at 140 are at or near tolerance, while the wider human palette leans copper.']
+  ];
+  for(const [sloka,file,version,sha256,flaw] of residuals){
+   const fixture={daskam_id:77,plan_sha256:'225c38782583426835788e854e6ab5bf856314a0323fd8eb2fc053e5b32f717b',rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision skin-forehead-standing-rule-20261129: ${flaw}.`);
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 77/${sloka}/matte/${version}`));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
