@@ -36,6 +36,16 @@ import { verifyLivePages } from './verify-live-pages.mjs';
   assert.equal(reviewFor(exactD094,d094Image).label,"Historical review material — not cleared for final publication. Captain-accepted residual per decision d094-s4-captain-pick: Bhattathiri's skin reads copper-orange, Brahma wears tall jewel-set crowns with heavy ornaments and small U marks on his three foreheads, and Bhagwan's tiered crown is oversized.");
   const mismatchD094=structuredClone(d094);mismatchD094.rows[0].matte.sha256='6a7ada4a8b8d95cddb3d3475b28910647699b1edc7e70316230489fa2fe0ccd9';
   await assert.rejects(validateSelections(root,[mismatchD094]),/Missing or stale visual inspection: 94\/4\/matte\/v005/);
+  const d080Residuals = [[1, "artifacts/d080/s001/landscape/candidate-v005.png", "v005", "18bb41cbf800617af827d39e0dd2655e56a3b2f5998c510f1da5b7c8c75c1edc", "skin-forehead-standing-rule-20261129", "Satrajit cheek patch x=1110–1198, y=205–225, RGB (151,55,31), R−B 120, and forearm patch x=1118–1166, y=345–369, RGB (168,53,36), R−B 132, visibly read orange/copper; Krishna has a non-U white slanted forehead stroke at x=555–570, y=115–145."], [2, "artifacts/d080/s002/landscape/candidate-v004.png", "v004", "141a6d5c73fc88405f332c94aad92a2272f3b2bcc20d43c356bf4c4b8cea9326", "skin-forehead-standing-rule-20261129", "Prasena torso patch x=190–240, y=405–440 measures median RGB (174,93,40), R−B 134, and visibly reads copper-orange."], [3, "artifacts/d080/s003/landscape/candidate-v007.png", "v007", "d88d0b36c89a08bc68516869a938b072e9ed5c45b02c55d5b469452d67a3df33", "skin-forehead-standing-rule-20261129", "Companion forearm patch x=55–83, y=430–465, RGB (186,68,38), R−B 148, and Prasena upper-arm patch x=1350–1395, y=695–725, RGB (205,108,34), R−B 171, read orange/copper; Krishna has a non-U white slanted forehead stroke at x=605–630, y=105–130."], [5, "artifacts/d080/s005/landscape/candidate-v005.png", "v005", "655940075a44fa857379eeb8b6a1f1b119dac35b44563fd05524346bba01640e", "skin-forehead-standing-rule-20261129", "Satrajit cheek patch at (850,320), 15×12, R−B 147, and Satyabhama cheek patch at (1435,158), 22×18, R−B 149, visibly read orange/copper; Satyabhama has an unplanned red forehead dot at approximately (1433,134)."], [6, "artifacts/d080/s006/landscape/candidate-v004.png", "v004", "0a216e90163ef29e1a63ffc3db2d05fa9d390753cbe4880f03eb7749418fd96b", "skin-forehead-standing-rule-20261129", "Satrajit upper-arm patch at (1320,375), 32×26, median R−B 140, visibly reads copper-orange; Satyabhama cheek patch at (922,180), 18×14, median R−B 158, exceeds the bound ceiling and reads orange/copper."], [7, "artifacts/d080/s007/landscape/candidate-v004.png", "v004", "b5d955699f4a3d69496b038def222f2761162930a1f0f9f9dc2c6944b0b52f58", "content-touchup-standing-rule-20261129", "Independent v3 skin-only patch medians: Satyabhama cheek RGB (228,128,53), R−B 175; Shatadhanva torso RGB (183.5,114,24), R−B 159.5. Both visibly read orange/copper.; Independent v3 confirms Shatadhanva’s visible foot has four distinct toes, not five, at candidate pixels approximately x=976–1035, y=688–709, after the final targeted touch-up."], [8, "artifacts/d080/s008/landscape/candidate-v005.png", "v005", "fd9332ec3fa41efc7e321d1b874b4b3c0bfd292e16a9eeeb4e104db3db8c4809", "skin-forehead-standing-rule-20261129", "Balarama chest patch x=740–789, y=350–399, RGB (219,126,62), R−B 157; Duryodhana chest patch x=1280–1329, y=350–399, RGB (211,121,59), R−B 152; and Satyabhama face patch x=315–339, y=260–284, RGB (213,120,52), R−B 161; all visibly read orange/copper."], [9, "artifacts/d080/s009/landscape/candidate-v004.png", "v004", "dcfe62b2547468173eca08d9a6534def9d4eab1e1e77dd5af3e32d55b204ea1b", "skin-forehead-standing-rule-20261129", "Independent v3 skin-only cheek patch median RGB (200,108,45.5), R−B 154.5, visibly reads orange/copper."], [10, "artifacts/d080/s010/landscape/candidate-v004.png", "v004", "16e946452f34f7960d0f9649861b071192306b4f0f42a10db7127a8ecc1b5ab8", "skin-forehead-standing-rule-20261129", "Akrura exposed arm patch at (1260,345), 75×40, median RGB (191,96,31), R−B 160, visibly reads orange/copper."], [11, "artifacts/d080/s011/landscape/candidate-v005.png", "v005", "ba44fb7ec4c0ac865e890894d8903f5260a9748c817d92bf82e7012d0df556e6", "skin-forehead-standing-rule-20261129", "Akrura forearm patch at (1030,475), 70×35, RGB (201,110,38), R−B 163; Balarama face patch at (320,218), 40×35, RGB (195,105,37), R−B 158; Kritavarma face patch at (1450,205), 35×35, RGB (193,103,38), R−B 155. All visibly read orange/copper."]];
+  for (const [sloka,file,version,sha256,decision_id,flaw] of d080Residuals) {
+   const fixture={daskam_id:80,plan_sha256:"f7e4180f4c7d792873cc896c2b05362c6b7a5e3ee58471cf2316ad477344656e",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exactResidual=await validateSelections(root,[fixture]);
+   const exactImage=exactResidual.images[0];
+   assert.equal(reviewFor(exactResidual,exactImage).status,'historical');
+   assert.equal(reviewFor(exactResidual,exactImage).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatchResidual=structuredClone(fixture);mismatchResidual.rows[0].matte.sha256=`${sha256[0]==='a'?'b':'a'}${sha256.slice(1)}`;
+   await assert.rejects(validateSelections(root,[mismatchResidual]),new RegExp(`Missing or stale visual inspection: 80\\/${sloka}\\/matte\\/${version}`));
+  }
   const d026Residuals=[
    [1,'artifacts/d026/s001/landscape/candidate-v005.png','v005','9b3386be75c026dd58a9ea0145cbf44e0fa9a5fbf8b7da8eff2a2799fdf3890b','content-touchup-standing-rule-20261129','Both King feet show four visible toe ends rather than five after the final touch-up; skin also reads copper-orange (King R-B 147, Agastya R-B 137), accepted under the skin and forehead standing rule as well'],
    [5,'artifacts/d026/s005/landscape/candidate-v002.png','v002','42fefce91a02607c876425899bf7c977ea1708fb685ee1cbae57b0982135c55a','content-touchup-standing-rule-20261129','Gajendra shows three tusks: two separately outlined far-side tusks plus the near tusk; the final native touch-up attempt produced no image, so the best existing version v002 is kept'],
@@ -2219,6 +2229,36 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
    assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision skin-forehead-standing-rule-20261129: ${flaw}.`);
    const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
    await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 77/${sloka}/matte/${version}`));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
+
+
+// Exact-checksum D081 captain-accepted residual labels remain available before the chapter selection lands.
+{
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d081-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  const residuals=[
+   [1,"artifacts/d081/s001/landscape/candidate-v004.png","v004","1dfcf66caea53d9574978ebf8013cc2ab8c55a7bf60d993ffabdd1cb9cac7eb8","skin-forehead-standing-rule-20261129","Satyabhāmā’s cheek patch at x=420–439, y=300–319 has median RGB (202,109,39), R−B 163; her face and exposed arm read orange/copper."],
+   [2,"artifacts/d081/s002/landscape/candidate-v004.png","v004","e60fd670672cd9c2186efaab3d7e32d89d7c4ccf4aa389fbb71aac496a152c9b","skin-forehead-standing-rule-20261129","A thin pale vertical streak on Krishna's forehead at x=535–541, y=162–176 is neither bare skin nor the contract's small U-shaped namam; Balarāma's torso patch at x=845–868, y=340–363 has median RGB (180,94,37), R−B 143 and reads copper/orange, not warm brown."],
+   [3,"artifacts/d081/s003/landscape/candidate-v003.png","v003","e4f66985de7dd2c87d02f0214e17bb26d36644c987a27e3803e6b04a4c28c794","skin-forehead-standing-rule-20261129","Mitravindā’s cheek patch at x=700–713, y=305–318 has median RGB (181,101,42), R−B 139.5; her face and other exposed human skin read orange/copper in the full image."],
+   [4,"artifacts/d081/s004/landscape/candidate-v004.png","v004","ba82d3e34584349f59814234f192f586dc4951b8e6d709a4009b87c52c3e5998","skin-forehead-standing-rule-20261129","Satyā’s skin-only cheek patch at x=128–147, y=415–434 has median RGB (207,117,42), R−B 165; her face reads orange/copper and exceeds the approximately 145 ceiling in the Nagnajiti character contract."],
+   [9,"artifacts/d081/s009/landscape/candidate-v005.png","v005","dc25ce861520d84b7b0012bca8d80f7a99afe3a3037001e137783f9e9f0f6771","skin-forehead-standing-rule-20261129","Satyabhāmā’s skin-only cheek patch at native pixels (x=180,y=225,w=18,h=18) has median RGB (196,111,47), R−B 149; the clean cheek reads orange/copper and exceeds the warm-brown contract limit of about 145."]
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of residuals){
+   const fixture={daskam_id:81,plan_sha256:"5945aa259f79ce6d3b910bf6cdf064d48337eb33595f6a03b74e3577dcb7d267",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,'Historical review material — not cleared for final publication. Captain-accepted residual per decision '+decision_id+': '+flaw+'.');
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp('Missing or stale visual inspection: 81/'+sloka+'/matte/'+version));
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
