@@ -34,7 +34,7 @@ All frozen contract hashes below match the expected values in the brief. Paths a
 
 Source files:
 
-- `content/sources/d077/reference-map.json`: `06aac605d75ded611d0bdfaca42f0bd3a9d1067c2081a3b4d010982e6ecd8b5c`
+- `content/sources/d077/reference-map.json`: `06aac605d75ded611d0dbfaca42f0bd3a9d1067c2081a3b4d010982e6ecd8b5c`
 - `content/sources/d077/photo-captions.txt`: absent at the requested path.
 - Mapped `intake/D077/photo-captions.txt`: `54571a3312d0f84b250d13a2dcc75ea0913882d9bf390484fc05d62337e7f03c`
 
