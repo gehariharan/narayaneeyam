@@ -887,6 +887,25 @@ assert.ok(full62.rows[5].images.find(i=>i.role==='matte').inspectionLabel.includ
 assert.equal((await feedback(req({...good,daskam:62,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400);
 
+const full80=data.chapters.find(c=>c.id===80);assert.ok(full80);assert.deepEqual(full80.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
+const content80=JSON.parse(await fs.readFile(new URL('../../content/daskams/d080.json',import.meta.url)));
+const selected80=JSON.parse(await fs.readFile(new URL('../../art/batches/d080-comparison-v001.json',import.meta.url)));
+const provenance80=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+assert.equal(selected80.rows.length,11);assert.equal(selected80.review_status,'needs-review');assert.ok(full80.reviewNotice.toLowerCase().includes('unapproved'));assert.match(full80.reviewNotice,/publishing is not art approval/i);
+for(const row of full80.rows){
+ const stanza=content80.stanzas.find(s=>s.n===row.n);
+ assert.equal(row.commentarySource,stanza.commentary_source);
+ assert.equal(row.commentary,stanza.commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected80.rows.find(r=>r.n===row.n);assert.ok(selected);
+ assert.equal(selected.commentarySource,`intake/D080/photo-captions.txt#${row.n}`);
+ for(const role of ['reference','matte'])assert.equal(provenance80.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);assert.ok(['inspected','historical'].includes(matte.inspectionStatus));
+ assert.equal(selected.independent_review.candidate_sha256,selected.matte.sha256);assert.equal(selected.independent_review.plan_sha256,selected80.plan_sha256);
+}
+assert.equal((await feedback(req({...good,daskam:80,sloka:11}),env)).status,201);assert.equal((await feedback(req({...good,daskam:80,sloka:12}),env)).status,400);
+console.log('Passed: D080 has eleven caption-mapped exact-hash landscape comparisons with inspected, unapproved candidates and stanza-bounded feedback.');
+
 const full73=data.chapters.find(c=>c.id===73);assert.ok(full73);assert.deepEqual(full73.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content73=JSON.parse(await fs.readFile(new URL('../../content/daskams/d073.json',import.meta.url)));
 const selected73=JSON.parse(await fs.readFile(new URL('../../art/batches/d073-comparison-v006.json',import.meta.url)));

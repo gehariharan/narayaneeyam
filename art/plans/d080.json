@@ -1,0 +1,597 @@
+{
+  "schema_version": 1,
+  "daskam_id": 80,
+  "slug": "d080",
+  "chapter_label": "Dasakam 80 — Syamantakopākhyānam",
+  "review_status": "needs-review",
+  "series_bible_ref": "art/bible/series-amendment-v001.json",
+  "continuity": {
+    "anchor_character": "d080-krishna-dwaraka",
+    "recurring_characters": [
+      "Krishna as adult Dwaraka king",
+      "Satyabhama",
+      "Satrajit",
+      "Akrura",
+      "Balarama",
+      "Jambavan"
+    ],
+    "locations": [
+      "Dwaraka palace and assembly",
+      "forest clearing and Jambavan’s cave",
+      "Hastinapura",
+      "Mithila"
+    ],
+    "narrative_arc": "The Syamantaka jewel passes from Satrajit through the forest and Jambavan back to Satrajit; Satyabhama joins Krishna, then Shatadhanva’s theft leads to the jewel’s later return to Akrura, whose pride is humbled and whose devotion remains.",
+    "krishna_form_contract": "Bind adult Dwaraka-period Krishna to art/bible/characters/d080-krishna-dwaraka/character-v001.json. He is deep indigo-blue, mature, two-armed, and may have a bare forehead or small U-shaped namam only. This is not Vrindavan-period youthful Krishna.",
+    "human_skin_contract": "Bound art/bible/series-amendment-v001.json; warm-brown human skin should read brown, aim skin-only median R-B 110–130, and never exceed about 145 or read orange/copper.",
+    "style_references": [
+      "artifacts/d001/s004/landscape/master.png",
+      "artifacts/d001/s008/landscape/master.png"
+    ],
+    "reference_mapping": "The retained 001.jpg through 011.jpg pictures each carry their own #1 through #11 caption and map one-to-one to canonical stanzas 80-1 through 80-11. No second pictures are in the canonical intake. Facebook source metadata also records D080-2026-11-26-12.jpg and -13.jpg with no stanza caption; both are excluded text-only pages and not scene images, so they remain unmapped.",
+    "missing_photos": [],
+    "second_pictures": [],
+    "unmapped_references": [
+      {
+        "source_file": "D080/D080-2026-11-26-12.jpg",
+        "sha256": "e6584f5d81e14279aae83013c80ad8726f09fde37bfa09ce1233062449f3c057",
+        "reason": "No-stanza text-only page, excluded by intake staging; no scene content."
+      },
+      {
+        "source_file": "D080/D080-2026-11-26-13.jpg",
+        "sha256": "4e9a5f8fff3b75199bf58dcf6028e55cbdf38a3bed97880f0081dca961c2a051",
+        "reason": "No-stanza text-only page, excluded by intake staging; no scene content."
+      }
+    ],
+    "reference_mismatches": [
+      "S001 caption speculates a marriage strategy not stated by Sanskrit; it is retained as attributed commentary, not depicted as fact.",
+      "S004 source image is glossy and has light beams; those treatments are excluded.",
+      "S007 source image shows only Krishna and Satyabhama, omitting the stanza’s Kurus departure, murder and jewel theft; plan follows all canonical beats.",
+      "S008 is a composite image of both canonical episodes; its watermark and modern gradients are excluded.",
+      "S009 reference isolates a large hand with jewel and does not show the canonical exchange clearly; plan depicts Akrura retaining the jewel.",
+      "S011 caption adds Bhattathiri’s prayer as commentary; no Bhattathiri figure is added to the scene."
+    ],
+    "batch_selection": "Exactly eleven unapproved native landscape candidates, one per canonical stanza; portraits remain paused.",
+    "generation_reference_policy": "Use at most five ordered local references. Whenever people are painted, place the warm-brown anchor artifacts/d080/references/shared/d049-s009-candidate-v009.png first. Follow with the stanza’s own photo and D001 S004/S008 matte anchors. In Krishna scenes include D066 S002 only as face/identity context, overriding its youthful stage with the adult D080 contract. Preserve the exact ordered paths and hashes in each native-return record.",
+    "jambavan_contract_note": "Reuse art/bible/characters/d031-jambavan/character.json for bear-like identity and two-arm/two-leg anatomy. Its small-distant placement instruction is explicitly scoped to D031 and does not govern D080 cave or jewel-transfer scenes; do not create a duplicate Jambavan character sheet."
+  },
+  "character_bible_refs": [
+    "art/bible/characters/d031-jambavan/character.json",
+    "art/bible/characters/d072-akrura/character.json",
+    "art/bible/characters/d080-balarama/character-v001.json",
+    "art/bible/characters/d080-duryodhana/character-v001.json",
+    "art/bible/characters/d080-jambavan-cub/character-v001.json",
+    "art/bible/characters/d080-krishna-dwaraka/character-v001.json",
+    "art/bible/characters/d080-kritavarma/character-v001.json",
+    "art/bible/characters/d080-lion/character-v001.json",
+    "art/bible/characters/d080-prasena/character-v001.json",
+    "art/bible/characters/d080-satrajit/character-v001.json",
+    "art/bible/characters/d080-satyabhama/character-v001.json",
+    "art/bible/characters/d080-search-party/character-v001.json",
+    "art/bible/characters/d080-shatadhanva/character-v001.json"
+  ],
+  "character_bible_bindings": {
+    "d080-krishna-dwaraka": "art/bible/characters/d080-krishna-dwaraka/character-v001.json",
+    "d080-balarama": "art/bible/characters/d080-balarama/character-v001.json",
+    "d080-satrajit": "art/bible/characters/d080-satrajit/character-v001.json",
+    "d080-satyabhama": "art/bible/characters/d080-satyabhama/character-v001.json",
+    "d080-prasena": "art/bible/characters/d080-prasena/character-v001.json",
+    "d080-lion": "art/bible/characters/d080-lion/character-v001.json",
+    "d080-jambavan-cub": "art/bible/characters/d080-jambavan-cub/character-v001.json",
+    "d080-shatadhanva": "art/bible/characters/d080-shatadhanva/character-v001.json",
+    "d080-duryodhana": "art/bible/characters/d080-duryodhana/character-v001.json",
+    "d080-kritavarma": "art/bible/characters/d080-kritavarma/character-v001.json",
+    "d080-search-party": "art/bible/characters/d080-search-party/character-v001.json"
+  },
+  "stanzas": [
+    {
+      "n": 1,
+      "concept_id": "d080-s001",
+      "characters": [
+        "d080-krishna-dwaraka",
+        "d080-satrajit"
+      ],
+      "reference_paths": [
+        "artifacts/d080/references/shared/d049-s009-candidate-v009.png",
+        "intake/D080/001.jpg",
+        "artifacts/d080/references/shared/d001-s004-master.png",
+        "artifacts/d080/references/shared/d001-s008-master.png",
+        "artifacts/d080/references/shared/d066-s002-candidate-v004.png"
+      ],
+      "reference_guidance": "Use intake/D080/001.jpg only for story and cast context; do not copy its styling, lettering, watermark, composition, or framing. The first input is the captain-required warm-brown skin reference. D001 S004/S008 are the matte series rendering anchors. Adult Dwaraka Krishna follows the bound D080 adult contract, not the Vraja-youth image’s age, costume, crown or pose.",
+      "caption_anchor": "content/sources/d080/photo-captions.txt#1",
+      "reference_alignment": "The caption’s speculation that Krishna sought the jewel as a marriage strategy is explicitly an interpretation, not stated as fact by the Sanskrit. The photo depicts the request and matches the stanza’s core action.",
+      "alt": "Krishna asks Satrajit for the radiant Syamantaka jewel.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Show Krishna requesting the jewel from Satrajit in a Dwaraka palace courtyard; the jewel is visible between them, but Satrajit still holds it. Satyabhama’s affection is acknowledged in the canonical verse, but she need not appear.",
+          "Use the canonical Sanskrit as the narrative authority when the caption or photo omits or interprets an event. Keep every figure anatomically distinct; one face, two attached arms, two legs, and visible five-digit hands/feet when discernible.",
+          "Warm-brown human skin should read visibly brown; skin-only median R-B target 110–130, never above about 145 or orange/copper reading. Adult Krishna deep indigo-blue with B-R at least 40; bare forehead or small U-shaped namam only.",
+          "Full-bleed matte mural with dark drawn contours, opaque mineral fields, earthy ochre, deep maroon, warm cream and muted foliage green. No light rays or beams, gloss, metallic reflections, text, signature, logo, watermark, or border."
+        ],
+        "composition": "A calm, clear two-figure conversation with the small jewel as the focal object.",
+        "tone": "Clear devotional storytelling, controlled visual density, warm mineral palette and legible faces/hands.",
+        "avoid": [
+          "No accidental duplicates, fused bodies, malformed faces, extra or missing limbs, incorrect digits, detached props, photorealism, cinematic lighting, readable words or frame border."
+        ]
+      },
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose a purpose-built full-bleed 16:9 landscape. Keep every face, hand, foot, jewel and story cue inside safe margins; do not crop another orientation."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 2,
+      "concept_id": "d080-s002",
+      "characters": [
+        "d080-prasena",
+        "d080-lion",
+        "d031-jambavan",
+        "d080-jambavan-cub"
+      ],
+      "reference_paths": [
+        "artifacts/d080/references/shared/d049-s009-candidate-v009.png",
+        "intake/D080/002.jpg",
+        "artifacts/d080/references/shared/d001-s004-master.png",
+        "artifacts/d080/references/shared/d001-s008-master.png"
+      ],
+      "reference_guidance": "Use intake/D080/002.jpg only for story and cast context; do not copy its styling, lettering, watermark, composition, or framing. The first input is the captain-required warm-brown skin reference. D001 S004/S008 are the matte series rendering anchors. Adult Dwaraka Krishna follows the bound D080 adult contract, not the Vraja-youth image’s age, costume, crown or pose.",
+      "caption_anchor": "content/sources/d080/photo-captions.txt#2",
+      "reference_alignment": "The caption and Sanskrit agree on the chain of ownership, though the photo is a comic page with readable lettering; text is ignored as visual design. Jambavan is rendered bear-like, not as a monkey or human.",
+      "alt": "The Syamantaka passes from Prasena, to a lion, to Jambavan and his cub.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Show Jambavan, the ancient bear-king, passing the Syamantaka to one bear cub at the cave mouth. His D031 identity/anatomy contract is reused; its small-distant placement applies only to D031 and not this D080 story action.",
+          "Use the canonical Sanskrit as the narrative authority when the caption or photo omits or interprets an event. Keep every figure anatomically distinct; one face, two attached arms, two legs, and visible five-digit hands/feet when discernible.",
+          "Warm-brown human skin should read visibly brown; skin-only median R-B target 110–130, never above about 145 or orange/copper reading. Adult Krishna deep indigo-blue with B-R at least 40; bare forehead or small U-shaped namam only.",
+          "Full-bleed matte mural with dark drawn contours, opaque mineral fields, earthy ochre, deep maroon, warm cream and muted foliage green. No light rays or beams, gloss, metallic reflections, text, signature, logo, watermark, or border."
+        ],
+        "composition": "A compact cave-mouth scene: keep the readable jewel handoff between Jambavan and the cub in the foreground; Prasena and the subdued lion are separate, respectful clues to the earlier path, not graphic remains.",
+        "tone": "Clear devotional storytelling, controlled visual density, warm mineral palette and legible faces/hands.",
+        "avoid": [
+          "No accidental duplicates, fused bodies, malformed faces, extra or missing limbs, incorrect digits, detached props, photorealism, cinematic lighting, readable words or frame border."
+        ]
+      },
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose a purpose-built full-bleed 16:9 landscape. Keep every face, hand, foot, jewel and story cue inside safe margins; do not crop another orientation."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 3,
+      "concept_id": "d080-s003",
+      "characters": [
+        "d080-krishna-dwaraka",
+        "d080-prasena",
+        "d080-lion",
+        "d080-search-party"
+      ],
+      "reference_paths": [
+        "artifacts/d080/references/shared/d049-s009-candidate-v009.png",
+        "intake/D080/003.jpg",
+        "artifacts/d080/references/shared/d001-s004-master.png",
+        "artifacts/d080/references/shared/d001-s008-master.png",
+        "artifacts/d080/references/shared/d066-s002-candidate-v004.png"
+      ],
+      "reference_guidance": "Use intake/D080/003.jpg only for story and cast context; do not copy its styling, lettering, watermark, composition, or framing. The first input is the captain-required warm-brown skin reference. D001 S004/S008 are the matte series rendering anchors. Adult Dwaraka Krishna follows the bound D080 adult contract, not the Vraja-youth image’s age, costume, crown or pose.",
+      "caption_anchor": "content/sources/d080/photo-captions.txt#3",
+      "reference_alignment": "Caption #3’s public accusation and moral aside are narration, while the canonical verse chiefly shows Krishna searching, finding Prasena and entering the cave. Photo depicts the discovery but its exact period/style differs.",
+      "alt": "Krishna follows the evidence and finds Prasena and the lion dead before entering Jambavan’s cave.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Show adult Krishna with a small search party at the edge of a forest clearing, finding the fallen hunter and lion and following tracks toward a dark cave. Avoid gore and accusation text.",
+          "Use the canonical Sanskrit as the narrative authority when the caption or photo omits or interprets an event. Keep every figure anatomically distinct; one face, two attached arms, two legs, and visible five-digit hands/feet when discernible.",
+          "Warm-brown human skin should read visibly brown; skin-only median R-B target 110–130, never above about 145 or orange/copper reading. Adult Krishna deep indigo-blue with B-R at least 40; bare forehead or small U-shaped namam only.",
+          "Full-bleed matte mural with dark drawn contours, opaque mineral fields, earthy ochre, deep maroon, warm cream and muted foliage green. No light rays or beams, gloss, metallic reflections, text, signature, logo, watermark, or border.",
+          "The three adult Yadava search companions are distinct, warm-brown and anatomically complete; one crouches by the tracks while two stand behind Krishna."
+        ],
+        "composition": "Wide wooded clearing with Krishna and companions on one side, two distinct fallen bodies in the foreground, and the cave opening as a directional focal point.",
+        "tone": "Clear devotional storytelling, controlled visual density, warm mineral palette and legible faces/hands.",
+        "avoid": [
+          "No accidental duplicates, fused bodies, malformed faces, extra or missing limbs, incorrect digits, detached props, photorealism, cinematic lighting, readable words or frame border."
+        ]
+      },
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose a purpose-built full-bleed 16:9 landscape. Keep every face, hand, foot, jewel and story cue inside safe margins; do not crop another orientation."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 4,
+      "concept_id": "d080-s004",
+      "characters": [
+        "d080-krishna-dwaraka",
+        "d031-jambavan"
+      ],
+      "reference_paths": [
+        "artifacts/d080/references/shared/d049-s009-candidate-v009.png",
+        "intake/D080/004.jpg",
+        "artifacts/d080/references/shared/d001-s004-master.png",
+        "artifacts/d080/references/shared/d001-s008-master.png",
+        "artifacts/d080/references/shared/d066-s002-candidate-v004.png"
+      ],
+      "reference_guidance": "Use intake/D080/004.jpg only for story and cast context; do not copy its styling, lettering, watermark, composition, or framing. The first input is the captain-required warm-brown skin reference. D001 S004/S008 are the matte series rendering anchors. Adult Dwaraka Krishna follows the bound D080 adult contract, not the Vraja-youth image’s age, costume, crown or pose. Reuse the bear-like identity and anatomy in d031-jambavan; its small-distant placement is scoped to D031 and does not govern this D080 wrestling scene.",
+      "caption_anchor": "content/sources/d080/photo-captions.txt#4",
+      "reference_alignment": "The caption’s twenty-one days and recognition explain the verse; photo matches the fight but uses glossy cinematic rendering and a large light-beam effect that must not be copied.",
+      "alt": "Krishna and Jambavan wrestle for many days until Jambavan recognizes him.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Show one respectful, non-graphic wrestling moment with Krishna and the ancient bear-king Jambavan using ordinary two-arm anatomy. The D031 identity/anatomy rules apply; its small-distant scale is scoped to D031, not D080. Their expressions and clasped forearms suggest a long struggle ending in recognition; no weapons or light effects.",
+          "Use the canonical Sanskrit as the narrative authority when the caption or photo omits or interprets an event. Keep every figure anatomically distinct; one face, two attached arms, two legs, and visible five-digit hands/feet when discernible.",
+          "Warm-brown human skin should read visibly brown; skin-only median R-B target 110–130, never above about 145 or orange/copper reading. Adult Krishna deep indigo-blue with B-R at least 40; bare forehead or small U-shaped namam only.",
+          "Full-bleed matte mural with dark drawn contours, opaque mineral fields, earthy ochre, deep maroon, warm cream and muted foliage green. No light rays or beams, gloss, metallic reflections, text, signature, logo, watermark, or border."
+        ],
+        "composition": "Two full figures in a strong horizontal wrestling composition at the cave interior; faces and hands large and separate enough to inspect.",
+        "tone": "Clear devotional storytelling, controlled visual density, warm mineral palette and legible faces/hands.",
+        "avoid": [
+          "No accidental duplicates, fused bodies, malformed faces, extra or missing limbs, incorrect digits, detached props, photorealism, cinematic lighting, readable words or frame border."
+        ]
+      },
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose a purpose-built full-bleed 16:9 landscape. Keep every face, hand, foot, jewel and story cue inside safe margins; do not crop another orientation."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 5,
+      "concept_id": "d080-s005",
+      "characters": [
+        "d080-krishna-dwaraka",
+        "d031-jambavan",
+        "d080-satyabhama",
+        "d080-satrajit"
+      ],
+      "reference_paths": [
+        "artifacts/d080/references/shared/d049-s009-candidate-v009.png",
+        "intake/D080/005.jpg",
+        "artifacts/d080/references/shared/d001-s004-master.png",
+        "artifacts/d080/references/shared/d001-s008-master.png",
+        "artifacts/d080/references/shared/d066-s002-candidate-v004.png"
+      ],
+      "reference_guidance": "Use intake/D080/005.jpg only for story and cast context; do not copy its styling, lettering, watermark, composition, or framing. The first input is the captain-required warm-brown skin reference. D001 S004/S008 are the matte series rendering anchors. Adult Dwaraka Krishna follows the bound D080 adult contract, not the Vraja-youth image’s age, costume, crown or pose.",
+      "caption_anchor": "content/sources/d080/photo-captions.txt#5",
+      "reference_alignment": "Caption #5 contains both the cave gift and palace return; the image shows the jewel, Krishna, Jambavan and his daughter but omits Satrajit’s receipt. The candidate will prioritize the full canonical sequence’s return.",
+      "alt": "Krishna accepts Jambavan’s daughter and the jewel, then returns the jewel to Satrajit.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Depict Krishna returning the Syamantaka to Satrajit at the palace, with Jambavan and his adult daughter Satyabhama present as witnesses to the reconciliation. The jewel is prominent; no wedding ceremony is implied.",
+          "Use the canonical Sanskrit as the narrative authority when the caption or photo omits or interprets an event. Keep every figure anatomically distinct; one face, two attached arms, two legs, and visible five-digit hands/feet when discernible.",
+          "Warm-brown human skin should read visibly brown; skin-only median R-B target 110–130, never above about 145 or orange/copper reading. Adult Krishna deep indigo-blue with B-R at least 40; bare forehead or small U-shaped namam only.",
+          "Full-bleed matte mural with dark drawn contours, opaque mineral fields, earthy ochre, deep maroon, warm cream and muted foliage green. No light rays or beams, gloss, metallic reflections, text, signature, logo, watermark, or border."
+        ],
+        "composition": "Foreground exchange between Krishna and Satrajit, with Jambavan and Satyabhama distinct behind them; restrained palace architecture.",
+        "tone": "Clear devotional storytelling, controlled visual density, warm mineral palette and legible faces/hands.",
+        "avoid": [
+          "No accidental duplicates, fused bodies, malformed faces, extra or missing limbs, incorrect digits, detached props, photorealism, cinematic lighting, readable words or frame border."
+        ]
+      },
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose a purpose-built full-bleed 16:9 landscape. Keep every face, hand, foot, jewel and story cue inside safe margins; do not crop another orientation."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 6,
+      "concept_id": "d080-s006",
+      "characters": [
+        "d080-krishna-dwaraka",
+        "d080-satyabhama",
+        "d080-satrajit"
+      ],
+      "reference_paths": [
+        "artifacts/d080/references/shared/d049-s009-candidate-v009.png",
+        "intake/D080/006.jpg",
+        "artifacts/d080/references/shared/d001-s004-master.png",
+        "artifacts/d080/references/shared/d001-s008-master.png",
+        "artifacts/d080/references/shared/d066-s002-candidate-v004.png"
+      ],
+      "reference_guidance": "Use intake/D080/006.jpg only for story and cast context; do not copy its styling, lettering, watermark, composition, or framing. The first input is the captain-required warm-brown skin reference. D001 S004/S008 are the matte series rendering anchors. Adult Dwaraka Krishna follows the bound D080 adult contract, not the Vraja-youth image’s age, costume, crown or pose.",
+      "caption_anchor": "content/sources/d080/photo-captions.txt#6",
+      "reference_alignment": "The caption closely follows the verse, but its word “marriage” is not made into an on-page ritual; stanza 6’s jewel return is preserved.",
+      "alt": "Satrajit offers Satyabhama and the jewel to Krishna; Krishna rejoices in Satyabhama and returns the jewel.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Show Satrajit humbly presenting Satyabhama and the jewel, while Krishna welcomes Satyabhama and places the jewel back in Satrajit’s keeping. Keep the adults dignified and non-erotic.",
+          "Use the canonical Sanskrit as the narrative authority when the caption or photo omits or interprets an event. Keep every figure anatomically distinct; one face, two attached arms, two legs, and visible five-digit hands/feet when discernible.",
+          "Warm-brown human skin should read visibly brown; skin-only median R-B target 110–130, never above about 145 or orange/copper reading. Adult Krishna deep indigo-blue with B-R at least 40; bare forehead or small U-shaped namam only.",
+          "Full-bleed matte mural with dark drawn contours, opaque mineral fields, earthy ochre, deep maroon, warm cream and muted foliage green. No light rays or beams, gloss, metallic reflections, text, signature, logo, watermark, or border."
+        ],
+        "composition": "Three-person palace exchange, jewel centered between Satrajit and Krishna, Satyabhama clearly distinct and fully clothed.",
+        "tone": "Clear devotional storytelling, controlled visual density, warm mineral palette and legible faces/hands.",
+        "avoid": [
+          "No accidental duplicates, fused bodies, malformed faces, extra or missing limbs, incorrect digits, detached props, photorealism, cinematic lighting, readable words or frame border."
+        ]
+      },
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose a purpose-built full-bleed 16:9 landscape. Keep every face, hand, foot, jewel and story cue inside safe margins; do not crop another orientation."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 7,
+      "concept_id": "d080-s007",
+      "characters": [
+        "d080-krishna-dwaraka",
+        "d080-satyabhama",
+        "d080-satrajit",
+        "d080-shatadhanva"
+      ],
+      "reference_paths": [
+        "artifacts/d080/references/shared/d049-s009-candidate-v009.png",
+        "intake/D080/007.jpg",
+        "artifacts/d080/references/shared/d001-s004-master.png",
+        "artifacts/d080/references/shared/d001-s008-master.png",
+        "artifacts/d080/references/shared/d066-s002-candidate-v004.png"
+      ],
+      "reference_guidance": "Use intake/D080/007.jpg only for story and cast context; do not copy its styling, lettering, watermark, composition, or framing. The first input is the captain-required warm-brown skin reference. D001 S004/S008 are the matte series rendering anchors. Adult Dwaraka Krishna follows the bound D080 adult contract, not the Vraja-youth image’s age, costume, crown or pose.",
+      "caption_anchor": "content/sources/d080/photo-captions.txt#7",
+      "reference_alignment": "The caption covers all canonical beats, but source photo #7 shows only Krishna and Satyabhama. The omission is recorded; the plan includes the murder and theft without graphic detail.",
+      "alt": "Krishna leaves for the Kurus; Shatadhanva kills Satrajit and steals the jewel after Akrura and Kritavarma prompt him.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Use a narrative diptych within one landscape: at left Krishna departs with Satyabhama after hearing news from the Kurus; at right Shatadhanva takes the jewel from Satrajit’s fallen but uninjured-looking body. No second Krishna, no gore, no visible uncontracted instigators.",
+          "Use the canonical Sanskrit as the narrative authority when the caption or photo omits or interprets an event. Keep every figure anatomically distinct; one face, two attached arms, two legs, and visible five-digit hands/feet when discernible.",
+          "Warm-brown human skin should read visibly brown; skin-only median R-B target 110–130, never above about 145 or orange/copper reading. Adult Krishna deep indigo-blue with B-R at least 40; bare forehead or small U-shaped namam only.",
+          "Full-bleed matte mural with dark drawn contours, opaque mineral fields, earthy ochre, deep maroon, warm cream and muted foliage green. No light rays or beams, gloss, metallic reflections, text, signature, logo, watermark, or border."
+        ],
+        "composition": "A single horizontal composition with a clear division of the departure and theft beats, connected by a shared palace path and jewel motif.",
+        "tone": "Clear devotional storytelling, controlled visual density, warm mineral palette and legible faces/hands.",
+        "avoid": [
+          "No accidental duplicates, fused bodies, malformed faces, extra or missing limbs, incorrect digits, detached props, photorealism, cinematic lighting, readable words or frame border."
+        ]
+      },
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose a purpose-built full-bleed 16:9 landscape. Keep every face, hand, foot, jewel and story cue inside safe margins; do not crop another orientation."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 8,
+      "concept_id": "d080-s008",
+      "characters": [
+        "d080-krishna-dwaraka",
+        "d080-satyabhama",
+        "d080-balarama",
+        "d080-duryodhana"
+      ],
+      "reference_paths": [
+        "artifacts/d080/references/shared/d049-s009-candidate-v009.png",
+        "intake/D080/008.jpg",
+        "artifacts/d080/references/shared/d001-s004-master.png",
+        "artifacts/d080/references/shared/d001-s008-master.png",
+        "artifacts/d080/references/shared/d066-s002-candidate-v004.png"
+      ],
+      "reference_guidance": "Use intake/D080/008.jpg only for story and cast context; do not copy its styling, lettering, watermark, composition, or framing. The first input is the captain-required warm-brown skin reference. D001 S004/S008 are the matte series rendering anchors. Adult Dwaraka Krishna follows the bound D080 adult contract, not the Vraja-youth image’s age, costume, crown or pose.",
+      "caption_anchor": "content/sources/d080/photo-captions.txt#8",
+      "reference_alignment": "The caption agrees with both canonical episodes. The supplied photo is already a modern composite mural, with bright gradients and a watermarked setting; only its two-part narrative is followed.",
+      "alt": "Krishna comforts Satyabhama after Shatadhanva’s death; Balarama trains Duryodhana with the mace at Mithila.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Create two distinct landscape vignettes: Krishna receives grieving Satyabhama in Hastinapura after defeating Shatadhanva; in the larger foreground Balarama teaches Duryodhana to wield a mace in Mithila. Avoid depicting a strike or injury.",
+          "Use the canonical Sanskrit as the narrative authority when the caption or photo omits or interprets an event. Keep every figure anatomically distinct; one face, two attached arms, two legs, and visible five-digit hands/feet when discernible.",
+          "Warm-brown human skin should read visibly brown; skin-only median R-B target 110–130, never above about 145 or orange/copper reading. Adult Krishna deep indigo-blue with B-R at least 40; bare forehead or small U-shaped namam only.",
+          "Full-bleed matte mural with dark drawn contours, opaque mineral fields, earthy ochre, deep maroon, warm cream and muted foliage green. No light rays or beams, gloss, metallic reflections, text, signature, logo, watermark, or border."
+        ],
+        "composition": "Mithila training is the principal foreground action; a small architectural inset shows Krishna and Satyabhama in grief and consolation. Each adult has distinct face and ordinary anatomy.",
+        "tone": "Clear devotional storytelling, controlled visual density, warm mineral palette and legible faces/hands.",
+        "avoid": [
+          "No accidental duplicates, fused bodies, malformed faces, extra or missing limbs, incorrect digits, detached props, photorealism, cinematic lighting, readable words or frame border."
+        ]
+      },
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose a purpose-built full-bleed 16:9 landscape. Keep every face, hand, foot, jewel and story cue inside safe margins; do not crop another orientation."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 9,
+      "concept_id": "d080-s009",
+      "characters": [
+        "d080-krishna-dwaraka",
+        "d072-akrura"
+      ],
+      "reference_paths": [
+        "artifacts/d080/references/shared/d049-s009-candidate-v009.png",
+        "intake/D080/009.jpg",
+        "artifacts/d080/references/shared/d001-s004-master.png",
+        "artifacts/d080/references/shared/d001-s008-master.png",
+        "artifacts/d080/references/shared/d066-s002-candidate-v004.png"
+      ],
+      "reference_guidance": "Use intake/D080/009.jpg only for story and cast context; do not copy its styling, lettering, watermark, composition, or framing. The first input is the captain-required warm-brown skin reference. D001 S004/S008 are the matte series rendering anchors. Adult Dwaraka Krishna follows the bound D080 adult contract, not the Vraja-youth image’s age, costume, crown or pose.",
+      "caption_anchor": "content/sources/d080/photo-captions.txt#9",
+      "reference_alignment": "The caption’s motive for Akrura’s role is explanatory; Sanskrit says events arose by Krishna’s will and that Krishna lets Akrura keep the jewel for prosperity. Photo’s separated giant hand/jewel is not copied.",
+      "alt": "Krishna chooses not to reclaim the jewel from Akrura, allowing it to bring him prosperity.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Show Krishna in a quiet assembly gently leaving the Syamantaka in Akrura’s care. Akrura is a mature, warm-brown devotee, humble and visibly distinct; Krishna’s gesture is blessing, not accusation.",
+          "Use the canonical Sanskrit as the narrative authority when the caption or photo omits or interprets an event. Keep every figure anatomically distinct; one face, two attached arms, two legs, and visible five-digit hands/feet when discernible.",
+          "Warm-brown human skin should read visibly brown; skin-only median R-B target 110–130, never above about 145 or orange/copper reading. Adult Krishna deep indigo-blue with B-R at least 40; bare forehead or small U-shaped namam only.",
+          "Full-bleed matte mural with dark drawn contours, opaque mineral fields, earthy ochre, deep maroon, warm cream and muted foliage green. No light rays or beams, gloss, metallic reflections, text, signature, logo, watermark, or border."
+        ],
+        "composition": "Restrained two-figure exchange with the jewel clearly remaining with Akrura; simple assembly hall, no crowd needed.",
+        "tone": "Clear devotional storytelling, controlled visual density, warm mineral palette and legible faces/hands.",
+        "avoid": [
+          "No accidental duplicates, fused bodies, malformed faces, extra or missing limbs, incorrect digits, detached props, photorealism, cinematic lighting, readable words or frame border."
+        ]
+      },
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose a purpose-built full-bleed 16:9 landscape. Keep every face, hand, foot, jewel and story cue inside safe margins; do not crop another orientation."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 10,
+      "concept_id": "d080-s010",
+      "characters": [
+        "d080-krishna-dwaraka",
+        "d072-akrura"
+      ],
+      "reference_paths": [
+        "artifacts/d080/references/shared/d049-s009-candidate-v009.png",
+        "intake/D080/010.jpg",
+        "artifacts/d080/references/shared/d001-s004-master.png",
+        "artifacts/d080/references/shared/d001-s008-master.png",
+        "artifacts/d080/references/shared/d066-s002-candidate-v004.png"
+      ],
+      "reference_guidance": "Use intake/D080/010.jpg only for story and cast context; do not copy its styling, lettering, watermark, composition, or framing. The first input is the captain-required warm-brown skin reference. D001 S004/S008 are the matte series rendering anchors. Adult Dwaraka Krishna follows the bound D080 adult contract, not the Vraja-youth image’s age, costume, crown or pose.",
+      "caption_anchor": "content/sources/d080/photo-captions.txt#10",
+      "reference_alignment": "Caption #10 paraphrases the verse’s humility and pride; photo is a small devotional exchange, retained as scene context.",
+      "alt": "Akrura’s pride is quieted by Krishna’s generous trust.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Show Akrura lowering his gaze in humility while Krishna stands calmly beside the jewel entrusted to him. No explicit guilt scene or accusation is shown; convey a change in Akrura’s self-regard through posture.",
+          "Use the canonical Sanskrit as the narrative authority when the caption or photo omits or interprets an event. Keep every figure anatomically distinct; one face, two attached arms, two legs, and visible five-digit hands/feet when discernible.",
+          "Warm-brown human skin should read visibly brown; skin-only median R-B target 110–130, never above about 145 or orange/copper reading. Adult Krishna deep indigo-blue with B-R at least 40; bare forehead or small U-shaped namam only.",
+          "Full-bleed matte mural with dark drawn contours, opaque mineral fields, earthy ochre, deep maroon, warm cream and muted foliage green. No light rays or beams, gloss, metallic reflections, text, signature, logo, watermark, or border."
+        ],
+        "composition": "A close but complete two-figure devotional scene, hands and faces visible, jewel between them.",
+        "tone": "Clear devotional storytelling, controlled visual density, warm mineral palette and legible faces/hands.",
+        "avoid": [
+          "No accidental duplicates, fused bodies, malformed faces, extra or missing limbs, incorrect digits, detached props, photorealism, cinematic lighting, readable words or frame border."
+        ]
+      },
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose a purpose-built full-bleed 16:9 landscape. Keep every face, hand, foot, jewel and story cue inside safe margins; do not crop another orientation."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 11,
+      "concept_id": "d080-s011",
+      "characters": [
+        "d080-krishna-dwaraka",
+        "d080-balarama",
+        "d072-akrura",
+        "d080-kritavarma",
+        "d080-satyabhama"
+      ],
+      "reference_paths": [
+        "artifacts/d080/references/shared/d049-s009-candidate-v009.png",
+        "intake/D080/011.jpg",
+        "artifacts/d080/references/shared/d001-s004-master.png",
+        "artifacts/d080/references/shared/d001-s008-master.png",
+        "artifacts/d080/references/shared/d066-s002-candidate-v004.png"
+      ],
+      "reference_guidance": "Use intake/D080/011.jpg only for story and cast context; do not copy its styling, lettering, watermark, composition, or framing. The first input is the captain-required warm-brown skin reference. D001 S004/S008 are the matte series rendering anchors. Adult Dwaraka Krishna follows the bound D080 adult contract, not the Vraja-youth image’s age, costume, crown or pose.",
+      "caption_anchor": "content/sources/d080/photo-captions.txt#11",
+      "reference_alignment": "The caption includes Balarama and others and closes with Bhattathiri’s prayer; the verse names Akrura/Kritavarma, jewel, Satyabhama, and a prayer for protection. Bhattathiri’s devotional conclusion is not rendered as an extra character.",
+      "alt": "Krishna recalls Akrura and Kritavarma, reveals the jewel before Balarama and others, and entrusts it again to Akrura.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Show one calm Dwaraka assembly: Akrura and Kritavarma have returned; Krishna reveals the Syamantaka before Balarama and Satyabhama and leaves it with Akrura. Treat the final prayer as a devotional blessing, not a sensual scene.",
+          "Use the canonical Sanskrit as the narrative authority when the caption or photo omits or interprets an event. Keep every figure anatomically distinct; one face, two attached arms, two legs, and visible five-digit hands/feet when discernible.",
+          "Warm-brown human skin should read visibly brown; skin-only median R-B target 110–130, never above about 145 or orange/copper reading. Adult Krishna deep indigo-blue with B-R at least 40; bare forehead or small U-shaped namam only.",
+          "Full-bleed matte mural with dark drawn contours, opaque mineral fields, earthy ochre, deep maroon, warm cream and muted foliage green. No light rays or beams, gloss, metallic reflections, text, signature, logo, watermark, or border."
+        ],
+        "composition": "The jewel and Krishna’s open but countable hand lead the action; Akrura receives it, with Kritavarma, Balarama and Satyabhama forming a small distinct audience.",
+        "tone": "Clear devotional storytelling, controlled visual density, warm mineral palette and legible faces/hands.",
+        "avoid": [
+          "No accidental duplicates, fused bodies, malformed faces, extra or missing limbs, incorrect digits, detached props, photorealism, cinematic lighting, readable words or frame border."
+        ]
+      },
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Compose a purpose-built full-bleed 16:9 landscape. Keep every face, hand, foot, jewel and story cue inside safe margins; do not crop another orientation."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    }
+  ]
+}
