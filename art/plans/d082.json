@@ -1,0 +1,622 @@
+{
+  "schema_version": 1,
+  "daskam_id": 82,
+  "slug": "d082",
+  "title": "Bāṇāsurayuddhaṃ tathā Nṛgaśāpamokṣam",
+  "review_status": "needs-review",
+  "source": {
+    "canonical": "content/sources/d082/source.json",
+    "reference_map": "content/sources/d082/reference-map.json",
+    "facebook_captions": "intake/D082/photo-captions.txt",
+    "mapping_rule": "Map each numbered photo to its own #N caption and canonical stanza N; retain landed caption commentary verbatim. Use no image without a numbered mapping unless its scene genuinely fits a stanza with no mapped photo.",
+    "reference_map_sha256": "ca55420428aea845868c110294a711e0213dcd79ee684fc348ab30d47ca338c2"
+  },
+  "series_bible_ref": "art/bible/series-amendment-v001.json",
+  "continuity": {
+    "anchor_character": "d078-krishna-dwaraka",
+    "recurring_characters": [
+      "d078-krishna-dwaraka",
+      "d082-bana",
+      "d082-usha",
+      "d082-aniruddha",
+      "shiva"
+    ],
+    "locations": [
+      "Dvārakā",
+      "Uṣā’s chamber at Śoṇitapura",
+      "Śoṇitapura city and battlefield",
+      "Dvāra garden"
+    ],
+    "narrative_arc": "The Dvārakā family story turns to Uṣā’s dream and Aniruddha’s arrival, the siege and battle at Śoṇitapura, Krishna’s sparing of Bāṇa, then the release of King Nṛga.",
+    "rendering_references": [
+      "artifacts/d001/s004/landscape/master.png",
+      "artifacts/d001/s008/landscape/master.png"
+    ],
+    "palette_arc": "Flat matte mineral colors: warm cream, ochre, deep maroon, muted olive, dark contour brown, deep indigo-blue Krishna and blue-grey Shiva. Skin remains warm brown; no metallic shine, gloss, light beams, rays, shafts, outer borders or text.",
+    "reference_mapping_policy": "The landed reference map assigns each source photo 001.jpg–010.jpg to its own caption #1–#10 and canonical stanza 1–10. All ten stanzas have a direct photo; no second photos or nostanza images are listed. Photo 004 visually shows an embracing couple rather than the #4 captioned binding/siege event; retain the mapping and follow the Sanskrit. Photo 009 contains visible text and a watermark; neither is to be reproduced.",
+    "mapping_audit": {
+      "canonical_stanza_count": 10,
+      "direct_numbered_photos": 10,
+      "captioned_stanza_gaps": [],
+      "second_pictures": [],
+      "caption_number_mismatches": [],
+      "photo_verse_visual_discrepancies": [
+        {
+          "stanza": 4,
+          "photo": "intake/D082/004.jpg",
+          "note": "The image appears to show an embracing couple; it does not visually show Aniruddha bound or the siege described by the #4 caption and Sanskrit. The numbered mapping is retained."
+        },
+        {
+          "stanza": 9,
+          "photo": "intake/D082/009.jpg",
+          "note": "The battle subject is relevant, but its readable lettering and watermark are not reusable image content."
+        }
+      ],
+      "unmapped_photos": []
+    },
+    "generation_reference_policy": "Use at most five ordered images per native ImageGen call: the exact D049 S009 warm-brown anchor first, this stanza’s own caption-mapped D082 photo second, then D001 S004 and S008 as matte-style anchors. No Vrindavan-youth identity references apply; Dwaraka Krishna follows the bound adult contract."
+  },
+  "character_bible_refs": [
+    "art/bible/characters/balarama/character-v002.json",
+    "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+    "art/bible/characters/d082-aniruddha/character-v001.json",
+    "art/bible/characters/d082-bana/character-v001.json",
+    "art/bible/characters/d082-chitralekha/character-v001.json",
+    "art/bible/characters/d082-jvaras/character-v001.json",
+    "art/bible/characters/d082-kumbhanda/character-v001.json",
+    "art/bible/characters/d082-nrga/character-v001.json",
+    "art/bible/characters/d082-pradyumna/character-v001.json",
+    "art/bible/characters/d082-satyaki/character-v001.json",
+    "art/bible/characters/d082-skanda/character-v001.json",
+    "art/bible/characters/d082-usha/character-v001.json",
+    "art/bible/characters/rukmi/character-v001.json",
+    "art/bible/characters/shiva/character.json",
+    "art/bible/characters/yadavas/character-v001.json"
+  ],
+  "character_bible_bindings": {
+    "d078-krishna-dwaraka": "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+    "balarama": "art/bible/characters/balarama/character-v002.json",
+    "rukmi": "art/bible/characters/rukmi/character-v001.json",
+    "yadavas": "art/bible/characters/yadavas/character-v001.json",
+    "d082-bana": "art/bible/characters/d082-bana/character-v001.json",
+    "d082-usha": "art/bible/characters/d082-usha/character-v001.json",
+    "d082-aniruddha": "art/bible/characters/d082-aniruddha/character-v001.json",
+    "d082-chitralekha": "art/bible/characters/d082-chitralekha/character-v001.json",
+    "d082-pradyumna": "art/bible/characters/d082-pradyumna/character-v001.json",
+    "d082-satyaki": "art/bible/characters/d082-satyaki/character-v001.json",
+    "d082-skanda": "art/bible/characters/d082-skanda/character-v001.json",
+    "d082-kumbhanda": "art/bible/characters/d082-kumbhanda/character-v001.json",
+    "d082-jvaras": "art/bible/characters/d082-jvaras/character-v001.json",
+    "d082-nrga": "art/bible/characters/d082-nrga/character-v001.json"
+  },
+  "stanzas": [
+    {
+      "n": 1,
+      "concept_id": "d082-s001",
+      "characters": [
+        "balarama",
+        "rukmi",
+        "yadavas"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D082/001.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Ordered native ImageGen references: the exact captain warm-brown skin anchor D049 S009 is first; intake/D082/001.jpg is this stanza’s own #1 reference photo; D001 S004 and S008 follow as matte style anchors. Recompose; do not copy the source photo framing. The photograph depicts the dice-game quarrel and is aligned with stanza 1. Keep the canonical event; use the source only for story context.",
+      "caption_anchor": "intake/D082/photo-captions.txt#1",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Balarama and Rukmi quarrel at the dice game during Aniruddha and Rochana’s wedding; the fatal outcome is implied, not shown graphically.",
+          "Render every visible human figure with matte warm-brown skin, targeting skin-only patch median red-minus-blue 110–130 and ensuring that it reads brown, not orange or copper.",
+          "The mapped photo is story context only; canonical Sanskrit controls the scene. Use the traditional matte temple-mural series style."
+        ],
+        "composition": "In a quiet wedding pavilion, an overturned dice board lies between Balarama and Rukmi. Rukmi has fallen beside it; Balarama stands composed, empty-handed, while a few distinct Yādava guests react. Do not add a weapon or Krishna as a second focal figure.",
+        "tone": "Devotional and legible; restrained action, clear connected anatomy, distinct faces and calm mineral color.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative lettering.",
+          "No glossy shading, reflective metallic gold, silk sheen, outer border, cinematic beams, light rays or shafts.",
+          "No extra or missing limbs, malformed fingers or toes, disconnected joints, fused bodies, accidental duplicates, or detached props.",
+          "Warm human skin must read as brown; aim for skin-only patch median red-minus-blue 110–130, never orange or copper. Krishna is deep indigo-blue with skin-only blue-minus-red at least 40."
+        ]
+      },
+      "alt": "Balarama and Rukmi quarrel at the dice game during Aniruddha and Rochana’s wedding; the fatal outcome is implied, not shown graphically.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape review candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape. Do not crop or extend another image; keep faces, hands and key symbols within safe margins."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/balarama/character-v002.json",
+        "art/bible/characters/rukmi/character-v001.json",
+        "art/bible/characters/yadavas/character-v001.json"
+      ]
+    },
+    {
+      "n": 2,
+      "concept_id": "d082-s002",
+      "characters": [
+        "d082-usha",
+        "d082-aniruddha"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D082/002.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Ordered native ImageGen references: the exact captain warm-brown skin anchor D049 S009 is first; intake/D082/002.jpg is this stanza’s own #2 reference photo; D001 S004 and S008 follow as matte style anchors. Recompose; do not copy the source photo framing. Photo 002 follows its #2 caption: Uṣā sees Aniruddha in a dream. Its bright graphic effects are not style guidance.",
+      "caption_anchor": "intake/D082/photo-captions.txt#2",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Uṣā, daughter of Bāṇa, dreams of Aniruddha and wakes yearning for him.",
+          "Render every visible human figure with matte warm-brown skin, targeting skin-only patch median red-minus-blue 110–130 and ensuring that it reads brown, not orange or copper.",
+          "The mapped photo is story context only; canonical Sanskrit controls the scene. Use the traditional matte temple-mural series style."
+        ],
+        "composition": "Uṣā rests in a palace chamber at night, eyes closed, while a single soft dream image of Aniruddha appears in a carved wall panel above her; make the image read as a dream, not a second physical person. No halo, rays or text.",
+        "tone": "Devotional and legible; restrained action, clear connected anatomy, distinct faces and calm mineral color.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative lettering.",
+          "No glossy shading, reflective metallic gold, silk sheen, outer border, cinematic beams, light rays or shafts.",
+          "No extra or missing limbs, malformed fingers or toes, disconnected joints, fused bodies, accidental duplicates, or detached props.",
+          "Warm human skin must read as brown; aim for skin-only patch median red-minus-blue 110–130, never orange or copper. Krishna is deep indigo-blue with skin-only blue-minus-red at least 40."
+        ]
+      },
+      "alt": "Uṣā, daughter of Bāṇa, dreams of Aniruddha and wakes yearning for him.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape review candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape. Do not crop or extend another image; keep faces, hands and key symbols within safe margins."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d082-usha/character-v001.json",
+        "art/bible/characters/d082-aniruddha/character-v001.json"
+      ]
+    },
+    {
+      "n": 3,
+      "concept_id": "d082-s003",
+      "characters": [
+        "d082-chitralekha",
+        "d082-usha",
+        "d082-aniruddha"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D082/003.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Ordered native ImageGen references: the exact captain warm-brown skin anchor D049 S009 is first; intake/D082/003.jpg is this stanza’s own #3 reference photo; D001 S004 and S008 follow as matte style anchors. Recompose; do not copy the source photo framing. The split photo 003 shows the portrait-identification episode and Aniruddha in bed. Recompose these linked actions without copying the collage framing.",
+      "caption_anchor": "intake/D082/photo-captions.txt#3",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Citrālekha sketches young men; Uṣā identifies Aniruddha, and her friend carries him from Dvārakā by yogic power at night.",
+          "Render every visible human figure with matte warm-brown skin, targeting skin-only patch median red-minus-blue 110–130 and ensuring that it reads brown, not orange or copper.",
+          "The mapped photo is story context only; canonical Sanskrit controls the scene. Use the traditional matte temple-mural series style."
+        ],
+        "composition": "Show a single unified night scene with exactly three people and ordinary two-arm anatomy. Uṣā points to one simple, non-text portrait of Aniruddha on an open scroll resting on a low table between her and Citrālekha. The single Citrālekha guides one sleeping Aniruddha in a covered sling through the palace passage with one hand; her other hand rests naturally near the table. Do not show Citrālekha or Aniruddha twice. Keep figures separate, hands connected and countable, with no magical beams or duplicate bodies.",
+        "tone": "Devotional and legible; restrained action, clear connected anatomy, distinct faces and calm mineral color.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative lettering.",
+          "No glossy shading, reflective metallic gold, silk sheen, outer border, cinematic beams, light rays or shafts.",
+          "No extra or missing limbs, malformed fingers or toes, disconnected joints, fused bodies, accidental duplicates, or detached props.",
+          "Warm human skin must read as brown; aim for skin-only patch median red-minus-blue 110–130, never orange or copper. Krishna is deep indigo-blue with skin-only blue-minus-red at least 40."
+        ]
+      },
+      "alt": "Citrālekha sketches young men; Uṣā identifies Aniruddha, and her friend carries him from Dvārakā by yogic power at night.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape review candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape. Do not crop or extend another image; keep faces, hands and key symbols within safe margins."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d082-chitralekha/character-v001.json",
+        "art/bible/characters/d082-usha/character-v001.json",
+        "art/bible/characters/d082-aniruddha/character-v001.json"
+      ]
+    },
+    {
+      "n": 4,
+      "concept_id": "d082-s004",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "d082-aniruddha",
+        "d082-usha",
+        "d082-bana",
+        "yadavas"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D082/004.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Ordered native ImageGen references: the exact captain warm-brown skin anchor D049 S009 is first; intake/D082/004.jpg is this stanza’s own #4 reference photo; D001 S004 and S008 follow as matte style anchors. Recompose; do not copy the source photo framing. Photo 004 visibly shows an embracing couple rather than a bound captive or siege. The #4 mapping is retained; canonical stanza and its landed commentary govern the candidate.",
+      "caption_anchor": "intake/D082/photo-captions.txt#4",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "After Bāṇa binds Aniruddha with Uṣā, Nārada reports the event and Krishna leads the Yādavas to besiege Śoṇitapura.",
+          "Render every visible human figure with matte warm-brown skin, targeting skin-only patch median red-minus-blue 110–130 and ensuring that it reads brown, not orange or copper. Krishna is the exception: adult Krishna has deep matte indigo-blue skin, blue-minus-red at least 40, and exactly two attached arms.",
+          "The mapped photo is story context only; canonical Sanskrit controls the scene. Use the traditional matte temple-mural series style."
+        ],
+        "composition": "Show the fortified city gate in the foreground with Aniruddha safely bound by simple ropes and Uṣā beside him; beyond the gate Krishna leads two distinct Yādava standard-bearers toward the city. Bāṇa stands on the wall, one face and two clearly attached arms. Krishna has two arms and deep indigo-blue skin.",
+        "tone": "Devotional and legible; restrained action, clear connected anatomy, distinct faces and calm mineral color.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative lettering.",
+          "No glossy shading, reflective metallic gold, silk sheen, outer border, cinematic beams, light rays or shafts.",
+          "No extra or missing limbs, malformed fingers or toes, disconnected joints, fused bodies, accidental duplicates, or detached props.",
+          "Warm human skin must read as brown; aim for skin-only patch median red-minus-blue 110–130, never orange or copper. Krishna is deep indigo-blue with skin-only blue-minus-red at least 40."
+        ]
+      },
+      "alt": "After Bāṇa binds Aniruddha with Uṣā, Nārada reports the event and Krishna leads the Yādavas to besiege Śoṇitapura.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape review candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape. Do not crop or extend another image; keep faces, hands and key symbols within safe margins."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/d082-aniruddha/character-v001.json",
+        "art/bible/characters/d082-usha/character-v001.json",
+        "art/bible/characters/d082-bana/character-v001.json",
+        "art/bible/characters/yadavas/character-v001.json"
+      ]
+    },
+    {
+      "n": 5,
+      "concept_id": "d082-s005",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "d082-bana",
+        "d082-satyaki",
+        "d082-skanda",
+        "d082-pradyumna",
+        "shiva"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D082/005.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Ordered native ImageGen references: the exact captain warm-brown skin anchor D049 S009 is first; intake/D082/005.jpg is this stanza’s own #5 reference photo; D001 S004 and S008 follow as matte style anchors. Recompose; do not copy the source photo framing. Photo 005 depicts the broad battle. The crowded reference informs the cast and scale only; compose three readable duels in matte mural style.",
+      "caption_anchor": "intake/D082/photo-captions.txt#5",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Shiva and the Bhūta host block the Yādavas; three distinct duels unfold: Bāṇa versus Sātyaki, Skanda versus Pradyumna, and Krishna versus Shiva.",
+          "Render every visible human figure with matte warm-brown skin, targeting skin-only patch median red-minus-blue 110–130 and ensuring that it reads brown, not orange or copper. Krishna is the exception: adult Krishna has deep matte indigo-blue skin, blue-minus-red at least 40, and exactly two attached arms.",
+          "The mapped photo is story context only; canonical Sanskrit controls the scene. Use the traditional matte temple-mural series style.",
+          "Bāṇa has exactly eight clearly attached arms in this image as symbolic shorthand for his thousand-arm boon; every other person has exactly two arms. Shiva has one face and two attached arms."
+        ],
+        "composition": "A broad battlefield divided into three uncluttered, separate pairs: at left Bāṇa versus Sātyaki, with Bāṇa showing exactly eight attached arms as a symbolic shorthand for his thousand-arm boon; at center Skanda versus Pradyumna; at right Krishna versus Shiva. Each figure has one face and clearly attached limbs. Keep the duels respectful and non-graphic.",
+        "tone": "Devotional and legible; restrained action, clear connected anatomy, distinct faces and calm mineral color.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative lettering.",
+          "No glossy shading, reflective metallic gold, silk sheen, outer border, cinematic beams, light rays or shafts.",
+          "No extra or missing limbs, malformed fingers or toes, disconnected joints, fused bodies, accidental duplicates, or detached props.",
+          "Warm human skin must read as brown; aim for skin-only patch median red-minus-blue 110–130, never orange or copper. Krishna is deep indigo-blue with skin-only blue-minus-red at least 40."
+        ]
+      },
+      "alt": "Shiva and the Bhūta host block the Yādavas; three distinct duels unfold: Bāṇa versus Sātyaki, Skanda versus Pradyumna, and Krishna versus Shiva.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape review candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape. Do not crop or extend another image; keep faces, hands and key symbols within safe margins."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/d082-bana/character-v001.json",
+        "art/bible/characters/d082-satyaki/character-v001.json",
+        "art/bible/characters/d082-skanda/character-v001.json",
+        "art/bible/characters/d082-pradyumna/character-v001.json",
+        "art/bible/characters/shiva/character.json"
+      ]
+    },
+    {
+      "n": 6,
+      "concept_id": "d082-s006",
+      "characters": [
+        "balarama",
+        "d082-kumbhanda"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D082/006.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Ordered native ImageGen references: the exact captain warm-brown skin anchor D049 S009 is first; intake/D082/006.jpg is this stanza’s own #6 reference photo; D001 S004 and S008 follow as matte style anchors. Recompose; do not copy the source photo framing. Photo 006 shows Krishna and Shiva facing one another, but stanza 6 also names the Bhūtas, Skanda and Kumbhāṇḍa. Choose the canonical Balarama–Kumbhāṇḍa action as the focal scene.",
+      "caption_anchor": "intake/D082/photo-captions.txt#6",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Krishna’s weapon checks Shiva’s weapons and the Bhūtas flee; Pradyumna overcomes Skanda; Balarama breaks the minister Kumbhāṇḍa like a new pot.",
+          "Render every visible human figure with matte warm-brown skin, targeting skin-only patch median red-minus-blue 110–130 and ensuring that it reads brown, not orange or copper.",
+          "The mapped photo is story context only; canonical Sanskrit controls the scene. Use the traditional matte temple-mural series style."
+        ],
+        "composition": "Make Balarama’s forceful but non-graphic strike on Kumbhāṇḍa the clear foreground action. Kumbhāṇḍa falls beside a cracked clay pot as a metaphor; his body remains humanlike and intact. A few distinct fleeing Bhūtas are distant silhouettes, not a crowd of detailed figures.",
+        "tone": "Devotional and legible; restrained action, clear connected anatomy, distinct faces and calm mineral color.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative lettering.",
+          "No glossy shading, reflective metallic gold, silk sheen, outer border, cinematic beams, light rays or shafts.",
+          "No extra or missing limbs, malformed fingers or toes, disconnected joints, fused bodies, accidental duplicates, or detached props.",
+          "Warm human skin must read as brown; aim for skin-only patch median red-minus-blue 110–130, never orange or copper. Krishna is deep indigo-blue with skin-only blue-minus-red at least 40."
+        ]
+      },
+      "alt": "Krishna’s weapon checks Shiva’s weapons and the Bhūtas flee; Pradyumna overcomes Skanda; Balarama breaks the minister Kumbhāṇḍa like a new pot.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape review candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape. Do not crop or extend another image; keep faces, hands and key symbols within safe margins."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/balarama/character-v002.json",
+        "art/bible/characters/d082-kumbhanda/character-v001.json"
+      ]
+    },
+    {
+      "n": 7,
+      "concept_id": "d082-s007",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "d082-jvaras"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D082/007.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Ordered native ImageGen references: the exact captain warm-brown skin anchor D049 S009 is first; intake/D082/007.jpg is this stanza’s own #7 reference photo; D001 S004 and S008 follow as matte style anchors. Recompose; do not copy the source photo framing. Photo 007 is a battle-and-fever composite aligned with the #7 account. Use its fever contrast only as narrative context.",
+      "caption_anchor": "intake/D082/photo-captions.txt#7",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "After Bāṇa’s bows are broken, the personified Śaiva fever meets Krishna’s Vaiṣṇava fever; the learned Śaiva fever praises Krishna, receives relief for devotees, and departs.",
+          "Render every visible human figure with matte warm-brown skin, targeting skin-only patch median red-minus-blue 110–130 and ensuring that it reads brown, not orange or copper. Krishna is the exception: adult Krishna has deep matte indigo-blue skin, blue-minus-red at least 40, and exactly two attached arms.",
+          "The mapped photo is story context only; canonical Sanskrit controls the scene. Use the traditional matte temple-mural series style."
+        ],
+        "composition": "Two small, distinct fever personifications face one another before Krishna: the Śaiva fever in muted ash-grey and maroon kneels with hands joined; the Vaiṣṇava fever in deep indigo stands calmly nearby. Broken bows on the ground recall the preceding action. Keep the figures non-grotesque and avoid fire, beams, rays or shafts.",
+        "tone": "Devotional and legible; restrained action, clear connected anatomy, distinct faces and calm mineral color.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative lettering.",
+          "No glossy shading, reflective metallic gold, silk sheen, outer border, cinematic beams, light rays or shafts.",
+          "No extra or missing limbs, malformed fingers or toes, disconnected joints, fused bodies, accidental duplicates, or detached props.",
+          "Warm human skin must read as brown; aim for skin-only patch median red-minus-blue 110–130, never orange or copper. Krishna is deep indigo-blue with skin-only blue-minus-red at least 40."
+        ]
+      },
+      "alt": "After Bāṇa’s bows are broken, the personified Śaiva fever meets Krishna’s Vaiṣṇava fever; the learned Śaiva fever praises Krishna, receives relief for devotees, and departs.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape review candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape. Do not crop or extend another image; keep faces, hands and key symbols within safe margins."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/d082-jvaras/character-v001.json"
+      ]
+    },
+    {
+      "n": 8,
+      "concept_id": "d082-s008",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "d082-bana",
+        "shiva",
+        "d082-aniruddha",
+        "d082-usha"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D082/008.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Ordered native ImageGen references: the exact captain warm-brown skin anchor D049 S009 is first; intake/D082/008.jpg is this stanza’s own #8 reference photo; D001 S004 and S008 follow as matte style anchors. Recompose; do not copy the source photo framing. Photo 008 depicts Krishna, Shiva and multi-armed Bāṇa; use it for story context, but show the stanza’s final spared form with exactly two remaining arms.",
+      "caption_anchor": "intake/D082/photo-captions.txt#8",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Krishna spares Bāṇa at Shiva’s plea, leaving Bāṇa exactly two arms; Krishna then returns to Dvārakā honored, with Aniruddha and Uṣā.",
+          "Render every visible human figure with matte warm-brown skin, targeting skin-only patch median red-minus-blue 110–130 and ensuring that it reads brown, not orange or copper. Krishna is the exception: adult Krishna has deep matte indigo-blue skin, blue-minus-red at least 40, and exactly two attached arms.",
+          "The mapped photo is story context only; canonical Sanskrit controls the scene. Use the traditional matte temple-mural series style.",
+          "Bāṇa has exactly two remaining attached arms; no extra arm, detached limb or bleeding stump is shown. Shiva has one face and two attached arms."
+        ],
+        "composition": "Krishna faces a humbled Bāṇa, whose two remaining arms are both fully attached and visible; Shiva stands nearby in a composed appeal. Aniruddha and Uṣā wait together at the edge of the scene. No bloody stumps or gore; no additional arms on Bāṇa.",
+        "tone": "Devotional and legible; restrained action, clear connected anatomy, distinct faces and calm mineral color.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative lettering.",
+          "No glossy shading, reflective metallic gold, silk sheen, outer border, cinematic beams, light rays or shafts.",
+          "No extra or missing limbs, malformed fingers or toes, disconnected joints, fused bodies, accidental duplicates, or detached props.",
+          "Warm human skin must read as brown; aim for skin-only patch median red-minus-blue 110–130, never orange or copper. Krishna is deep indigo-blue with skin-only blue-minus-red at least 40."
+        ]
+      },
+      "alt": "Krishna spares Bāṇa at Shiva’s plea, leaving Bāṇa exactly two arms; Krishna then returns to Dvārakā honored, with Aniruddha and Uṣā.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape review candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape. Do not crop or extend another image; keep faces, hands and key symbols within safe margins."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/d082-bana/character-v001.json",
+        "art/bible/characters/shiva/character.json",
+        "art/bible/characters/d082-aniruddha/character-v001.json",
+        "art/bible/characters/d082-usha/character-v001.json"
+      ]
+    },
+    {
+      "n": 9,
+      "concept_id": "d082-s009",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "shiva"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D082/009.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Ordered native ImageGen references: the exact captain warm-brown skin anchor D049 S009 is first; intake/D082/009.jpg is this stanza’s own #9 reference photo; D001 S004 and S008 follow as matte style anchors. Recompose; do not copy the source photo framing. Photo 009 is a Krishna–Shiva battle cover with readable lettering and a watermark. The subject is relevant; do not reproduce any letters, logo, watermark, or its cinematic effects.",
+      "caption_anchor": "intake/D082/photo-captions.txt#9",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "The stanza recalls Krishna’s victories over Indra, Varuṇa, Yama, Agni and Brahmā, culminating in the battle with Shiva at Bāṇa’s city.",
+          "Render every visible human figure with matte warm-brown skin, targeting skin-only patch median red-minus-blue 110–130 and ensuring that it reads brown, not orange or copper. Krishna is the exception: adult Krishna has deep matte indigo-blue skin, blue-minus-red at least 40, and exactly two attached arms.",
+          "The mapped photo is story context only; canonical Sanskrit controls the scene. Use the traditional matte temple-mural series style.",
+          "Shiva has one face, two attached arms, muted blue-grey skin and restrained ascetic dress; Krishna has one face, two attached arms and adult Dvārakā clothing."
+        ],
+        "composition": "Krishna and Shiva meet in a calm, respectful face-off after the battle, each with one face and two attached arms. Small background symbols—storm cloud and elephant, wave, staff, fire bowl, calf—evoke the earlier victories without extra divine figures.",
+        "tone": "Devotional and legible; restrained action, clear connected anatomy, distinct faces and calm mineral color.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative lettering.",
+          "No glossy shading, reflective metallic gold, silk sheen, outer border, cinematic beams, light rays or shafts.",
+          "No extra or missing limbs, malformed fingers or toes, disconnected joints, fused bodies, accidental duplicates, or detached props.",
+          "Warm human skin must read as brown; aim for skin-only patch median red-minus-blue 110–130, never orange or copper. Krishna is deep indigo-blue with skin-only blue-minus-red at least 40."
+        ]
+      },
+      "alt": "The stanza recalls Krishna’s victories over Indra, Varuṇa, Yama, Agni and Brahmā, culminating in the battle with Shiva at Bāṇa’s city.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape review candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape. Do not crop or extend another image; keep faces, hands and key symbols within safe margins."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/shiva/character.json"
+      ]
+    },
+    {
+      "n": 10,
+      "concept_id": "d082-s010",
+      "characters": [
+        "d078-krishna-dwaraka",
+        "d082-nrga"
+      ],
+      "reference_paths": [
+        "/home/gehariharan/firstmate-narayaneeyam-mate/data/shared-refs/d049-s009-landscape-candidate-v009.png",
+        "intake/D082/010.jpg",
+        "artifacts/d001/s004/landscape/master.png",
+        "artifacts/d001/s008/landscape/master.png"
+      ],
+      "reference_guidance": "Ordered native ImageGen references: the exact captain warm-brown skin anchor D049 S009 is first; intake/D082/010.jpg is this stanza’s own #10 reference photo; D001 S004 and S008 follow as matte style anchors. Recompose; do not copy the source photo framing. Photo 010 depicts the chameleon and Krishna’s audience; its two-panel composition is source context only. Keep the canonical release and teaching together in one full landscape scene.",
+      "caption_anchor": "intake/D082/photo-captions.txt#10",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Krishna frees King Nṛga from the chameleon form caused by a Brahmin’s anger, sends him to heaven, and teaches his people reverence for Brahmins.",
+          "Render every visible human figure with matte warm-brown skin, targeting skin-only patch median red-minus-blue 110–130 and ensuring that it reads brown, not orange or copper. Krishna is the exception: adult Krishna has deep matte indigo-blue skin, blue-minus-red at least 40, and exactly two attached arms.",
+          "The mapped photo is story context only; canonical Sanskrit controls the scene. Use the traditional matte temple-mural series style.",
+          "Show exactly one chameleon and one separate human Nṛga as sequential forms; the human has two arms and two legs and is not fused with the reptile."
+        ],
+        "composition": "In a calm palace garden, one green chameleon rests on the ground as a separate elderly Nṛga stands before Krishna, newly freed and listening. Krishna gestures gently toward a simple shrine and open courtyard; do not depict a beam or a second Nṛga.",
+        "tone": "Devotional and legible; restrained action, clear connected anatomy, distinct faces and calm mineral color.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermarks or decorative lettering.",
+          "No glossy shading, reflective metallic gold, silk sheen, outer border, cinematic beams, light rays or shafts.",
+          "No extra or missing limbs, malformed fingers or toes, disconnected joints, fused bodies, accidental duplicates, or detached props.",
+          "Warm human skin must read as brown; aim for skin-only patch median red-minus-blue 110–130, never orange or copper. Krishna is deep indigo-blue with skin-only blue-minus-red at least 40."
+        ]
+      },
+      "alt": "Krishna frees King Nṛga from the chameleon form caused by a Brahmin’s anger, sends him to heaven, and teaches his people reverence for Brahmins.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape review candidate",
+          "composition_override": "Independently compose a full-bleed 16:9 landscape. Do not crop or extend another image; keep faces, hands and key symbols within safe margins."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred",
+          "composition_override": "Portrait production is paused; do not generate a portrait companion."
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d078-krishna-dwaraka/character-v001.json",
+        "art/bible/characters/d082-nrga/character-v001.json"
+      ]
+    }
+  ]
+}
