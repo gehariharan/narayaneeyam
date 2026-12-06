@@ -7,6 +7,8 @@
 - Inspected: `2026-12-06T02:05:26Z`
 - Method: opened the full native candidate and focused crops of Balarama’s face, Rukmi’s face/body, and the repaired foot; checked the mapped #1 reference and frozen character contracts.
 
+> The [independent exact-image tie-break](d082-independent-tiebreak-s001-v001.md) supersedes the four-toe finding below and confirms five toes on each visible Balarama foot. The producer observations and verdict are retained as inspection history.
+
 ## Findings
 
 The candidate keeps the wedding pavilion, dice board, Balarama and fallen Rukmi, and does not add a weapon. The people are distinct and connected; no fused or duplicate body is visible. Balarama’s extended open hand shows a thumb plus four fingers; Rukmi’s raised hand shows five digits. No readable text, signature, logo, or watermark is visible.

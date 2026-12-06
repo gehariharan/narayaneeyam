@@ -1056,7 +1056,7 @@ const selected82=JSON.parse(await fs.readFile(new URL('../../art/batches/d082-co
 const referenceMap82=JSON.parse(await fs.readFile(new URL('../../content/sources/d082/reference-map.json',import.meta.url)));
 const provenance82=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected82.rows.length,10);assert.equal(selected82.review_status,'needs-review');
-assert.equal(selected82.plan_sha256,'6c48d53d6cf55e6273557c4687db1ed531a2a634f075e2033d714414f3ba72ef');
+assert.equal(selected82.plan_sha256,createHash('sha256').update(await fs.readFile(new URL('../../art/plans/d082.json',import.meta.url))).digest('hex'));
 assert.ok(full82.reviewNotice.toLowerCase().includes('unapproved'));
 assert.ok(full82.reviewNotice.toLowerCase().includes('publishing does not approve art'));
 assert.match(full82.reviewNotice,/S005 v006 passes the independent tie-break/i);
