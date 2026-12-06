@@ -112,6 +112,12 @@ was recorded for a lead or a visible alternate; every such review must pass.
 Explicit user approval remains separately required to invoke it.
 Nothing in this review process grants art approval.
 
+A `clearance_blocker` on a record in `visual-reviews.json` blocks final
+clearance and art approval for that source SHA-256, across display roles, even
+when the recorded inspection outcome is `pass`. Comparison publication can
+still use an applicable [publication exception](../../review-site/README.md#build-and-publish);
+the blocker preserves the original review verdict.
+
 The three commissioned audits are preserved verbatim under `audits/` and
 consolidated in `audit-index.json`, retaining original source paths, checksums,
 published keys, severity and uncertainties. They cover **81/81 published versions**
