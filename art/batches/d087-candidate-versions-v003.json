@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "daskam_id": 87,
-  "selection_status": "S001–S006 v005 have independent needs-fix verdicts accepted under the standing skin/forehead rule; S007 v004 passes; S008/S010 v004 retain accepted residuals; S009 v006 is the producer-reviewed final hair/beard touch-up with skin residuals accepted and independent exact-checksum review pending.",
+  "selection_status": "S001-S006 v005 and S008 v004/S010 v004 have independent needs-fix verdicts accepted under skin-forehead-standing-rule-20261129; S007 v004 passes including skin tiebreak; S009 v006 passes independent review with only accepted skin residual. All selected images remain unapproved.",
   "candidate_versions": [
     {
       "stanza": 1,
@@ -121,7 +121,7 @@
       "prompt_sha256": "49b2d11e12c4f0a95ec16cdb70353f856eba473b1509c5f0ed94c67744afd0f8",
       "arguments_file": "artifacts/d087/s007/prompts/imagegen-arguments-v004.json",
       "arguments_sha256": "105cadec7726c0b26cd2cdf43511849a894f0e88e03640534eb15665f77410c1",
-      "review_status": "independent-review-pass",
+      "review_status": "independent-review-pass-skin-tiebreak",
       "producer_review": "art/reviews/d087-s007-landscape-v004-producer.md",
       "producer_tiebreak_review": "art/reviews/d087-s007-landscape-v004-producer-tiebreak-v001.md",
       "independent_review_report": "art/reviews/d087-independent-review-v2-v001.md",
@@ -138,7 +138,9 @@
       "arguments_file": "artifacts/d087/s008/prompts/imagegen-arguments-v004.json",
       "arguments_sha256": "dcfffb9c46e1d32310cfe038ab6f752386e481359f69798017a57a0a7b00a337",
       "review_status": "independent-review-needs-fix-captain-residual-accepted",
-      "producer_review": "art/reviews/d087-s008-landscape-v004-producer.md"
+      "producer_review": "art/reviews/d087-s008-landscape-v004-producer.md",
+      "independent_review_report": "art/reviews/d087-independent-review-c-v001.md",
+      "independent_review_report_sha256": "0c6a03ab1316e8e74165297131925410d888af9f7afd813cba32790e6c655dbf"
     },
     {
       "stanza": 9,
@@ -150,7 +152,7 @@
       "prompt_sha256": "bbf4165d043da9bf5d2dd9185410319476a38c461b6d580b106d33f8b4c41853",
       "arguments_file": "artifacts/d087/s009/prompts/imagegen-arguments-v007.json",
       "arguments_sha256": "e1fc9ee6dbd6d284d23247dda639f47a67b3c476ef46d9cce586566618de7f6c",
-      "review_status": "producer-reviewed-needs-fix-skin; hair-beard-touchup-addressed; independent-review-pending",
+      "review_status": "independent-review-pass-captain-skin-residual-accepted",
       "producer_review": "art/reviews/d087-s009-landscape-v006-producer.md",
       "native_return_record": "artifacts/d087/s009/prompts/native-return-v007-amendment-v001.json",
       "native_return_record_sha256": "828cf40a0eaa0e9a9d49b95cab6922436f670358f2177f8cb9a8976243467ef6",
@@ -162,7 +164,9 @@
         "independent_review_report_sha256": "14b53133eea272730b01f6f2b2f02159b12a2855226a95d1bac844c89cb72054",
         "outcome": "needs-fix",
         "reason": "Replaced by the Firstmate-directed final hair/beard touch-up; skin flaws remain."
-      }
+      },
+      "independent_review_report": "art/reviews/d087-independent-review-v3-v001.md",
+      "independent_review_report_sha256": "ac1c4127153b693cee87f5b5d197494f1c48c4b8aee86486c9765852a6dab5da"
     },
     {
       "stanza": 10,
@@ -175,7 +179,9 @@
       "arguments_file": "artifacts/d087/s010/prompts/imagegen-arguments-v004.json",
       "arguments_sha256": "f4136bc5819a2e257a184553d98968453f716a020ec89676d5f6cc7df2cafc38",
       "review_status": "independent-review-needs-fix-captain-residual-accepted",
-      "producer_review": "art/reviews/d087-s010-landscape-v004-producer.md"
+      "producer_review": "art/reviews/d087-s010-landscape-v004-producer.md",
+      "independent_review_report": "art/reviews/d087-independent-review-c-v001.md",
+      "independent_review_report_sha256": "0c6a03ab1316e8e74165297131925410d888af9f7afd813cba32790e6c655dbf"
     }
   ],
   "unselected_audit_artifacts": [
