@@ -2,12 +2,12 @@
   "schema_version": 1,
   "daskam_id": 87,
   "description": "Ten mapped D087 landscape candidates pinned to native versions and checksums for unapproved reference comparison.",
-  "review_notice": "This D087 chapter presents ten unapproved native landscape candidates beside their mapped Facebook reference pictures for review only. Publishing is not art approval; art/approved/d087.json has not been updated. Captions #1–#10 map to canonical stanzas #1–#10; no stanzas are missing and no stanza has a second picture. The #7 photo depicts footwashing although its caption and canonical stanza describe Kuchela’s departure; the #10 photo depicts an embrace while its caption and canonical verse describe devotional attainment; #9’s portrait omits the wife’s friends, which the candidate includes. Both nostanza pictures remain unmapped because every canonical stanza has a direct reference. Producer inspections found warm-brown skin reading orange/copper in S001–S004 and S006–S010; S003’s screen-right foot still has only about three visible toe separations after its final touch-up; Krishna has an orange vertical forehead mark in S004, a pale vertical stroke in S006, and a dark central dot in the S010 shrine icon. S005 has no producer-observed residual. Independent exact-checksum review is pending for all ten; portraits remain paused. All candidates are unapproved.",
+  "review_notice": "This D087 chapter presents ten unapproved native landscape candidates beside their mapped Facebook reference pictures for review only. Publishing is not art approval; art/approved/d087.json has not been updated. Captions #1–#10 map to canonical stanzas #1–#10; no stanzas are missing and no stanza has a second picture. The #7 photo depicts footwashing although its caption and canonical stanza describe Kuchela’s departure; the #10 photo depicts an embrace while its caption and canonical verse describe devotional attainment; #9’s portrait omits the wife’s friends, which the candidate includes. S001–S006 and S009 now select v005; S007 remains v004 pending a single-image skin-reading tiebreak; S008 and S010 remain v004 with captain-accepted residuals. Remaining disclosed flaws: orange/copper human skin in S001–S006 and S008–S010; the S001 household vignette male has curly hair rather than the contracted shaved head and rear tuft; S003’s side-facing foot still has about three distinct toe separations; S006 retains a short pale forehead stroke; S010’s shrine Krishna has a dark forehead fleck. S003 v006 (SHA-256 e80a0254d4476db0672cc718c574a3f65bf5445785e93d914ba7389958c64d8a) is an accidental duplicate generation preserved only as an unselected audit artifact; v005 remains selected. Independent exact-checksum reviews for new selected versions are pending; all art remains unapproved and portraits remain paused.",
   "review_status": "needs-review",
-  "visual_review_status": "Producer reviews recorded for all ten; independent exact-checksum review pending for all ten.",
+  "visual_review_status": "Producer reinspections recorded for S001-S006 and S009 v005; independent exact-checksum review pending for these versions. S007 v004 needs a single-image skin-reading tiebreak. S008 and S010 retain prior needs-fix reviews with standing-rule residuals accepted pending Firstmate validator registration.",
   "source_mapping_sha256": "c871b42fc57aeb5d4466567e73a6239bad64b4d2007449a464c449bf21851612",
   "plan_sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160",
-  "candidate_versions": "art/batches/d087-candidate-versions-v001.json",
+  "candidate_versions": "art/batches/d087-candidate-versions-v002.json",
   "artwork_approval": "not-approved",
   "approval_manifest_updated": false,
   "portrait_status": "paused",
@@ -24,21 +24,15 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d087/s001/landscape/candidate-v004.png",
-        "sha256": "054a8a139e5708dcd8eb4cc00b1fe4424dc9354b4394b924d19a65f6943d7e31",
-        "version": "v004",
-        "label": "Landscape candidate v004",
-        "displayLabel": "Landscape candidate v004",
+        "file": "artifacts/d087/s001/landscape/candidate-v005.png",
+        "sha256": "31167ef3ae9591ed331831d6eec159d87a93e41d187d0ffd7e8754dcc7deed47",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
         "dimensions_px": "1672x941"
       },
-      "candidate_status": "Producer visual review needs-fix; Kuchela torso sample RGB (191,103,43), R−B 148, visibly orange/copper; this exceeds the preferred ceiling. Two pupils and household figures remain distinct with connected bodies; visible hands/feet are countable at native resolution. Krishna is deep indigo and his forehead is bare. No readable text or signature-like artifact. Independent exact-checksum review pending.",
-      "producer_review": {
-        "type": "producer review",
-        "outcome": "needs-fix",
-        "inspected_at": "2026-12-06T07:40:18Z",
-        "report": "art/reviews/d087-s001-landscape-v004-producer.md",
-        "report_sha256": "d30a9ed2e9da29a57638360065567ba8c6f43bfce2ca940287795c938149f7d9"
-      },
+      "candidate_status": "Producer reinspection needs-fix: warm-brown skin still reads orange/copper on the foreground Kuchela (RGB 188,103,42; R−B 146) and household vignette couple (male R−B 155, woman R−B 143). Vignette male has curly hair rather than Kuchela’s contracted shaved head with a small rear tuft. No other visible defect; the U-shaped youth Krishna forehead mark is allowed. Independent exact-checksum review pending for this exact candidate; all images remain unapproved.",
+      "producer_review": "art/reviews/d087-s001-landscape-v005-producer.md",
       "alternates": [],
       "references": [
         {
@@ -48,7 +42,40 @@
           "label": "Original reference",
           "displayLabel": "Original reference"
         }
-      ]
+      ],
+      "historical_candidates": [
+        {
+          "matte": {
+            "file": "artifacts/d087/s001/landscape/candidate-v004.png",
+            "sha256": "054a8a139e5708dcd8eb4cc00b1fe4424dc9354b4394b924d19a65f6943d7e31",
+            "version": "v004",
+            "label": "Landscape candidate v004",
+            "displayLabel": "Landscape candidate v004",
+            "dimensions_px": "1672x941",
+            "inspectionStatus": "historical",
+            "inspectionLabel": "Historical review material — not cleared for final publication. Independent exact-checksum review needs-fix; see art/reviews/d087-independent-review-a-v001.md."
+          },
+          "candidate_status": "Independent exact-checksum review needs-fix; Kuchela skin-only patch x=470–519,y=420–469 has median RGB (194,105,44), R−B 150; it reads orange/copper above the captain threshold. The upper-right household vignette x≈1230–1665,y=0–355 contains a woman and child but omits adult Kuchela, required by the plan. Repair candidate and re-review.",
+          "producer_review": {
+            "type": "producer review",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T07:40:18Z",
+            "report": "art/reviews/d087-s001-landscape-v004-producer.md",
+            "report_sha256": "d30a9ed2e9da29a57638360065567ba8c6f43bfce2ca940287795c938149f7d9"
+          },
+          "independent_review": {
+            "type": "independent exact-checksum review",
+            "reviewer": "d087-review-a (independent)",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T08:03:49Z",
+            "report": "art/reviews/d087-independent-review-a-v001.md",
+            "report_sha256": "77dacc1b14adc3b48e0b0ad8326bdb81dc59954e1ae9343e713064d1f67624ce",
+            "candidate_sha256": "054a8a139e5708dcd8eb4cc00b1fe4424dc9354b4394b924d19a65f6943d7e31",
+            "plan_sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+          }
+        }
+      ],
+      "independent_review_pending": true
     },
     {
       "n": 2,
@@ -62,21 +89,15 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d087/s002/landscape/candidate-v004.png",
-        "sha256": "0c6af38aa088d49b1e3dd84f5ae2ce6d92b0e65b20f35b1c4ecc44d59d67f080",
-        "version": "v004",
-        "label": "Landscape candidate v004",
-        "displayLabel": "Landscape candidate v004",
+        "file": "artifacts/d087/s002/landscape/candidate-v005.png",
+        "sha256": "424e282e21fb87d4b896bfa56c66b04f928ea1781569a29f0f39cb0b5bbdea27",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
         "dimensions_px": "1672x941"
       },
-      "candidate_status": "Producer visual review needs-fix; Kuchela patch RGB (195,100,23), R−B 172; wife forearm RGB (219,119,40), R−B 179. Both patches read orange/copper. Two distinct faces and attached arms; raised hand shows thumb plus four fingers in the focused crop. No duplicated body or readable text. Independent exact-checksum review pending.",
-      "producer_review": {
-        "type": "producer review",
-        "outcome": "needs-fix",
-        "inspected_at": "2026-12-06T07:40:28Z",
-        "report": "art/reviews/d087-s002-landscape-v004-producer.md",
-        "report_sha256": "6c5e9492b9547a95f315983dbeb4d6346c9de4210dfcd0ea4bb1fed0e438dae5"
-      },
+      "candidate_status": "Producer reinspection needs-fix: Kuchela skin RGB 169,92,32 (R−B 137) reads orange/copper; wife RGB 189,99,31 (R−B 158) reads orange/copper. The previous forehead marks are absent; open raised hand shows four fingers and a thumb; visible feet show five toes. Independent exact-checksum review pending for this exact candidate; all images remain unapproved.",
+      "producer_review": "art/reviews/d087-s002-landscape-v005-producer.md",
       "alternates": [],
       "references": [
         {
@@ -86,7 +107,40 @@
           "label": "Original reference",
           "displayLabel": "Original reference"
         }
-      ]
+      ],
+      "historical_candidates": [
+        {
+          "matte": {
+            "file": "artifacts/d087/s002/landscape/candidate-v004.png",
+            "sha256": "0c6af38aa088d49b1e3dd84f5ae2ce6d92b0e65b20f35b1c4ecc44d59d67f080",
+            "version": "v004",
+            "label": "Landscape candidate v004",
+            "displayLabel": "Landscape candidate v004",
+            "dimensions_px": "1672x941",
+            "inspectionStatus": "historical",
+            "inspectionLabel": "Historical review material — not cleared for final publication. Independent exact-checksum review needs-fix; see art/reviews/d087-independent-review-a-v001.md."
+          },
+          "candidate_status": "Independent exact-checksum review needs-fix; Kuchela x=405–454,y=380–429 measures RGB (206,109,31), R−B 175; wife x=900–949,y=360–409 measures RGB (229,158,73), R−B 156; both are orange/copper. Three horizontal white strokes on Kuchela’s forehead at x≈540–610,y≈100–155 are not disclosed by the plan or character contract. Repair candidate and re-review.",
+          "producer_review": {
+            "type": "producer review",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T07:40:28Z",
+            "report": "art/reviews/d087-s002-landscape-v004-producer.md",
+            "report_sha256": "6c5e9492b9547a95f315983dbeb4d6346c9de4210dfcd0ea4bb1fed0e438dae5"
+          },
+          "independent_review": {
+            "type": "independent exact-checksum review",
+            "reviewer": "d087-review-a (independent)",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T08:03:57Z",
+            "report": "art/reviews/d087-independent-review-a-v001.md",
+            "report_sha256": "77dacc1b14adc3b48e0b0ad8326bdb81dc59954e1ae9343e713064d1f67624ce",
+            "candidate_sha256": "0c6af38aa088d49b1e3dd84f5ae2ce6d92b0e65b20f35b1c4ecc44d59d67f080",
+            "plan_sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+          }
+        }
+      ],
+      "independent_review_pending": true
     },
     {
       "n": 3,
@@ -100,21 +154,15 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d087/s003/landscape/candidate-v004.png",
-        "sha256": "e82d7ecf350661c5b869720203d9b182be587b003eac274aa8bd25f4c576d86f",
-        "version": "v004",
-        "label": "Landscape candidate v004",
-        "displayLabel": "Landscape candidate v004",
+        "file": "artifacts/d087/s003/landscape/candidate-v005.png",
+        "sha256": "c01dd2ae6951808f1316faeee4255edb28adc2a56988a7de5f280d2fb8f573ca",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
         "dimensions_px": "1672x941"
       },
-      "candidate_status": "Producer visual review needs-fix; Kuchela torso sample RGB (182,109,38), R−B 144; borderline numerically and visibly orange-leaning. Full figure is connected, with one hand holding the cloth bundle. After the final localized toe-count touch-up, the screen-right leading foot still has only about three distinct toe separations in the enlarged crop; five are not countable. This content defect remains. Independent exact-checksum review pending.",
-      "producer_review": {
-        "type": "producer review",
-        "outcome": "needs-fix",
-        "inspected_at": "2026-12-06T07:40:38Z",
-        "report": "art/reviews/d087-s003-landscape-v004-producer.md",
-        "report_sha256": "6bd068e0beadf6b0a3626aa26521940bbfe7a33eeba372276f826d5c0c9ce931"
-      },
+      "candidate_status": "Producer reinspection needs-fix: Kuchela face skin RGB 191,104,28 (R−B 163) reads orange/copper. The side-facing right foot still shows about three distinct toe separations. The rice bundle is tied into his cloth corner at the waist; no chest pouch remains. Independent exact-checksum review pending for this exact candidate; all images remain unapproved.",
+      "producer_review": "art/reviews/d087-s003-landscape-v005-producer.md",
       "alternates": [],
       "references": [
         {
@@ -124,7 +172,40 @@
           "label": "Original reference",
           "displayLabel": "Original reference"
         }
-      ]
+      ],
+      "historical_candidates": [
+        {
+          "matte": {
+            "file": "artifacts/d087/s003/landscape/candidate-v004.png",
+            "sha256": "e82d7ecf350661c5b869720203d9b182be587b003eac274aa8bd25f4c576d86f",
+            "version": "v004",
+            "label": "Landscape candidate v004",
+            "displayLabel": "Landscape candidate v004",
+            "dimensions_px": "1672x941",
+            "inspectionStatus": "historical",
+            "inspectionLabel": "Historical review material — not cleared for final publication. Independent exact-checksum review needs-fix; see art/reviews/d087-independent-review-a-v001.md."
+          },
+          "candidate_status": "Independent exact-checksum review needs-fix; Kuchela patch x=480–529,y=270–319 has median RGB (188,111,39), R−B 149, visibly copper/orange. A large separate knotted pouch is held at the chest (x=510–665,y=240–375); the planned gift is flattened rice tied into the simple cloth corner at the waist. Repair candidate and re-review.",
+          "producer_review": {
+            "type": "producer review",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T07:40:38Z",
+            "report": "art/reviews/d087-s003-landscape-v004-producer.md",
+            "report_sha256": "6bd068e0beadf6b0a3626aa26521940bbfe7a33eeba372276f826d5c0c9ce931"
+          },
+          "independent_review": {
+            "type": "independent exact-checksum review",
+            "reviewer": "d087-review-a (independent)",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T08:04:05Z",
+            "report": "art/reviews/d087-independent-review-a-v001.md",
+            "report_sha256": "77dacc1b14adc3b48e0b0ad8326bdb81dc59954e1ae9343e713064d1f67624ce",
+            "candidate_sha256": "e82d7ecf350661c5b869720203d9b182be587b003eac274aa8bd25f4c576d86f",
+            "plan_sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+          }
+        }
+      ],
+      "independent_review_pending": true
     },
     {
       "n": 4,
@@ -138,21 +219,15 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d087/s004/landscape/candidate-v004.png",
-        "sha256": "5348cbfa009ab9baf2487b5e388d7a3683c204d25fee4d8b36da65ebad75c765",
-        "version": "v004",
-        "label": "Landscape candidate v004",
-        "displayLabel": "Landscape candidate v004",
+        "file": "artifacts/d087/s004/landscape/candidate-v005.png",
+        "sha256": "29ee1654a89a0d2970ab84c1a5cde10a23e7df8c0d049b0680458f06600f5cec",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
         "dimensions_px": "1672x941"
       },
-      "candidate_status": "Producer visual review needs-fix; Kuchela patch RGB (186,98,33), R−B 153, orange/copper. Two attached arms and hands; focused view shows five fingers on visible hands. Adult Krishna has a distinct orange vertical forehead streak, contrary to the bare-forehead contract. No readable text. Independent exact-checksum review pending.",
-      "producer_review": {
-        "type": "producer review",
-        "outcome": "needs-fix",
-        "inspected_at": "2026-12-06T07:40:48Z",
-        "report": "art/reviews/d087-s004-landscape-v004-producer.md",
-        "report_sha256": "444fe00722c65b469d06a6ec0524c3138c16e64e7775980fde210421e06304aa"
-      },
+      "candidate_status": "Producer reinspection needs-fix: Kuchela skin RGB 205,104,30 (R−B 175) reads orange/copper. Krishna’s forehead is bare, his gold ornaments are restrained, both open hands show four fingers plus a thumb, and visible feet show five toes. Independent exact-checksum review pending for this exact candidate; all images remain unapproved.",
+      "producer_review": "art/reviews/d087-s004-landscape-v005-producer.md",
       "alternates": [],
       "references": [
         {
@@ -162,7 +237,40 @@
           "label": "Original reference",
           "displayLabel": "Original reference"
         }
-      ]
+      ],
+      "historical_candidates": [
+        {
+          "matte": {
+            "file": "artifacts/d087/s004/landscape/candidate-v004.png",
+            "sha256": "5348cbfa009ab9baf2487b5e388d7a3683c204d25fee4d8b36da65ebad75c765",
+            "version": "v004",
+            "label": "Landscape candidate v004",
+            "displayLabel": "Landscape candidate v004",
+            "dimensions_px": "1672x941",
+            "inspectionStatus": "historical",
+            "inspectionLabel": "Historical review material — not cleared for final publication. Independent exact-checksum review needs-fix; see art/reviews/d087-independent-review-a-v001.md."
+          },
+          "candidate_status": "Independent exact-checksum review needs-fix; Kuchela patch x=390–439,y=300–349 measures RGB (189,101,37), R−B 152 and reads orange/copper. Orange streak crosses adult Krishna’s forehead at x=1117–1132,y=95–145; the adult contract requires a bare forehead. Krishna’s heavy layered necklaces, large pendants, earrings, and medallion-like armlets/wrist pieces exceed the restrained ornament contract. Repair candidate and re-review.",
+          "producer_review": {
+            "type": "producer review",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T07:40:48Z",
+            "report": "art/reviews/d087-s004-landscape-v004-producer.md",
+            "report_sha256": "444fe00722c65b469d06a6ec0524c3138c16e64e7775980fde210421e06304aa"
+          },
+          "independent_review": {
+            "type": "independent exact-checksum review",
+            "reviewer": "d087-review-a (independent)",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T08:04:14Z",
+            "report": "art/reviews/d087-independent-review-a-v001.md",
+            "report_sha256": "77dacc1b14adc3b48e0b0ad8326bdb81dc59954e1ae9343e713064d1f67624ce",
+            "candidate_sha256": "5348cbfa009ab9baf2487b5e388d7a3683c204d25fee4d8b36da65ebad75c765",
+            "plan_sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+          }
+        }
+      ],
+      "independent_review_pending": true
     },
     {
       "n": 5,
@@ -176,21 +284,15 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d087/s005/landscape/candidate-v004.png",
-        "sha256": "0317a0dfd54b3ea115c319bd44ee1b98c71bc404e8c370acd8ec09ef4e335317",
-        "version": "v004",
-        "label": "Landscape candidate v004",
-        "displayLabel": "Landscape candidate v004",
+        "file": "artifacts/d087/s005/landscape/candidate-v005.png",
+        "sha256": "f3b428764d1a590296c48e8c371f88c3b0047f744036e25128be9d56e47b1fcd",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
         "dimensions_px": "1672x941"
       },
-      "candidate_status": "Producer visual review pass; Kuchela exposed patch RGB (181,98,43), R−B 138 and Rukmini patch RGB (251,195,121), R−B 130; both read warm brown in the image. Distinct faces and connected limbs; hands/feet visible at useful native resolution and no extra digits apparent. Krishna is deep indigo with a bare forehead. No readable text, signature or duplicated figure. Independent exact-checksum review pending.",
-      "producer_review": {
-        "type": "producer review",
-        "outcome": "pass",
-        "inspected_at": "2026-12-06T07:40:58Z",
-        "report": "art/reviews/d087-s005-landscape-v004-producer.md",
-        "report_sha256": "70b5eea14b9bff235bb51e17c2e303f050ffdc9ac1ccf27af46d1950f0f56d09"
-      },
+      "candidate_status": "Producer reinspection needs-fix: wife skin RGB 238,138,42 (R−B 196), main Kuchela RGB 212,121,46 (R−B 166), and memory Kuchela RGB 175,98,44 (R−B 131, but visibly orange/copper) read orange/copper. Krishna’s body is deep indigo (RGB 66,97,146; B−R 80); both feet are fully inside frame and show five toes. Independent exact-checksum review pending for this exact candidate; all images remain unapproved.",
+      "producer_review": "art/reviews/d087-s005-landscape-v005-producer.md",
       "alternates": [],
       "references": [
         {
@@ -200,7 +302,40 @@
           "label": "Original reference",
           "displayLabel": "Original reference"
         }
-      ]
+      ],
+      "historical_candidates": [
+        {
+          "matte": {
+            "file": "artifacts/d087/s005/landscape/candidate-v004.png",
+            "sha256": "0317a0dfd54b3ea115c319bd44ee1b98c71bc404e8c370acd8ec09ef4e335317",
+            "version": "v004",
+            "label": "Landscape candidate v004",
+            "displayLabel": "Landscape candidate v004",
+            "dimensions_px": "1672x941",
+            "inspectionStatus": "historical",
+            "inspectionLabel": "Historical review material — not cleared for final publication. Independent exact-checksum review needs-fix; see art/reviews/d087-independent-review-b-v001.md."
+          },
+          "candidate_status": "Independent exact-checksum review needs-fix; Krishna’s blue foot is cut by the image bottom around x=810–895,y=934–940. Kuchela arm patch measures RGB (180,97.5,44), R−B 136 and Rukmini face patch RGB (186,103,46), R−B 140; both read orange/copper. Youthful Krishna in the flashback is brown-skinned rather than deep matte blue. Repair candidate and re-review.",
+          "producer_review": {
+            "type": "producer review",
+            "outcome": "pass",
+            "inspected_at": "2026-12-06T07:40:58Z",
+            "report": "art/reviews/d087-s005-landscape-v004-producer.md",
+            "report_sha256": "70b5eea14b9bff235bb51e17c2e303f050ffdc9ac1ccf27af46d1950f0f56d09"
+          },
+          "independent_review": {
+            "type": "independent exact-checksum review",
+            "reviewer": "d087-review-b (independent)",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T08:06:00Z",
+            "report": "art/reviews/d087-independent-review-b-v001.md",
+            "report_sha256": "664cd20307ceb8b1496076431f6a75f2b97f78fe4b4d27693c7a6c61b9cc4d13",
+            "candidate_sha256": "0317a0dfd54b3ea115c319bd44ee1b98c71bc404e8c370acd8ec09ef4e335317",
+            "plan_sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+          }
+        }
+      ],
+      "independent_review_pending": true
     },
     {
       "n": 6,
@@ -214,21 +349,15 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d087/s006/landscape/candidate-v004.png",
-        "sha256": "e2f03156df7da9cc3173aea808bb28cd3f7eb9a59a90596eb658042f7406b8a6",
-        "version": "v004",
-        "label": "Landscape candidate v004",
-        "displayLabel": "Landscape candidate v004",
+        "file": "artifacts/d087/s006/landscape/candidate-v005.png",
+        "sha256": "ab64106b42547735405fd5df328952165745b8f622549ef4b783ea82b669051e",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
         "dimensions_px": "1672x941"
       },
-      "candidate_status": "Producer visual review needs-fix; Kuchela torso RGB (198,112,42), R−B 156; Rukmini cheek RGB (221,135,56), R−B 165. Both read orange/copper. Three distinct figures, no fused bodies, visible arms attach naturally. Krishna is deep indigo; a short pale vertical forehead stroke is visible and violates the bare-forehead contract. No readable text. Independent exact-checksum review pending.",
-      "producer_review": {
-        "type": "producer review",
-        "outcome": "needs-fix",
-        "inspected_at": "2026-12-06T07:42:55Z",
-        "report": "art/reviews/d087-s006-landscape-v004-producer.md",
-        "report_sha256": "b4341aec9b22fd6ef1b11dafc6dfd2f5aae9c862a32a8423346d359c61f123d2"
-      },
+      "candidate_status": "Producer reinspection needs-fix: Kuchela skin RGB 206,113,35 (R−B 171) and Rukmini RGB 212,117,36 (R−B 176) read orange/copper; Krishna RGB 72,85,131 (B−R 59). A short pale vertical forehead stroke remains on Krishna. Independent exact-checksum review pending for this exact candidate; all images remain unapproved.",
+      "producer_review": "art/reviews/d087-s006-landscape-v005-producer.md",
       "alternates": [],
       "references": [
         {
@@ -238,7 +367,40 @@
           "label": "Original reference",
           "displayLabel": "Original reference"
         }
-      ]
+      ],
+      "historical_candidates": [
+        {
+          "matte": {
+            "file": "artifacts/d087/s006/landscape/candidate-v004.png",
+            "sha256": "e2f03156df7da9cc3173aea808bb28cd3f7eb9a59a90596eb658042f7406b8a6",
+            "version": "v004",
+            "label": "Landscape candidate v004",
+            "displayLabel": "Landscape candidate v004",
+            "dimensions_px": "1672x941",
+            "inspectionStatus": "historical",
+            "inspectionLabel": "Historical review material — not cleared for final publication. Independent exact-checksum review needs-fix; see art/reviews/d087-independent-review-b-v001.md."
+          },
+          "candidate_status": "Independent exact-checksum review needs-fix; Rukmini’s hand across Krishna’s wrist at x=910–1030,y=555–665 has only three distinct fingertips and no fourth finger or thumb contour. Kuchela rice palm RGB (201,112,39), R−B 162; Rukmini arm RGB (192,105,32), R−B 160; both read orange and exceed tolerance. White vertical stroke on Krishna at x=809–817,y=185–198 and dark dot on Rukmini at x=1247–1254,y=201–209 are undisclosed. Repair candidate and re-review.",
+          "producer_review": {
+            "type": "producer review",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T07:42:55Z",
+            "report": "art/reviews/d087-s006-landscape-v004-producer.md",
+            "report_sha256": "b4341aec9b22fd6ef1b11dafc6dfd2f5aae9c862a32a8423346d359c61f123d2"
+          },
+          "independent_review": {
+            "type": "independent exact-checksum review",
+            "reviewer": "d087-review-b (independent)",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T08:06:05Z",
+            "report": "art/reviews/d087-independent-review-b-v001.md",
+            "report_sha256": "664cd20307ceb8b1496076431f6a75f2b97f78fe4b4d27693c7a6c61b9cc4d13",
+            "candidate_sha256": "e2f03156df7da9cc3173aea808bb28cd3f7eb9a59a90596eb658042f7406b8a6",
+            "plan_sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+          }
+        }
+      ],
+      "independent_review_pending": true
     },
     {
       "n": 7,
@@ -257,9 +419,11 @@
         "version": "v004",
         "label": "Landscape candidate v004",
         "displayLabel": "Landscape candidate v004",
-        "dimensions_px": "1672x941"
+        "dimensions_px": "1672x941",
+        "inspectionStatus": "inspected",
+        "inspectionLabel": "Independently inspected candidate — not art approval."
       },
-      "candidate_status": "Producer visual review needs-fix; Kuchela cheek RGB (202,112,52), R−B 150, visibly orange/copper. Both figures have connected limbs and separate faces; the enlarged crop shows Krishna’s joined hands and Kurchela’s visible hands/feet without an obvious duplication. No readable text. The Krishna forehead is bare. Independent exact-checksum review pending.",
+      "candidate_status": "Independent reviewer passed this candidate. The earlier producer review marked the skin orange using RGB (202,112,52), R−B 150; current producer reinspection at the stated sample origin measured RGB (157,102,37), R−B 120 and reads warm brown. Preserve both records and obtain a single-image tiebreak; no regeneration. Candidate remains unapproved.",
       "producer_review": {
         "type": "producer review",
         "outcome": "needs-fix",
@@ -276,7 +440,19 @@
           "label": "Original reference",
           "displayLabel": "Original reference"
         }
-      ]
+      ],
+      "independent_review": {
+        "type": "independent exact-checksum review",
+        "reviewer": "d087-review-b (independent)",
+        "outcome": "pass",
+        "inspected_at": "2026-12-06T08:06:10Z",
+        "report": "art/reviews/d087-independent-review-b-v001.md",
+        "report_sha256": "664cd20307ceb8b1496076431f6a75f2b97f78fe4b4d27693c7a6c61b9cc4d13",
+        "candidate_sha256": "968ff85ea8f818db0bdc134841730a1cb0490d92ab194b4f7c3de634a6d2f9e5",
+        "plan_sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+      },
+      "producer_tiebreak_review": "art/reviews/d087-s007-landscape-v004-producer-tiebreak-v001.md",
+      "tiebreak_status": "single-image independent skin-reading tiebreak requested; no regeneration"
     },
     {
       "n": 8,
@@ -295,9 +471,11 @@
         "version": "v004",
         "label": "Landscape candidate v004",
         "displayLabel": "Landscape candidate v004",
-        "dimensions_px": "1672x941"
+        "dimensions_px": "1672x941",
+        "inspectionStatus": "historical",
+        "inspectionLabel": "Historical review material — not cleared for final publication. Independent exact-checksum review needs-fix; see art/reviews/d087-independent-review-c-v001.md."
       },
-      "candidate_status": "Producer visual review needs-fix; Kuchela cheek patch RGB (191,109,45), R−B 146, visibly orange/copper. One present-day Kuchela plus two distinct memory figures; no fused or duplicate present-day body. Hands and feet appear attached and countable. Krishna is in profile/back view, so forehead is not exposed. No readable text. Independent exact-checksum review pending.",
+      "candidate_status": "Independent exact-checksum review needs-fix for skin: Kuchela torso RGB (191,109,47), R−B 143, visibly orange/copper. Repair budget spent; accepted under skin-forehead-standing-rule-20261129, pending Firstmate registration. Candidate remains unapproved and not cleared for final publication.",
       "producer_review": {
         "type": "producer review",
         "outcome": "needs-fix",
@@ -314,7 +492,17 @@
           "label": "Original reference",
           "displayLabel": "Original reference"
         }
-      ]
+      ],
+      "independent_review": {
+        "type": "independent exact-checksum review",
+        "reviewer": "d087-review-c (independent)",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-06T07:58:14Z",
+        "report": "art/reviews/d087-independent-review-c-v001.md",
+        "report_sha256": "0c6a03ab1316e8e74165297131925410d888af9f7afd813cba32790e6c655dbf",
+        "candidate_sha256": "b36462218105638e4d292eb546183e8795d159f3bc84f926e86a693a8077f6ba",
+        "plan_sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+      }
     },
     {
       "n": 9,
@@ -328,21 +516,15 @@
         "displayLabel": "Original reference"
       },
       "matte": {
-        "file": "artifacts/d087/s009/landscape/candidate-v004.png",
-        "sha256": "7c7911504c165fadbca0d1677685c092b1d1bd00f4b1b3b8742f2b0ad2af2986",
-        "version": "v004",
-        "label": "Landscape candidate v004",
-        "displayLabel": "Landscape candidate v004",
+        "file": "artifacts/d087/s009/landscape/candidate-v005.png",
+        "sha256": "fa5f7c1ee5546488bba6ae2438883a2e1f58240731575a47031c7cf5bc83918f",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
         "dimensions_px": "1672x941"
       },
-      "candidate_status": "Producer visual review needs-fix; Warm-brown skin reads orange/copper on all visible people: Kuchela RGB (188,103,40), R−B 148; wife (193,107,42), 151; friends sample range R−B 146–164. Five distinct figures, connected arms and legs; no fused bodies. Open hands are arranged naturally; visible feet have clear toe divisions. No readable text or marks. Independent exact-checksum review pending.",
-      "producer_review": {
-        "type": "producer review",
-        "outcome": "needs-fix",
-        "inspected_at": "2026-12-06T07:43:43Z",
-        "report": "art/reviews/d087-s009-landscape-v004-producer.md",
-        "report_sha256": "f1d5abc5a006ecf31aa993e2cf4bde8833062a4a0d32d86808060969b9774a5a"
-      },
+      "candidate_status": "Producer reinspection needs-fix: all five humans read orange/copper; sampled skin medians span R−B 124–173. The women have distinct faces and hair arrangements; the former forehead mark is absent. Open gesture hands show four fingers plus a thumb. Independent exact-checksum review pending for this exact candidate; all images remain unapproved.",
+      "producer_review": "art/reviews/d087-s009-landscape-v005-producer.md",
       "alternates": [],
       "references": [
         {
@@ -352,7 +534,40 @@
           "label": "Original reference",
           "displayLabel": "Original reference"
         }
-      ]
+      ],
+      "historical_candidates": [
+        {
+          "matte": {
+            "file": "artifacts/d087/s009/landscape/candidate-v004.png",
+            "sha256": "7c7911504c165fadbca0d1677685c092b1d1bd00f4b1b3b8742f2b0ad2af2986",
+            "version": "v004",
+            "label": "Landscape candidate v004",
+            "displayLabel": "Landscape candidate v004",
+            "dimensions_px": "1672x941",
+            "inspectionStatus": "historical",
+            "inspectionLabel": "Historical review material — not cleared for final publication. Independent exact-checksum review needs-fix; see art/reviews/d087-independent-review-c-v001.md."
+          },
+          "candidate_status": "Independent exact-checksum review needs-fix; Kuchela arm patch RGB (194,103,39), R−B 155; wife cheek patch RGB (206,114,45), R−B 161; orange/copper. Three friends repeat face and hair arrangement, with jasmine placement, and do not meet the distinct-faces/hair contract. Green-sari friend has black dot and short ochre stroke at x≈1015–1025,y≈180–192, undisclosed by the plan/contract. Repair candidate and re-review.",
+          "producer_review": {
+            "type": "producer review",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T07:43:43Z",
+            "report": "art/reviews/d087-s009-landscape-v004-producer.md",
+            "report_sha256": "f1d5abc5a006ecf31aa993e2cf4bde8833062a4a0d32d86808060969b9774a5a"
+          },
+          "independent_review": {
+            "type": "independent exact-checksum review",
+            "reviewer": "d087-review-c (independent)",
+            "outcome": "needs-fix",
+            "inspected_at": "2026-12-06T07:59:04Z",
+            "report": "art/reviews/d087-independent-review-c-v001.md",
+            "report_sha256": "0c6a03ab1316e8e74165297131925410d888af9f7afd813cba32790e6c655dbf",
+            "candidate_sha256": "7c7911504c165fadbca0d1677685c092b1d1bd00f4b1b3b8742f2b0ad2af2986",
+            "plan_sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+          }
+        }
+      ],
+      "independent_review_pending": true
     },
     {
       "n": 10,
@@ -371,9 +586,11 @@
         "version": "v004",
         "label": "Landscape candidate v004",
         "displayLabel": "Landscape candidate v004",
-        "dimensions_px": "1670x941"
+        "dimensions_px": "1670x941",
+        "inspectionStatus": "historical",
+        "inspectionLabel": "Historical review material — captain-accepted residual; not cleared for final publication. Skin/forehead residual accepted under skin-forehead-standing-rule-20261129."
       },
-      "candidate_status": "Producer visual review needs-fix; Kuchela torso RGB (186,100,35), R−B 151, orange/copper. Kuchela’s joined hands and seated limbs are connected; the miniature Krishna has one face and two arms. A dark central forehead dot is visible on the shrine icon and violates the bare-forehead contract. The icon is small, so its tiny hand digits cannot be resolved reliably; no claim of digit-level certainty. No readable text. Independent exact-checksum review pending.",
+      "candidate_status": "Independent exact-checksum review needs-fix: Kuchela cheek/arm RGB (186.5,102.5,38) and (190,104,40), R−B 149; orange/copper. Shrine Krishna has a dark forehead fleck. Repair budget spent; accepted under skin-forehead-standing-rule-20261129, pending Firstmate registration. Candidate remains unapproved and not cleared for final publication.",
       "producer_review": {
         "type": "producer review",
         "outcome": "needs-fix",
@@ -390,8 +607,18 @@
           "label": "Original reference",
           "displayLabel": "Original reference"
         }
-      ]
+      ],
+      "independent_review": {
+        "type": "independent exact-checksum review",
+        "reviewer": "d087-review-c (independent)",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-06T07:58:20Z",
+        "report": "art/reviews/d087-independent-review-c-v001.md",
+        "report_sha256": "0c6a03ab1316e8e74165297131925410d888af9f7afd813cba32790e6c655dbf",
+        "candidate_sha256": "751af0e51736c9bf0d52d077433c6edcd243fd59844d67d59a473a5cfb7adeea",
+        "plan_sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+      }
     }
   ],
-  "candidate_status": "Unapproved; producer reviews are recorded and independent exact-checksum review is pending."
+  "candidate_status": "Unapproved. Producer reviews recorded for selected versions; independent exact-checksum reviews pending for S001-S006 and S009, S007 skin tiebreak pending, and standing-rule residual registration pending for S008 and S010."
 }
