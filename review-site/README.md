@@ -1065,18 +1065,16 @@ publication procedure. Publishing does not grant art approval.
 
 ## Dasakam 83
 
-The unapproved D083 comparison uses ten native landscape candidates in
-[comparison batch v003](../art/batches/d083-comparison-v003.json), with all
-attempts and exact candidate hashes in the linked candidate-version inventory.
-Stanzas 1–10 map to numbered reference photos 001–010; the two printed-text
-nostanza photos remain unmapped in the [reference map](../content/sources/d083/reference-map.json).
-Independent reviews are preserved in
-[review v2a](../art/reviews/d083-independent-review-v2a-v001.md) and
-[review v2b](../art/reviews/d083-independent-review-v2b-v001.md), with exact-image
-records in [`visual-reviews.json`](../art/reviews/visual-reviews.json). S005–S008
-passed; S001–S004, S009 and S010 retain the residuals stated in the batch and
-are shown as historical review material. Every candidate remains unapproved;
-publishing is not art approval and portraits are paused.
+See [comparison batch v003](../art/batches/d083-comparison-v003.json) for
+the selected D083 landscapes, their unapproved status, disclosed residuals,
+portrait status, and linked candidate-version inventory. The
+[reference map](../content/sources/d083/reference-map.json) owns the stanza
+mappings and unmapped source photos. Exact-image inspection outcomes and
+supporting report paths are recorded in
+[`visual-reviews.json`](../art/reviews/visual-reviews.json); match the selected
+file and checksum, since earlier reports also cover superseded candidates.
+See [Build and publish](#build-and-publish) for publication rules; publishing
+does not grant art approval.
 
 ## Dasakam 94
 
