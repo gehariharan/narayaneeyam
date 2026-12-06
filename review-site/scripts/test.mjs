@@ -989,6 +989,25 @@ assert.ok(full62.rows[5].images.find(i=>i.role==='matte').inspectionLabel.includ
 assert.equal((await feedback(req({...good,daskam:62,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400);
 
+const full86=data.chapters.find(c=>c.id===86);assert.ok(full86);assert.deepEqual(full86.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
+const content86=JSON.parse(await fs.readFile(new URL('../../content/daskams/d086.json',import.meta.url)));
+const selected86=JSON.parse(await fs.readFile(new URL('../../art/batches/d086-comparison-v001.json',import.meta.url)));
+assert.equal(selected86.rows.length,11);assert.equal(selected86.review_status,'needs-review');assert.ok(full86.reviewNotice.toLowerCase().includes('unapproved'));
+for(const row of full86.rows){
+ assert.equal(row.commentarySource,`intake/D086/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,content86.stanzas.find(s=>s.n===row.n).commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected86.rows.find(r=>r.n===row.n);
+ for(const role of ['reference','matte'])assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ const matte=row.images.find(i=>i.role==='matte');
+ if([2,4,5,8,10].includes(row.n)){assert.equal(matte.inspectionStatus,'historical');assert.match(matte.inspectionLabel,/Captain-accepted residual/i);}
+ else{assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
+}
+assert.match(full86.rows[0].candidateStatus,/photo 001.*generic battle/i);assert.match(full86.rows[8].candidateStatus,/photo 009.*Bhishma/i);
+assert.equal((await feedback(req({...good,daskam:86,sloka:11}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:86,sloka:12}),env)).status,400);
+console.log('Passed: D086 has eleven caption-mapped, exact-hash reference/candidate pairs with unpadded #N commentary keys, disclosed source mismatches and unapproved landscape selections.');
+
 const full78=data.chapters.find(c=>c.id===78);assert.ok(full78);assert.deepEqual(full78.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content78=JSON.parse(await fs.readFile(new URL('../../content/daskams/d078.json',import.meta.url)));
 const selected78=JSON.parse(await fs.readFile(new URL('../../art/batches/d078-comparison-v001.json',import.meta.url)));
