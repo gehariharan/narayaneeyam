@@ -1132,7 +1132,7 @@ for(const row of full87.rows){
  const mapped=referenceMap87.images.find(i=>i.stanza===row.n&&i.role==='primary');assert.equal(mapped.path,selected.reference.file);assert.equal(mapped.sha256,selected.reference.sha256);
  for(const role of ['reference','matte'])assert.equal(provenance87.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
  assert.equal(reference.displayLabel,'Original reference');assert.equal(matte.version,selected.matte.version);assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`);
- assert.equal(selected.independent_review.candidate_sha256,selected.matte.sha256);assert.ok(selected.candidate_status);
+ assert.equal(selected.independent_review.candidate_sha256,selected.matte.sha256);assert.ok(selected.candidate_status);assert.equal(row.candidateStatus,selected.candidate_status,`D087 S${row.n} candidate disclosure`);
  const acceptedResidual=[1,2,3,4,5,6,8,9,10].includes(row.n);assert.equal(matte.inspectionStatus,acceptedResidual?'historical':'inspected');
  if(acceptedResidual)assert.ok(matte.inspectionLabel.includes('Captain-accepted residual per decision skin-forehead-standing-rule-20261129'));
  else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
