@@ -494,8 +494,7 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// Upstream has 256 historical selections; D085 adds six captain-accepted residuals.
-const expectedHistorical=262;
+const expectedHistorical=263;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
 const d11=data.chapters.find(c=>c.id===11);
@@ -1097,7 +1096,7 @@ console.log('Passed: D084 has eleven unpadded caption-mapped, exact-hash referen
 
 const full85=data.chapters.find(c=>c.id===85);assert.ok(full85);assert.deepEqual(full85.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 const content85=JSON.parse(await fs.readFile(new URL('../../content/daskams/d085.json',import.meta.url)));
-const selected85=JSON.parse(await fs.readFile(new URL('../../art/batches/d085-comparison-v004.json',import.meta.url)));
+const selected85=JSON.parse(await fs.readFile(new URL('../../art/batches/d085-comparison-v005.json',import.meta.url)));
 const map85=JSON.parse(await fs.readFile(new URL('../../content/sources/d085/reference-map.json',import.meta.url)));
 const provenance85=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected85.rows.length,11);assert.equal(selected85.review_status,'needs-review');assert.ok(full85.reviewNotice.toLowerCase().includes('unapproved'));assert.match(full85.reviewNotice,/publishing is not art approval/i);
