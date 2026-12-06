@@ -1023,7 +1023,7 @@ console.log('Passed: D083 has ten source-mapped, checksum-pinned landscape compa
 
 const full84=data.chapters.find(c=>c.id===84);assert.ok(full84);assert.deepEqual(full84.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 const content84=JSON.parse(await fs.readFile(new URL('../../content/daskams/d084.json',import.meta.url)));
-const selected84=JSON.parse(await fs.readFile(new URL('../../art/batches/d084-comparison-v001.json',import.meta.url)));
+const selected84=JSON.parse(await fs.readFile(new URL('../../art/batches/d084-comparison-v002.json',import.meta.url)));
 const referenceMap84=JSON.parse(await fs.readFile(new URL('../../content/sources/d084/reference-map.json',import.meta.url)));
 assert.equal(selected84.rows.length,11);assert.equal(selected84.review_status,'needs-review');assert.equal(selected84.artwork_approval,'not-approved');assert.equal(selected84.approval_manifest_updated,false);assert.ok(full84.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full84.reviewNotice.toLowerCase().includes('publishing is not art approval'));
 for(const row of full84.rows){
