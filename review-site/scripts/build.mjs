@@ -69,7 +69,7 @@ for (const importedSelection of batches) {
       }
     }
     const gap=stanzaGaps[String(n)];
-    chapter.rows.push({n,title:reviewTitle(stanza,plan.stanzas.find(x=>x.n===n).alt),commentary:vettedCommentary(stanza,id,gap),...(gap?.commentary==='missing'?{commentaryPending:true}:{}),commentarySource:stanza.commentary_source,sanskrit:stanza.sanskrit||'',transliteration:stanza.stanza_roman||'',editorialStatus:stanza.review_status||'needs-review',images,...(fix?{fix}:{})});
+    chapter.rows.push({n,title:selected.title||reviewTitle(stanza,plan.stanzas.find(x=>x.n===n).alt),...(selected.candidate_status?{candidateStatus:selected.candidate_status}:{}),commentary:vettedCommentary(stanza,id,gap),...(gap?.commentary==='missing'?{commentaryPending:true}:{}),commentarySource:stanza.commentary_source,sanskrit:stanza.sanskrit||'',transliteration:stanza.stanza_roman||'',editorialStatus:stanza.review_status||'needs-review',images,...(fix?{fix}:{})});
   }
   chapter.representative=(id === 2 ? chapter.rows[0] : (chapter.rows[2]||chapter.rows[0])).images.find(image=>image.role==='matte').key;
   // Feedback is checked against this dasakam's own revision, so republishing one chapter leaves open forms on the others valid.

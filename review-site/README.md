@@ -105,11 +105,13 @@ flaw. Final art approval requires separate passing evidence. Run `npm test`,
 
 Detailed/glossy candidates are retained only as historical files unless covered
 by the exact-checksum publication exceptions described above. Each stanza card's
-heading uses the optional `review_title` in `content/daskams/dNNN.json`, trimmed
-of surrounding whitespace; an absent or blank override falls back to the visual
-plan's stanza `alt` (or no title if neither is available). This applies to both
-painted and awaiting-painting chapters. Edit review titles in the content file
-without changing visual plans pinned by image-review evidence. Commentary
+heading in a painted chapter uses the selected comparison row's `title` when
+truthy. Otherwise, and for awaiting-painting chapters, it uses the optional
+`review_title` in `content/daskams/dNNN.json`, trimmed of surrounding whitespace;
+an absent or blank content override falls back to the visual plan's stanza `alt`
+(or no title if neither is available). Edit a batch-specific heading in its
+selected comparison row, or a content heading in the content file, without
+changing visual plans pinned by image-review evidence. Commentary
 is copied verbatim from content JSON only when its source is an allowlisted Facebook
 photo-caption file, the numbered `#N` captions of a Facebook post kept in
 `content/sources/dNNN/facebook-commentary.json` (source `...#captions.N`), or a
@@ -122,7 +124,8 @@ splits in two: the painting and its alternates (and any before/after toggle) on
 the left, sized to fit the window, and everything else in that same order in a
 scrolling column on the right; narrower screens keep the single column. A reference photo the batch marks as
 excluded from scene derivation stays in the bundle but is not shown. The review
-notice, image versions, inspection labels, media keys and commentary sources sit
+notice, image versions, inspection labels, selected row's `candidate_status`
+(when present), media keys and commentary sources sit
 in collapsed "Studio details" sections per chapter and per card. Below the text,
 each card shows its status chip (Not reviewed, Approved, Redraw requested, Small edit
 requested, Text issue, or Note (legacy) for feedback from before decisions) and four
@@ -1059,6 +1062,21 @@ clarifications in [art/reviews/](../art/reviews/). Editorial heading overrides
 live in [the chapter content](../content/daskams/d081.json); see the heading
 rules in [Build and publish](#build-and-publish) for their precedence and the
 publication procedure. Publishing does not grant art approval.
+
+## Dasakam 83
+
+The unapproved D083 comparison uses ten native landscape candidates in
+[comparison batch v003](../art/batches/d083-comparison-v003.json), with all
+attempts and exact candidate hashes in the linked candidate-version inventory.
+Stanzas 1–10 map to numbered reference photos 001–010; the two printed-text
+nostanza photos remain unmapped in the [reference map](../content/sources/d083/reference-map.json).
+Independent reviews are preserved in
+[review v2a](../art/reviews/d083-independent-review-v2a-v001.md) and
+[review v2b](../art/reviews/d083-independent-review-v2b-v001.md), with exact-image
+records in [`visual-reviews.json`](../art/reviews/visual-reviews.json). S005–S008
+passed; S001–S004, S009 and S010 retain the residuals stated in the batch and
+are shown as historical review material. Every candidate remains unapproved;
+publishing is not art approval and portraits are paused.
 
 ## Dasakam 94
 

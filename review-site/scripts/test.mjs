@@ -460,8 +460,8 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// D083 has six selected captain-accepted residuals (S001–S004, S009 and S010), one more than its prior five; this total also includes legacy material and publication exceptions.
-const expectedHistorical=231;
+// origin/main includes 235 historical selections; D083 adds six exact-image residuals.
+const expectedHistorical=241;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
 const d11=data.chapters.find(c=>c.id===11);
@@ -519,7 +519,34 @@ const selected42=JSON.parse(await fs.readFile(new URL('../../art/batches/d042-co
 const provenance42=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 for(const row of d42.rows){const selected=selected42.rows.find(r=>r.n===row.n);assert.equal(row.commentarySource,`intake/D042/photo-captions.txt#${String(row.n).padStart(3,'0')}`);for(const role of ['reference','matte'])assert.equal(provenance42.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);}
 assert.equal((await feedback(req({...good,daskam:42,sloka:11}),env)).status,201);
-console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (${expectedHistorical} historical, ${expectedGenerated-expectedHistorical} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 83, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074, D075, D076, D077, D078, D079 and D081, and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
+const full80=data.chapters.find(c=>c.id===80);assert.ok(full80);assert.deepEqual(full80.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
+const content80=JSON.parse(await fs.readFile(new URL('../../content/daskams/d080.json',import.meta.url)));
+const selected80=JSON.parse(await fs.readFile(new URL('../../art/batches/d080-comparison-v005.json',import.meta.url)));
+const map80=JSON.parse(await fs.readFile(new URL('../../content/sources/d080/reference-map.json',import.meta.url)));
+assert.equal(selected80.rows.length,11);assert.equal(selected80.review_status,'needs-review');assert.ok(full80.reviewNotice.toLowerCase().includes('unapproved'));assert.match(full80.reviewNotice,/publishing is not art approval/i);
+for(const row of full80.rows){
+ const stanza=content80.stanzas.find(s=>s.n===row.n);
+ assert.equal(stanza.commentary_source,`content/sources/d080/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentarySource,stanza.commentary_source);
+ assert.equal(row.commentary,stanza.commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected80.rows.find(r=>r.n===row.n);assert.ok(selected);
+ if(selected.title)assert.equal(row.title,selected.title);
+ if(selected.candidate_status)assert.equal(row.candidateStatus,selected.candidate_status);
+ const mapped=map80.images.find(i=>i.stanza===row.n&&i.role==='primary');assert.ok(mapped);assert.equal(selected.reference.file,mapped.path);assert.equal(selected.reference.sha256,mapped.sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.match(matte.displayLabel,/^Landscape candidate v\d{3}$/);const acceptedResidual=[1,2,3,5,6,7,8,9,10,11].includes(row.n);assert.equal(matte.inspectionStatus,acceptedResidual?'historical':'inspected');
+ if(acceptedResidual){assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.ok(selected.residual_decision_id);}else assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));
+ assert.equal(selected.independent_review.candidate_sha256,selected.matte.sha256);assert.equal(selected.independent_review.plan_sha256,selected80.plan_sha256);
+ assert.equal(selected.independent_review.outcome,[5,7].includes(row.n)?'needs-fix':row.n===9?'pass':selected.independent_review.outcome);
+}
+const page80=renderChapter(full80,full80.revision,'/narayaneeyam/',true,data.chapters);
+assert.ok(page80.includes('Jambavati and the Syamantaka Return'));
+assert.ok(page80.includes('Krishna Departs; Shatadhanva Takes the Jewel'));
+assert.ok(page80.includes('Selected candidate status: '+escapeHtml(selected80.rows.find(r=>r.n===5).candidate_status)));
+assert.ok(page80.includes('Selected candidate status: '+escapeHtml(selected80.rows.find(r=>r.n===7).candidate_status)));
+assert.equal((await feedback(req({...good,daskam:80,sloka:11}),env)).status,201);assert.equal((await feedback(req({...good,daskam:80,sloka:12}),env)).status,400);
+console.log('Passed: D080 has eleven caption-mapped exact-hash landscape comparisons with individually reviewed, unapproved candidates and stanza-bounded feedback.');
+console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (${expectedHistorical} historical, ${expectedGenerated-expectedHistorical} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074, D075, D076, D077, D078, D079, D080, D081, D083 and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
 const pages=[...data.chapters,...(data.awaiting||[])].sort((a,b)=>a.id-b.id);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
 assert.match(indexHtml,/<header><a href="\/narayaneeyam\/">Narayaneeyam<\/a><\/header>/);
