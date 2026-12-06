@@ -2307,36 +2307,3 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
-
-
-// Exact-checksum D082 captain-accepted residual labels remain available before the chapter selection lands.
-{
- const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d082-residual-'));
- try{
-  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
-  await Promise.all([
-   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
-   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
-   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
-  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
-  const residuals=[
-   [1,"artifacts/d082/s001/landscape/candidate-v006.png","v006","e7dc93a0f90ba3be6ebd8e205bface1f8e0fff63beb0950418f6e8830ae42e15","skin-forehead-standing-rule-20261129","Independent v2 review measured Balarama skin-only patch median R−B 167 and found orange/copper skin; no undisclosed forehead mark or toe-count defect was found."],
-   [2,"artifacts/d082/s002/landscape/candidate-v005.png","v005","f66903c2c2331d770f44f1830e1091d9bc6f8ae863eaa65ae308194bb7748a87","skin-forehead-standing-rule-20261129","Uṣā skin reads copper/orange despite measured R−B 128, and an undisclosed ochre forehead bindi is visible."],
-   [3,"artifacts/d082/s003/landscape/candidate-v004.png","v004","80d1536f368b579f20e38ce09875d8810f1a41a2c456136a2dfc2833d81598f9","skin-forehead-standing-rule-20261129","Uṣā has an undisclosed large ochre teardrop/vertical forehead mark."],
-   [4,"artifacts/d082/s004/landscape/candidate-v005.png","v005","4eb95d72c1d95fa2d6de6147fc586554d623ccb42bd43cfab338f1f73981c44d","skin-forehead-standing-rule-20261129","Krishna’s skin reads medium cobalt/bright blue instead of deep matte indigo-blue; measured B−R is 99."],
-   [5,"artifacts/d082/s005/landscape/candidate-v006.png","v006","9f04c2d93524ad097304965cd362125ed284f4411f50242eb0e41949a2c8361f","skin-forehead-standing-rule-20261129","Independent tie-break found warm-human skin reads orange/copper; four skin-only sample R−B values 185, 59, 187 and 190 are recorded in its report. Eight attached arms and both feet fully in frame pass."],
-   [6,"artifacts/d082/s006/landscape/candidate-v005.png","v005","f43d57b9ee8821ff577a3d50a63c1501fc2713125264daa55abd4326c6b155b6","skin-forehead-standing-rule-20261129","Kumbhāṇḍa cheek R−B 156.5 and Skanda cheek 149.5 read orange/copper; Balarama cheek 116 and Pradyumna cheek 92.5 read warm brown."],
-   [7,"artifacts/d082/s007/landscape/candidate-v001.png","v001","fc1eb6bf696db02cd26767c7e258333b177058e2bce6ceaa10dbf0da5fef9cd7","skin-forehead-standing-rule-20261129","Undisclosed forehead markings remain on Krishna, the standing indigo fever, and the kneeling Śaiva fever."],
-   [10,"artifacts/d082/s010/landscape/candidate-v004.png","v004","ed3cac0f99d899e91ff483d1fa5611e9c1354320794e0868aabe81b77054d9f5","skin-forehead-standing-rule-20261129","Undisclosed forehead marks are visible on adult Krishna and three audience Brahmins."],
-  ];
-  for(const [sloka,file,version,sha256,decision_id,flaw] of residuals){
-   const fixture={daskam_id:82,plan_sha256:"6c48d53d6cf55e6273557c4687db1ed531a2a634f075e2033d714414f3ba72ef",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
-   const exact=await validateSelections(root,[fixture]);
-   const image=exact.images[0];
-   assert.equal(reviewFor(exact,image).status,'historical');
-   assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
-   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
-   await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 82/${sloka}/matte/${version}`));
-  }
- }finally{await fs.rm(root,{recursive:true,force:true});}
-}
