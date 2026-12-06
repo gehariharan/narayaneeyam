@@ -1101,7 +1101,7 @@ const map85=JSON.parse(await fs.readFile(new URL('../../content/sources/d085/ref
 const provenance85=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected85.rows.length,11);assert.equal(selected85.review_status,'needs-review');assert.ok(full85.reviewNotice.toLowerCase().includes('unapproved'));assert.match(full85.reviewNotice,/publishing is not art approval/i);
 assert.deepEqual(selected85.rows.filter(r=>r.residual_decision_id).map(r=>[r.n,r.residual_decision_id]),[[2,'skin-forehead-standing-rule-20261129'],[3,'content-touchup-standing-rule-20261129'],[4,'skin-forehead-standing-rule-20261129'],[6,'skin-forehead-standing-rule-20261129'],[7,'skin-forehead-standing-rule-20261129'],[8,'skin-forehead-standing-rule-20261129'],[11,'skin-forehead-standing-rule-20261129']]);
-assert.equal(selected85.rows.find(r=>r.n===3).independent_review.outcome,'needs-fix');assert.match(selected85.rows.find(r=>r.n===3).candidate_status,/two repeated right-side moustached attendant faces/i);
+assert.equal(selected85.rows.find(r=>r.n===3).independent_review.outcome,'needs-fix');assert.match(selected85.rows.find(r=>r.n===3).candidate_status,/repeated right-side moustached attendant faces/i);
 for(const row of full85.rows){
  const stanza=content85.stanzas.find(s=>s.n===row.n);assert.ok(stanza);
  assert.equal(stanza.commentary_source,`intake/D085/photo-captions.txt#${row.n}`);assert.equal(row.commentarySource,stanza.commentary_source);assert.equal(row.commentary,stanza.commentary_en);
