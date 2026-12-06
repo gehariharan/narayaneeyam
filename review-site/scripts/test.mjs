@@ -1073,7 +1073,12 @@ for(const row of full84.rows){
  `D084 S${row.n} selected landscape is art-approved`);
  const residual=[3,6,7,8,9,10,11].includes(row.n);
  assert.equal(matte.inspectionStatus,residual?'historical':'inspected');
- assert.match(matte.inspectionLabel,residual?/not cleared for final publication.*captain-accepted residual per decision skin-forehead-standing-rule-20261129/i:/not art approval/i);
+ if(row.n===9){
+  const review=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url))).reviews.find(r=>r.chapter===84&&r.sloka===9&&r.sha256===selected.matte.sha256);
+  assert.equal(matte.inspectionLabel,`Historical review material — not cleared for final publication. ${review.clearance_blocker}`);
+ }else{
+  assert.match(matte.inspectionLabel,residual?/not cleared for final publication.*captain-accepted residual per decision skin-forehead-standing-rule-20261129/i:/not art approval/i);
+ }
  const dispute=disputed84.get(row.n);
  if(dispute){
   assert.match(row.candidateStatus,dispute);
