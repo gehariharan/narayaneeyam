@@ -87,6 +87,7 @@ function textBlock(row, awaiting) {
 }
 function studioDetails(row, images, live, awaiting) {
   const lines = images.all.map(img => `<li>${escapeHtml(images.title(img))}: ${escapeHtml(studioLabel(img))}${img.version?` · ${escapeHtml(img.version)}`:''}${img.inspectionLabel?` · ${escapeHtml(img.inspectionLabel)}`:''}${img.key?` · <code>${escapeHtml(img.key)}</code>`:''}</li>`);
+  if (row.candidateStatus) lines.push(`<li>Selected candidate status: ${escapeHtml(row.candidateStatus)}</li>`);
   if (awaiting) lines.push('<li>Awaiting painting: this dasakam has no selected painting batch yet.</li>');
   else if (live) lines.push('<li>Approve is a reviewer decision, not final approval. Final art approval is confirmed separately.</li>');
   if (row.commentarySource) lines.push(`<li>Commentary source: <code>${escapeHtml(row.commentarySource)}</code></li>`);
