@@ -2553,3 +2553,34 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
+
+
+// Exact-checksum D089 captain-accepted residual labels are registered before the chapter selection lands.
+{
+ const residuals=[
+  [2, "artifacts/d089/s002/landscape/candidate-v005.png", "v005", "dfc58257905d5a6b4e06f007fff3198c739f82360a54698e44b7a5fbe4b5d914", "skin-forehead-standing-rule-20261129", "Vrikasura skin-only patch [750,270,45,45] median R-B=157 visibly reads orange/copper."],
+  [3, "artifacts/d089/s003/landscape/candidate-v005.png", "v005", "4fb718c383eb43b922a918cbdacdb7398f4bba4f429611ae8cf1082d5c6c30e3", "skin-forehead-standing-rule-20261129", "Vrikasura skin-only patch [250,260,45,45] median R-B=141 reads orange/copper rather than warm brown."],
+  [4, "artifacts/d089/s004/landscape/candidate-v008.png", "v008", "732ee9ac4ffcd6709e01ae40a53db6ae860e09aa8325c112505a8010341075f6", "skin-forehead-standing-rule-20261129", "Vrikasura skin-only patch [430,520,45,45] median R-B=159 visibly reads orange/copper."],
+  [6, "artifacts/d089/s006/landscape/candidate-v005.png", "v005", "1d24e2b8f0f7b48c351a596b60c9ef88d72cc25275c3978b3b675d316c44650d", "skin-forehead-standing-rule-20261129", "Vrikasura skin-only patch [1290,450,45,45] median R-B=164; exposed skin reads orange/copper."],
+  [7, "artifacts/d089/s007/landscape/candidate-v006.png", "v006", "656752928f89359e750f52422e168ea413eb84bf4ee3f7e3e06416ea3d98749b", "skin-forehead-standing-rule-20261129", "Bhrigu has three undeclared white horizontal forehead strokes near [463,615,23,15]; Brahma has a red dot and short pale stroke near [985,148,16,20]."],
+  [8, "artifacts/d089/s008/landscape/candidate-v005.png", "v005", "1093ad1634006a786f79411bfc8e214baafcf218f5c035ed316b832a0c256f49", "skin-forehead-standing-rule-20261129", "Bhrigu skin-only patch [1040,320,45,45] median R-B=145 reads orange/copper; three undeclared white horizontal forehead strokes remain near [1105,103,21,13]."],
+ ];
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d089-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  for(const [sloka,file,version,sha256,decision_id,flaw] of residuals){
+   const fixture={daskam_id:89,plan_sha256:"0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 89/${sloka}/matte/${version}`));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
