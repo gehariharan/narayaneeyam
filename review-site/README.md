@@ -1063,6 +1063,20 @@ live in [the chapter content](../content/daskams/d081.json); see the heading
 rules in [Build and publish](#build-and-publish) for their precedence and the
 publication procedure. Publishing does not grant art approval.
 
+## Dasakam 82
+
+For D082's unapproved comparison chapter, consult the
+[comparison batch](../art/batches/d082-comparison-v001.json) for selected versions,
+checksums, `review_notice` and per-row `candidate_status`. The
+[reference map](../content/sources/d082/reference-map.json) owns photo-to-stanza
+mapping, and the [visual plan](../art/plans/d082.json) owns scene and character
+requirements, with an [S006 composition clarification](../art/reviews/d082-s006-composition-clarification-v001.md).
+The [residual manifest](../art/reviews/d082-residual-manifest-v005.json) records
+image-specific accepted findings; exact-image inspection evidence is indexed in
+[the review registry](../art/reviews/visual-reviews.json). Follow
+[Build and publish](#build-and-publish) for publication; publishing does not grant
+art approval.
+
 ## Dasakam 83
 
 See [comparison batch v003](../art/batches/d083-comparison-v003.json) for
@@ -1075,6 +1089,7 @@ supporting report paths are recorded in
 file and checksum, since earlier reports also cover superseded candidates.
 See [Build and publish](#build-and-publish) for publication rules; publishing
 does not grant art approval.
+
 
 ## Dasakam 94
 
