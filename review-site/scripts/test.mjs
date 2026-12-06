@@ -1024,7 +1024,8 @@ console.log('Passed: D083 has ten source-mapped, checksum-pinned landscape compa
 
 const full86=data.chapters.find(c=>c.id===86);assert.ok(full86);assert.deepEqual(full86.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 const content86=JSON.parse(await fs.readFile(new URL('../../content/daskams/d086.json',import.meta.url)));
-const selected86=JSON.parse(await fs.readFile(new URL('../../art/batches/d086-comparison-v003.json',import.meta.url)));
+const selected86=JSON.parse(await fs.readFile(new URL('../../art/batches/d086-comparison-v004.json',import.meta.url)));
+const visualReviews86=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url)));
 assert.equal(selected86.rows.length,11);assert.equal(selected86.review_status,'needs-review');assert.ok(full86.reviewNotice.toLowerCase().includes('unapproved'));
 for(const row of full86.rows){
  assert.equal(row.commentarySource,`intake/D086/photo-captions.txt#${row.n}`);
@@ -1033,6 +1034,9 @@ for(const row of full86.rows){
  const selected=selected86.rows.find(r=>r.n===row.n);
  for(const role of ['reference','matte'])assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
  const matte=row.images.find(i=>i.role==='matte');
+ const independent=visualReviews86.reviews.find(r=>r.chapter===86&&r.sloka===row.n&&r.role==='matte'&&r.file===selected.matte.file&&r.version===selected.matte.version&&r.sha256===selected.matte.sha256);
+ assert.ok(independent,`missing exact independent review for D086 stanza ${row.n}`);assert.equal(independent.outcome,'pass');assert.equal(independent.method,'individual-native-resolution');assert.match(independent.reviewer,/independent/i);assert.ok(Number.isFinite(Date.parse(independent.inspected_at)));
+ for(const check of ['limbs_hands_feet','attachment_proportions','faces','duplication_fusion','text_artifacts','scene_style_continuity'])assert.equal(independent.checks[check].status,'pass');
  if([2,5,11].includes(row.n)){assert.equal(matte.inspectionStatus,'historical');assert.match(matte.inspectionLabel,/Captain-accepted residual per decision skin-forehead-standing-rule-20261129/i);assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));}
  else{assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
 }
@@ -2380,9 +2384,9 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
    ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
   ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
   const residuals=[
-   [2,'artifacts/d086/s002/landscape/candidate-v007.png','v007','045d3995db97036717975bb194d4c9aaa39435c2ecc98201377cbb4af3fd6857','Salva’s forearm patch reads orange/copper (median RGB 200,104,42; R-B 158); adult Krishna retains a short pale vertical forehead mark.'],
+   [2,'artifacts/d086/s002/landscape/candidate-v007.png','v007','045d3995db97036717975bb194d4c9aaa39435c2ecc98201377cbb4af3fd6857','Balarama chest and Salva forearm read orange/copper: Balarama 30x30 patch at (175,425) has median RGB (237.5,148,91), R-B 146.5; Salva 30x30 forearm patch at (1110,370) has median RGB (196,101,39), R-B 157. Adult Krishna retains a short pale vertical forehead mark.'],
    [5,'artifacts/d086/s005/landscape/candidate-v006.png','v006','9eb9b494a34a04cc46a0d78070946ccd6472769f599e4ef99e87e42e369cd404','Adult Krishna retains a short pale vertical forehead streak after the second localized forehead correction.'],
-   [11,'artifacts/d086/s011/landscape/candidate-v005.png','v005','bd39389a84e9c6a335af81d34b062d487a7bcb672ea0e230eb281a8495e82d24','Bhishma, Yudhishthira and three of the four foreground sages read orange/copper in sampled skin patches (R-B 160, 160, and 160–169, respectively).']
+   [11,'artifacts/d086/s011/landscape/candidate-v005.png','v005','bd39389a84e9c6a335af81d34b062d487a7bcb672ea0e230eb281a8495e82d24','Bhishma forearm at (650,635), 30x25 px, median RGB (204,117,46), R-B 158, and Yudhishthira cheek at (1080,365), 25x20 px, median RGB (216,123,3), R-B 213, read orange/copper; three foreground sages have sampled cheek R-B values 168, 155.5, and 164.']
   ];
   for(const [sloka,file,version,sha256,flaw] of residuals){
    const fixture={daskam_id:86,plan_sha256:'5584d5d78b9d12c35479e9442cc22054918aa47a7b3ba399f43b65fe07346f1a',rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
