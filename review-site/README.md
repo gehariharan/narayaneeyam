@@ -1102,7 +1102,7 @@ Facebook photo and caption mappings.
 
 ## Dasakam 87
 
-D087 presents ten native landscape candidates in `art/batches/d087-comparison-v001.json`, paired to the ten numbered Facebook reference photos and captions and pinned to `art/plans/d087.json`. The two unnumbered photos remain unmapped. Independent exact-checksum reports are in `art/reviews/d087-independent-review-v2-v001.md` and `d087-independent-review-v3-v001.md`, with one selected-candidate record per stanza in `art/reviews/visual-reviews.json`; producer reviews remain separate. S007 v004 passed its single-image skin-reading tiebreak. S009 v006 passed after the Kuchela hair/beard touch-up. S001–S006, S008–S010 retain the standing-rule skin/forehead residuals disclosed in the batch and the task residual manifest. All candidates remain unapproved and portraits are paused. Publishing does not grant art approval.
+D087's reference-versus-candidate selection, review notice, and per-stanza disclosures are owned by [`art/batches/d087-comparison-v001.json`](../art/batches/d087-comparison-v001.json). That batch links the version inventory and exact-checksum review reports; its `candidate_status` fields supply each card's Studio details. See those disclosures for accepted residuals and disputed producer observations. All candidates remain unapproved; publishing does not grant art approval.
 
 ## Dasakam 94
 
