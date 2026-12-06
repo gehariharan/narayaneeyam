@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "stanza": 9,
+  "version": "v004",
+  "candidate_path": "artifacts/d089/s009/landscape/candidate-v004.png",
+  "candidate_sha256": "6c6aa97dd67d9e63c5e12c5e0dd6778a2d003346bf28b0457eba162be83e275a",
+  "reviewer": "producer",
+  "reviewed_at": "2026-12-06T21:14:08+00:00",
+  "verdict": "needs-fix",
+  "findings": [
+    "Full 1672x941 riverbank scene and enlarged Bhrigu/Vishnu faces, hands and lower figures inspected. Vishnu is one face/four arms and the new Vishnu forehead is bare; Bhrigu still has a visible uncontracted white forehead stroke. Bhrigu cheek 18x18 at (690,255) has median pixelwise R-B=111 and reads warm brown; Vishnu cheek blue-minus-red=63. The five sages are distinguishable; no text or watermark."
+  ],
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "contract_paths": [
+    "art/bible/characters/sages/character.json",
+    "art/bible/characters/d027-vishnu/character.json"
+  ],
+  "contract_sha256": {
+    "art/bible/characters/sages/character.json": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c",
+    "art/bible/characters/d027-vishnu/character.json": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+  },
+  "run_record": "artifacts/d089/s009/prompts/run-record-v004.json",
+  "run_record_sha256": "974e50588da14b37255e5c19a2fbe2c644389629495adfa5006e4effa88d0c62"
+}
