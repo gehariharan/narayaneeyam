@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "reviewer_role": "producer",
+  "stanza": 9,
+  "version": "v003",
+  "candidate_path": "artifacts/d089/s009/landscape/candidate-v003.png",
+  "candidate_sha256": "ddb876938cdf60db9f591b72c65b87939044801df3e68d65334073423367681b",
+  "reviewed_at_utc": "2026-12-06T16:54:26Z",
+  "native_dimensions_px": [
+    1672,
+    941
+  ],
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "character_contracts": {
+    "art/bible/characters/sages/character.json": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c",
+    "art/bible/characters/d027-vishnu/character.json": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+  },
+  "reference_path": "intake/D089/nostanza-08.jpg",
+  "reference_sha256": "d40de377194e458844db1fc8b84d9992db8426a4b4e1b8d240680b4a8861a284",
+  "inspection": "Native full image and enlarged sages/Vishnu face-and-hands views inspected; compared with the caption-confirmed #9 reference. Five distinct sages are present, with the standing Bhrigu addressing the group and a single four-armed Vishnu; the candidate interprets the caption and canonical stanza rather than copying the reference’s crowd/standing-Vishnu composition. The sages have individual faces and connected ordinary limbs; the standing sage’s two feet show separate toes, and seated figures’ visible hands/feet have no obvious extra or fused digits at the focused view. Vishnu has one body, one head, four attached arms and readable attributes; the raised blessing palm has a thumb and four fingers. No duplicated person, malformed face, text, signature, watermark, beams or rays observed. Human skin reads muted warm brown at full and detail scale; valid sampled skin-only cheek/arm patches include upper-left sage cheek R-B 101 and arm 119, middle sage torso 117, Bhrigu cheek 102 and arm 96, lower-left sage cheek 60 and arm 118; these patches include shading. Vishnu’s cool blue skin is separate from human-skin checks.",
+  "skin_samples_R_minus_B_median": {
+    "upper_left_sage_cheek": 101,
+    "upper_left_sage_arm": 119,
+    "middle_sage_torso": 117,
+    "Bhrigu_cheek": 102,
+    "Bhrigu_arm": 96,
+    "lower_left_sage_cheek_shadowed": 60,
+    "lower_left_sage_arm": 118
+  },
+  "verdict": "pass",
+  "findings": [
+    "No defect found in the inspected selected candidate."
+  ]
+}
