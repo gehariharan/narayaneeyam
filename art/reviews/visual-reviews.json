@@ -125702,6 +125702,128 @@
       "findings": [
         "Jarasandha torso skin-only patch at (1390,470), 20×20 px, median R−B 142; it visibly reads copper/orange. The rear heel/ankle clipping is fixed; all eight feet are fully in frame."
       ]
-    }
+    },
+{
+    "chapter": 85,
+    "sloka": 3,
+    "role": "matte",
+    "file": "artifacts/d085/s003/landscape/candidate-v005.png",
+    "version": "v005",
+    "sha256": "c210dadd4013ff29eb0814a3dd74686e9936260f885d4324afd265580fa60141",
+    "reviewer": "Independent reviewer (D085 review v3)",
+    "inspected_at": "2026-12-06T08:13:57Z",
+    "method": "individual-native-resolution-and-focused-crops",
+    "outcome": "needs-fix",
+    "anatomy_basis": "Krishna, Bhima, Arjuna and Yudhishthira each have one face, two attached arms and hands, and two attached legs and feet. The principal visible hands show five digits and the visible feet five toes; no main anatomy defect was found.",
+    "contracts": [
+        {
+            "path": "art/bible/series.json",
+            "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+            "path": "art/plans/d085.json",
+            "sha256": "e4af994b37ca554d89a8bbc50efbe8528189a4409a593a3c10cc714854d1083a"
+        },
+        {
+            "path": "art/bible/characters/d080-krishna-dwaraka/character-v001.json",
+            "sha256": "e3639e913e16a98848c9bd44300f9af99582193045f5b00ebdba4ca4560074e5"
+        },
+        {
+            "path": "art/bible/characters/d077-jarasandha/character-v001.json",
+            "sha256": "223c01b3e45caf8804a74e82a625ab0e462573e1f0f064bcfab4fe1822e75a0a"
+        },
+        {
+            "path": "art/bible/characters/arjuna-d081/character.json",
+            "sha256": "c94aeb0b7f15ac2fbfefe7e45a9afe936fbc3c6629d9d34bca9484dec0a2037c"
+        },
+        {
+            "path": "art/bible/characters/narada/character.json",
+            "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        },
+        {
+            "path": "art/bible/characters/uddhava/character.json",
+            "sha256": "97924a85d0def63e4b0de7d0ee8e6573269324a3796e6faed859b3fd25560ab9"
+        },
+        {
+            "path": "art/bible/characters/yadavas/character-v001.json",
+            "sha256": "49502205b91d08b98ae7e245da213f27d4e20c97145c0df40d00d9a72728aada"
+        },
+        {
+            "path": "art/bible/characters/sages/character.json",
+            "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+            "path": "art/bible/characters/brahmins/character.json",
+            "sha256": "ee6f618e0dd1b82fae4f7ab0a37abdee5cf6edb7a0544410a55e5fbc996f7b07"
+        },
+        {
+            "path": "art/bible/characters/d080-duryodhana/character-v001.json",
+            "sha256": "b86a5c59e304106d87d2abf32c649c2a89941b1a4f507397d3ce5f559d571bcd"
+        },
+        {
+            "path": "art/bible/characters/bhima-d085/character.json",
+            "sha256": "5bb7a10e389b091a73eb8d62b178d5949cd7858f5cbf8d878888451bd8080e8e"
+        },
+        {
+            "path": "art/bible/characters/yudhishthira-d085/character.json",
+            "sha256": "e8040ca76961e4db5d5211b2120af5b619653cf92dc7ee9ac8a6c839b59535ce"
+        },
+        {
+            "path": "art/bible/characters/sahadeva-d085/character.json",
+            "sha256": "233db43191db072d889fb0de368446f37d38a55d03d256a92aea364b6dba4aa4"
+        },
+        {
+            "path": "art/bible/characters/draupadi-d085/character.json",
+            "sha256": "c057dcb2c73dfce0dc62fe292cdb518e7ef451f334f8a10f82be58ff309b387f"
+        },
+        {
+            "path": "art/bible/characters/captured-kings-d085/character.json",
+            "sha256": "4e284eb7cba1762efe6e809ee896e8a47f16cc18e24b47ee0cb2f9486a27448e"
+        },
+        {
+            "path": "art/bible/characters/royal-messenger-d085/character.json",
+            "sha256": "d8ae018de98faab91e4e3ed1be4e4ee906349040e2977dccf61611d3077b99c0"
+        },
+        {
+            "path": "art/bible/characters/shishupala-d085/character.json",
+            "sha256": "6b0b92052477868a19ce4bf25ea52b8a3d2eb2a6e9bed8f3a5bdd35ffbd26ce2"
+        }
+    ],
+    "evidence": [
+        {
+            "path": "art/reviews/d085-independent-review-v003.md",
+            "sha256": "90ce28b9a474276a8478338c6beddada0ede2600d6ed232bc0d242c964c971dc"
+        }
+    ],
+    "checks": {
+        "limbs_hands_feet": {
+            "status": "pass",
+            "observations": "The reviewer counted five digits on Krishna’s two relaxed open hands and Yudhishthira’s two hands; Arjuna’s joined hands overlap without a visible malformed digit. All eight principal feet show five toes."
+        },
+        "attachment_proportions": {
+            "status": "pass",
+            "observations": "Krishna, Bhima, Arjuna and Yudhishthira each have one face, two attached arms and hands, and two attached legs and feet; no extra, missing or fused limbs were visible."
+        },
+        "faces": {
+            "status": "needs-fix",
+            "observations": "The four principal faces are distinct and normally formed, but two right-side attendants repeat the same moustached, pink-turbaned face features at x=1230–1300,y=215–290 and x=1550–1620,y=205–285."
+        },
+        "duplication_fusion": {
+            "status": "needs-fix",
+            "observations": "Two right-side attendants repeat the same face treatment in the specified regions; this violates the no-duplicated-people plan requirement."
+        },
+        "text_artifacts": {
+            "status": "pass",
+            "observations": "No readable text, caption, signature, logo or watermark was visible in the full frame or enlarged carpet/ground and corner crops."
+        },
+        "scene_style_continuity": {
+            "status": "needs-fix",
+            "observations": "The planned commission scene is followed and the disclosed wrestling-photo mismatch is avoided. Skin-only patches for Bhima, Arjuna and Yudhishthira read orange/copper, with median R−B values 151, 158 and 158."
+        }
+    },
+    "findings": [
+        "Two repeated moustached attendant faces at x=1230–1300,y=215–290 and x=1550–1620,y=205–285; Bhima cheek patch at (256,282), 18×18 px, median RGB (200,108,49), R−B 151; Arjuna cheek patch at (470,268), median RGB (202,106,44), R−B 158; Yudhishthira cheek patch at (1370,276), median RGB (206,110,48), R−B 158. The three human skin patches visibly read orange/copper rather than warm brown."
+    ]
+}
   ]
 }
