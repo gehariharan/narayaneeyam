@@ -2483,3 +2483,26 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
+
+// Exact-checksum D087 captain-accepted residual labels are registered before the chapter selection lands.
+{
+ const residuals=[[1,"artifacts/d087/s001/landscape/candidate-v005.png","v005","31167ef3ae9591ed331831d6eec159d87a93e41d187d0ffd7e8754dcc7deed47","skin-forehead-standing-rule-20261129","Teacher forearm patch (190,380,24,24) has median RGB (217,120,42), R−B 175, and reads orange/copper; teacher has three clear undisclosed white horizontal forehead strokes at approximately (135,220)–(190,255)."],[2,"artifacts/d087/s002/landscape/candidate-v005.png","v005","424e282e21fb87d4b896bfa56c66b04f928ea1781569a29f0f39cb0b5bbdea27","skin-forehead-standing-rule-20261129","Kuchela arm patch (420,400,24,24) has median RGB (189,98,33), R−B 156, orange/copper; wife cheek patch (980,185,18,18) has median RGB (199,106,35), R−B 164, orange/copper."],[3,"artifacts/d087/s003/landscape/candidate-v005.png","v005","c01dd2ae6951808f1316faeee4255edb28adc2a56988a7de5f280d2fb8f573ca","skin-forehead-standing-rule-20261129","Kuchela torso patch (575,245,24,24) has median RGB (191.5,105,29), R−B 162.5, and visibly reads orange/copper."],[4,"artifacts/d087/s004/landscape/candidate-v005.png","v005","29ee1654a89a0d2970ab84c1a5cde10a23e7df8c0d049b0680458f06600f5cec","skin-forehead-standing-rule-20261129","Kuchela arm patch (420,300,24,24) has median RGB (195,95,27), R−B 168, and visibly reads orange/copper."],[5,"artifacts/d087/s005/landscape/candidate-v005.png","v005","f3b428764d1a590296c48e8c371f88c3b0047f744036e25128be9d56e47b1fcd","skin-forehead-standing-rule-20261129","Kuchela cheek patch (560,240,14,14) has median RGB (233.5,143,67.5), R−B 166, orange/copper; Rukmini cheek patch (240,225,14,14) has median RGB (239,135.5,45), R−B 194, orange/copper; Kuchela has three undisclosed white horizontal forehead strokes near (535,190)–(615,245); Rukmini has an undisclosed narrow vertical forehead stroke near (220,175)–(255,205)."],[6,"artifacts/d087/s006/landscape/candidate-v005.png","v005","ab64106b42547735405fd5df328952165745b8f622549ef4b783ea82b669051e","skin-forehead-standing-rule-20261129","Kuchela cheek patch (390,230,14,14) has median RGB (204,111,36), R−B 168, orange/copper; Rukmini cheek patch (1255,220,14,14) has median RGB (177,89,21), R−B 156, orange/copper; Krishna has a pale vertical forehead fleck at approximately (817,197)–(825,213); Rukmini has an undisclosed dark forehead dot/stroke at approximately (1255,165)–(1270,180)."],[8,"artifacts/d087/s008/landscape/candidate-v004.png","v004","b36462218105638e4d292eb546183e8795d159f3bc84f926e86a693a8077f6ba","skin-forehead-standing-rule-20261129","Kuchela torso patch x=497–534,y=432–459 has median RGB (191,109,47), median R−B 143, and reads orange/copper."],[9,"artifacts/d087/s009/landscape/candidate-v006.png","v006","d4a65bc7f9b1c9e52c388e8ae534d62f693c15cf57a8660f54d3f999b9626517","skin-forehead-standing-rule-20261129","Skin-only median R−B: Kuchela cheek 163 and upper arm 170; wife cheek 182; green-sari friend cheek 171; blue-sari friend cheek 178. All five figures read orange/copper."],[10,"artifacts/d087/s010/landscape/candidate-v004.png","v004","751af0e51736c9bf0d52d077433c6edcd243fd59844d67d59a473a5cfb7adeea","skin-forehead-standing-rule-20261129","Kuchela cheek patch x=538–555,y=278–293 has RGB (186.5,102.5,38), R−B 149, and upper-arm patch x=445–472,y=420–451 has RGB (190,104,40), R−B 149; both read orange/copper; shrine Krishna has a dark forehead fleck at x=1398–1415,y=270–284."]];
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d087-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  for(const [sloka,file,version,sha256,decision_id,flaw] of residuals){
+   const fixture={daskam_id:87,plan_sha256:"88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 87/${sloka}/matte/${version}`));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
