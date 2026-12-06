@@ -125824,6 +125824,1438 @@
       "findings": [
         "Repeated moustached attendant faces remain in the left background at x=30–205,y=235–330 and right background at x=1500–1671,y=225–315. Yudhishthira cheek patch at (1380,300), 20×20 px, median R−B 151 and visibly orange/copper."
       ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d087/s001/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "054a8a139e5708dcd8eb4cc00b1fe4424dc9354b4394b924d19a65f6943d7e31",
+      "reviewer": "d087-review-a (independent)",
+      "inspected_at": "2026-12-06T08:03:49Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Teacher, two foreground students, and home vignette figures have connected bodies and ordinary proportions; no malformed or fused figure or visible limb-count error. Secondary study figures are miniature and their digits are below reliable native-scale resolution.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-a-v001.md",
+          "sha256": "77dacc1b14adc3b48e0b0ad8326bdb81dc59954e1ae9343e713064d1f67624ce"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Teacher’s gesturing hand shows a thumb and four fingers; both students’ hands and all four main feet show no visible digit defect, and no key extremity is cut off."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Teacher, foreground students, and vignette figures remain connected and proportionate; no fusion or duplication of a main character."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Foreground Kuchela and youthful Krishna have intact, distinct faces; Krishna’s forehead is bare and his band and feather conform to the youth contract."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate of a main character or fused person."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, watermark, or suspicious text-like mark."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The main study scene matches the mapped reference and canonical plan, but adult Kuchela is absent from the required separate household-devotion vignette; the vignette contains only a woman and child. Kuchela’s patch x=470–519,y=420–469 is RGB (194,105,44), R−B 150 and visibly orange/copper."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S001-SKIN-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela skin-only patch x=470–519,y=420–469 has median RGB (194,105,44), R−B 150; it reads orange/copper above the captain threshold.",
+          "repair": "Correct exposed human skin to warm brown and recheck the same patch."
+        },
+        {
+          "id": "D087-S001-SCENE-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The upper-right household vignette x≈1230–1665,y=0–355 contains a woman and child but omits adult Kuchela, required by the plan.",
+          "repair": "Add the planned small separate adult Kuchela household-devotion vignette without changing the primary student study scene."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 2,
+      "role": "matte",
+      "file": "artifacts/d087/s002/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "0c6af38aa088d49b1e3dd84f5ae2ce6d92b0e65b20f35b1c4ecc44d59d67f080",
+      "reviewer": "d087-review-a (independent)",
+      "inspected_at": "2026-12-06T08:03:57Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Kuchela and wife have connected limbs and adult proportions; no duplicate or fused body.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela-wife/character-v001.json",
+          "sha256": "6948bc4de2b039804a621b2634a3d564c78b7fc9a8c28d084ef56001030acc91"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-a-v001.md",
+          "sha256": "77dacc1b14adc3b48e0b0ad8326bdb81dc59954e1ae9343e713064d1f67624ce"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Wife’s raised hand shows four fingers and a thumb; lower hands meet naturally. Kuchela’s visible foot and both of the wife’s visible feet show five toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Both adult figures remain connected and proportionate."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Both faces are intact and distinct, but Kuchela has three horizontal white strokes around x=540–610,y=100–155, not disclosed by his contract or the stanza plan."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Only the planned couple is present; no fused or duplicated figure."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, watermark, or logo."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The poor-home conversation matches the plan. Kuchela skin x=405–454,y=380–429 is RGB (206,109,31), R−B 175; wife forearm x=900–949,y=360–409 is RGB (229,158,73), R−B 156; both read orange/copper."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S002-SKIN-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela x=405–454,y=380–429 measures RGB (206,109,31), R−B 175; wife x=900–949,y=360–409 measures RGB (229,158,73), R−B 156; both are orange/copper.",
+          "repair": "Repaint both figures’ exposed skin to warm brown."
+        },
+        {
+          "id": "D087-S002-FOREHEAD-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Three horizontal white strokes on Kuchela’s forehead at x≈540–610,y≈100–155 are not disclosed by the plan or character contract.",
+          "repair": "Remove the strokes and keep the forehead free of added marks."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d087/s003/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "e82d7ecf350661c5b869720203d9b182be587b003eac274aa8bd25f4c576d86f",
+      "reviewer": "d087-review-a (independent)",
+      "inspected_at": "2026-12-06T08:04:05Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Kuchela is one connected adult figure with recognizable walking proportions and no visible extra limb or malformed face.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-a-v001.md",
+          "sha256": "77dacc1b14adc3b48e0b0ad8326bdb81dc59954e1ae9343e713064d1f67624ce"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Extended hand shows four fingers and a thumb; bundle hand has no visible extra digit. Rear foot shows five toes; forward side-on foot shows three separated contours with other toes occluded by its angle, not a visible malformed toe."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "One connected walking figure; no extra limb or duplicated person."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Face intact, no visible forehead mark."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicate or fused person."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, watermark, logo, or accidental glyph."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The path, poor village, distant Dvārakā, and departure fit. A large knotted separate pouch is carried against the chest at x=510–665,y=240–375 rather than flattened rice tied into the cloth corner at the waist. Skin patch x=480–529,y=270–319 measures RGB (188,111,39), R−B 149 and reads copper/orange."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S003-SKIN-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela patch x=480–529,y=270–319 has median RGB (188,111,39), R−B 149, visibly copper/orange.",
+          "repair": "Correct skin to warm brown."
+        },
+        {
+          "id": "D087-S003-BUNDLE-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A large separate knotted pouch is held at the chest (x=510–665,y=240–375); the planned gift is flattened rice tied into the simple cloth corner at the waist.",
+          "repair": "Depict the small cloth-corner bundle at the waist and remove the separate chest pouch."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d087/s004/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "5348cbfa009ab9baf2487b5e388d7a3683c204d25fee4d8b36da65ebad75c765",
+      "reviewer": "d087-review-a (independent)",
+      "inspected_at": "2026-12-06T08:04:14Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Kuchela and adult Krishna are distinct, connected, normally proportioned figures; Krishna has one face, two arms, and two legs.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+          "sha256": "9ca8670ca55e04588cd67a9d803a6520a51b5e56278a304fa52cdf4780ee7355"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-a-v001.md",
+          "sha256": "77dacc1b14adc3b48e0b0ad8326bdb81dc59954e1ae9343e713064d1f67624ce"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Krishna’s two welcoming open hands each show four fingers and a thumb; Kuchela’s joined hands and both figures’ feet show no visible digit defect, and no foot is cut off."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Two distinct figures with connected limbs; no duplication or fusion."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Faces are intact, but an orange vertical streak descends from Krishna’s hairline across the forehead at x=1117–1132,y=95–145; adult contract requires a bare forehead."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicate or fused person."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No text, signature, watermark, logo, or artifact found."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Welcome scene matches. Kuchela skin x=390–439,y=300–349 is RGB (189,101,37), R−B 152, orange/copper. Krishna’s heavy layered necklaces, large pendants, earrings, and medallion-like armlets/wrist pieces exceed restrained ornament contract."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S004-SKIN-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela patch x=390–439,y=300–349 measures RGB (189,101,37), R−B 152 and reads orange/copper.",
+          "repair": "Correct Kuchela skin to warm brown."
+        },
+        {
+          "id": "D087-S004-FOREHEAD-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Orange streak crosses adult Krishna’s forehead at x=1117–1132,y=95–145; the adult contract requires a bare forehead.",
+          "repair": "Remove the forehead streak."
+        },
+        {
+          "id": "D087-S004-ORNAMENT-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Krishna’s heavy layered necklaces, large pendants, earrings, and medallion-like armlets/wrist pieces exceed the restrained ornament contract.",
+          "repair": "Reduce ornament to the contract’s restrained painted ochre accents."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 5,
+      "role": "matte",
+      "file": "artifacts/d087/s005/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "0317a0dfd54b3ea115c319bd44ee1b98c71bc404e8c370acd8ec09ef4e335317",
+      "reviewer": "d087-review-b (independent)",
+      "inspected_at": "2026-12-06T08:06:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Main seated pair have connected ordinary anatomy; the separate flashback is planned, not an accidental duplicate.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+          "sha256": "9ca8670ca55e04588cd67a9d803a6520a51b5e56278a304fa52cdf4780ee7355"
+        },
+        {
+          "path": "art/bible/characters/rukmini/character-v001.json",
+          "sha256": "eb54e518a1bfe9becd38ee6d4ed53c011960f52efd8b8c5d6d1d355c3ecb1315"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-b-v001.md",
+          "sha256": "664cd20307ceb8b1496076431f6a75f2b97f78fe4b4d27693c7a6c61b9cc4d13"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Krishna’s front foot shows five toes, but his other blue foot is clipped by the bottom edge around x=810–895,y=934–940. Kuchela’s visible feet show five toes."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Main seated figures are connected; the cut-off Krishna foot is a key extremity cropped by the image frame."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Faces are intact, but youthful Krishna in the memory vignette is brown-skinned rather than deep matte blue."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "The memory vignette is a separate planned flashback; no accidental duplicate."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, or watermark."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The handclasp, fanning, and forest-school memory match. Kuchela arm patch (475,500,24,24) has RGB (180,97.5,44), R−B 136; Rukmini face patch (235,145,18,18) RGB (186,103,46), R−B 140. Both read orange/copper despite numeric values near/below guide."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S005-FOOT-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Krishna’s blue foot is cut by the image bottom around x=810–895,y=934–940.",
+          "repair": "Recompose the full seated figure with both feet inside frame."
+        },
+        {
+          "id": "D087-S005-SKIN-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela arm patch measures RGB (180,97.5,44), R−B 136 and Rukmini face patch RGB (186,103,46), R−B 140; both read orange/copper.",
+          "repair": "Repaint human skin warm brown."
+        },
+        {
+          "id": "D087-S005-YOUTH-COLOR-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Youthful Krishna in the flashback is brown-skinned rather than deep matte blue.",
+          "repair": "Render youthful Krishna deep indigo-blue per the shared youth contract."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d087/s006/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "e2f03156df7da9cc3173aea808bb28cd3f7eb9a59a90596eb658042f7406b8a6",
+      "reviewer": "d087-review-b (independent)",
+      "inspected_at": "2026-12-06T08:06:05Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Three figures have connected bodies, no duplicate or malformed face; Rukmini’s wrist-resting hand visibly shows only three distinct fingertips.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+          "sha256": "9ca8670ca55e04588cd67a9d803a6520a51b5e56278a304fa52cdf4780ee7355"
+        },
+        {
+          "path": "art/bible/characters/rukmini/character-v001.json",
+          "sha256": "eb54e518a1bfe9becd38ee6d4ed53c011960f52efd8b8c5d6d1d355c3ecb1315"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-b-v001.md",
+          "sha256": "664cd20307ceb8b1496076431f6a75f2b97f78fe4b4d27693c7a6c61b9cc4d13"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Rukmini’s hand resting across Krishna’s wrist around x=910–1030,y=555–665 has only three distinct fingertip contours and no fourth finger or thumb. Kuchela’s rice hand, bundle hand, and Krishna’s rice hand show five digits. No feet are depicted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Bodies are connected, but the wrist-resting hand has a visible three-fingertip defect."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Krishna has a white vertical forehead stroke at x=809–817,y=185–198; Rukmini has an undisclosed dark dot at x=1247–1254,y=201–209."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Three planned distinct figures; no fusion or duplication."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, watermark, or logo."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Rice-offering scene matches caption and verse. Kuchela palm patch (445,525,20,20) measures RGB (201,112,39), R−B 162; Rukmini arm patch (1220,535,24,24) is RGB (192,105,32), median per-pixel R−B 158; both orange."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S006-HAND-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Rukmini’s hand across Krishna’s wrist at x=910–1030,y=555–665 has only three distinct fingertips and no fourth finger or thumb contour.",
+          "repair": "Recompose or redraw the contacting hand with a thumb and four countable fingers."
+        },
+        {
+          "id": "D087-S006-SKIN-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela rice palm RGB (201,112,39), R−B 162; Rukmini arm RGB (192,105,32), median per-pixel R−B 158; both read orange and exceed tolerance.",
+          "repair": "Repaint exposed human skin to warm brown."
+        },
+        {
+          "id": "D087-S006-FOREHEAD-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "White vertical stroke on Krishna at x=809–817,y=185–198 and dark dot on Rukmini at x=1247–1254,y=201–209 are undisclosed.",
+          "repair": "Remove both forehead marks."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d087/s007/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "968ff85ea8f818db0bdc134841730a1cb0490d92ab194b4f7c3de634a6d2f9e5",
+      "reviewer": "d087-review-v2 (independent)",
+      "inspected_at": "2026-12-06T12:34:17Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Connected proportions; open hand shows four fingers plus a thumb; countable visible feet show five toes. Foreshortened trailing foot toe separations are not fully resolvable, with no visible error.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+          "sha256": "9ca8670ca55e04588cd67a9d803a6520a51b5e56278a304fa52cdf4780ee7355"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-b-v001.md",
+          "sha256": "664cd20307ceb8b1496076431f6a75f2b97f78fe4b4d27693c7a6c61b9cc4d13"
+        },
+        {
+          "path": "art/reviews/d087-independent-review-v2-v001.md",
+          "sha256": "14b53133eea272730b01f6f2b2f02159b12a2855226a95d1bac844c89cb72054"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Connected proportions; open hand shows four fingers plus a thumb; countable visible feet show five toes. Foreshortened trailing foot toe separations are not fully resolvable, with no visible error."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Figures are connected and distinct; no accidental fusion or duplication is visible."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Faces intact; Krishna forehead is bare."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused person is visible."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Kuchela arm patch RGB (157,102,37), R−B 120, reads warm brown. Krishna is deep matte blue and unmarked. Candidate follows canonical departure despite disclosed footwashing photo mismatch."
+        }
+      },
+      "findings": []
+    },
+    {
+      "chapter": 87,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d087/s008/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "b36462218105638e4d292eb546183e8795d159f3bc84f926e86a693a8077f6ba",
+      "reviewer": "d087-review-c (independent)",
+      "inspected_at": "2026-12-06T07:58:14Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "One foreground Kuchela and one distinct Krishna in a recollection vignette; connected main limbs, no malformed or duplicated physical person.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+          "sha256": "9ca8670ca55e04588cd67a9d803a6520a51b5e56278a304fa52cdf4780ee7355"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-c-v001.md",
+          "sha256": "0c6a03ab1316e8e74165297131925410d888af9f7afd813cba32790e6c655dbf"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Kuchela’s two feet show five toes; curled hands have no visible digit defect. Krishna’s open hand shows four fingers and a thumb; his feet are hidden by the memory-cloud composition."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Main figure and memory figure remain connected and separate."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Kuchela and Krishna faces are coherent; no Krishna forehead mark visible in profile/back view."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Memory vignette is distinct from the present scene, not an accidental duplicate."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Scene follows plan. Kuchela torso patch x=497–534,y=432–459 is RGB (191,109,47), median per-pixel R−B 143; it reads orange/copper."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S008-SKIN-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela torso patch x=497–534,y=432–459 has median RGB (191,109,47), median per-pixel R−B 143 and reads orange/copper.",
+          "repair": "Warm brown skin remains required; note as residual if no repair remains."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d087/s009/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "7c7911504c165fadbca0d1677685c092b1d1bd00f4b1b3b8742f2b0ad2af2986",
+      "reviewer": "d087-review-c (independent)",
+      "inspected_at": "2026-12-06T07:59:04Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Kuchela, wife, and three friends have connected limbs; no fused bodies or malformed faces.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela-wife/character-v001.json",
+          "sha256": "6948bc4de2b039804a621b2634a3d564c78b7fc9a8c28d084ef56001030acc91"
+        },
+        {
+          "path": "art/bible/characters/d087-wife-friends/character-v001.json",
+          "sha256": "f815ec3e0de10175fd065cc58d4295dbc64bae4d3bdb0cbb368ab2adf990d09f"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-c-v001.md",
+          "sha256": "0c6a03ab1316e8e74165297131925410d888af9f7afd813cba32790e6c655dbf"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Open gestures on green- and blue-sari friends show thumb plus four fingers; visible feet show five toe marks; no foot is cut off."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Five people remain connected and distinguishable by garments and gesture."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "The three friends repeat face, hair-bun, and jasmine placement; a black dot and short ochre stroke appears on green-sari friend at x≈1015–1025,y≈180–192."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Friends are not fused but the three near-identical face/hair arrangements read as repeated identities."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Scene supplies the wife-with-friends detail omitted by the reference. Kuchela upper-arm patch x=330–359,y=340–374 RGB (194,103,39), R−B 155; wife cheek patch x=570–586,y=214–228 RGB (206,114,45), R−B 161; both orange/copper."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S009-SKIN-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela arm patch RGB (194,103,39), R−B 155; wife cheek patch RGB (206,114,45), R−B 161; orange/copper.",
+          "repair": "Warm human skin should read brown."
+        },
+        {
+          "id": "D087-S009-FRIENDS-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Three friends repeat face and hair arrangement, with jasmine placement, and do not meet the distinct-faces/hair contract.",
+          "repair": "Give friends distinct facial and hair arrangements."
+        },
+        {
+          "id": "D087-S009-FOREHEAD-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Green-sari friend has black dot and short ochre stroke at x≈1015–1025,y≈180–192, undisclosed by the plan/contract.",
+          "repair": "Remove the forehead mark."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d087/s010/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "751af0e51736c9bf0d52d077433c6edcd243fd59844d67d59a473a5cfb7adeea",
+      "reviewer": "d087-review-c (independent)",
+      "inspected_at": "2026-12-06T07:58:20Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "One seated Kuchela in prayer; no second physical Kuchela or fused person. The small static shrine icon has one face and two arms; small digits are below reliable native-scale resolution.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+          "sha256": "9ca8670ca55e04588cd67a9d803a6520a51b5e56278a304fa52cdf4780ee7355"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-c-v001.md",
+          "sha256": "0c6a03ab1316e8e74165297131925410d888af9f7afd813cba32790e6c655dbf"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Kuchela’s joined hands show no digit defect; his visible feet show five toes. Shrine icon’s hand digits cannot be resolved reliably at native size and show no visible error."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Kuchela’s visible limbs connect naturally; shrine figure is static iconography, not a second physical person."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Kuchela’s face is coherent. Shrine Krishna has a distinct dark forehead fleck at x=1398–1415,y=270–284; contract requires bare forehead."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Only one physical Kuchela; no fused or duplicated person."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text or lettering."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Candidate follows verse-led devotional ending. Kuchela cheek patch x=538–555,y=278–293 RGB (186.5,102.5,38), R−B 149 and upper arm x=445–472,y=420–451 RGB (190,104,40), R−B 149; both read copper/orange."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S010-SKIN-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela cheek RGB (186.5,102.5,38), R−B 149 and upper arm RGB (190,104,40), R−B 149; both read orange/copper.",
+          "repair": "Warm brown skin required."
+        },
+        {
+          "id": "D087-S010-FOREHEAD-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Shrine Krishna has dark forehead fleck at x=1398–1415,y=270–284; adult Krishna contract requires bare forehead.",
+          "repair": "Remove the mark from the shrine icon."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d087/s001/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "31167ef3ae9591ed331831d6eec159d87a93e41d187d0ffd7e8754dcc7deed47",
+      "reviewer": "d087-review-v2 (independent)",
+      "inspected_at": "2026-12-06T12:33:54Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Teacher, pupils, and household figures have connected bodies; teacher’s open hand shows four fingers plus a thumb, visible feet five toes.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-v2-v001.md",
+          "sha256": "14b53133eea272730b01f6f2b2f02159b12a2855226a95d1bac844c89cb72054"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Teacher, pupils, and household figures have connected bodies; teacher’s open hand shows four fingers plus a thumb, visible feet five toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Figures are connected and distinct; no accidental fusion or duplication is visible."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Teacher has three undisclosed white horizontal forehead strokes around (135,220)–(190,255)."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused person is visible."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Kuchela is warm brown at R−B 135; teacher forearm patch RGB (217,120,42), R−B 175, visibly orange/copper. Krishna is deep blue with allowed U-shaped namam."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S001-TEACHER-SKIN-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Teacher forearm patch RGB (217,120,42), R−B 175, visibly orange/copper.",
+          "repair": "Warm-brown skin is accepted as a standing-rule residual."
+        },
+        {
+          "id": "D087-S001-TEACHER-FOREHEAD-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Three clear white horizontal forehead strokes around (135,220)–(190,255), undisclosed by plan/contract.",
+          "repair": "Forehead-only residual accepted under the standing rule."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 2,
+      "role": "matte",
+      "file": "artifacts/d087/s002/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "424e282e21fb87d4b896bfa56c66b04f928ea1781569a29f0f39cb0b5bbdea27",
+      "reviewer": "d087-review-v2 (independent)",
+      "inspected_at": "2026-12-06T12:34:02Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Kuchela and wife are distinct and proportionate; wife’s raised hand shows four fingers plus a thumb; visible feet five toes.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela-wife/character-v001.json",
+          "sha256": "6948bc4de2b039804a621b2634a3d564c78b7fc9a8c28d084ef56001030acc91"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-v2-v001.md",
+          "sha256": "14b53133eea272730b01f6f2b2f02159b12a2855226a95d1bac844c89cb72054"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Kuchela and wife are distinct and proportionate; wife’s raised hand shows four fingers plus a thumb; visible feet five toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Figures are connected and distinct; no accidental fusion or duplication is visible."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Both faces are coherent; the v004 forehead strokes are absent."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused person is visible."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Kuchela arm patch RGB (189,98,33), R−B 156; wife cheek RGB (199,106,35), R−B 164; both orange/copper."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S002-SKIN-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela RGB (189,98,33), R−B 156, and wife RGB (199,106,35), R−B 164; both read orange/copper.",
+          "repair": "Warm-brown skin accepted as a standing-rule residual."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d087/s003/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "c01dd2ae6951808f1316faeee4255edb28adc2a56988a7de5f280d2fb8f573ca",
+      "reviewer": "d087-review-v2 (independent)",
+      "inspected_at": "2026-12-06T12:32:41Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "One connected walking figure; extended hand shows four fingers plus a thumb; rear foot shows five toes. Side-facing foot has three toe contours, with others occluded by angle and no visible error.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-v2-v001.md",
+          "sha256": "14b53133eea272730b01f6f2b2f02159b12a2855226a95d1bac844c89cb72054"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "One connected walking figure; extended hand shows four fingers plus a thumb; rear foot shows five toes. Side-facing foot has three toe contours, with others occluded by angle and no visible error."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Figures are connected and distinct; no accidental fusion or duplication is visible."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Face intact; no undisclosed forehead mark."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused person is visible."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Bundle placement is corrected. Torso patch RGB (191.5,105,29), R−B 162.5, visibly orange/copper."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S003-SKIN-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela torso RGB (191.5,105,29), R−B 162.5, visibly orange/copper.",
+          "repair": "Warm-brown skin accepted as a standing-rule residual."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d087/s004/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "29ee1654a89a0d2970ab84c1a5cde10a23e7df8c0d049b0680458f06600f5cec",
+      "reviewer": "d087-review-v2 (independent)",
+      "inspected_at": "2026-12-06T12:32:45Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Kuchela and Krishna are distinct connected figures; each open Krishna hand shows four fingers plus a thumb; visible feet show five toes.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+          "sha256": "9ca8670ca55e04588cd67a9d803a6520a51b5e56278a304fa52cdf4780ee7355"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-v2-v001.md",
+          "sha256": "14b53133eea272730b01f6f2b2f02159b12a2855226a95d1bac844c89cb72054"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Kuchela and Krishna are distinct connected figures; each open Krishna hand shows four fingers plus a thumb; visible feet show five toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Figures are connected and distinct; no accidental fusion or duplication is visible."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Faces coherent; Krishna’s earlier orange forehead streak is absent and the forehead is bare."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused person is visible."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Kuchela arm patch RGB (195,95,27), R−B 168, visibly orange/copper. Krishna is deep matte blue with restrained ornaments."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S004-SKIN-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela arm RGB (195,95,27), R−B 168, visibly orange/copper.",
+          "repair": "Warm-brown skin accepted as a standing-rule residual."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 5,
+      "role": "matte",
+      "file": "artifacts/d087/s005/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "f3b428764d1a590296c48e8c371f88c3b0047f744036e25128be9d56e47b1fcd",
+      "reviewer": "d087-review-v2 (independent)",
+      "inspected_at": "2026-12-06T12:34:09Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Three figures are distinct and connected; open hands show four fingers plus a thumb; Krishna’s visible feet show five toes and are uncropped.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+          "sha256": "9ca8670ca55e04588cd67a9d803a6520a51b5e56278a304fa52cdf4780ee7355"
+        },
+        {
+          "path": "art/bible/characters/rukmini/character-v001.json",
+          "sha256": "eb54e518a1bfe9becd38ee6d4ed53c011960f52efd8b8c5d6d1d355c3ecb1315"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-v2-v001.md",
+          "sha256": "14b53133eea272730b01f6f2b2f02159b12a2855226a95d1bac844c89cb72054"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Three figures are distinct and connected; open hands show four fingers plus a thumb; Krishna’s visible feet show five toes and are uncropped."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Figures are connected and distinct; no accidental fusion or duplication is visible."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Undisclosed three white horizontal strokes remain on Kuchela; an undisclosed narrow vertical stroke remains on Rukmini."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused person is visible."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Kuchela cheek RGB (233.5,143,67.5), R−B 166; Rukmini cheek RGB (239,135.5,45), R−B 194; both orange/copper. Krishna is deep matte blue."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S005-SKIN-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela cheek R−B 166 and Rukmini cheek R−B 194; both read orange/copper.",
+          "repair": "Warm-brown skin accepted as a standing-rule residual."
+        },
+        {
+          "id": "D087-S005-FOREHEAD-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Three undisclosed white horizontal strokes remain on Kuchela and an undisclosed narrow vertical stroke remains on Rukmini.",
+          "repair": "Forehead-only residuals accepted under the standing rule."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d087/s006/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "ab64106b42547735405fd5df328952165745b8f622549ef4b783ea82b669051e",
+      "reviewer": "d087-review-v2 (independent)",
+      "inspected_at": "2026-12-06T12:22:23Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Three seated figures are distinct and connected. Kuchela’s open rice hand and Rukmini’s open hand each show four fingers plus a thumb; no feet are visible.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+          "sha256": "9ca8670ca55e04588cd67a9d803a6520a51b5e56278a304fa52cdf4780ee7355"
+        },
+        {
+          "path": "art/bible/characters/rukmini/character-v001.json",
+          "sha256": "eb54e518a1bfe9becd38ee6d4ed53c011960f52efd8b8c5d6d1d355c3ecb1315"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-v2-v001.md",
+          "sha256": "14b53133eea272730b01f6f2b2f02159b12a2855226a95d1bac844c89cb72054"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Three seated figures are distinct and connected. Kuchela’s open rice hand and Rukmini’s open hand each show four fingers plus a thumb; no feet are visible."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Figures are connected and distinct; no accidental fusion or duplication is visible."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Pale vertical fleck on Krishna at (817,197)–(825,213); undisclosed dark dot/stroke on Rukmini at (1255,165)–(1270,180)."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused person is visible."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo, or watermark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Kuchela cheek RGB (204,111,36), R−B 168; Rukmini cheek RGB (177,89,21), R−B 156; both orange/copper. Krishna is deep blue with B−R 61."
+        }
+      },
+      "findings": [
+        {
+          "id": "D087-S006-SKIN-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Kuchela cheek R−B 168 and Rukmini cheek R−B 156; both read orange/copper.",
+          "repair": "Warm-brown skin accepted as a standing-rule residual."
+        },
+        {
+          "id": "D087-S006-FOREHEAD-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Pale Krishna forehead fleck at (817,197)–(825,213), plus Rukmini forehead dot/stroke at (1255,165)–(1270,180).",
+          "repair": "Forehead-only residuals accepted under the standing rule."
+        }
+      ]
+    },
+    {
+      "chapter": 87,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d087/s009/landscape/candidate-v006.png",
+      "version": "v006",
+      "sha256": "d4a65bc7f9b1c9e52c388e8ae534d62f693c15cf57a8660f54d3f999b9626517",
+      "reviewer": "d087-review-v3 (independent)",
+      "inspected_at": "2026-12-06T16:18:44Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Five distinct adults have connected, coherent bodies; no fused or duplicated person, malformed face, or missing limb is visible. Open hands show four fingers plus a thumb; visible feet show five toes, and the farther foot is too small for clear toe separation without visible error.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d087.json",
+          "sha256": "88dee24d9fd6c2166ceda220ae5234a548ab001e45a8d6cfdf260c7518f50160"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela/character-v001.json",
+          "sha256": "4acb5d09246e14ce365700dda3045eed1b92ffa7df3b292d71bf966afcd39f7d"
+        },
+        {
+          "path": "art/bible/characters/d087-kuchela-wife/character-v001.json",
+          "sha256": "6948bc4de2b039804a621b2634a3d564c78b7fc9a8c28d084ef56001030acc91"
+        },
+        {
+          "path": "art/bible/characters/d087-wife-friends/character-v001.json",
+          "sha256": "f815ec3e0de10175fd065cc58d4295dbc64bae4d3bdb0cbb368ab2adf990d09f"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d087-independent-review-v3-v001.md",
+          "sha256": "ac1c4127153b693cee87f5b5d197494f1c48c4b8aee86486c9765852a6dab5da"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Kuchela’s relaxed hands and wife’s greeting hand have natural outlines; visible open hands show four fingers plus a thumb. Kuchela’s forward foot and wife’s two feet show five toes; farther foot toe separations are small and show no visible error."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Kuchela, his wife, and three friends have connected limbs and coherent proportions."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Faces are intact and distinct. Kuchela has a shaved scalp, small rear tuft, and clean-shaven face; no stray forehead mark is visible."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "The five figures are distinct, including three friends with different faces, hair, and sari colors."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable or decorative text, signature, logo, or watermark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "The image follows the canonical scene and discloses the photo’s omission of the friends. Skin reads orange/copper: Kuchela cheek R−B 163 and arm 170; wife 182; green friend 171; blue friend 178. Accepted under the standing rule, with no repair recommendation."
+        }
+      },
+      "clearance_blocker": "The residual orange/copper skin limits this candidate to comparison publication.",
+      "findings": []
     }
   ]
 }
