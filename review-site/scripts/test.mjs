@@ -1,4 +1,4 @@
-import { validateBundle, validateSelections, reviewFor } from '../image-review.mjs';
+import { validateApprovalCandidate, validateBundle, validateSelections, reviewFor } from '../image-review.mjs';
 import { referenceMap, validateAwaiting } from '../awaiting.mjs';
 import { loadSelections, selectedImages } from '../selections.mjs';
 import { fileURLToPath } from 'node:url';
@@ -420,8 +420,20 @@ import { verifyLivePages } from './verify-live-pages.mjs';
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
+const projectRoot=fileURLToPath(new URL('../..',import.meta.url));
+const selectionBatches=await loadSelections(projectRoot);
+const selected84=selectionBatches.find(batch=>batch.daskam_id===84);
+{
+ const stanza=selected84.rows.find(row=>row.n===6);
+ const batch={...selected84,rows:[stanza]};
+ const candidate=selectedImages([batch])[0];
+ const comparison=await validateSelections(projectRoot,[batch]);
+ assert.equal(reviewFor(comparison,candidate).status,'historical');
+ await assert.rejects(validateSelections(projectRoot,[batch],{final:true}),/Visual clearance blocked: 84\/6\/matte\/v005:.*forehead mark/);
+ await assert.rejects(validateApprovalCandidate(projectRoot,candidate),/Visual clearance blocked: 84\/6\/matte\/v005:.*forehead mark/);
+}
 // Test source import with the generated data replaced so Node requires no JSON import attribute.
-await validateBundle(fileURLToPath(new URL('../..',import.meta.url)), fileURLToPath(new URL('../../artifacts/review-site',import.meta.url)));
+await validateBundle(projectRoot, fileURLToPath(new URL('../../artifacts/review-site',import.meta.url)));
 const data=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/data.json',import.meta.url)));
 const source=(await fs.readFile(new URL('../worker.mjs',import.meta.url),'utf8')).replace("import data from '../artifacts/review-site/data.json';",`const data=${JSON.stringify(data)};`).replace("from './views.mjs'",`from '${new URL('../views.mjs',import.meta.url).href}'`);
 const {feedback,default:worker,unlockToken}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
@@ -449,7 +461,6 @@ for(const path of ['/narayaneeyam/','/narayaneeyam/'+chapterSlug(data.chapters[0
 const hostile=structuredClone(data.chapters[1]);hostile.rows[0].commentary='<script>alert(1)</script>';hostile.rows[0].sanskrit='<img src=x onerror=alert(1)>';assert.ok(renderChapter(hostile).includes('&lt;script&gt;'));assert.ok(!renderChapter(hostile).includes('<img src=x'));
 console.log('Passed: integrated comparison layout, local assets, vetted commentary, generated-only feedback, feedback persistence payload, injection escaping, origin/size/version validation, rate limiting, and closed feedback reads.');
 
-const selectionBatches=await loadSelections(fileURLToPath(new URL('../..',import.meta.url)));
 const expectedGenerated=selectedImages(selectionBatches).length;
 const expectedRows=selectionBatches.reduce((sum,b)=>sum+b.rows.length,0);
 const expectedMedia=expectedGenerated+selectionBatches.reduce((sum,b)=>sum+b.rows.reduce((n,r)=>n+(r.references||(r.reference?[r.reference]:[])).length,0),0);
@@ -1023,17 +1034,49 @@ console.log('Passed: D083 has ten source-mapped, checksum-pinned landscape compa
 
 const full84=data.chapters.find(c=>c.id===84);assert.ok(full84);assert.deepEqual(full84.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 const content84=JSON.parse(await fs.readFile(new URL('../../content/daskams/d084.json',import.meta.url)));
-const selected84=JSON.parse(await fs.readFile(new URL('../../art/batches/d084-comparison-v003.json',import.meta.url)));
 const referenceMap84=JSON.parse(await fs.readFile(new URL('../../content/sources/d084/reference-map.json',import.meta.url)));
-assert.equal(selected84.rows.length,11);assert.equal(selected84.review_status,'needs-review');assert.equal(selected84.artwork_approval,'not-approved');assert.equal(selected84.approval_manifest_updated,false);assert.ok(full84.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full84.reviewNotice.toLowerCase().includes('publishing is not art approval'));
+const approval84=JSON.parse(await fs.readFile(new URL('../../art/approved/d084.json',import.meta.url),'utf8').catch(error=>{
+ if(error.code==='ENOENT')return '{"stanzas":[]}';
+ throw error;
+}));
+const page84=renderChapter(full84);
+assert.match(page84,/unapproved landscape candidates/i);
+assert.match(page84,/publishing is not art approval/i);
+assert.match(page84,/S006 v005 is comparison-only/);
+const disputed84=new Map([
+ [6,/forearm at x=825–839, y=428–442.*R−B 155.*Independent review D.*did not record that patch/],
+ [7,/gold streak beside Krishna’s hairline.*Independent review B.*forehead as bare/],
+ [8,/orange\/copper on the lower-left gopika’s face and neck.*Independent review D.*did not record that observation/],
+ [9,/pale vertical stroke on Krishna.*Independent review D.*no visible Krishna forehead mark/]
+]);
 for(const row of full84.rows){
  assert.equal(row.commentarySource,`intake/D084/photo-captions.txt#${row.n}`);
  assert.equal(row.commentary,content84.stanzas.find(s=>s.n===row.n).commentary_en);
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
  const selected=selected84.rows.find(r=>r.n===row.n);assert.ok(selected);
  const mapped=referenceMap84.images.find(i=>i.stanza===row.n&&i.role==='primary');assert.ok(mapped);
- const reference=provenance.find(p=>p.key===row.images.find(i=>i.role==='reference').key);assert.ok(reference);assert.equal(reference.source,mapped.path);assert.equal(reference.sourceHash,mapped.sha256);assert.equal(selected.reference.file,mapped.path);assert.equal(selected.reference.sha256,mapped.sha256);assert.equal(selected.reference.displayLabel,'Original reference');
- const matte=row.images.find(i=>i.role==='matte');assert.equal(provenance.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);assert.equal(matte.version,selected.matte.version);assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`);assert.equal(selected.matte.displayLabel,`Landscape candidate ${selected.matte.version}`);const residual=[3,6,7,8,10,11].includes(row.n);assert.equal(matte.inspectionStatus,residual?'historical':'inspected');if(residual){assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.ok(matte.inspectionLabel.includes('skin-forehead-standing-rule-20261129'));assert.ok(selected.candidate_status.toLowerCase().includes('residual'));}else{assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));assert.equal(selected.independent_review.outcome,'pass');}assert.ok(selected.candidate_status);
+ const [reference,matte]=row.images;
+ const referenceAsset=provenance.find(p=>p.key===reference.key);
+ assert.equal(referenceAsset.source,mapped.path);
+ assert.equal(referenceAsset.sourceHash,mapped.sha256);
+ assert.equal(reference.displayLabel,'Original reference');
+ const candidateAsset=provenance.find(p=>p.key===matte.key);
+ assert.equal(candidateAsset.source,selected.matte.file);
+ assert.equal(candidateAsset.sourceHash,selected.matte.sha256);
+ assert.equal(matte.version,selected.matte.version);
+ assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`);
+ assert.ok(!approval84.stanzas.some(({n,landscape})=>n===row.n&&
+  ['approved','approved-legacy'].includes(landscape?.status)&&
+  (landscape.sha256===candidateAsset.sourceHash||landscape.source_candidate===candidateAsset.source)),
+ `D084 S${row.n} selected landscape is art-approved`);
+ const residual=[3,6,7,8,10,11].includes(row.n);
+ assert.equal(matte.inspectionStatus,residual?'historical':'inspected');
+ assert.match(matte.inspectionLabel,residual?/not cleared for final publication.*captain-accepted residual per decision skin-forehead-standing-rule-20261129/i:/not art approval/i);
+ const dispute=disputed84.get(row.n);
+ if(dispute){
+  assert.match(row.candidateStatus,dispute);
+  assert.ok(page84.includes(escapeHtml(row.candidateStatus)));
+ }
 }
 assert.equal((await feedback(req({...good,daskam:84,sloka:11}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:84,sloka:12}),env)).status,400);

@@ -289,10 +289,12 @@ async function validateImages(root, images, { final = false, publicationExceptio
   const auditFindings = new Map(audits.findings.map(finding => [finding.id, finding]));
   const audited = new Map(audits.images.map(audit => [identity({ ...audit, role: audit.role === 'lead' ? 'matte' : audit.role, file: null }), audit]));
   const reviews = new Map();
+  const clearanceBlockers = new Map();
   for (const review of records.reviews) {
     const key = identity(review);
     if (reviews.has(key)) throw new Error(`Duplicate review: ${slot(review)}`);
     reviews.set(key, review);
+    if (review.clearance_blocker !== undefined) clearanceBlockers.set(review.sha256, review.clearance_blocker);
   }
   const results = new Map(), seen = new Set();
   for (const image of images) {
@@ -326,6 +328,7 @@ async function validateImages(root, images, { final = false, publicationExceptio
       results.set(key, { status: 'historical', label: audit ? auditLabel(audit, auditFindings) : unauditedLabel });
       continue;
     }
+    if (clearanceBlockers.has(image.sha256)) throw new Error(`Visual clearance blocked: ${where}: ${clearanceBlockers.get(image.sha256)}`);
     if (final && sha256(await fs.readFile(localPath(root, image.file))) !== image.sha256) throw new Error(`Selection checksum mismatch for final clearance: ${where}`);
     const review = reviews.get(key);
     if (!review) throw new Error(`Missing or stale visual inspection: ${where} ${image.file}`);
