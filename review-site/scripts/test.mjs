@@ -999,6 +999,34 @@ assert.ok(full62.rows[5].images.find(i=>i.role==='matte').inspectionLabel.includ
 assert.equal((await feedback(req({...good,daskam:62,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400);
 
+const full88=data.chapters.find(c=>c.id===88);assert.ok(full88);assert.deepEqual(full88.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11,12]);
+const content88=JSON.parse(await fs.readFile(new URL('../../content/daskams/d088.json',import.meta.url)));
+const selected88=JSON.parse(await fs.readFile(new URL('../../art/batches/d088-comparison-v001.json',import.meta.url)));
+const provenance88=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+const visualReviews88=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url)));
+assert.equal(selected88.rows.length,12);assert.equal(selected88.review_status,'needs-review');assert.match(full88.reviewNotice,/unapproved/i);assert.match(full88.reviewNotice,/publishing is not art approval/i);
+for(const row of full88.rows){
+ assert.equal(row.commentarySource,`intake/D088/photo-captions.txt#${row.n}`);
+ const stanza=content88.stanzas.find(s=>s.n===row.n);assert.equal(stanza.commentary_source,row.commentarySource);assert.equal(row.commentary,stanza.commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected88.rows.find(r=>r.n===row.n);assert.ok(selected);
+ for(const role of ['reference','matte']){
+  const image=row.images.find(i=>i.role===role),asset=provenance88.find(p=>p.key===image.key);assert.ok(asset,`missing D088 ${role} provenance S${row.n}`);
+  assert.equal(asset.source,selected[role].file);assert.equal(asset.sourceHash,selected[role].sha256);
+ }
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`);
+ const independent=visualReviews88.reviews.find(r=>r.chapter===88&&r.sloka===row.n&&r.file===selected.matte.file&&r.sha256===selected.matte.sha256);assert.ok(independent,`missing exact independent D088 review S${row.n}`);
+ assert.equal(independent.plan_sha256,selected88.plan_sha256);
+ if(selected.residual_decision_id){
+  assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));
+  assert.equal(independent.outcome,'needs-fix');assert.ok(independent.findings.length);assert.equal(selected.standing_rule_acceptance.file,selected.matte.file);assert.equal(selected.standing_rule_acceptance.sha256,selected.matte.sha256);assert.equal(selected.standing_rule_acceptance.plan_sha256,selected88.plan_sha256);
+ }else{
+  assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));assert.equal(independent.outcome,'pass');assert.deepEqual(independent.findings,[]);
+ }
+}
+assert.equal((await feedback(req({...good,daskam:88,sloka:12}),env)).status,201);assert.equal((await feedback(req({...good,daskam:88,sloka:13}),env)).status,400);
+console.log('Passed: D088 has twelve caption-mapped, exact-hash reference/candidate pairs with independent reviews or disclosed accepted residuals, unapproved status, and stanza-bounded feedback.');
+
 const full83=data.chapters.find(c=>c.id===83);assert.ok(full83);assert.deepEqual(full83.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content83=JSON.parse(await fs.readFile(new URL('../../content/daskams/d083.json',import.meta.url)));
 const selected83=JSON.parse(await fs.readFile(new URL('../../art/batches/d083-comparison-v003.json',import.meta.url)));
