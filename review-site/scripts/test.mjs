@@ -476,8 +476,8 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// The base includes 241 historical selections; D082 adds eight captain-accepted residuals.
-const expectedHistorical=249;
+// The upstream total is 249 historical selections; D084 adds six exact-image residuals.
+const expectedHistorical=255;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
 const d11=data.chapters.find(c=>c.id===11);
@@ -1023,7 +1023,7 @@ console.log('Passed: D083 has ten source-mapped, checksum-pinned landscape compa
 
 const full84=data.chapters.find(c=>c.id===84);assert.ok(full84);assert.deepEqual(full84.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 const content84=JSON.parse(await fs.readFile(new URL('../../content/daskams/d084.json',import.meta.url)));
-const selected84=JSON.parse(await fs.readFile(new URL('../../art/batches/d084-comparison-v002.json',import.meta.url)));
+const selected84=JSON.parse(await fs.readFile(new URL('../../art/batches/d084-comparison-v003.json',import.meta.url)));
 const referenceMap84=JSON.parse(await fs.readFile(new URL('../../content/sources/d084/reference-map.json',import.meta.url)));
 assert.equal(selected84.rows.length,11);assert.equal(selected84.review_status,'needs-review');assert.equal(selected84.artwork_approval,'not-approved');assert.equal(selected84.approval_manifest_updated,false);assert.ok(full84.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full84.reviewNotice.toLowerCase().includes('publishing is not art approval'));
 for(const row of full84.rows){
@@ -1033,7 +1033,7 @@ for(const row of full84.rows){
  const selected=selected84.rows.find(r=>r.n===row.n);assert.ok(selected);
  const mapped=referenceMap84.images.find(i=>i.stanza===row.n&&i.role==='primary');assert.ok(mapped);
  const reference=provenance.find(p=>p.key===row.images.find(i=>i.role==='reference').key);assert.ok(reference);assert.equal(reference.source,mapped.path);assert.equal(reference.sourceHash,mapped.sha256);assert.equal(selected.reference.file,mapped.path);assert.equal(selected.reference.sha256,mapped.sha256);assert.equal(selected.reference.displayLabel,'Original reference');
- const matte=row.images.find(i=>i.role==='matte');assert.equal(provenance.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);assert.equal(matte.version,selected.matte.version);assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`);assert.equal(selected.matte.displayLabel,`Landscape candidate ${selected.matte.version}`);assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));assert.ok(selected.candidate_status);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(provenance.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);assert.equal(matte.version,selected.matte.version);assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`);assert.equal(selected.matte.displayLabel,`Landscape candidate ${selected.matte.version}`);assert.equal(matte.inspectionStatus,[3,6,7,8,10,11].includes(row.n)?'historical':'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));assert.ok(selected.candidate_status);
 }
 assert.equal((await feedback(req({...good,daskam:84,sloka:11}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:84,sloka:12}),env)).status,400);
