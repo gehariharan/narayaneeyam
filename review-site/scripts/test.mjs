@@ -423,14 +423,15 @@ import { verifyLivePages } from './verify-live-pages.mjs';
 const projectRoot=fileURLToPath(new URL('../..',import.meta.url));
 const selectionBatches=await loadSelections(projectRoot);
 const selected84=selectionBatches.find(batch=>batch.daskam_id===84);
-{
- const stanza=selected84.rows.find(row=>row.n===6);
+for(const n of [6,9]){
+ const stanza=selected84.rows.find(row=>row.n===n);
  const batch={...selected84,rows:[stanza]};
  const candidate=selectedImages([batch])[0];
  const comparison=await validateSelections(projectRoot,[batch]);
  assert.equal(reviewFor(comparison,candidate).status,'historical');
- await assert.rejects(validateSelections(projectRoot,[batch],{final:true}),/Visual clearance blocked: 84\/6\/matte\/v005:.*forehead mark/);
- await assert.rejects(validateApprovalCandidate(projectRoot,candidate),/Visual clearance blocked: 84\/6\/matte\/v005:.*forehead mark/);
+ const blocked=new RegExp(`Visual clearance blocked: 84/${n}/matte/v005:.*forehead mark`);
+ await assert.rejects(validateSelections(projectRoot,[batch],{final:true}),blocked);
+ await assert.rejects(validateApprovalCandidate(projectRoot,candidate),blocked);
 }
 // Test source import with the generated data replaced so Node requires no JSON import attribute.
 await validateBundle(projectRoot, fileURLToPath(new URL('../../artifacts/review-site',import.meta.url)));
@@ -1043,6 +1044,7 @@ const page84=renderChapter(full84);
 assert.match(page84,/unapproved landscape candidates/i);
 assert.match(page84,/publishing is not art approval/i);
 assert.match(page84,/S006 v005 is comparison-only/);
+assert.match(page84,/S009 v005 is comparison-only/);
 const disputed84=new Map([
  [6,/forearm at x=825–839, y=428–442.*R−B 155.*Independent review D.*did not record that patch/],
  [7,/gold streak beside Krishna’s hairline.*Independent review B.*forehead as bare/],
@@ -1069,7 +1071,7 @@ for(const row of full84.rows){
   ['approved','approved-legacy'].includes(landscape?.status)&&
   (landscape.sha256===candidateAsset.sourceHash||landscape.source_candidate===candidateAsset.source)),
  `D084 S${row.n} selected landscape is art-approved`);
- const residual=[3,6,7,8,10,11].includes(row.n);
+ const residual=[3,6,7,8,9,10,11].includes(row.n);
  assert.equal(matte.inspectionStatus,residual?'historical':'inspected');
  assert.match(matte.inspectionLabel,residual?/not cleared for final publication.*captain-accepted residual per decision skin-forehead-standing-rule-20261129/i:/not art approval/i);
  const dispute=disputed84.get(row.n);
