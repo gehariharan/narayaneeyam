@@ -2377,3 +2377,35 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
+
+
+// Exact-checksum D085 captain-accepted residual labels remain available before the chapter selection lands.
+{
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d085-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  const residuals=[
+   [2, "artifacts/d085/s002/landscape/candidate-v004.png", "v004", "3ba86174d70efe1e6a60a80d0da08712d460257ff7e6b452260c63805103c746", "skin-forehead-standing-rule-20261129", "Narada forearm skin-only patch at (180,450), 22×22 px, median RGB (195,101,41), R−B 153; the independent reviewer found the human skin visibly orange/copper rather than warm brown."],
+   [3, "artifacts/d085/s003/landscape/candidate-v005.png", "v005", "c210dadd4013ff29eb0814a3dd74686e9936260f885d4324afd265580fa60141", "content-touchup-standing-rule-20261129", "Two repeated moustached attendant faces at x=1230–1300,y=215–290 and x=1550–1620,y=205–285; Bhima cheek patch at (256,282), 18×18 px, median RGB (200,108,49), R−B 151; Arjuna cheek patch at (470,268), 18×18 px, median RGB (202,106,44), R−B 158; Yudhishthira cheek patch at (1370,276), 18×18 px, median RGB (206,110,48), R−B 158. All three skin patches visibly read orange/copper."],
+   [4, "artifacts/d085/s004/landscape/candidate-v004.png", "v004", "4ae7b433dd3d2d5f5cd72c5f4fbd6d71e595506e612db79332eea6da52b656c7", "skin-forehead-standing-rule-20261129", "Jarasandha torso skin-only patch at (1390,470), 20×20 px, median RGB (191,103,49), R−B 142; despite the near-limit measurement, the image visibly reads copper/orange rather than warm brown."],
+   [6, "artifacts/d085/s006/landscape/candidate-v004.png", "v004", "b6c786cfa2ac5bb4fcae733d122c9165a6daa13ba885c8bbc775c022b648d914", "skin-forehead-standing-rule-20261129", "Seated elder torso skin-only patch at (450,330), 35×25 px, median RGB (208,112,34), R−B 174; visibly orange/copper."],
+   [7, "artifacts/d085/s007/landscape/candidate-v004.png", "v004", "240f58adfa0425df0a4a85525727efaef7f062febfe3d7ac1347b749327fb58e", "skin-forehead-standing-rule-20261129", "Left-side guest torso skin-only patch at (320,330), 35×25 px, median RGB (247,168,80), R−B 167; visibly orange/copper."],
+   [8, "artifacts/d085/s008/landscape/candidate-v004.png", "v004", "ba39e97466dc0054682e63706ca9a005b7eea28f5384bfbb7fe7729a3dbc44f1", "skin-forehead-standing-rule-20261129", "Shishupala upper-arm skin-only patch at (350,460), 35×25 px, median RGB (197,99,39), R−B 158; visibly orange/copper."],
+   [11, "artifacts/d085/s011/landscape/candidate-v004.png", "v004", "87c0a0c71d0e7da5428a93f574fe2b4952218cf32616ed1571869f3f4053602b", "skin-forehead-standing-rule-20261129", "Krishna has a clear non-U white vertical forehead streak at x=253–258,y=120–134. Bhima upper-arm skin-only patch at (500,270), 40×40 px, median RGB (188,98,37), R−B 151, and Draupadi face patch at (800,195), 40×40 px, median RGB (200,108,49), R−B 151; both visibly orange/copper."],
+  ];
+  for(const [sloka,file,version,sha256,decision_id,flaw] of residuals){
+   const fixture={daskam_id:85,plan_sha256:"e4af994b37ca554d89a8bbc50efbe8528189a4409a593a3c10cc714854d1083a",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 85/${sloka}/matte/${version}`));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
