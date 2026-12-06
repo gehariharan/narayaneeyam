@@ -303,8 +303,8 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(historicalLabels.length, 235);
-  assert.equal(labels.length - historicalLabels.length, 681);
+  assert.equal(historicalLabels.length, 249);
+  assert.equal(labels.length - historicalLabels.length, 687);
   const d075 = selectedImages(batches).filter(image => image.chapter === 75).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.equal(d075.length, 10);
   assert.deepEqual(d075.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [1, 2, 3, 4, 5, 7, 9, 10]);
@@ -916,11 +916,13 @@ test('release union with main retains expected review dataset counts including D
   assert.equal(batches.find(batch => batch.daskam_id === 78)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 79)?.rows.length, 12);
   assert.equal(batches.find(batch => batch.daskam_id === 80)?.rows.length, 11);
-  assert.equal(batches.length, 88);
-  assert.equal(rowCount, 910);
-  assert.equal(mediaInputCount, 1859);
-  assert.equal(selectedImages(batches).length, 916);
-  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 94, 95, 96, 97, 98, 99, 100]));
+  assert.equal(batches.find(batch => batch.daskam_id === 83)?.rows.length, 10);
+  // D082 contributes one batch with one reference and one selected matte per stanza.
+  assert.equal(batches.length, 90);
+  assert.equal(rowCount, 930);
+  assert.equal(mediaInputCount, 1899);
+  assert.equal(selectedImages(batches).length, 936);
+  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 94, 95, 96, 97, 98, 99, 100]));
 });
 
 test('art approval accepts a passing exact review recorded for a visible alternate, and any failing exact review blocks', async t => {
@@ -965,4 +967,69 @@ test('D076 S003 emits the sampling correction while retaining its unapproved res
   const inventory = JSON.parse(await fs.readFile(path.join(root, 'art/batches/d076-candidate-versions-v004.json'), 'utf8'));
   const selected = inventory.candidate_versions.find(item => item.stanza === 3 && item.version === row.matte.version);
   assert.equal(selected.accepted_residual.flaw, state.label.split(': ').slice(1).join(': '));
+});
+
+test('D082 comparison bundle discloses the eight exact captain-accepted residuals', async t => {
+  const f = await fixture(t);
+  await f.save([]);
+  const residuals = [
+    [1,"artifacts/d082/s001/landscape/candidate-v006.png", "v006", "e7dc93a0f90ba3be6ebd8e205bface1f8e0fff63beb0950418f6e8830ae42e15", "Independent v2 review measured Balarama skin-only patch median R−B 167 and found orange/copper skin; no undisclosed forehead mark or toe-count defect was found"],
+    [2,"artifacts/d082/s002/landscape/candidate-v005.png", "v005", "f66903c2c2331d770f44f1830e1091d9bc6f8ae863eaa65ae308194bb7748a87", "Uṣā skin reads copper/orange despite measured R−B 128, and an undisclosed ochre forehead bindi is visible"],
+    [3,"artifacts/d082/s003/landscape/candidate-v004.png", "v004", "80d1536f368b579f20e38ce09875d8810f1a41a2c456136a2dfc2833d81598f9", "Uṣā has an undisclosed large ochre teardrop/vertical forehead mark"],
+    [4,"artifacts/d082/s004/landscape/candidate-v005.png", "v005", "4eb95d72c1d95fa2d6de6147fc586554d623ccb42bd43cfab338f1f73981c44d", "Krishna’s skin reads medium cobalt/bright blue instead of deep matte indigo-blue; measured B−R is 99"],
+    [5,"artifacts/d082/s005/landscape/candidate-v006.png", "v006", "9f04c2d93524ad097304965cd362125ed284f4411f50242eb0e41949a2c8361f", "Independent tie-break found warm-human skin reads orange/copper; four skin-only sample R−B values 185, 59, 187 and 190 are recorded in its report. Eight attached arms and both feet fully in frame pass"],
+    [6,"artifacts/d082/s006/landscape/candidate-v005.png", "v005", "f43d57b9ee8821ff577a3d50a63c1501fc2713125264daa55abd4326c6b155b6", "Kumbhāṇḍa cheek R−B 156.5 and Skanda cheek 149.5 read orange/copper; Balarama cheek 116 and Pradyumna cheek 92.5 read warm brown"],
+    [7,"artifacts/d082/s007/landscape/candidate-v001.png", "v001", "fc1eb6bf696db02cd26767c7e258333b177058e2bce6ceaa10dbf0da5fef9cd7", "Undisclosed forehead markings remain on Krishna, the standing indigo fever, and the kneeling Śaiva fever"],
+    [10,"artifacts/d082/s010/landscape/candidate-v004.png", "v004", "ed3cac0f99d899e91ff483d1fa5611e9c1354320794e0868aabe81b77054d9f5", "Undisclosed forehead marks are visible on adult Krishna and three audience Brahmins"],
+  ];
+  const batch = {
+    daskam_id: 82,
+    plan_sha256: '6c48d53d6cf55e6273557c4687db1ed531a2a634f075e2033d714414f3ba72ef',
+    rows: residuals.map(([n, file, version, sha256]) => ({ n, matte: { file, version, sha256 } }))
+  };
+  await f.write(`art/batches/${selectionFiles[0]}`, batch);
+
+  const validation = await validateSelections(f.root);
+  const derivative = await sharp({
+    create: { width: 640, height: 360, channels: 3, background: '#d7c8ae' }
+  }).webp().toBuffer();
+  const rows = [];
+  const provenance = [];
+  const assets = {};
+  for (const image of validation.images) {
+    const { sloka, file, version, sha256: sourceHash } = image;
+    const flaw = residuals.find(([n]) => n === sloka)[4];
+    const review = reviewFor(validation, image);
+    assert.equal(review.status, 'historical');
+    assert.equal(review.label, `Historical review material — not cleared for final publication. Captain-accepted residual per decision skin-forehead-standing-rule-20261129: ${flaw}.`);
+    const key = `media/d082-s${String(sloka).padStart(3, '0')}-matte-fixture.webp`;
+    rows.push({ n: sloka, images: [{ role: 'matte', version, key, inspectionStatus: review.status, inspectionLabel: review.label }] });
+    provenance.push({ key, source: file, sourceHash });
+    assets[key] = { sha256: sha256(derivative) };
+    await fs.writeFile(path.join(f.directory, key), derivative);
+  }
+
+  const chapter = { id: 82, title: 'Dasakam 82', rows };
+  await f.write('bundle/data.json', { chapters: [chapter], assets });
+  await f.write('bundle/asset-provenance.json', provenance);
+  const published = await validateBundle(f.root, f.directory);
+  assert.deepEqual(published.images.map(image => image.sloka), [1, 2, 3, 4, 5, 6, 7, 10]);
+
+  const html = renderChapter(chapter, 'fixture', './', false);
+  assert.equal(html.split('Captain-accepted residual per decision skin-forehead-standing-rule-20261129').length - 1, 8);
+
+  for (const [index, original] of batch.rows.entries()) {
+    const changed = structuredClone(batch);
+    changed.rows[index].matte.sha256 = '0'.repeat(64);
+    await f.write(`art/batches/${selectionFiles[0]}`, changed);
+    await assert.rejects(validateBundle(f.root, f.directory), new RegExp(`Missing or stale visual inspection: 82/${original.n}/matte/${original.matte.version}`));
+  }
+  await f.write(`art/batches/${selectionFiles[0]}`, { ...batch, plan_sha256: '0'.repeat(64) });
+  await assert.rejects(validateBundle(f.root, f.directory), /Missing or stale visual inspection: 82\/1\/matte\/v006/);
+
+  await f.write(`art/batches/${selectionFiles[0]}`, batch);
+  rows[0].images[0].inspectionStatus = 'pass';
+  rows[0].images[0].inspectionLabel = 'Visually inspected candidate — not art approval.';
+  await f.write('bundle/data.json', { chapters: [chapter], assets });
+  await assert.rejects(validateBundle(f.root, f.directory), /Missing\/stale bundled review label: 82\/1\/matte\/v006/);
 });
