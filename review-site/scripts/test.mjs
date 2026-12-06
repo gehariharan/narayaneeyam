@@ -985,10 +985,12 @@ assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400)
 
 const full85=data.chapters.find(c=>c.id===85);assert.ok(full85);assert.deepEqual(full85.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 const content85=JSON.parse(await fs.readFile(new URL('../../content/daskams/d085.json',import.meta.url)));
-const selected85=JSON.parse(await fs.readFile(new URL('../../art/batches/d085-comparison-v003.json',import.meta.url)));
+const selected85=JSON.parse(await fs.readFile(new URL('../../art/batches/d085-comparison-v004.json',import.meta.url)));
 const map85=JSON.parse(await fs.readFile(new URL('../../content/sources/d085/reference-map.json',import.meta.url)));
 const provenance85=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected85.rows.length,11);assert.equal(selected85.review_status,'needs-review');assert.ok(full85.reviewNotice.toLowerCase().includes('unapproved'));assert.match(full85.reviewNotice,/publishing is not art approval/i);
+assert.deepEqual(selected85.rows.filter(r=>r.residual_decision_id).map(r=>[r.n,r.residual_decision_id]),[[2,'skin-forehead-standing-rule-20261129'],[3,'content-touchup-standing-rule-20261129'],[4,'skin-forehead-standing-rule-20261129'],[6,'skin-forehead-standing-rule-20261129'],[7,'skin-forehead-standing-rule-20261129'],[8,'skin-forehead-standing-rule-20261129'],[11,'skin-forehead-standing-rule-20261129']]);
+assert.equal(selected85.rows.find(r=>r.n===3).independent_review.outcome,'needs-fix');assert.match(selected85.rows.find(r=>r.n===3).candidate_status,/two repeated right-side moustached attendant faces/i);
 for(const row of full85.rows){
  const stanza=content85.stanzas.find(s=>s.n===row.n);assert.ok(stanza);
  assert.equal(stanza.commentary_source,`intake/D085/photo-captions.txt#${row.n}`);assert.equal(row.commentarySource,stanza.commentary_source);assert.equal(row.commentary,stanza.commentary_en);
