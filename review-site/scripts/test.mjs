@@ -1,5 +1,5 @@
 import { validateBundle, validateSelections, reviewFor } from '../image-review.mjs';
-import { validateAwaiting } from '../awaiting.mjs';
+import { referenceMap, validateAwaiting } from '../awaiting.mjs';
 import { loadSelections, selectedImages } from '../selections.mjs';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
@@ -546,7 +546,7 @@ assert.ok(page80.includes('Selected candidate status: '+escapeHtml(selected80.ro
 assert.ok(page80.includes('Selected candidate status: '+escapeHtml(selected80.rows.find(r=>r.n===7).candidate_status)));
 assert.equal((await feedback(req({...good,daskam:80,sloka:11}),env)).status,201);assert.equal((await feedback(req({...good,daskam:80,sloka:12}),env)).status,400);
 console.log('Passed: D080 has eleven caption-mapped exact-hash landscape comparisons with individually reviewed, unapproved candidates and stanza-bounded feedback.');
-console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (${expectedHistorical} historical, ${expectedGenerated-expectedHistorical} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074, D075, D076, D077, D078, D079 and D080, and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
+console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (${expectedHistorical} historical, ${expectedGenerated-expectedHistorical} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074, D075, D076, D077, D078, D079, D080 and D081, and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
 const pages=[...data.chapters,...(data.awaiting||[])].sort((a,b)=>a.id-b.id);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
 assert.match(indexHtml,/<header><a href="\/narayaneeyam\/">Narayaneeyam<\/a><\/header>/);
@@ -1466,6 +1466,52 @@ assert.equal((await feedback(req({...good,daskam:53,sloka:11}),env)).status,400)
 console.log('Passed: D053 has ten caption-mapped, exact-hash reference/candidate pairs with independent inspections or disclosed captain-accepted historical selections, unapproved status, and stanza-bounded feedback.');
 
 console.log('Passed: D062 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
+
+const full81=data.chapters.find(c=>c.id===81);assert.ok(full81);assert.deepEqual(full81.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content81=JSON.parse(await fs.readFile(new URL('../../content/daskams/d081.json',import.meta.url)));
+const selected81=JSON.parse(await fs.readFile(new URL('../../art/batches/d081-comparison-v001.json',import.meta.url)));
+const references81=await referenceMap(fileURLToPath(new URL('../../',import.meta.url)),81);
+const {reviews:visualReviews81}=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url)));
+assert.equal(selected81.review_status,'needs-review');assert.ok(full81.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full81.reviewNotice.toLowerCase().includes('publishing is not art approval'));
+assert.equal(full81.rows.find(r=>r.n===9).title,'Krishna returns the earrings to Aditi and takes the Pārijāta tree');
+const residual81=new Set([1,2,3,4,9]);
+const rendered81=[['/narayaneeyam/',true],['./',false]].map(([base,live])=>({
+ base,html:renderChapter(full81,full81.revision,base,live),
+}));
+for(const row of full81.rows){
+ const stanza=content81.stanzas.find(s=>s.n===row.n);assert.ok(stanza);
+ assert.equal(row.commentarySource,`content/sources/d081/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,stanza.commentary_en);
+ const selected=selected81.rows.find(r=>r.n===row.n);assert.ok(selected);
+ const expectedReferences=references81.get(row.n);
+ assert.ok(expectedReferences,`Missing canonical references for D081 stanza ${row.n}`);
+ assert.deepEqual(row.images.map(i=>i.role),[...expectedReferences.map(()=> 'reference'),'matte']);
+ const referenceImages=row.images.filter(i=>i.role==='reference');
+ const actualReferences=referenceImages.map(image=>{
+  const asset=provenance.find(p=>p.key===image.key);
+  assert.ok(asset,`Missing provenance for ${image.key}`);
+  return {file:asset.source,sha256:asset.sourceHash};
+ });
+ assert.deepEqual(actualReferences,expectedReferences,`Reference provenance for D081 stanza ${row.n}`);
+ const stanzaId=`s${String(row.n).padStart(3,'0')}`;
+ for(const {base,html} of rendered81){
+  const section=html.split(`<section class="sloka" id="${stanzaId}">`)[1]?.split('</section>',1)[0];
+  assert.ok(section,`Missing rendered D081 stanza ${row.n} on ${base}`);
+  const imageSources=Array.from(section.matchAll(/<figure class="reference">\s*<a\b[^>]*>\s*<img\b[^>]*\bsrc="([^"]+)"/g),match=>match[1]);
+  assert.deepEqual(imageSources,referenceImages.map(image=>base+image.key),`Visible references for D081 stanza ${row.n} on ${base}`);
+ }
+ const matte=row.images.at(-1);assert.equal(provenance.find(p=>p.key===matte.key).sourceHash,selected.matte.sha256);
+ assert.equal(matte.version,selected.matte.version);
+ const independent=selected.independent_review;assert.ok(independent);assert.equal(independent.candidate_sha256,selected.matte.sha256);assert.equal(independent.plan_sha256,selected81.plan_sha256);
+ const exactReview=visualReviews81.find(r=>r.chapter===81&&r.sloka===row.n);assert.ok(exactReview);assert.equal(exactReview.file,selected.matte.file);assert.equal(exactReview.version,selected.matte.version);assert.equal(exactReview.sha256,selected.matte.sha256);assert.equal(exactReview.outcome,independent.outcome);assert.equal(exactReview.inspected_at,independent.inspected_at);assert.equal(independent.report_sha256,exactReview.evidence[0].sha256);
+ if(residual81.has(row.n)){assert.equal(matte.inspectionStatus,'historical');assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.ok(matte.inspectionLabel.includes('skin-forehead-standing-rule-20261129'));assert.equal(independent.outcome,'needs-fix');assert.equal(selected.residual_decision_id,'skin-forehead-standing-rule-20261129');assert.equal(selected.standing_rule_acceptance.file,selected.matte.file);assert.equal(selected.standing_rule_acceptance.sha256,selected.matte.sha256);assert.equal(selected.standing_rule_acceptance.plan_sha256,selected81.plan_sha256);}
+ else {assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));assert.equal(independent.outcome,'pass');}
+}
+assert.deepEqual(full81.rows.map(r=>r.images.filter(i=>i.role==='reference').length),[1,1,2,1,1,1,1,1,1,2]);
+assert.deepEqual(full81.rows.map(r=>r.images.find(i=>i.role==='matte').version),['v004','v004','v003','v004','v003','v003','v003','v003','v005','v003']);
+assert.equal((await feedback(req({...good,daskam:81,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:81,sloka:11}),env)).status,400);
+console.log('Passed: D081 has ten unpadded caption-keyed, provenance-backed landscape comparisons, five exact independent passes and five disclosed captain-accepted historical residuals, including both S003 and S010 reference pairs, unapproved status and stanza-bounded feedback.');
 
 const full61=data.chapters.find(c=>c.id===61);assert.ok(full61);assert.deepEqual(full61.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content61=JSON.parse(await fs.readFile(new URL('../../content/daskams/d061.json',import.meta.url)));
