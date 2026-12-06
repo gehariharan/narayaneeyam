@@ -1024,7 +1024,7 @@ console.log('Passed: D083 has ten source-mapped, checksum-pinned landscape compa
 
 const full86=data.chapters.find(c=>c.id===86);assert.ok(full86);assert.deepEqual(full86.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 const content86=JSON.parse(await fs.readFile(new URL('../../content/daskams/d086.json',import.meta.url)));
-const selected86=JSON.parse(await fs.readFile(new URL('../../art/batches/d086-comparison-v002.json',import.meta.url)));
+const selected86=JSON.parse(await fs.readFile(new URL('../../art/batches/d086-comparison-v003.json',import.meta.url)));
 assert.equal(selected86.rows.length,11);assert.equal(selected86.review_status,'needs-review');assert.ok(full86.reviewNotice.toLowerCase().includes('unapproved'));
 for(const row of full86.rows){
  assert.equal(row.commentarySource,`intake/D086/photo-captions.txt#${row.n}`);
@@ -2380,9 +2380,9 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
    ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
   ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
   const residuals=[
-   [2,'artifacts/d086/s002/landscape/candidate-v006.png','v006','70c2e2455433c306cdfbe5daf99c58a58649f4985c67512959c451863d25f8cf','Adult Krishna retains a short white vertical forehead mark above the brow after two localized forehead edits.'],
+   [2,'artifacts/d086/s002/landscape/candidate-v007.png','v007','045d3995db97036717975bb194d4c9aaa39435c2ecc98201377cbb4af3fd6857','Salva’s forearm patch reads orange/copper (median RGB 200,104,42; R-B 158); adult Krishna retains a short pale vertical forehead mark.'],
    [5,'artifacts/d086/s005/landscape/candidate-v006.png','v006','9eb9b494a34a04cc46a0d78070946ccd6472769f599e4ef99e87e42e369cd404','Adult Krishna retains a short pale vertical forehead streak after the second localized forehead correction.'],
-   [11,'artifacts/d086/s011/landscape/candidate-v004.png','v004','ba4946535ea87b47998a6a452ebc886260afa9ae8ffe6abdb63339d2d8766c64',"Adult Krishna's forehead retains a narrow orange-white vertical streak after the second localized correction."]
+   [11,'artifacts/d086/s011/landscape/candidate-v005.png','v005','bd39389a84e9c6a335af81d34b062d487a7bcb672ea0e230eb281a8495e82d24','Bhishma, Yudhishthira and three of the four foreground sages read orange/copper in sampled skin patches (R-B 160, 160, and 160–169, respectively).']
   ];
   for(const [sloka,file,version,sha256,flaw] of residuals){
    const fixture={daskam_id:86,plan_sha256:'5584d5d78b9d12c35479e9442cc22054918aa47a7b3ba399f43b65fe07346f1a',rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
