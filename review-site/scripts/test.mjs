@@ -466,8 +466,8 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// origin/main includes 235 historical selections; D083 adds six exact-image residuals.
-const expectedHistorical=241;
+// The base includes 241 historical selections; D082 adds eight captain-accepted residuals.
+const expectedHistorical=249;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
 const d11=data.chapters.find(c=>c.id===11);
@@ -1056,6 +1056,7 @@ const selected82=JSON.parse(await fs.readFile(new URL('../../art/batches/d082-co
 const referenceMap82=JSON.parse(await fs.readFile(new URL('../../content/sources/d082/reference-map.json',import.meta.url)));
 const provenance82=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
 assert.equal(selected82.rows.length,10);assert.equal(selected82.review_status,'needs-review');
+assert.equal(selected82.plan_sha256,'6c48d53d6cf55e6273557c4687db1ed531a2a634f075e2033d714414f3ba72ef');
 assert.ok(full82.reviewNotice.toLowerCase().includes('unapproved'));
 assert.ok(full82.reviewNotice.toLowerCase().includes('publishing does not approve art'));
 assert.match(full82.reviewNotice,/S005 v006 passes the independent tie-break/i);
