@@ -1104,6 +1104,23 @@ Facebook photo and caption mappings.
 
 D087's reference-versus-candidate selection, review notice, and per-stanza disclosures are owned by [`art/batches/d087-comparison-v001.json`](../art/batches/d087-comparison-v001.json). That batch links the version inventory and exact-checksum review reports; its `candidate_status` fields supply each card's Studio details. See those disclosures for accepted residuals and disputed producer observations. All candidates remain unapproved; publishing does not grant art approval.
 
+## Dasakam 90
+
+D090 is an unapproved reference-versus-candidate landscape comparison chapter. The
+[comparison batch](../art/batches/d090-comparison-v003.json) pins one candidate per
+canonical stanza, the photo-to-stanza mapping, exact checksums, producer findings and
+residual disclosures. The [version inventory](../art/batches/d090-candidate-versions-v002.json)
+retains earlier attempts, while the [visual plan](../art/plans/d090.json) remains frozen.
+Independent exact-checksum review v2 (`art/reviews/d090-independent-review-v2-v001.md`)
+passes S003, S004, S009, S010 and S011; S001, S002, S005, S006, S007 and S008 keep
+orange/copper skin after the repair round and are captain-accepted residuals under
+`skin-forehead-standing-rule-20261129`, labelled historical rather than cleared.
+S011 passed review, but the frozen plan omits its Krishna contract from `character_bible_bindings`;
+the captain accepted that plan-binding gap on 2026-12-07, so S011 is a captain-accepted residual
+labelled historical under `plan-binding-gap-d090-s011-20261207`.
+The chapter keeps both unmapped Tamil text-page photos out of the scene rows. Portraits
+remain paused; publishing does not grant art approval.
+
 ## Dasakam 94
 
 D094 contains ten native landscape comparison candidates in `art/batches/d094-comparison-v016.json`, matched by SHA-256 to numbered source photos and captions 1–10 and pinned to the final plan `art/plans/d094.json`. Photos 011–014 are unmapped extras. Selected versions are S001 v001, S002 v004, S003 v016, S004 v005, S005 v017, S006 v014, S007 v004, S008 v010, S009 v010 and S010 v006; full candidate history is in `art/batches/d094-candidate-versions-v016.json`. S004 v005 is the captain's pick (decision `d094-s4-captain-pick`); its independent exact-checksum review (`art/reviews/d094-s004-landscape-v005-independent-review-v001.md`) is needs-fix for copper-orange Bhattathiri skin, Brahma's jewel-set crowns, heavy ornaments and forehead marks, and Bhagwan's oversized crown, so it is published as a captain-accepted residual and labelled historical, not a clean pass. Unselected S004 v034 and its reviews stay as history. The other nine selected images passed fresh independent exact-checksum review under request d094-independent-review-v022m; the versioned reports and per-image records are in `art/reviews/`. S009 v010's compact medallion is approximately 16% of width by 42% of height; the independent reviewer could not confidently count every small deity toe tip at full size but observed no missing-toe defect and passed the candidate. Producer measurements and accepted deviations remain disclosed in candidate status, including S003 v016 samples up to R-B 120, S005 v017 up to R-B 138, S006 v014 and S008 v010 continuous blue deity palms, and S009 v010 Bhattathiri skin samples R-B 110–129. Art remains unapproved and portraits paused. Upload only D094's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=94` before a serialized Worker deployment.

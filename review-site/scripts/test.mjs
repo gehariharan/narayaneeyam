@@ -472,7 +472,7 @@ const expectedGenerated=selectedImages(selectionBatches).length;
 const expectedRows=selectionBatches.reduce((sum,b)=>sum+b.rows.length,0);
 const expectedMedia=expectedGenerated+selectionBatches.reduce((sum,b)=>sum+b.rows.reduce((n,r)=>n+(r.references||(r.reference?[r.reference]:[])).length,0),0);
 // These painted dasakams stay painted; a newly added one needs only its selection (review:add-dasakam).
-for(const id of [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,54,56,57,62,63,64,65,66,67,72,83,94,95,96,97,98,99,100])assert.ok(data.chapters.some(c=>c.id===id),`Dasakam ${id} is no longer painted`);
+for(const id of [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,54,56,57,62,63,64,65,66,67,72,83,90,94,95,96,97,98,99,100])assert.ok(data.chapters.some(c=>c.id===id),`Dasakam ${id} is no longer painted`);
 assert.deepEqual(data.chapters.map(c=>c.id),selectionBatches.map(b=>b.daskam_id).sort((a,b)=>a-b));
 assert.equal(data.chapters.reduce((sum,c)=>sum+c.rows.length,0),expectedRows);
 // Dasakams with content but no selected batch are awaiting-painting cards: reference photos (checked
@@ -494,8 +494,8 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// origin/main baseline through D087 has 272 historical selections; D086 adds three captain-accepted residuals; D089 adds six captain-accepted skin/forehead residuals; D088 adds eight captain-accepted residuals; D091 adds three captain-accepted skin/forehead residuals.
-const expectedHistorical=292;
+// origin/main baseline through D087 has 272 historical selections; D086 adds three captain-accepted residuals; D089 adds six captain-accepted skin/forehead residuals; D088 adds eight captain-accepted residuals; D091 adds three captain-accepted skin/forehead residuals; D090 adds six captain-accepted skin residuals and one captain-accepted plan-binding-gap residual (S011).
+const expectedHistorical=299;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
 const d11=data.chapters.find(c=>c.id===11);
@@ -580,7 +580,7 @@ assert.ok(page80.includes('Selected candidate status: '+escapeHtml(selected80.ro
 assert.ok(page80.includes('Selected candidate status: '+escapeHtml(selected80.rows.find(r=>r.n===7).candidate_status)));
 assert.equal((await feedback(req({...good,daskam:80,sloka:11}),env)).status,201);assert.equal((await feedback(req({...good,daskam:80,sloka:12}),env)).status,400);
 console.log('Passed: D080 has eleven caption-mapped exact-hash landscape comparisons with individually reviewed, unapproved candidates and stanza-bounded feedback.');
-console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (${expectedHistorical} historical, ${expectedGenerated-expectedHistorical} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074, D075, D076, D077, D078, D079, D080, D081, D083, D084, D085, D086, D088, D089 and D091, and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
+console.log(`Passed: ${data.chapters.length} chapters, ${expectedRows} rows, ${expectedMedia} media, ${expectedGenerated} generated selections (${expectedHistorical} historical, ${expectedGenerated-expectedHistorical} inspected), including Dasakam 17, 18, 21, 22, 23, 26, 30, 45, 46, 47, 49, 51, 53, 54, 55, 56, 57, 58, 60, 61, 62, 65, 69, 70, 94, 97, 100, D041, D042, D048, D022, D024, D064, D068, D071, D072, D073, D074, D075, D076, D077, D078, D079, D080, D081, D083, D084, D085, D086, D088, D089, D090 and D091, and all ten D011, D012, D013, D014, D019, D029, D031, D034, D040, D043, D044 and D067 leads.`);
 const pages=[...data.chapters,...(data.awaiting||[])].sort((a,b)=>a.id-b.id);
 const indexHtml=renderIndex(data);assert.ok(indexHtml.includes('/narayaneeyam/d003'));assert.ok(indexHtml.includes('/narayaneeyam/d038'));assert.ok(!indexHtml.includes('/d0038'));
 assert.match(indexHtml,/<header><a href="\/narayaneeyam\/">Narayaneeyam<\/a><\/header>/);
@@ -1728,6 +1728,26 @@ console.log('Passed: D053 has ten caption-mapped, exact-hash reference/candidate
 
 console.log('Passed: D062 has ten caption-mapped, exact-hash reference/candidate pairs with inspected, unapproved selections and stanza-bounded feedback.');
 
+const full90=data.chapters.find(c=>c.id===90);assert.ok(full90);assert.deepEqual(full90.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
+const content90=JSON.parse(await fs.readFile(new URL('../../content/daskams/d090.json',import.meta.url)));
+const selected90=JSON.parse(await fs.readFile(new URL('../../art/batches/d090-comparison-v003.json',import.meta.url)));
+const provenance90=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+assert.equal(selected90.rows.length,11);assert.equal(selected90.review_status,'needs-review');assert.ok(full90.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full90.reviewNotice.toLowerCase().includes('publishing is not art approval'));
+for(const row of full90.rows){
+ assert.equal(row.commentarySource,`intake/D090/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,content90.stanzas.find(s=>s.n===row.n).commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ const selected=selected90.rows.find(r=>r.n===row.n);assert.ok(selected);
+ for(const role of ['reference','matte'])assert.equal(provenance90.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);
+ const residual=[1,2,5,6,7,8,11].includes(row.n);
+ assert.equal(matte.inspectionStatus,residual?'historical':'inspected');
+ assert.ok(matte.inspectionLabel.toLowerCase().includes(residual?'captain-accepted residual':'not art approval'));
+}
+assert.equal((await feedback(req({...good,daskam:90,sloka:11}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:90,sloka:12}),env)).status,400);
+console.log('Passed: D090 has eleven caption-mapped, exact-hash reference/candidate pairs with disclosed residual labels, unapproved status, and stanza-bounded feedback.');
+
 const full81=data.chapters.find(c=>c.id===81);assert.ok(full81);assert.deepEqual(full81.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content81=JSON.parse(await fs.readFile(new URL('../../content/daskams/d081.json',import.meta.url)));
 const selected81=JSON.parse(await fs.readFile(new URL('../../art/batches/d081-comparison-v001.json',import.meta.url)));
@@ -2793,6 +2813,7 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   [6, "artifacts/d090/s006/landscape/candidate-v003.png", "v003", "8abd2ff1473d78ee5059c4175a59356290529eb10da7a9302c291951a0b0e3ae", "skin-forehead-standing-rule-20261129", "Shankara skin-only patch x=1300–1323, y=500–523 has median R−B 169 and visibly reads orange, above 145 and outside the warm-brown contract"],
   [7, "artifacts/d090/s007/landscape/candidate-v002.png", "v002", "b39eebeaecbbe7da81ff495fc5e4c855c0f9e59dda0611b0beda7076226e0a9b", "skin-forehead-standing-rule-20261129", "Brahma skin-only patch x=360–383, y=650–673 has median R−B 163 and reads orange/copper across the face and torso, above 145"],
   [8, "artifacts/d090/s008/landscape/candidate-v006.png", "v006", "8c78569beea99478b393504bb0fd21fbcc8ab41e97e5bded4784634e4ebb4a74", "skin-forehead-standing-rule-20261129", "Madhva skin-only patch x=900–923, y=220–243 has median R−B 162 and visibly reads orange rather than warm brown"],
+  [11, "artifacts/d090/s011/landscape/candidate-v004.png", "v004", "84c38c47724d7876a164037ed0e933b825a10f67bf326d9f41a229adeae9e9a6", "plan-binding-gap-d090-s011-20261207", "Frozen plan lists the krishna-vrindavan-youth v002 contract in character_bible_refs but omits it from character_bible_bindings; the image itself passed independent exact-checksum review v2"],
  ];
  const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d090-residual-'));
  try{
