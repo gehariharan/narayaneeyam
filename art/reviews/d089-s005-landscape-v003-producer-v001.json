@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "reviewer_role": "producer",
+  "stanza": 5,
+  "version": "v003",
+  "candidate_path": "artifacts/d089/s005/landscape/candidate-v003.png",
+  "candidate_sha256": "27470e089af33fdae953d2ef466e7a1a5ec559da5b9ff6a2f514dfdff721bca1",
+  "reviewed_at_utc": "2026-12-06T16:48:26Z",
+  "native_dimensions_px": [
+    1672,
+    941
+  ],
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "character_contracts": {
+    "art/bible/characters/asuras/character.json": "00c00f503c33706c54306461c404e467e54ffcc40266f89190e0376a7d4afded",
+    "art/bible/characters/shiva/character.json": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f",
+    "art/bible/characters/krishna-vrindavan-youth/character-v002.json": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454",
+    "art/bible/series-amendment-v001.json": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+  },
+  "reference_path": "intake/D089/nostanza-04.jpg",
+  "reference_sha256": "6398f1c340045cac0dcba6c3c3c1685421490394bc619984419cfe486fb53524",
+  "inspection": "Inspected the native full scene and enlarged asura hand, Krishna face/forehead/open hand, Shiva hands, and feet for all three figures. Compared against the mapped #5 photo: the reference emphasizes Vrikasura pursuing a fleeing Shiva and Parvati, while the candidate follows the plan by also placing youthful Krishna as brahmachari. The three figures are distinct, no duplicate person or fused body; each has two attached arms and legs. Krishna\u2019s low band, one feather, deep indigo-blue skin (cheek patch B-R=79), and small traditional U-shaped namam match the bound youth contract. Asura skin-only cheek and torso patches R-B=124 and 126 visibly read warm brown. Shiva\u2019s grey-blue skin, crescent and ash marks are coherent. Hands are attached, with fingers discernible; the running-foot crops show the feet inside the scene. In the enlarged running-foot details I cannot confidently distinguish five separate toes on each of Shiva\u2019s feet and Vrikasura\u2019s second foot; several toe outlines merge in profile, so toe count is uncertain and this candidate is not cleared. Krishna\u2019s two planted feet show five toes each. No text, watermark, beams or rays.",
+  "skin_samples_R_minus_B_median": {
+    "Vrikasura_face": 124,
+    "Vrikasura_torso": 126
+  },
+  "krishna_skin_samples_B_minus_R_median": {
+    "cheek": 79
+  },
+  "verdict": "uncertain",
+  "finding": "Exact five-toe counts are not clearly discernible on Shiva\u2019s running feet and Vrikasura\u2019s second foot in enlarged detail views; producer cannot clear those details.",
+  "provenance_note": "On resumption, versioned prompt and reference arguments were present but run-record-v003.json and native-return path were absent. Candidate bytes, dimensions, prompt hash, reference paths and reference hashes were verified; no generated-image store search was performed."
+}

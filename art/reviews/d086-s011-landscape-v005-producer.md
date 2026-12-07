@@ -1,0 +1,13 @@
+# D086 S011 producer visual review — v005
+
+- Candidate: `artifacts/d086/s011/landscape/candidate-v005.png`
+- SHA-256: `bd39389a84e9c6a335af81d34b062d487a7bcb672ea0e230eb281a8495e82d24`
+- Dimensions: `1672x941`
+- Frozen plan SHA-256: `5584d5d78b9d12c35479e9442cc22054918aa47a7b3ba399f43b65fe07346f1a`
+- Inspection finished: `2026-12-06T16:54:00Z`
+- Method: opened the full candidate at native resolution; compared it with mapped photo 011 and inspected focused crops for Krishna's feet and both open hands, Krishna's forehead, Bhishma's raised hand and face, Yudhishthira's face and joined hands, and the sage group. This is a producer review, not independent clearance or art approval.
+- Focused views: `artifacts/d086/s011/review-crops-producer-v005/krishna-feet.png`; `artifacts/d086/s011/review-crops-producer-v005/krishna-hand-pair.png`; `artifacts/d086/s011/review-crops-producer-v005/krishna-forehead-focus.png`; `artifacts/d086/s011/review-crops-producer-v005/bhishma-raised-hand-focus.png`; `artifacts/d086/s011/review-crops-producer-v005/bhishma-face-focus.png`; `artifacts/d086/s011/review-crops-producer-v005/yudhishthira-face-focus.png`; `artifacts/d086/s011/review-crops-producer-v005/yudhishthira-prayer-hands.png`; `artifacts/d086/s011/review-crops-producer-v005/sages-group-skin.png`
+
+Bhishma's arrow bed, Yudhishthira's prayer and Krishna's calm standing figure remain distinct; the distant ritual horses and coast form a quiet background time-jump. Krishna's previously clipped lower foot is now fully inside the frame with ground below it. The enlarged foreground foot shows five toes; the angled far foot is fully visible with overlapping toes. Krishna's two open hands each show a thumb and four fingers. Bhishma's raised hand shows a thumb and four fingers; Yudhishthira's joined prayer hands overlap naturally, with no extra or malformed digit visible. Faces and bodies remain coherent and connected, with no duplicate figure or readable text, signature or watermark. Krishna remains deep indigo-blue and the enlarged forehead view shows uninterrupted skin with no visible mark; the v004 forehead residual is absent in this candidate.
+
+Skin-only `16x16 px` samples show accepted warm-brown skin deviations: Bhishma at `(520,405)` median RGB `(206,121,46)`, R−B `160`; Yudhishthira at `(1070,375)` median RGB `(204,117,44)`, R−B `160`; three of the four foreground sages at `(595,320)`, `(717,322)` and `(812,325)` have median RGB `(213,128,46)`, `(206,119,46)` and `(214,122,45)`, R−B `167`, `160` and `169`, respectively, and read orange/copper. The dark-bearded sage sample at `(445,332)` is `(134,70,38)`, R−B `96`, and reads dark brown. Producer inspection only; independent exact-checksum review of v005 is pending.

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "stanza": 8,
+  "version": "v005",
+  "candidate_path": "artifacts/d089/s008/landscape/candidate-v005.png",
+  "candidate_sha256": "1093ad1634006a786f79411bfc8e214baafcf218f5c035ed316b832a0c256f49",
+  "reviewer": "producer",
+  "reviewed_at": "2026-12-06T21:13:58+00:00",
+  "verdict": "needs-fix",
+  "findings": [
+    "Full 1672x941 scene and enlarged faces, arms, hands and feet inspected. Vishnu has one face and four attached arms; Shesha is one continuous couch; Bhrigu’s foot-to-chest contact reads clearly. Vishnu’s forehead is bare, but Bhrigu retains three conspicuous white horizontal forehead strokes. Lakshmi cheek 18x18 at (220,360) has median pixelwise R-B=174; a right sage cheek 18x18 at (1570,180) has R-B=153, both visibly orange/copper. The three right-side sages include two very similar dark-haired faces/poses; producer is uncertain whether this is accidental duplication and requests independent assessment. No text or watermark."
+  ],
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "contract_paths": [
+    "art/bible/characters/sages/character.json",
+    "art/bible/characters/d027-vishnu/character.json",
+    "art/bible/characters/lakshmi/character.json",
+    "art/bible/characters/adishesha/character.json"
+  ],
+  "contract_sha256": {
+    "art/bible/characters/sages/character.json": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c",
+    "art/bible/characters/d027-vishnu/character.json": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24",
+    "art/bible/characters/lakshmi/character.json": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c",
+    "art/bible/characters/adishesha/character.json": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+  },
+  "run_record": "artifacts/d089/s008/prompts/run-record-v005.json",
+  "run_record_sha256": "0828c058524b1cc00063f61c05e2201e05695af87fc6d7f24094a2833577861e"
+}
