@@ -2657,3 +2657,35 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
+
+// Exact-checksum D088 captain-accepted residual labels are registered before the chapter selection lands.
+{
+ const residuals=[
+  [3, "artifacts/d088/s003/landscape/candidate-v004.png", "v004", "27a950a5c2af868836b566c718f75bee1c9f61ada6a73b95c975337f1375bdc2", "skin-forehead-standing-rule-20261129", "Shrutadeva skin-only patch at (1380,455), 24x24, has median R-B 146, exceeds the cap and visibly reads copper/orange"],
+  [5, "artifacts/d088/s005/landscape/candidate-v003.png", "v003", "1551cf22f5889a353fcc3043607aa182083066354f44f8bc9c16874099ac6433", "content-touchup-standing-rule-20261129", "Arjuna's foreground foot at approximately x=720-855, y=850-910 has four distinct toes; Arjuna skin-only patch at (840,420), 24x24, has median R-B 132 and reads copper/orange, not warm brown"],
+  [6, "artifacts/d088/s006/landscape/candidate-v006.png", "v006", "8fe866ac8e9153b54d560752defd3c90681f10e4ff1f3b145ba9a328d2f399d0", "skin-forehead-standing-rule-20261129", "Arjuna cheek skin-only patch x=520-539, y=185-204 has median RGB (191,106,39), R-B 152, and reads orange/copper; the family skin has the same orange cast"],
+  [8, "artifacts/d088/s008/landscape/candidate-v008.png", "v008", "fba20a764d8f2bbde8529a2753293650628f11aff5440ee3fe484ff68a05fd91", "skin-forehead-standing-rule-20261129", "Arjuna cheek patch x=204-219, y=448-463 (median R-B 183) and Lakshmi cheek patch x=758-769, y=365-376 (median R-B 181) read orange rather than warm brown/golden-brown"],
+  [9, "artifacts/d088/s009/landscape/candidate-v006.png", "v006", "b42b0e76b5f6e77a07541b146394d9ef9e160aff787efdc21e9f2f2bdcc55b1d", "skin-forehead-standing-rule-20261129", "Brahmin father skin-only patch at (150,350), 24x24, has median R-B 140 and visibly reads orange/copper rather than warm brown"],
+  [10, "artifacts/d088/s010/landscape/candidate-v004.png", "v004", "328a90de71887874fa8debf77d7d310cc4660f3ac218c194a74168b73edaf606", "content-touchup-standing-rule-20261129", "Foreground Bhattathiri at approximately x=1100-1205, y=360-475 has dense curls, a smooth youthful face and no sacred-ash stripes, not his older, ash-marked, mostly shaved identity"],
+  [11, "artifacts/d088/s011/landscape/candidate-v007.png", "v007", "76da1d7525df04b9f5a27f9433c83f85e5c23c62e902dea199e274214a3fe44c", "skin-forehead-standing-rule-20261129", "Narada skin-only patch at (230,430), 24x24, has median R-B 140 and reads orange/copper in the full frame"],
+  [12, "artifacts/d088/s012/landscape/candidate-v005.png", "v005", "2052acb4321f5237308ba116721d6ce67f200c819cfa36247d11fb713b345ce3", "skin-forehead-standing-rule-20261129", "Yadava skin-only patch at (205,285), 24x24, has median R-B 149, exceeds the cap and visibly reads orange/copper"],
+ ];
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d088-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  for(const [sloka,file,version,sha256,decision_id,flaw] of residuals){
+   const fixture={daskam_id:88,plan_sha256:"a064b508dc324ff97c3a77d1183f7e64fc05cc6cb57b9a94d45b9d27f6f9141a",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 88/${sloka}/matte/${version}`));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
