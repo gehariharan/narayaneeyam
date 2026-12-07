@@ -472,7 +472,7 @@ const expectedGenerated=selectedImages(selectionBatches).length;
 const expectedRows=selectionBatches.reduce((sum,b)=>sum+b.rows.length,0);
 const expectedMedia=expectedGenerated+selectionBatches.reduce((sum,b)=>sum+b.rows.reduce((n,r)=>n+(r.references||(r.reference?[r.reference]:[])).length,0),0);
 // These painted dasakams stay painted; a newly added one needs only its selection (review:add-dasakam).
-for(const id of [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,54,56,57,62,63,64,65,66,67,72,83,90,94,95,96,97,98,99,100])assert.ok(data.chapters.some(c=>c.id===id),`Dasakam ${id} is no longer painted`);
+for(const id of [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,54,56,57,62,63,64,65,66,67,72,83,90,92,94,95,96,97,98,99,100])assert.ok(data.chapters.some(c=>c.id===id),`Dasakam ${id} is no longer painted`);
 assert.deepEqual(data.chapters.map(c=>c.id),selectionBatches.map(b=>b.daskam_id).sort((a,b)=>a-b));
 assert.equal(data.chapters.reduce((sum,c)=>sum+c.rows.length,0),expectedRows);
 // Dasakams with content but no selected batch are awaiting-painting cards: reference photos (checked
@@ -494,8 +494,8 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// origin/main baseline through D087 has 272 historical selections; D086 adds three captain-accepted residuals; D089 adds six captain-accepted skin/forehead residuals; D088 adds eight captain-accepted residuals; D091 adds three captain-accepted skin/forehead residuals; D090 adds six captain-accepted skin residuals and one captain-accepted plan-binding-gap residual (S011).
-const expectedHistorical=299;
+// origin/main baseline through D087 has 272 historical selections; D086 adds three captain-accepted residuals; D089 adds six captain-accepted skin/forehead residuals; D088 adds eight captain-accepted residuals; D091 adds three captain-accepted skin/forehead residuals; D090 adds six captain-accepted skin residuals and one captain-accepted plan-binding-gap residual (S011); D092 adds six captain-accepted skin residuals.
+const expectedHistorical=305;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
 const d11=data.chapters.find(c=>c.id===11);
@@ -1067,22 +1067,28 @@ console.log('Passed: D088 has twelve caption-mapped, exact-hash reference/candid
 
 const full92=data.chapters.find(c=>c.id===92);assert.ok(full92);assert.deepEqual(full92.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content92=JSON.parse(await fs.readFile(new URL('../../content/daskams/d092.json',import.meta.url)));
-const selected92=JSON.parse(await fs.readFile(new URL('../../art/batches/d092-comparison-v002.json',import.meta.url)));
-assert.equal(selected92.rows.length,10);assert.equal(selected92.review_status,'needs-review');assert.ok(full92.reviewNotice.toLowerCase().includes('unapproved'));
+const selected92=JSON.parse(await fs.readFile(new URL('../../art/batches/d092-comparison-v003.json',import.meta.url)));
+const provenance92=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+const visualReviews92=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url)));
+assert.equal(selected92.rows.length,10);assert.equal(selected92.review_status,'needs-review');assert.ok(full92.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full92.reviewNotice.toLowerCase().includes('publishing this comparison is not art approval'));
 for(const row of full92.rows){
- const stanza=content92.stanzas.find(s=>s.n===row.n);const selected=selected92.rows.find(r=>r.n===row.n);
- assert.equal(row.commentarySource,`content/sources/d092/photo-captions.txt#${row.n}`);
+ const stanza=content92.stanzas.find(s=>s.n===row.n);const selected=selected92.rows.find(r=>r.n===row.n);assert.ok(selected);
+ assert.equal(row.commentarySource,`content/sources/d092/photo-captions.txt#${row.n}`);assert.equal(row.commentarySource,stanza.commentary_source);
  assert.equal(row.commentary,stanza.commentary_en);
  assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
- for(const role of ['reference','matte'])assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
- assert.equal(row.images.find(i=>i.role==='matte').version,selected.matte.version);
- assert.equal(row.images.find(i=>i.role==='matte').inspectionStatus,'inspected');
- assert.match(row.images.find(i=>i.role==='matte').inspectionLabel,/not art approval|Captain-accepted residual/i);
+ for(const role of ['reference','matte']){const asset=provenance92.find(p=>p.key===row.images.find(i=>i.role===role).key);assert.ok(asset,`missing D092 ${role} provenance S${row.n}`);assert.equal(asset.source,selected[role].file);assert.equal(asset.sourceHash,selected[role].sha256);}
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`);
+ assert.equal(row.images.find(i=>i.role==='reference').displayLabel,'Original reference');
+ const independent=visualReviews92.reviews.find(r=>r.chapter===92&&r.sloka===row.n&&r.role==='matte'&&r.file===selected.matte.file&&r.version===selected.matte.version&&r.sha256===selected.matte.sha256);assert.ok(independent,`missing exact independent D092 review S${row.n}`);
+ assert.equal(independent.outcome,selected.independent_review.outcome);assert.equal(independent.contracts.find(c=>c.path==='art/plans/d092.json')?.sha256,selected92.plan_sha256);
+ const residual=[1,3,4,6,7,9].includes(row.n);assert.equal(matte.inspectionStatus,residual?'historical':'inspected');
+ if(residual){assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.equal(selected.residual_decision_id,'skin-forehead-standing-rule-20261129');assert.equal(selected.standing_rule_acceptance.file,selected.matte.file);assert.equal(selected.standing_rule_acceptance.sha256,selected.matte.sha256);assert.equal(selected.standing_rule_acceptance.plan_sha256,selected92.plan_sha256);assert.equal(independent.outcome,'needs-fix');assert.ok(independent.findings.length);}
+ else{assert.equal(independent.outcome,'pass');assert.deepEqual(independent.findings,[]);assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
  assert.equal(row.candidateStatus,selected.candidate_status);
 }
 assert.equal((await feedback(req({...good,daskam:92,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:92,sloka:11}),env)).status,400);
-console.log('Passed: D092 has ten unpadded caption-mapped, exact-hash reference/candidate comparisons with unapproved landscapes, disclosed candidate status and stanza-bounded feedback.');
+console.log('Passed: D092 has ten unpadded caption-mapped, exact-hash reference/candidate pairs with independent reviews or disclosed accepted residuals, unapproved status, and stanza-bounded feedback.');
 
 const full83=data.chapters.find(c=>c.id===83);assert.ok(full83);assert.deepEqual(full83.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content83=JSON.parse(await fs.readFile(new URL('../../content/daskams/d083.json',import.meta.url)));

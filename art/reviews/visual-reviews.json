@@ -132953,6 +132953,860 @@
         }
       },
       "findings": []
+    },
+    {
+      "chapter": 92,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d092/s001/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "bf2161d47c38d7210f57afb066aaa75d2b3774e5794fda5a5a1469538dd5cf15",
+      "reviewer": "Independent reviewer (D092 review v2)",
+      "inspected_at": "2026-12-07T04:25:23Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D092 stanza 1 cast follows its frozen scene-specific plan and bound character contracts; hands, feet, limbs and faces were inspected at native resolution and in focused crops.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d092.json",
+          "sha256": "735aeca16959eeb89e2825f51fe28c88bf19223ae23598687faeb93a870bd14d"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d092-parikshit/character.json",
+          "sha256": "8a022ca39403f02c5714c2951d76551029e59979609a1599f0197472dba76037"
+        },
+        {
+          "path": "art/bible/characters/d092-kali-personification/character.json",
+          "sha256": "fe2e4938557cba3e0d60a3c3f61d4f45f518eb139a7da5fbe31ad24f66023e7f"
+        },
+        {
+          "path": "art/bible/characters/d092-unnamed-worshippers/character.json",
+          "sha256": "ee0cc7ff3de3e75396c412b4b3ba33ee8458f33c218512765711f469a9182373"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d092-independent-review-v2-v001.md",
+          "sha256": "983a42dee993aa2ec2104284db94da4a68b01b711419c744efda56015e9a7a65"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Bhattathiri's joined palms show four distinct front fingers, with the thumb and second hand hidden by the prayer pose; one exposed foot shows five toes and the other is tucked. Vishnu's raised open palm shows five digits and his attribute-holding hands are naturally occupied."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Bhattathiri is one connected kneeling figure with natural limbs and proportions; Vishnu is one coherent seated figure with exactly four attached arms."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Bhattathiri is clean-shaven with ash stripes and a clear, dignified face; Vishnu has one calm face. No malformed or duplicate face."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Only Bhattathiri and Vishnu appear with modest ritual objects; no extra cast member and no duplicated or fused figure."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No text, signature or other artifact is visible, including in the ground, water and corners."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The quiet shrine courtyard, ritual offerings, kneeling devotee and calm deep-indigo four-armed Vishnu without peacock-feather headwear follow plan entry 1, recomposing photo 001. Bhattathiri skin-only patch at (480,425), 20x20, has median RGB (176.5,93,38), R-B 138.5; near the cap numerically, his face and upper torso visibly read orange-copper rather than warm brown."
+        }
+      },
+      "findings": [
+        {
+          "id": "D092-S001-SKIN-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Bhattathiri skin-only patch at (480,425), 20x20, has median R-B 138.5 and his face and upper torso visibly read orange-copper rather than warm brown.",
+          "repair": "Correct exposed human skin to warm brown and recheck the same patch."
+        }
+      ]
+    },
+    {
+      "chapter": 92,
+      "sloka": 2,
+      "role": "matte",
+      "file": "artifacts/d092/s002/landscape/candidate-v006.png",
+      "version": "v006",
+      "sha256": "48831862d6d5907b848f776a8cc9d1f83e82b39489c8238e14f82d6740153eb6",
+      "reviewer": "Independent reviewer (D092 review v2)",
+      "inspected_at": "2026-12-07T04:25:34Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "D092 stanza 2 cast follows its frozen scene-specific plan and bound character contracts; hands, feet, limbs and faces were inspected at native resolution and in focused crops.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d092.json",
+          "sha256": "735aeca16959eeb89e2825f51fe28c88bf19223ae23598687faeb93a870bd14d"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d092-parikshit/character.json",
+          "sha256": "8a022ca39403f02c5714c2951d76551029e59979609a1599f0197472dba76037"
+        },
+        {
+          "path": "art/bible/characters/d092-kali-personification/character.json",
+          "sha256": "fe2e4938557cba3e0d60a3c3f61d4f45f518eb139a7da5fbe31ad24f66023e7f"
+        },
+        {
+          "path": "art/bible/characters/d092-unnamed-worshippers/character.json",
+          "sha256": "ee0cc7ff3de3e75396c412b4b3ba33ee8458f33c218512765711f469a9182373"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d092-independent-review-v2-v001.md",
+          "sha256": "983a42dee993aa2ec2104284db94da4a68b01b711419c744efda56015e9a7a65"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "The flower hand is a pinch grip with the flower partly covering the curled digits; the bowl-supporting hand shows four fingers and a thumb; Bhattathiri's feet are covered by his seated dhoti. The icon's open palm shows five digits and its other hands hold attributes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Bhattathiri's seated limbs connect naturally; the small clay Vishnu icon has one face and exactly four attached arms."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Both faces are legible and proportionate at their depicted sizes; no malformed face."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Only the devotee and the intended icon appear; no duplicated, fused or malformed person."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No text, signature or other artifact is visible, including in the ground and corners."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "The low household altar, small clay-coloured icon, a few flowers and a paste offering match plan entry 2 and keep photo 002's affordable-worship context. Bhattathiri skin-only patch at (465,515), 20x20, has median RGB (165,83,38), R-B 127, and reads warm brown; the icon's uniform clay-orange is an unpainted clay object, not deity skin, and it has no Krishna-coded headwear."
+        }
+      },
+      "findings": []
+    },
+    {
+      "chapter": 92,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d092/s003/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "d8b3d4cf1cf2ff39b2f33b5d359c5d4e346bb1eaefc935558edfd911f1f31ed7",
+      "reviewer": "Independent reviewer (D092 review v2)",
+      "inspected_at": "2026-12-07T04:25:43Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D092 stanza 3 cast follows its frozen scene-specific plan and bound character contracts; hands, feet, limbs and faces were inspected at native resolution and in focused crops.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d092.json",
+          "sha256": "735aeca16959eeb89e2825f51fe28c88bf19223ae23598687faeb93a870bd14d"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d092-parikshit/character.json",
+          "sha256": "8a022ca39403f02c5714c2951d76551029e59979609a1599f0197472dba76037"
+        },
+        {
+          "path": "art/bible/characters/d092-kali-personification/character.json",
+          "sha256": "fe2e4938557cba3e0d60a3c3f61d4f45f518eb139a7da5fbe31ad24f66023e7f"
+        },
+        {
+          "path": "art/bible/characters/d092-unnamed-worshippers/character.json",
+          "sha256": "ee0cc7ff3de3e75396c412b4b3ba33ee8458f33c218512765711f469a9182373"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d092-independent-review-v2-v001.md",
+          "sha256": "983a42dee993aa2ec2104284db94da4a68b01b711419c744efda56015e9a7a65"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Bhattathiri's prayer pose shows four distinct front fingers with the thumb and second hand hidden; his exposed foot shows five toes. The officiant at the fire extends a coherent spoon-holding hand; finer digits on the two smaller figures are not resolvable at native size, with no visible defect."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Bhattathiri and the three officiants are distinct, connected figures; nothing visible is malformed or fused."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Bhattathiri's face is coherent and dignified; the three smaller faces are distinct, with no duplicate or malformed face."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Three restrained officiants and Bhattathiri only; no duplicated or fused person and no community is caricatured."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No text, signature or other artifact is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "A modest fire altar and ritual group contrast with Bhattathiri praying beside a nonfigurative shrine symbol, with no anthropomorphic deity, per plan entry 3. Bhattathiri cheek skin-only patch at (1115,430), 20x20, has median RGB (174,90,34), R-B 140; at the approximate cap, his face and torso visibly read orange-copper rather than warm brown."
+        }
+      },
+      "findings": [
+        {
+          "id": "D092-S003-SKIN-V005",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Bhattathiri cheek skin-only patch at (1115,430), 20x20, has median R-B 140 and his face and torso visibly read orange-copper rather than warm brown.",
+          "repair": "Correct exposed human skin to warm brown and recheck the same patch."
+        }
+      ]
+    },
+    {
+      "chapter": 92,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d092/s004/landscape/candidate-v006.png",
+      "version": "v006",
+      "sha256": "2fce1c38530d432d3f948a80c8f46f561ec746ebe5f607234d1999cc8ac7eccc",
+      "reviewer": "Independent reviewer (D092 review v2)",
+      "inspected_at": "2026-12-07T04:25:53Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D092 stanza 4 cast follows its frozen scene-specific plan and bound character contracts; hands, feet, limbs and faces were inspected at native resolution and in focused crops.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d092.json",
+          "sha256": "735aeca16959eeb89e2825f51fe28c88bf19223ae23598687faeb93a870bd14d"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d092-parikshit/character.json",
+          "sha256": "8a022ca39403f02c5714c2951d76551029e59979609a1599f0197472dba76037"
+        },
+        {
+          "path": "art/bible/characters/d092-kali-personification/character.json",
+          "sha256": "fe2e4938557cba3e0d60a3c3f61d4f45f518eb139a7da5fbe31ad24f66023e7f"
+        },
+        {
+          "path": "art/bible/characters/d092-unnamed-worshippers/character.json",
+          "sha256": "ee0cc7ff3de3e75396c412b4b3ba33ee8458f33c218512765711f469a9182373"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d092-independent-review-v2-v001.md",
+          "sha256": "983a42dee993aa2ec2104284db94da4a68b01b711419c744efda56015e9a7a65"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "The extended open hand shows five digits and the hand on his chest shows five digits; each exposed foot shows five toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The seated Bhattathiri is connected and fully inside the frame; the two background bystanders are distinct with small but attached limbs."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Bhattathiri's eyes, nose, mouth, clean-shaven face and forehead markings are coherent; the bystanders' small faces are distinct and not caricatured."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No fused or duplicate bodies; the two understated bystanders stand apart and there is no extra cast."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No text, lettering, signature or other artifact is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The complete seated figure with both folded legs and feet above a lower margin, the shrine symbol and two dismissive background figures match plan entry 4. Bhattathiri skin-only patch at (630,170), 20x20, has median RGB (193,102.5,43), R-B 150, above the cap, and his face and torso read strongly orange-copper."
+        }
+      },
+      "findings": [
+        {
+          "id": "D092-S004-SKIN-V006",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Bhattathiri skin-only patch at (630,170), 20x20, has median R-B 150 and his face and torso visibly read orange-copper.",
+          "repair": "Correct exposed human skin to warm brown and recheck the same patch."
+        }
+      ]
+    },
+    {
+      "chapter": 92,
+      "sloka": 5,
+      "role": "matte",
+      "file": "artifacts/d092/s005/landscape/candidate-v006.png",
+      "version": "v006",
+      "sha256": "e5766303c905b3fc7242d9009e2259184d7e3b3b4ee6857bda9758c624edbf4d",
+      "reviewer": "Independent reviewer (D092 review v2)",
+      "inspected_at": "2026-12-07T04:26:03Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "D092 stanza 5 cast follows its frozen scene-specific plan and bound character contracts; hands, feet, limbs and faces were inspected at native resolution and in focused crops.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d092.json",
+          "sha256": "735aeca16959eeb89e2825f51fe28c88bf19223ae23598687faeb93a870bd14d"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d092-parikshit/character.json",
+          "sha256": "8a022ca39403f02c5714c2951d76551029e59979609a1599f0197472dba76037"
+        },
+        {
+          "path": "art/bible/characters/d092-kali-personification/character.json",
+          "sha256": "fe2e4938557cba3e0d60a3c3f61d4f45f518eb139a7da5fbe31ad24f66023e7f"
+        },
+        {
+          "path": "art/bible/characters/d092-unnamed-worshippers/character.json",
+          "sha256": "ee0cc7ff3de3e75396c412b4b3ba33ee8458f33c218512765711f469a9182373"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d092-independent-review-v2-v001.md",
+          "sha256": "983a42dee993aa2ec2104284db94da4a68b01b711419c744efda56015e9a7a65"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "The open palm shows five digits; the other three hands hold the discus, mace and prayer beads; both feet show five toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "One central Vishnu with one face and exactly four attached arms; no extra limb."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "One serene, proportionate face with no malformed features."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "A single deity with no duplicate figure; no human worshipper appears."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No text, labels, watermark, signature or logo, and no lettering on the symbolic fields."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "One central deep muted indigo-blue form anchors four distinct matte colour fields with their symbols (white ascetic cloth, red ritual ladles, dark-blue discus and mace, blue name-chanting beads) per plan entry 5. The crown is restrained, the ochre attributes are flat with no metallic reflection, and there is no peacock feather or Krishna-coded headwear."
+        }
+      },
+      "findings": []
+    },
+    {
+      "chapter": 92,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d092/s006/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "7fda12356a6ac72491788651d0b2e5ff2994175e6b39e9fbd2ff1a33ca540c32",
+      "reviewer": "Independent reviewer (D092 review v2)",
+      "inspected_at": "2026-12-07T04:26:13Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D092 stanza 6 cast follows its frozen scene-specific plan and bound character contracts; hands, feet, limbs and faces were inspected at native resolution and in focused crops.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d092.json",
+          "sha256": "735aeca16959eeb89e2825f51fe28c88bf19223ae23598687faeb93a870bd14d"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d092-parikshit/character.json",
+          "sha256": "8a022ca39403f02c5714c2951d76551029e59979609a1599f0197472dba76037"
+        },
+        {
+          "path": "art/bible/characters/d092-kali-personification/character.json",
+          "sha256": "fe2e4938557cba3e0d60a3c3f61d4f45f518eb139a7da5fbe31ad24f66023e7f"
+        },
+        {
+          "path": "art/bible/characters/d092-unnamed-worshippers/character.json",
+          "sha256": "ee0cc7ff3de3e75396c412b4b3ba33ee8458f33c218512765711f469a9182373"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d092-independent-review-v2-v001.md",
+          "sha256": "983a42dee993aa2ec2104284db94da4a68b01b711419c744efda56015e9a7a65"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "The prominent open singing hand shows four fingers and a thumb; the second hand is overlapped by the gesture. One exposed foot shows five toes and the other is obscured by the folded seated pose; the smaller worshippers' digits are too small to resolve at native size, with no visible defect."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Bhattathiri and three distinct worshippers form a connected group; no limb or proportion visibly appears wrong."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Four distinct, coherent faces; Bhattathiri remains clean-shaven with age lines and ash markings."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicated or fused people; three supporting worshippers, the planned maximum."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No text, signature or other artifact is visible, including around the cloth, ground, bowls, fruit and corners."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Open-air chanting near a lamp and tulasi, with worldly objects set aside, matches plan entry 6. Bhattathiri skin-only patch at (455,230), 20x20, has median RGB (200,101,38), R-B 162, above the cap; his face and the other worshippers' exposed skin visibly read orange-copper."
+        }
+      },
+      "findings": [
+        {
+          "id": "D092-S006-SKIN-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Bhattathiri skin-only patch at (455,230), 20x20, has median R-B 162 and his face and the other worshippers' exposed skin visibly read orange-copper.",
+          "repair": "Correct exposed human skin to warm brown and recheck the same patch."
+        }
+      ]
+    },
+    {
+      "chapter": 92,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d092/s007/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "4e45317c5448e08d9d66847e6c118babda171d1108f9d7ab73405cb530b150a5",
+      "reviewer": "Independent reviewer (D092 review v2)",
+      "inspected_at": "2026-12-07T04:26:22Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D092 stanza 7 cast follows its frozen scene-specific plan and bound character contracts; hands, feet, limbs and faces were inspected at native resolution and in focused crops.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d092.json",
+          "sha256": "735aeca16959eeb89e2825f51fe28c88bf19223ae23598687faeb93a870bd14d"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d092-parikshit/character.json",
+          "sha256": "8a022ca39403f02c5714c2951d76551029e59979609a1599f0197472dba76037"
+        },
+        {
+          "path": "art/bible/characters/d092-kali-personification/character.json",
+          "sha256": "fe2e4938557cba3e0d60a3c3f61d4f45f518eb139a7da5fbe31ad24f66023e7f"
+        },
+        {
+          "path": "art/bible/characters/d092-unnamed-worshippers/character.json",
+          "sha256": "ee0cc7ff3de3e75396c412b4b3ba33ee8458f33c218512765711f469a9182373"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d092-independent-review-v2-v001.md",
+          "sha256": "983a42dee993aa2ec2104284db94da4a68b01b711419c744efda56015e9a7a65"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Joined hands show four distinct front fingers with the thumb and second hand hidden in the prayer pose; both feet are visible and each shows five toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The small but distinct standing Bhattathiri has connected, naturally proportioned limbs; no extra or missing limb."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "One coherent face with the contract's ash stripes and central mark."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No other human figure appears; only a small shrine accompanies him."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No labels, words, signature, logo or watermark anywhere in the landscape."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Multiple winding unlabeled rivers, green and ochre terrain, temple-town cues and a praying standing Bhattathiri match plan entry 7; photo 007's disclosed Vaigai caption mismatch is not asserted by the candidate and is not a defect. The figure at approximately x=390-500, y=255-520 has a skin-only patch at (430,285), 12x12, with median RGB (182,92,29.5), R-B 152.5, above the cap, and visibly reads orange-copper."
+        }
+      },
+      "findings": [
+        {
+          "id": "D092-S007-SKIN-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The standing Bhattathiri's skin-only patch at (430,285), 12x12, has median R-B 152.5 and visibly reads orange-copper.",
+          "repair": "Correct exposed human skin to warm brown and recheck the same patch."
+        }
+      ]
+    },
+    {
+      "chapter": 92,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d092/s008/landscape/candidate-v002.png",
+      "version": "v002",
+      "sha256": "f20f3723fde207ad29d06bf64223fbb3078f70eb226dcafe2685222e8ac2aa0f",
+      "reviewer": "Independent reviewer (D092 review C)",
+      "inspected_at": "2026-12-07T03:25:40Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "D092 stanza 8 cast follows its frozen scene-specific plan and bound character contracts; hands, feet, limbs and faces were inspected at native resolution and in focused crops.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d092.json",
+          "sha256": "735aeca16959eeb89e2825f51fe28c88bf19223ae23598687faeb93a870bd14d"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d092-parikshit/character.json",
+          "sha256": "8a022ca39403f02c5714c2951d76551029e59979609a1599f0197472dba76037"
+        },
+        {
+          "path": "art/bible/characters/d092-kali-personification/character.json",
+          "sha256": "fe2e4938557cba3e0d60a3c3f61d4f45f518eb139a7da5fbe31ad24f66023e7f"
+        },
+        {
+          "path": "art/bible/characters/d092-unnamed-worshippers/character.json",
+          "sha256": "ee0cc7ff3de3e75396c412b4b3ba33ee8458f33c218512765711f469a9182373"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d092-independent-review-c-v001.md",
+          "sha256": "eeb086f08c395810b90a0c8a1e1e7697a3216c922d54a498b82c295472dd5f93"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Parikshit's raised open hand shows five fingers and his other hand closes around the sword hilt; both his visible feet show five toes. The kneeling figure's joined hands are coherent and its visible foot shows five toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Parikshit is one mature figure with one face, two attached arms and two legs in ordinary proportions; the subdued personification is a separate single figure; the small four-armed blue shrine deity is coherent at native size."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Parikshit's expression is composed rather than wrathful and the kneeling figure's face is calm; neither face is malformed or cut off."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No fused or duplicated people, extra limbs or extra cast member."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No text, signature, logo or watermark in the sky, foliage, water, ground, shrine or corners."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "The sword is drawn and lowered, the personification kneels separately at a respectful distance and the small shrine motif is present, following the plan's restraint scene, which corrects caption #8's attribution of discernment to Kali. Skin-only patches read warm brown: Parikshit (350,315), 15x15, median RGB (153,84,37), R-B 116; Kali personification (1160,510), 20x20, median RGB (153,85,37), R-B 116."
+        }
+      },
+      "findings": []
+    },
+    {
+      "chapter": 92,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d092/s009/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "a57cb503a261df0ce207f91a3906f67d554e9db1faa2b015c03c7252fc12c56e",
+      "reviewer": "Independent reviewer (D092 review v2)",
+      "inspected_at": "2026-12-07T04:26:32Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D092 stanza 9 cast follows its frozen scene-specific plan and bound character contracts; hands, feet, limbs and faces were inspected at native resolution and in focused crops.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d092.json",
+          "sha256": "735aeca16959eeb89e2825f51fe28c88bf19223ae23598687faeb93a870bd14d"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d092-parikshit/character.json",
+          "sha256": "8a022ca39403f02c5714c2951d76551029e59979609a1599f0197472dba76037"
+        },
+        {
+          "path": "art/bible/characters/d092-kali-personification/character.json",
+          "sha256": "fe2e4938557cba3e0d60a3c3f61d4f45f518eb139a7da5fbe31ad24f66023e7f"
+        },
+        {
+          "path": "art/bible/characters/d092-unnamed-worshippers/character.json",
+          "sha256": "ee0cc7ff3de3e75396c412b4b3ba33ee8458f33c218512765711f469a9182373"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d092-independent-review-v2-v001.md",
+          "sha256": "983a42dee993aa2ec2104284db94da4a68b01b711419c744efda56015e9a7a65"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Joined hands show four distinct front fingers with the thumb and other hand hidden by the pose; one exposed foot shows five toes and the other is tucked under the folded legs."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Bhattathiri is one connected seated figure with folded legs; no visible limb anomaly."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "One coherent clean-shaven face with horizontal ash and the central forehead mark disclosed by his character contract."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicated body and no other human or deity figure."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No text, manuscript lettering, labels, signature, logo or watermark; the closed scripture is blank."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The eight separate symbols (water vessel, closed scripture, lamp, tulasi leaves, pale sacred clay, black sacred stone, fasting bowl and prayer beads) are balanced around the devotee per plan entry 9. Bhattathiri skin-only patch at (795,150), 20x20, has median RGB (208,104,38), R-B 170, well above the cap, and his face and torso visibly read orange-copper."
+        }
+      },
+      "findings": [
+        {
+          "id": "D092-S009-SKIN-V003",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Bhattathiri skin-only patch at (795,150), 20x20, has median R-B 170 and his face and torso visibly read orange-copper.",
+          "repair": "Correct exposed human skin to warm brown and recheck the same patch."
+        }
+      ]
+    },
+    {
+      "chapter": 92,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d092/s010/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "c0d59ef42b92215b69e51bc641b68c953ac8f56b16d66da8363177b49f60c069",
+      "reviewer": "Independent reviewer (D092 review C)",
+      "inspected_at": "2026-12-07T03:25:51Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "D092 stanza 10 cast follows its frozen scene-specific plan and bound character contracts; hands, feet, limbs and faces were inspected at native resolution and in focused crops.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d092.json",
+          "sha256": "735aeca16959eeb89e2825f51fe28c88bf19223ae23598687faeb93a870bd14d"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d092-parikshit/character.json",
+          "sha256": "8a022ca39403f02c5714c2951d76551029e59979609a1599f0197472dba76037"
+        },
+        {
+          "path": "art/bible/characters/d092-kali-personification/character.json",
+          "sha256": "fe2e4938557cba3e0d60a3c3f61d4f45f518eb139a7da5fbe31ad24f66023e7f"
+        },
+        {
+          "path": "art/bible/characters/d092-unnamed-worshippers/character.json",
+          "sha256": "ee0cc7ff3de3e75396c412b4b3ba33ee8458f33c218512765711f469a9182373"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d092-independent-review-c-v001.md",
+          "sha256": "eeb086f08c395810b90a0c8a1e1e7697a3216c922d54a498b82c295472dd5f93"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Bhattathiri's joined hands are coherent and his foreground foot shows five toes, the other being overlapped. Vishnu's hands hold the discus, conch, mace and lotus with partly occluded fingers and no visible malformed hand; both of Vishnu's feet show five toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Bhattathiri is one figure with one face, two attached arms and two legs; Vishnu has one face and exactly four attached arms."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Bhattathiri is clean-shaven with shaved scalp, rear tuft and horizontal ash marks with a central mark; Vishnu has a serene face with a small U-shaped namam. Neither face is malformed or cut off."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicated or fused figure and no other person."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No text, signature, logo or watermark in the niche, foliage, floor, corners or elsewhere."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Bhattathiri kneels in surrender before one deep muted indigo-blue Vishnu inside a large heart-shaped shrine niche, a quiet devotional refuge per plan entry 10. Bhattathiri skin-only patch at (390,650), 15x15, has median RGB (179,86,36), R-B 143, and reads warm brown, not orange-copper; Vishnu's ornaments are matte with no metallic reflection."
+        }
+      },
+      "findings": []
     }
   ]
 }
