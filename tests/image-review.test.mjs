@@ -303,8 +303,12 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(historicalLabels.length, 256);
-  assert.equal(labels.length - historicalLabels.length, 691);
+  assert.equal(historicalLabels.length, 263);
+  assert.equal(labels.length - historicalLabels.length, 695);
+  const d090 = selectedImages(batches).filter(image => image.chapter === 90).map(image => ({ image, review: reviewFor(validation, image) }));
+  assert.equal(d090.length, 11);
+  assert.deepEqual(d090.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [1, 2, 3, 4, 6, 7, 8]);
+  assert.ok(d090.every(item => item.review.label.includes(item.review.status === 'historical' ? 'Captain-accepted residual' : 'not art approval')));
   const d075 = selectedImages(batches).filter(image => image.chapter === 75).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.equal(d075.length, 10);
   assert.deepEqual(d075.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [1, 2, 3, 4, 5, 7, 9, 10]);
@@ -875,6 +879,38 @@ test('D063 comparison binds ten numbered captions, frozen native landscapes, and
   }
 });
 
+test('D090 comparison pins one mapped native landscape per canonical stanza', async () => {
+  const root = fileURLToPath(new URL('..', import.meta.url));
+  const batches = await loadSelections(root);
+  const batch = batches.find(item => item.daskam_id === 90);
+  assert.equal(batch?.selectionFile, 'd090-comparison-v002.json');
+  assert.equal(batch?.plan_sha256, '8c7719ab8b84e77e63921ed19722d4505174b1bef16adced54d4c22cfbe1a412');
+  assert.equal(batch?.rows.length, 11);
+  assert.match(batch.review_notice, /unapproved/i);
+  assert.match(batch.review_notice, /publishing is not art approval/i);
+  const content = JSON.parse(await fs.readFile(path.join(root, 'content/daskams/d090.json'), 'utf8'));
+  const plan = JSON.parse(await fs.readFile(path.join(root, 'art/plans/d090.json'), 'utf8'));
+  const map = JSON.parse(await fs.readFile(path.join(root, 'content/sources/d090/reference-map.json'), 'utf8'));
+  const inventory = JSON.parse(await fs.readFile(path.join(root, 'art/batches/d090-candidate-versions-v002.json'), 'utf8'));
+  assert.deepEqual(batch.rows.map(row => row.n), content.stanzas.map(stanza => stanza.n));
+  for (const row of batch.rows) {
+    const scene = plan.stanzas.find(stanza => stanza.n === row.n);
+    const source = map.images.find(image => image.stanza === row.n && image.role === 'primary');
+    assert.equal(row.reference.file, source.path);
+    assert.equal(row.reference.sha256, source.sha256);
+    assert.equal(row.matte.label, `Landscape candidate ${row.matte.version}`);
+    assert.equal(row.matte.displayLabel, `Landscape candidate ${row.matte.version}`);
+    const [width, height] = row.matte.dimensions_px.split('x').map(Number);
+    assert.ok(Math.abs(width / height - 16 / 9) < 0.005);
+    assert.ok(scene.orientations.landscape.candidate_path);
+    const selected = inventory.candidate_versions.filter(item => item.stanza === row.n && item.selected_for_comparison);
+    assert.equal(selected.length, 1);
+    assert.equal(selected[0].version, row.matte.version);
+    assert.equal(selected[0].sha256, row.matte.sha256);
+    assert.equal(row.independent_review_status, 'pending exact-checksum re-review v002');
+  }
+});
+
 test('release union with main retains expected review dataset counts including D026, D060 and other production chapters', async () => {
   const root = fileURLToPath(new URL('..', import.meta.url));
   const batches = await loadSelections(root);
@@ -918,12 +954,13 @@ test('release union with main retains expected review dataset counts including D
   assert.equal(batches.find(batch => batch.daskam_id === 80)?.rows.length, 11);
   assert.equal(batches.find(batch => batch.daskam_id === 83)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 84)?.rows.length, 11);
-  // D082 and D084 contribute one reference and one selected matte per stanza.
-  assert.equal(batches.length, 91);
-  assert.equal(rowCount, 941);
-  assert.equal(mediaInputCount, 1921);
-  assert.equal(selectedImages(batches).length, 947);
-  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 94, 95, 96, 97, 98, 99, 100]));
+  assert.equal(batches.find(batch => batch.daskam_id === 90)?.rows.length, 11);
+  // D082, D084 and D090 contribute one reference and one selected matte per stanza.
+  assert.equal(batches.length, 92);
+  assert.equal(rowCount, 952);
+  assert.equal(mediaInputCount, 1943);
+  assert.equal(selectedImages(batches).length, 958);
+  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 90, 94, 95, 96, 97, 98, 99, 100]));
 });
 
 test('art approval accepts a passing exact review recorded for a visible alternate, and any failing exact review blocks', async t => {
