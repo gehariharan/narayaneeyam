@@ -303,8 +303,13 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(historicalLabels.length, 306);
-  assert.equal(labels.length - historicalLabels.length, 726);
+  assert.equal(historicalLabels.length, 311);
+  assert.equal(labels.length - historicalLabels.length, 731);
+  const d093 = selectedImages(batches).filter(image => image.chapter === 93).map(image => ({ image, review: reviewFor(validation, image) }));
+  assert.equal(d093.length, 10);
+  assert.deepEqual(d093.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [3, 6, 7, 9, 10]);
+  assert.deepEqual(d093.filter(item => item.review.status === 'inspected').map(item => item.image.sloka), [1, 2, 4, 5, 8]);
+  assert.ok(d093.every(item => item.review.label.includes(item.review.status === 'historical' ? 'Captain-accepted residual' : 'not art approval')));
   const d092 = selectedImages(batches).filter(image => image.chapter === 92).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.equal(d092.length, 10);
   assert.deepEqual(d092.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [1, 3, 4, 6, 7, 9, 10]);
@@ -885,6 +890,46 @@ test('D063 comparison binds ten numbered captions, frozen native landscapes, and
   }
 });
 
+test('D093 comparison pins one mapped native landscape per canonical stanza', async () => {
+  const root = fileURLToPath(new URL('..', import.meta.url));
+  const batches = await loadSelections(root);
+  const batch = batches.find(item => item.daskam_id === 93);
+  assert.equal(batch?.selectionFile, 'd093-comparison-v004.json');
+  assert.equal(batch?.plan_sha256, 'e9936f5af256773da8ba6c65ac6f67ac76c7ecbeff874e3a3db906186c1b7500');
+  assert.equal(batch?.rows.length, 10);
+  assert.match(batch.review_notice, /unapproved/i);
+  assert.match(batch.review_notice, /publishing this comparison is not art approval/i);
+  const content = JSON.parse(await fs.readFile(path.join(root, 'content/daskams/d093.json'), 'utf8'));
+  const plan = JSON.parse(await fs.readFile(path.join(root, 'art/plans/d093.json'), 'utf8'));
+  const map = JSON.parse(await fs.readFile(path.join(root, 'content/sources/d093/reference-map.json'), 'utf8'));
+  const inventory = JSON.parse(await fs.readFile(path.join(root, batch.candidate_versions), 'utf8'));
+  assert.equal(batch.candidate_versions, 'art/batches/d093-candidate-versions-v004.json');
+  assert.deepEqual(batch.rows.map(row => row.n), content.stanzas.map(stanza => stanza.n));
+  for (const row of batch.rows) {
+    const scene = plan.stanzas.find(stanza => stanza.n === row.n);
+    const source = map.images.find(image => image.stanza === row.n && image.role === 'primary');
+    assert.equal(row.reference.file, source.path);
+    assert.equal(row.reference.sha256, source.sha256);
+    assert.equal(row.reference.displayLabel, 'Original reference');
+    assert.equal(row.matte.label, `Landscape candidate ${row.matte.version}`);
+    assert.equal(row.matte.displayLabel, `Landscape candidate ${row.matte.version}`);
+    const [width, height] = row.matte.dimensions_px.split('x').map(Number);
+    assert.ok(Math.abs(width / height - 16 / 9) < 0.005);
+    assert.ok(scene);
+    const selected = inventory.candidate_versions.filter(item => item.stanza === row.n && item.selected);
+    assert.equal(selected.length, 1);
+    assert.equal(selected[0].version, row.matte.version);
+    assert.equal(selected[0].sha256, row.matte.sha256);
+    assert.deepEqual(selected[0].independent_review, row.independent_review);
+    assert.equal(row.independent_review.candidate_sha256, row.matte.sha256);
+    assert.equal(row.independent_review.plan_sha256, batch.plan_sha256);
+    const skinForehead = [3, 9, 10].includes(row.n);
+    const planBindingGap = [6, 7].includes(row.n);
+    assert.equal(row.independent_review.outcome, skinForehead ? 'needs-fix' : 'pass');
+    assert.equal(row.residual_decision_id, skinForehead ? 'skin-forehead-standing-rule-20261129' : planBindingGap ? 'plan-binding-gap-d093-s006-s007-20261207' : undefined);
+  }
+});
+
 test('D092 comparison pins one mapped native landscape per canonical stanza', async () => {
   const root = fileURLToPath(new URL('..', import.meta.url));
   const batches = await loadSelections(root);
@@ -1016,11 +1061,13 @@ test('release union with main retains expected review dataset counts including D
   // D090 adds eleven stanzas, each with one reference and one selected matte; seven are captain-accepted residual labels.
   assert.equal(batches.find(batch => batch.daskam_id === 92)?.rows.length, 10);
   // D092 adds ten stanzas, each with one reference and one selected matte; seven are captain-accepted residual labels.
-  assert.equal(batches.length, 99);
-  assert.equal(rowCount, 1026);
-  assert.equal(mediaInputCount, 2091);
-  assert.equal(selectedImages(batches).length, 1032);
-  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 94, 95, 96, 97, 98, 99, 100]));
+  assert.equal(batches.find(batch => batch.daskam_id === 93)?.rows.length, 10);
+  // D093 adds ten stanzas, each with one reference and one selected matte; five are captain-accepted residual labels.
+  assert.equal(batches.length, 100);
+  assert.equal(rowCount, 1036);
+  assert.equal(mediaInputCount, 2111);
+  assert.equal(selectedImages(batches).length, 1042);
+  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100]));
 });
 
 test('art approval accepts a passing exact review recorded for a visible alternate, and any failing exact review blocks', async t => {
