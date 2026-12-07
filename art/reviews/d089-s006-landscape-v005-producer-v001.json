@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "reviewer_role": "producer",
+  "stanza": 6,
+  "version": "v005",
+  "candidate_path": "artifacts/d089/s006/landscape/candidate-v005.png",
+  "candidate_sha256": "1d24e2b8f0f7b48c351a596b60c9ef88d72cc25275c3978b3b675d316c44650d",
+  "reviewed_at_utc": "2026-12-06T16:25:35Z",
+  "native_dimensions_px": [
+    1670,
+    942
+  ],
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "character_contracts": {
+    "art/bible/characters/krishna-vrindavan-youth/character-v002.json": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454",
+    "art/bible/characters/asuras/character.json": "00c00f503c33706c54306461c404e467e54ffcc40266f89190e0376a7d4afded",
+    "art/bible/series-amendment-v001.json": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+  },
+  "reference_path": "intake/D089/nostanza-05.jpg",
+  "reference_sha256": "2c70b455a010acf722c0f528599343ca5dddc5dfa8f284d2fc2164bc9f8bc5e5",
+  "inspection": "Inspected the full native image, then enlarged the Krishna face/forehead, Krishna open hand, Vrikasura face, hand-on-crown pose, ground hand, and both feet; inspected all three witness faces, hands and feet. Compared the composition against the mapped #6 Facebook image: that reference depicts the Shiva/Parvati/asura group, a recorded scene mismatch, while this candidate follows the canonical verse action. Vrikasura now visibly loses balance and collapses while his raised hand touches his own crown; the ground hand is attached and all five digits are visible. Krishna has two attached arms, his open hand shows four fingers and a thumb, and his cheek patch is deep blue (B-R=87). Both of Vrikasura\u2019s feet remain inside frame, with five toes discernible on each. The three witnesses remain distinct with ordinary two-arm anatomy. Skin-only patch medians R-B: Vrikasura face patches 150, 129, 150; torso 141; forearm 138; witness 1 arm 132, witness 2 arm 142, witness 3 arm 124. The face patches at 150 exceed the warm-brown ceiling and read orange/copper. Krishna\u2019s forehead has two yellow-orange strokes; at enlarged detail I cannot confirm that they form the permitted traditional U-shaped namam, so this remains uncertain and is not cleared.",
+  "skin_samples_R_minus_B_median": {
+    "Vrikasura_face_patch_a": 150,
+    "Vrikasura_face_patch_b": 129,
+    "Vrikasura_face_patch_c": 150,
+    "Vrikasura_torso": 141,
+    "Vrikasura_forearm": 138,
+    "witness1_arm": 132,
+    "witness2_arm": 142,
+    "witness3_arm": 124
+  },
+  "krishna_skin_samples_B_minus_R_median": {
+    "cheek": 87
+  },
+  "verdict": "needs-fix",
+  "finding": "Final touch-up corrected Vrikasura\u2019s collapse, but his face still has two skin patches at R-B=150 and Krishna\u2019s two-stroke forehead mark is not clearly the allowed U-shaped namam; both residuals require independent review."
+}

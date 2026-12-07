@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "reviewer_role": "producer",
+  "stanza": 8,
+  "version": "v004",
+  "candidate_path": "artifacts/d089/s008/landscape/candidate-v004.png",
+  "candidate_sha256": "8139116e63a511db2a3386066483df0ab9cc07cb37a3fb175da347643705bdf8",
+  "reviewed_at_utc": "2026-12-06T16:50:40Z",
+  "native_dimensions_px": [
+    1672,
+    941
+  ],
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "character_contracts": {
+    "art/bible/characters/sages/character.json": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c",
+    "art/bible/characters/d027-vishnu/character.json": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24",
+    "art/bible/characters/lakshmi/character.json": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c",
+    "art/bible/characters/adishesha/character.json": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c",
+    "art/bible/series-amendment-v001.json": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+  },
+  "reference_path": "intake/D089/nostanza-07.jpg",
+  "reference_sha256": "a2bfd0e7b815449adf3e687f24b46c7b97ebfe93f93c15bb21540c887459ff87",
+  "inspection": "Inspected the native full image and enlarged Vishnu\u2019s face and four attribute hands, Lakshmi\u2019s face/arms, Bhrigu\u2019s face and extended foot, and the sages\u2019 faces/folded hands. Compared against mapped photo #8, which shows the same Vishnu kick. Vishnu has one face and four attached arms with chakra, conch, a reassuring gesture and hand on his knee; no extra arm or duplicated Vishnu. Lakshmi is one distinct two-armed figure. Bhrigu\u2019s raised foot clearly contacts Vishnu\u2019s chest; his grounded foot is visible with five toes. The sages are distinct, with no fused bodies or duplicate people. No readable text, rays or watermark. Skin-only 16x16 patch medians R-B measured at the visible pixels: Lakshmi cheek 128/arm 48; Bhrigu cheek 146/upper arm 165; sage1 cheek 83/arm 165; sage2 cheek 77/arm 122; sage3 cheek 155/arm 85. The Bhrigu upper arm and two sage patches read orange/copper and exceed the warm-brown cap; this skin-only residual remains after prior repair attempts.",
+  "skin_samples_R_minus_B_median": {
+    "Lakshmi_cheek": 128,
+    "Lakshmi_arm": 48,
+    "Bhrigu_cheek": 146,
+    "Bhrigu_upper_arm": 165,
+    "sage1_cheek": 83,
+    "sage1_arm": 165,
+    "sage2_cheek": 77,
+    "sage2_arm": 122,
+    "sage3_cheek": 155,
+    "sage3_arm": 85
+  },
+  "verdict": "needs-fix",
+  "finding": "Composition and anatomy pass, but Bhrigu\u2019s upper arm and sage1\u2019s arm remain orange/copper at R-B=165; sage3 cheek patch is 155."
+}
