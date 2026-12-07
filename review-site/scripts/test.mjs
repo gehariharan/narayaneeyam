@@ -472,7 +472,7 @@ const expectedGenerated=selectedImages(selectionBatches).length;
 const expectedRows=selectionBatches.reduce((sum,b)=>sum+b.rows.length,0);
 const expectedMedia=expectedGenerated+selectionBatches.reduce((sum,b)=>sum+b.rows.reduce((n,r)=>n+(r.references||(r.reference?[r.reference]:[])).length,0),0);
 // These painted dasakams stay painted; a newly added one needs only its selection (review:add-dasakam).
-for(const id of [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,54,56,57,62,63,64,65,66,67,72,83,90,94,95,96,97,98,99,100])assert.ok(data.chapters.some(c=>c.id===id),`Dasakam ${id} is no longer painted`);
+for(const id of [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,54,56,57,62,63,64,65,66,67,72,83,90,92,94,95,96,97,98,99,100])assert.ok(data.chapters.some(c=>c.id===id),`Dasakam ${id} is no longer painted`);
 assert.deepEqual(data.chapters.map(c=>c.id),selectionBatches.map(b=>b.daskam_id).sort((a,b)=>a-b));
 assert.equal(data.chapters.reduce((sum,c)=>sum+c.rows.length,0),expectedRows);
 // Dasakams with content but no selected batch are awaiting-painting cards: reference photos (checked
@@ -494,8 +494,8 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// origin/main baseline through D087 has 272 historical selections; D086 adds three captain-accepted residuals; D089 adds six captain-accepted skin/forehead residuals; D088 adds eight captain-accepted residuals; D091 adds three captain-accepted skin/forehead residuals; D090 adds six captain-accepted skin residuals and one captain-accepted plan-binding-gap residual (S011).
-const expectedHistorical=299;
+// origin/main baseline through D087 has 272 historical selections; D086 adds three captain-accepted residuals; D089 adds six captain-accepted skin/forehead residuals; D088 adds eight captain-accepted residuals; D091 adds three captain-accepted skin/forehead residuals; D090 adds six captain-accepted skin residuals and one captain-accepted plan-binding-gap residual (S011); D092 adds seven captain-accepted skin residuals (S010 passed review C but is disclosed above the ~140 R-B limit).
+const expectedHistorical=306;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
 const d11=data.chapters.find(c=>c.id===11);
@@ -1064,6 +1064,31 @@ for(const row of full88.rows){
 }
 assert.equal((await feedback(req({...good,daskam:88,sloka:12}),env)).status,201);assert.equal((await feedback(req({...good,daskam:88,sloka:13}),env)).status,400);
 console.log('Passed: D088 has twelve caption-mapped, exact-hash reference/candidate pairs with independent reviews or disclosed accepted residuals, unapproved status, and stanza-bounded feedback.');
+
+const full92=data.chapters.find(c=>c.id===92);assert.ok(full92);assert.deepEqual(full92.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content92=JSON.parse(await fs.readFile(new URL('../../content/daskams/d092.json',import.meta.url)));
+const selected92=JSON.parse(await fs.readFile(new URL('../../art/batches/d092-comparison-v003.json',import.meta.url)));
+const provenance92=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
+const visualReviews92=JSON.parse(await fs.readFile(new URL('../../art/reviews/visual-reviews.json',import.meta.url)));
+assert.equal(selected92.rows.length,10);assert.equal(selected92.review_status,'needs-review');assert.ok(full92.reviewNotice.toLowerCase().includes('unapproved'));assert.ok(full92.reviewNotice.toLowerCase().includes('publishing this comparison is not art approval'));
+for(const row of full92.rows){
+ const stanza=content92.stanzas.find(s=>s.n===row.n);const selected=selected92.rows.find(r=>r.n===row.n);assert.ok(selected);
+ assert.equal(row.commentarySource,`content/sources/d092/photo-captions.txt#${row.n}`);assert.equal(row.commentarySource,stanza.commentary_source);
+ assert.equal(row.commentary,stanza.commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ for(const role of ['reference','matte']){const asset=provenance92.find(p=>p.key===row.images.find(i=>i.role===role).key);assert.ok(asset,`missing D092 ${role} provenance S${row.n}`);assert.equal(asset.source,selected[role].file);assert.equal(asset.sourceHash,selected[role].sha256);}
+ const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);assert.equal(matte.displayLabel,`Landscape candidate ${selected.matte.version}`);
+ assert.equal(row.images.find(i=>i.role==='reference').displayLabel,'Original reference');
+ const independent=visualReviews92.reviews.find(r=>r.chapter===92&&r.sloka===row.n&&r.role==='matte'&&r.file===selected.matte.file&&r.version===selected.matte.version&&r.sha256===selected.matte.sha256);assert.ok(independent,`missing exact independent D092 review S${row.n}`);
+ assert.equal(independent.outcome,selected.independent_review.outcome);assert.equal(independent.contracts.find(c=>c.path==='art/plans/d092.json')?.sha256,selected92.plan_sha256);
+ const residual=[1,3,4,6,7,9,10].includes(row.n);assert.equal(matte.inspectionStatus,residual?'historical':'inspected');
+ if(residual){assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.equal(selected.residual_decision_id,'skin-forehead-standing-rule-20261129');assert.equal(selected.standing_rule_acceptance.file,selected.matte.file);assert.equal(selected.standing_rule_acceptance.sha256,selected.matte.sha256);assert.equal(selected.standing_rule_acceptance.plan_sha256,selected92.plan_sha256);if(row.n===10){assert.equal(independent.outcome,'pass');assert.deepEqual(independent.findings,[]);}else{assert.equal(independent.outcome,'needs-fix');assert.ok(independent.findings.length);}}
+ else{assert.equal(independent.outcome,'pass');assert.deepEqual(independent.findings,[]);assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
+ assert.equal(row.candidateStatus,selected.candidate_status);
+}
+assert.equal((await feedback(req({...good,daskam:92,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:92,sloka:11}),env)).status,400);
+console.log('Passed: D092 has ten unpadded caption-mapped, exact-hash reference/candidate pairs with independent reviews or disclosed accepted residuals, unapproved status, and stanza-bounded feedback.');
 
 const full83=data.chapters.find(c=>c.id===83);assert.ok(full83);assert.deepEqual(full83.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content83=JSON.parse(await fs.readFile(new URL('../../content/daskams/d083.json',import.meta.url)));
@@ -2844,6 +2869,7 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   [6, "artifacts/d092/s006/landscape/candidate-v004.png", "v004", "7fda12356a6ac72491788651d0b2e5ff2994175e6b39e9fbd2ff1a33ca540c32", "skin-forehead-standing-rule-20261129", "Bhattathiri skin-only patch at (455,230), 20x20, has median R-B 162, exceeds the cap, and his face and the other worshippers' exposed skin visibly read orange-copper"],
   [7, "artifacts/d092/s007/landscape/candidate-v004.png", "v004", "4e45317c5448e08d9d66847e6c118babda171d1108f9d7ab73405cb530b150a5", "skin-forehead-standing-rule-20261129", "The small standing Bhattathiri at approximately x=390-500, y=255-520 has a skin-only patch at (430,285), 12x12, with median R-B 152.5, exceeds the cap and visibly reads orange-copper"],
   [9, "artifacts/d092/s009/landscape/candidate-v003.png", "v003", "a57cb503a261df0ce207f91a3906f67d554e9db1faa2b015c03c7252fc12c56e", "skin-forehead-standing-rule-20261129", "Bhattathiri skin-only patch at (795,150), 20x20, has median R-B 170, well above the cap, and his face and torso visibly read orange-copper"],
+  [10, "artifacts/d092/s010/landscape/candidate-v003.png", "v003", "c0d59ef42b92215b69e51bc641b68c953ac8f56b16d66da8363177b49f60c069", "skin-forehead-standing-rule-20261129", "Bhattathiri's skin measures R-B 143, above the amendment's ~140 limit, reading slightly copper"],
  ];
  const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d092-residual-'));
  try{
