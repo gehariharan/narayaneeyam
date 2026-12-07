@@ -1,0 +1,552 @@
+{
+  "schema_version": 1,
+  "daskam_id": 87,
+  "slug": "d087",
+  "title": "Kuchela visits Krishna in Dvārakā",
+  "review_status": "needs-review",
+  "source": {
+    "canonical": "content/sources/d087/provenance.json",
+    "reference_map": "content/sources/d087/reference-map.json",
+    "caption_file": "intake/D087/photo-captions.txt",
+    "mapping_rule": "Use each numbered picture only for the stanza number stated in its own #N caption. Retain all ten direct references. Keep both nostanza images unmapped because all canonical stanzas have direct photos and neither screenshot depicts a missing stanza."
+  },
+  "series_bible_ref": "art/bible/series-amendment-v001.json",
+  "continuity": {
+    "anchor_character": "krishna-dwaraka-adult",
+    "recurring_characters": [
+      "d087-kuchela",
+      "d087-kuchela-wife",
+      "krishna-dwaraka-adult",
+      "rukmini"
+    ],
+    "locations": [
+      "Sandīpani’s forest āśrama",
+      "Kuchela’s poor home",
+      "Dvārakā palace guest chamber",
+      "Kuchela’s jeweled home"
+    ],
+    "narrative_arc": "Kuchela’s settled devotion and poverty; his wife urges him to seek help; he carries flattened rice to his old friend Krishna; Krishna honors him and shares their forest-school memory; he accepts one handful of rice, departs without asking for wealth, then discovers his transformed home and remains devoted.",
+    "palette_arc": "Full-bleed traditional matte temple mural: warm cream, earth ochre, deep maroon, muted olive and restrained foliage greens; deep matte indigo-blue for Krishna; warm-brown human skin, no orange/copper cast. Painted ochre jewelry only.",
+    "reference_mapping_policy": "Every numbered picture is linked to the stanza stated by its own #N caption, then checked against canonical Sanskrit. A photo-caption mismatch is documented and does not override the canonical scene. Both nostanza files stay unmapped because all ten stanzas already have a direct picture.",
+    "mapping_audit": {
+      "canonical_stanza_count": 10,
+      "direct_numbered_photos": 10,
+      "captioned_stanza_gaps": [],
+      "second_pictures": [],
+      "caption_number_mismatches": [
+        {
+          "stanza": 7,
+          "photo": "intake/D087/007.jpg",
+          "note": "The caption #7 says Kuchela stays one night and leaves Dvārakā without wealth; the picture instead shows Krishna reverently washing Kuchela’s feet, a scene not in canonical stanza 7 and closer to the supplied #5 caption. Retain it as the #7 source reference but depict the canonical departure."
+        },
+        {
+          "stanza": 10,
+          "photo": "intake/D087/010.jpg",
+          "note": "The caption #10 describes Kuchela’s long devotion and attainment of immortality, but the photo depicts Krishna embracing Kuchela. The canonical stanza likewise describes devotional attainment, not an embrace; use a canonical verse-led final scene and retain the photo only for comparison."
+        }
+      ],
+      "reference_gaps_or_omissions": [
+        {
+          "stanza": 9,
+          "photo": "intake/D087/009.jpg",
+          "note": "The caption says the jeweled wife is surrounded by friends; the portrait photo shows a couple walking through a palace and does not clearly show that canonical detail. Retain as a contextual reference; the landscape scene will include the wife with distinct friends."
+        }
+      ],
+      "unmapped_photos": [
+        {
+          "path": "intake/D087/nostanza-01.jpg",
+          "reason": "It is a screenshot of Tamil Sanskrit-text material, with no stanza-identifying photo caption; all stanzas already have direct images."
+        },
+        {
+          "path": "intake/D087/nostanza-02.jpg",
+          "reason": "It depicts an embrace that is not described by any missing canonical stanza; all stanzas already have direct images."
+        }
+      ]
+    }
+  },
+  "character_bible_bindings": {
+    "d087-kuchela": "art/bible/characters/d087-kuchela/character-v001.json",
+    "d087-kuchela-wife": "art/bible/characters/d087-kuchela-wife/character-v001.json",
+    "d087-wife-friends": "art/bible/characters/d087-wife-friends/character-v001.json",
+    "krishna-dwaraka-adult": "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+    "krishna-vrindavan-youth": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+    "rukmini": "art/bible/characters/rukmini/character-v001.json"
+  },
+  "stanzas": [
+    {
+      "n": 1,
+      "concept_id": "d087-s001",
+      "characters": [
+        "d087-kuchela",
+        "krishna-vrindavan-youth"
+      ],
+      "reference_paths": [
+        "intake/D087/001.jpg"
+      ],
+      "reference_guidance": "Caption #1 says Kuchela studied with Krishna at Sandipani and lived devotedly without worldly desire; it aligns with canonical 87-1.",
+      "caption_anchor": "intake/D087/photo-captions.txt#1",
+      "canonical_alignment": "Caption #1 says Kuchela studied with Krishna at Sandipani and lived devotedly without worldly desire; it aligns with canonical 87-1.",
+      "reference_assessment": "Caption #1 says Kuchela studied with Krishna at Sandipani and lived devotedly without worldly desire; it aligns with canonical 87-1.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "A quiet flashback at Sandīpani’s forest āśrama: the young Brahmin Kuchela and youthful Krishna study together as fellow pupils, then a subtle transition into adult Kuchela’s peaceful household devotion. Keep the school memory visually primary; no wealth or royal setting.",
+          "Canonical Sanskrit controls the action; reference photographs are contextual only. Use warm-brown human skin (skin-only median R−B aim 110–130 and below about 140), deep matte indigo for Krishna, natural connected anatomy, and countable visible hands and feet.",
+          "No readable text, captions, signature, logo, watermark, outer border, glossy skin, metallic shine, cinematic beams, rays or shafts, extra/missing limbs or digits, duplicated or fused people."
+        ],
+        "composition": "Wide 16:9 mural with a neem-shaded gurukula veranda, both students distinct at low palm-leaf study boards, Kuchela’s adult householder life suggested with a small separate home vignette, not a duplicate of either student.",
+        "tone": "Friendship rooted in study, then contented simplicity.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermark, outer border, gloss, reflective/metallic gold, beams, rays or shafts.",
+          "No extra/missing limbs or digits, malformed hands or feet, duplicate/fused bodies, detached props, or unreadable anatomy.",
+          "Warm-brown skin remains visibly brown; Krishna remains deep indigo-blue."
+        ]
+      },
+      "alt": "A quiet flashback at Sandīpani’s forest āśrama: the young Brahmin Kuchela and youthful Krishna study together as fellow pupils, then a subtle transition into adult Kuchela’s peaceful household devotion. Keep the school memory visually primary; no wealth or royal setting.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose an independent, full-bleed 16:9 image at highest available resolution; do not crop or mechanically extend another frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d087-kuchela/character-v001.json",
+        "art/bible/characters/krishna-vrindavan-youth/character-v002.json"
+      ]
+    },
+    {
+      "n": 2,
+      "concept_id": "d087-s002",
+      "characters": [
+        "d087-kuchela",
+        "d087-kuchela-wife"
+      ],
+      "reference_paths": [
+        "intake/D087/002.jpg"
+      ],
+      "reference_guidance": "Caption #2 accurately describes the wife asking Kuchela to visit Krishna; canonical 87-2 says she suggests serving his friend Rāmāpati for a livelihood.",
+      "caption_anchor": "intake/D087/photo-captions.txt#2",
+      "canonical_alignment": "Caption #2 accurately describes the wife asking Kuchela to visit Krishna; canonical 87-2 says she suggests serving his friend Rāmāpati for a livelihood.",
+      "reference_assessment": "Caption #2 accurately describes the wife asking Kuchela to visit Krishna; canonical 87-2 says she suggests serving his friend Rāmāpati for a livelihood.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "In their poor home, Kuchela’s wife gently urges him to visit his friend Krishna for livelihood; Kuchela listens with calm restraint. Show their shared values and her concern without turning the moment into distress or accusation.",
+          "Canonical Sanskrit controls the action; reference photographs are contextual only. Use warm-brown human skin (skin-only median R−B aim 110–130 and below about 140), deep matte indigo for Krishna, natural connected anatomy, and countable visible hands and feet.",
+          "No readable text, captions, signature, logo, watermark, outer border, glossy skin, metallic shine, cinematic beams, rays or shafts, extra/missing limbs or digits, duplicated or fused people."
+        ],
+        "composition": "A modest hut interior, wife seated speaking across a simple mat to Kuchela, two distinct faces and visible hands, sparse household vessels and plain cloth.",
+        "tone": "Tender concern and quiet persuasion.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermark, outer border, gloss, reflective/metallic gold, beams, rays or shafts.",
+          "No extra/missing limbs or digits, malformed hands or feet, duplicate/fused bodies, detached props, or unreadable anatomy.",
+          "Warm-brown skin remains visibly brown; Krishna remains deep indigo-blue."
+        ]
+      },
+      "alt": "In their poor home, Kuchela’s wife gently urges him to visit his friend Krishna for livelihood; Kuchela listens with calm restraint. Show their shared values and her concern without turning the moment into distress or accusation.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose an independent, full-bleed 16:9 image at highest available resolution; do not crop or mechanically extend another frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d087-kuchela/character-v001.json",
+        "art/bible/characters/d087-kuchela-wife/character-v001.json"
+      ]
+    },
+    {
+      "n": 3,
+      "concept_id": "d087-s003",
+      "characters": [
+        "d087-kuchela"
+      ],
+      "reference_paths": [
+        "intake/D087/003.jpg"
+      ],
+      "reference_guidance": "Caption #3 matches the hunger, lack of desire for wealth, and flattened-rice gift in canonical 87-3.",
+      "caption_anchor": "intake/D087/photo-captions.txt#3",
+      "canonical_alignment": "Caption #3 matches the hunger, lack of desire for wealth, and flattened-rice gift in canonical 87-3.",
+      "reference_assessment": "Caption #3 matches the hunger, lack of desire for wealth, and flattened-rice gift in canonical 87-3.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "After hearing his hungry wife, Kuchela departs eagerly to see Krishna, carrying flattened rice tied inside the corner of his simple cloth; he has no greed for wealth.",
+          "Canonical Sanskrit controls the action; reference photographs are contextual only. Use warm-brown human skin (skin-only median R−B aim 110–130 and below about 140), deep matte indigo for Krishna, natural connected anatomy, and countable visible hands and feet.",
+          "No readable text, captions, signature, logo, watermark, outer border, glossy skin, metallic shine, cinematic beams, rays or shafts, extra/missing limbs or digits, duplicated or fused people."
+        ],
+        "composition": "Landscape path from a poor village toward distant Dvārakā, Kuchela in clear foreground with a small cloth bundle at his waist; no added companion.",
+        "tone": "Hopeful devotion without worldly desire.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermark, outer border, gloss, reflective/metallic gold, beams, rays or shafts.",
+          "No extra/missing limbs or digits, malformed hands or feet, duplicate/fused bodies, detached props, or unreadable anatomy.",
+          "Warm-brown skin remains visibly brown; Krishna remains deep indigo-blue."
+        ]
+      },
+      "alt": "After hearing his hungry wife, Kuchela departs eagerly to see Krishna, carrying flattened rice tied inside the corner of his simple cloth; he has no greed for wealth.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose an independent, full-bleed 16:9 image at highest available resolution; do not crop or mechanically extend another frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d087-kuchela/character-v001.json"
+      ]
+    },
+    {
+      "n": 4,
+      "concept_id": "d087-s004",
+      "characters": [
+        "d087-kuchela",
+        "krishna-dwaraka-adult"
+      ],
+      "reference_paths": [
+        "intake/D087/004.jpg"
+      ],
+      "reference_guidance": "Caption #4 says Krishna welcomes Kuchela after he enters Dvārakā and matches canonical 87-4.",
+      "caption_anchor": "intake/D087/photo-captions.txt#4",
+      "canonical_alignment": "Caption #4 says Krishna welcomes Kuchela after he enters Dvārakā and matches canonical 87-4.",
+      "reference_assessment": "Caption #4 says Krishna welcomes Kuchela after he enters Dvārakā and matches canonical 87-4.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Kuchela enters Dvārakā and receives Krishna’s extraordinary personal welcome in a palace chamber, feeling as if he has entered Vaikuṇṭha. Keep hospitality warm and equal, not a royal spectacle.",
+          "Canonical Sanskrit controls the action; reference photographs are contextual only. Use warm-brown human skin (skin-only median R−B aim 110–130 and below about 140), deep matte indigo for Krishna, natural connected anatomy, and countable visible hands and feet.",
+          "No readable text, captions, signature, logo, watermark, outer border, glossy skin, metallic shine, cinematic beams, rays or shafts, extra/missing limbs or digits, duplicated or fused people."
+        ],
+        "composition": "Wide palace doorway opening into an intimate guest chamber; Krishna rises to greet Kuchela, with their different clothes and skin tones clearly distinguished.",
+        "tone": "Wonder, relief, and friendship.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermark, outer border, gloss, reflective/metallic gold, beams, rays or shafts.",
+          "No extra/missing limbs or digits, malformed hands or feet, duplicate/fused bodies, detached props, or unreadable anatomy.",
+          "Warm-brown skin remains visibly brown; Krishna remains deep indigo-blue."
+        ]
+      },
+      "alt": "Kuchela enters Dvārakā and receives Krishna’s extraordinary personal welcome in a palace chamber, feeling as if he has entered Vaikuṇṭha. Keep hospitality warm and equal, not a royal spectacle.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose an independent, full-bleed 16:9 image at highest available resolution; do not crop or mechanically extend another frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d087-kuchela/character-v001.json",
+        "art/bible/characters/krishna-dwaraka-adult/character-v001.json"
+      ]
+    },
+    {
+      "n": 5,
+      "concept_id": "d087-s005",
+      "characters": [
+        "d087-kuchela",
+        "krishna-dwaraka-adult",
+        "rukmini"
+      ],
+      "reference_paths": [
+        "intake/D087/005.jpg"
+      ],
+      "reference_guidance": "Caption #5 aligns with canonical 87-5, though it describes additional hospitality not exhaustively stated by the verse; canonical stanza controls the handclasp and shared forest-memory scene.",
+      "caption_anchor": "intake/D087/photo-captions.txt#5",
+      "canonical_alignment": "Caption #5 aligns with canonical 87-5, though it describes additional hospitality not exhaustively stated by the verse; canonical stanza controls the handclasp and shared forest-memory scene.",
+      "reference_assessment": "Caption #5 aligns with canonical 87-5, though it describes additional hospitality not exhaustively stated by the verse; canonical stanza controls the handclasp and shared forest-memory scene.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Krishna honors Kuchela with his wife’s gentle fanning and sits close holding Kuchela’s hand as they recall the day their teacher’s wife sent them for firewood and rain caught them in the forest. Suggest the memory with a small rain-and-firewood background vignette, separate from the present figures.",
+          "Canonical Sanskrit controls the action; reference photographs are contextual only. Use warm-brown human skin (skin-only median R−B aim 110–130 and below about 140), deep matte indigo for Krishna, natural connected anatomy, and countable visible hands and feet.",
+          "No readable text, captions, signature, logo, watermark, outer border, glossy skin, metallic shine, cinematic beams, rays or shafts, extra/missing limbs or digits, duplicated or fused people."
+        ],
+        "composition": "Intimate palace guest-room scene: Krishna and Kuchela seated face-to-face with one natural handclasp clearly visible; Rukmini stands behind with a simple palm fan. A restrained forest-rain memory vignette sits at the far edge, not as duplicate physical people.",
+        "tone": "Warm reminiscence and honored friendship.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermark, outer border, gloss, reflective/metallic gold, beams, rays or shafts.",
+          "No extra/missing limbs or digits, malformed hands or feet, duplicate/fused bodies, detached props, or unreadable anatomy.",
+          "Warm-brown skin remains visibly brown; Krishna remains deep indigo-blue."
+        ]
+      },
+      "alt": "Krishna honors Kuchela with his wife’s gentle fanning and sits close holding Kuchela’s hand as they recall the day their teacher’s wife sent them for firewood and rain caught them in the forest. Suggest the memory with a small rain-and-firewood background vignette, separate from the present figures.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose an independent, full-bleed 16:9 image at highest available resolution; do not crop or mechanically extend another frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d087-kuchela/character-v001.json",
+        "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+        "art/bible/characters/rukmini/character-v001.json"
+      ]
+    },
+    {
+      "n": 6,
+      "concept_id": "d087-s006",
+      "characters": [
+        "d087-kuchela",
+        "krishna-dwaraka-adult",
+        "rukmini"
+      ],
+      "reference_paths": [
+        "intake/D087/006.jpg"
+      ],
+      "reference_guidance": "Caption #6 matches the rice offering and Rukmini stopping Krishna; canonical 87-6 describes one handful eaten and Rukmini restraining his hand.",
+      "caption_anchor": "intake/D087/photo-captions.txt#6",
+      "canonical_alignment": "Caption #6 matches the rice offering and Rukmini stopping Krishna; canonical 87-6 describes one handful eaten and Rukmini restraining his hand.",
+      "reference_assessment": "Caption #6 matches the rice offering and Rukmini stopping Krishna; canonical 87-6 describes one handful eaten and Rukmini restraining his hand.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Kuchela is shy to offer the flattened rice. Krishna takes one handful and eats once; Rukmini gently catches Krishna’s hand to stop him after that single taste. Show no second handful or repeated eating.",
+          "Canonical Sanskrit controls the action; reference photographs are contextual only. Use warm-brown human skin (skin-only median R−B aim 110–130 and below about 140), deep matte indigo for Krishna, natural connected anatomy, and countable visible hands and feet.",
+          "No readable text, captions, signature, logo, watermark, outer border, glossy skin, metallic shine, cinematic beams, rays or shafts, extra/missing limbs or digits, duplicated or fused people."
+        ],
+        "composition": "Close but wide enough to show all three faces and the rice bundle: one hand of rice, Krishna taking one handful, Rukmini’s hand resting on his wrist, Kuchela bashful but calm. Show distinct attached hands and five digits on every visible open hand.",
+        "tone": "Playful affection, reverence, and restraint.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermark, outer border, gloss, reflective/metallic gold, beams, rays or shafts.",
+          "No extra/missing limbs or digits, malformed hands or feet, duplicate/fused bodies, detached props, or unreadable anatomy.",
+          "Warm-brown skin remains visibly brown; Krishna remains deep indigo-blue."
+        ]
+      },
+      "alt": "Kuchela is shy to offer the flattened rice. Krishna takes one handful and eats once; Rukmini gently catches Krishna’s hand to stop him after that single taste. Show no second handful or repeated eating.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose an independent, full-bleed 16:9 image at highest available resolution; do not crop or mechanically extend another frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d087-kuchela/character-v001.json",
+        "art/bible/characters/krishna-dwaraka-adult/character-v001.json",
+        "art/bible/characters/rukmini/character-v001.json"
+      ]
+    },
+    {
+      "n": 7,
+      "concept_id": "d087-s007",
+      "characters": [
+        "d087-kuchela",
+        "krishna-dwaraka-adult"
+      ],
+      "reference_paths": [
+        "intake/D087/007.jpg"
+      ],
+      "reference_guidance": "Caption #7 agrees with canonical 87-7; the mapped picture itself shows Krishna washing Kuchela’s feet, inconsistent with the caption and stanza, so do not copy its scene.",
+      "caption_anchor": "intake/D087/photo-captions.txt#7",
+      "canonical_alignment": "Caption #7 agrees with canonical 87-7; the mapped picture itself shows Krishna washing Kuchela’s feet, inconsistent with the caption and stanza, so do not copy its scene.",
+      "reference_assessment": "Caption #7 agrees with canonical 87-7; the mapped picture itself shows Krishna washing Kuchela’s feet, inconsistent with the caption and stanza, so do not copy its scene.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "After one happy night in Dvārakā, Kuchela leaves without requesting or receiving wealth, honored by Krishna for his devotion. Show a quiet farewell and Kuchela walking away with the same simple bundle, not a foot-washing scene.",
+          "Canonical Sanskrit controls the action; reference photographs are contextual only. Use warm-brown human skin (skin-only median R−B aim 110–130 and below about 140), deep matte indigo for Krishna, natural connected anatomy, and countable visible hands and feet.",
+          "No readable text, captions, signature, logo, watermark, outer border, glossy skin, metallic shine, cinematic beams, rays or shafts, extra/missing limbs or digits, duplicated or fused people."
+        ],
+        "composition": "Wide city gate at early morning; Krishna gives a respectful farewell from the gate while Kuchela steps onto the road alone, his clothing and small rice bundle unchanged.",
+        "tone": "Gratitude, mystery, and a gentle departure.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermark, outer border, gloss, reflective/metallic gold, beams, rays or shafts.",
+          "No extra/missing limbs or digits, malformed hands or feet, duplicate/fused bodies, detached props, or unreadable anatomy.",
+          "Warm-brown skin remains visibly brown; Krishna remains deep indigo-blue."
+        ]
+      },
+      "alt": "After one happy night in Dvārakā, Kuchela leaves without requesting or receiving wealth, honored by Krishna for his devotion. Show a quiet farewell and Kuchela walking away with the same simple bundle, not a foot-washing scene.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose an independent, full-bleed 16:9 image at highest available resolution; do not crop or mechanically extend another frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d087-kuchela/character-v001.json",
+        "art/bible/characters/krishna-dwaraka-adult/character-v001.json"
+      ]
+    },
+    {
+      "n": 8,
+      "concept_id": "d087-s008",
+      "characters": [
+        "d087-kuchela",
+        "krishna-dwaraka-adult"
+      ],
+      "reference_paths": [
+        "intake/D087/008.jpg"
+      ],
+      "reference_guidance": "Caption #8 matches canonical 87-8: Kuchela thinks he should have asked, recalls Krishna’s words, and gradually sees a gem-bright mansion.",
+      "caption_anchor": "intake/D087/photo-captions.txt#8",
+      "canonical_alignment": "Caption #8 matches canonical 87-8: Kuchela thinks he should have asked, recalls Krishna’s words, and gradually sees a gem-bright mansion.",
+      "reference_assessment": "Caption #8 matches canonical 87-8: Kuchela thinks he should have asked, recalls Krishna’s words, and gradually sees a gem-bright mansion.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Walking home, Kuchela wonders what to tell his wife because he did not ask for wealth. Immersed in a memory of Krishna’s words and playful smile, he gradually notices the splendid jewel-lit mansion that has replaced his poor home. Krishna appears only within the recollection vignette, not as a second present-time person.",
+          "Canonical Sanskrit controls the action; reference photographs are contextual only. Use warm-brown human skin (skin-only median R−B aim 110–130 and below about 140), deep matte indigo for Krishna, natural connected anatomy, and countable visible hands and feet.",
+          "No readable text, captions, signature, logo, watermark, outer border, glossy skin, metallic shine, cinematic beams, rays or shafts, extra/missing limbs or digits, duplicated or fused people."
+        ],
+        "composition": "A wide transition from dusty path and humble doorway at one side to the jeweled mansion at the other; Kuchela is the single foreground figure, turning in surprised recognition. Use painted ochre and muted mineral colors, not photoreal gold or glowing beams.",
+        "tone": "Wonder emerging from contemplation.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermark, outer border, gloss, reflective/metallic gold, beams, rays or shafts.",
+          "No extra/missing limbs or digits, malformed hands or feet, duplicate/fused bodies, detached props, or unreadable anatomy.",
+          "Warm-brown skin remains visibly brown; Krishna remains deep indigo-blue."
+        ]
+      },
+      "alt": "Walking home, Kuchela wonders what to tell his wife because he did not ask for wealth. Immersed in memories of Krishna’s words and playful smile, he gradually notices the splendid jewel-lit mansion that has replaced his poor home.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose an independent, full-bleed 16:9 image at highest available resolution; do not crop or mechanically extend another frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d087-kuchela/character-v001.json",
+        "art/bible/characters/krishna-dwaraka-adult/character-v001.json"
+      ]
+    },
+    {
+      "n": 9,
+      "concept_id": "d087-s009",
+      "characters": [
+        "d087-kuchela",
+        "d087-kuchela-wife",
+        "d087-wife-friends"
+      ],
+      "reference_paths": [
+        "intake/D087/009.jpg"
+      ],
+      "reference_guidance": "Caption #9 aligns with canonical 87-9. The portrait photo does not clearly show the wife surrounded by friends; add that canonical detail in the candidate.",
+      "caption_anchor": "intake/D087/photo-captions.txt#9",
+      "canonical_alignment": "Caption #9 aligns with canonical 87-9. The portrait photo does not clearly show the wife surrounded by friends; add that canonical detail in the candidate.",
+      "reference_assessment": "Caption #9 aligns with canonical 87-9. The portrait photo does not clearly show the wife surrounded by friends; add that canonical detail in the candidate.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Kuchela enters the transformed home, briefly wondering whether he lost his way, and sees his wife in gem and gold ornaments surrounded by her friends; he recognizes Krishna’s extraordinary compassion.",
+          "Canonical Sanskrit controls the action; reference photographs are contextual only. Use warm-brown human skin (skin-only median R−B aim 110–130 and below about 140), deep matte indigo for Krishna, natural connected anatomy, and countable visible hands and feet.",
+          "No readable text, captions, signature, logo, watermark, outer border, glossy skin, metallic shine, cinematic beams, rays or shafts, extra/missing limbs or digits, duplicated or fused people."
+        ],
+        "composition": "A broad palace threshold framing the wife and two or three distinct friends inside; Kuchela has just stepped in, visibly amazed. Show modest, matte painted ochre ornament and clear figure separation.",
+        "tone": "Surprise resolving into gratitude.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermark, outer border, gloss, reflective/metallic gold, beams, rays or shafts.",
+          "No extra/missing limbs or digits, malformed hands or feet, duplicate/fused bodies, detached props, or unreadable anatomy.",
+          "Warm-brown skin remains visibly brown; Krishna remains deep indigo-blue."
+        ]
+      },
+      "alt": "Kuchela enters the transformed home, briefly wondering whether he lost his way, and sees his wife in gem and gold ornaments surrounded by her friends; he recognizes Krishna’s extraordinary compassion.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose an independent, full-bleed 16:9 image at highest available resolution; do not crop or mechanically extend another frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d087-kuchela/character-v001.json",
+        "art/bible/characters/d087-kuchela-wife/character-v001.json",
+        "art/bible/characters/d087-wife-friends/character-v001.json"
+      ]
+    },
+    {
+      "n": 10,
+      "concept_id": "d087-s010",
+      "characters": [
+        "d087-kuchela",
+        "krishna-dwaraka-adult"
+      ],
+      "reference_paths": [
+        "intake/D087/010.jpg"
+      ],
+      "reference_guidance": "Canonical 87-10 describes Kuchela’s devotion while living in jeweled halls and attaining immortality, then Bhattathiri’s prayer; caption #10 paraphrases this, while its paired photo depicts an embrace that does not match either text. The supplied Tamil-text screenshot and embrace image remain unmapped.",
+      "caption_anchor": "intake/D087/photo-captions.txt#10",
+      "canonical_alignment": "Canonical 87-10 describes Kuchela’s devotion while living in jeweled halls and attaining immortality, then Bhattathiri’s prayer; caption #10 paraphrases this, while its paired photo depicts an embrace that does not match either text. The supplied Tamil-text screenshot and embrace image remain unmapped.",
+      "reference_assessment": "Canonical 87-10 describes Kuchela’s devotion while living in jeweled halls and attaining immortality, then Bhattathiri’s prayer; caption #10 paraphrases this, while its paired photo depicts an embrace that does not match either text. The supplied Tamil-text screenshot and embrace image remain unmapped.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Show Kuchela dwelling in the jeweled mansion yet fully absorbed in devotion, attaining spiritual release; keep the scene grounded in the canonical stanza and do not depict the supplied embrace photo as its event. End with a small quiet prayerful image of Kuchela before a simple shrine, without literal rays or a written hymn.",
+          "Canonical Sanskrit controls the action; reference photographs are contextual only. Use warm-brown human skin (skin-only median R−B aim 110–130 and below about 140), deep matte indigo for Krishna, natural connected anatomy, and countable visible hands and feet.",
+          "No readable text, captions, signature, logo, watermark, outer border, glossy skin, metallic shine, cinematic beams, rays or shafts, extra/missing limbs or digits, duplicated or fused people."
+        ],
+        "composition": "A final, serene landscape: Kuchela sits in mature contentment within the jewel hall, eyes lowered in devotion before a small unlettered, static Krishna shrine image; it is an icon, not a second physical person. An open doorway gives calm space beyond. No physical embrace, no depiction of a second Kuchela, no heaven portal.",
+        "tone": "Mature devotion, fulfillment, and quiet release.",
+        "avoid": [
+          "No readable text, captions, signatures, logos, watermark, outer border, gloss, reflective/metallic gold, beams, rays or shafts.",
+          "No extra/missing limbs or digits, malformed hands or feet, duplicate/fused bodies, detached props, or unreadable anatomy.",
+          "Warm-brown skin remains visibly brown; Krishna remains deep indigo-blue."
+        ]
+      },
+      "alt": "Show Kuchela dwelling in the jeweled mansion yet fully absorbed in devotion, attaining spiritual release; keep the scene grounded in the canonical stanza and do not depict the supplied embrace photo as its event. End with a small quiet prayerful image of Kuchela before a simple shrine, without literal rays or a written hymn.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison candidate",
+          "composition_override": "Compose an independent, full-bleed 16:9 image at highest available resolution; do not crop or mechanically extend another frame."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "status": "paused",
+          "composition_role": "portrait deferred"
+        }
+      },
+      "character_bible_refs": [
+        "art/bible/characters/d087-kuchela/character-v001.json",
+        "art/bible/characters/krishna-dwaraka-adult/character-v001.json"
+      ]
+    }
+  ],
+  "source_mapping_sha256": "c871b42fc57aeb5d4466567e73a6239bad64b4d2007449a464c449bf21851612"
+}
