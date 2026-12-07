@@ -2843,3 +2843,30 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
+
+// Exact-checksum D093 captain-accepted residual labels are registered before the chapter selection lands.
+{
+ const residuals=[
+  [3, "artifacts/d093/s003/landscape/candidate-v007.png", "v007", "fb522cd7961020ef621f2b1848ec5dd35b48976bce33d0c93ad06ca76dec418c", "skin-forehead-standing-rule-20261129", "Bhattathiri's skin reads orange/copper rather than warm brown: face cheek patch x=485–514, y=165–180 has median RGB (174,85,28), R−B 146; upper torso patch x=445–479, y=300–329 has median RGB (175,85,27), R−B 148"],
+  [9, "artifacts/d093/s009/landscape/candidate-v004.png", "v004", "6d229707f42e1c22c0591dbeaa35b11419b71b6bb023d4d51692ab390d935dfd", "skin-forehead-standing-rule-20261129", "Narayana has a conspicuous undisclosed orange U-shaped forehead mark at approximately x=1008–1030, y=104–145; the supplied D027 Vishnu contract does not permit it"],
+  [10, "artifacts/d093/s010/landscape/candidate-v004.png", "v004", "839c03d5a851a64714d2a731f47bdd7899257989237007bfe3b29205ecb06390", "skin-forehead-standing-rule-20261129", "Narayana has an undisclosed orange U-shaped forehead mark and dot at approximately x=565–598, y=83–142; his raised blessing palm at x=392–465, y=310–435 is bright coral-pink instead of the contracted matte indigo-blue"],
+ ];
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d093-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  for(const [sloka,file,version,sha256,decision_id,flaw] of residuals){
+   const fixture={daskam_id:93,plan_sha256:"e9936f5af256773da8ba6c65ac6f67ac76c7ecbeff874e3a3db906186c1b7500",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 93/${sloka}/matte/${version}`));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
