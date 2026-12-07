@@ -2,7 +2,7 @@
   "schema_version": 1,
   "daskam_id": 90,
   "plan_sha256": "8c7719ab8b84e77e63921ed19722d4505174b1bef16adced54d4c22cfbe1a412",
-  "review_status": "Independent exact-checksum review v2 complete for all eleven selected native landscapes: S003, S004, S009, S010 and S011 pass; S001, S002, S005, S006, S007 and S008 are needs-fix for skin only and are captain-accepted residuals under skin-forehead-standing-rule-20261129. All candidates remain unapproved.",
+  "review_status": "Independent exact-checksum review v2 complete for all eleven selected native landscapes: S003, S004, S009, S010 and S011 pass; S001, S002, S005, S006, S007 and S008 are needs-fix for skin only and are captain-accepted residuals under skin-forehead-standing-rule-20261129. S011 passed but is published as a labelled residual under plan-binding-gap-d090-s011-20261207 (plan contract-binding gap). All candidates remain unapproved.",
   "candidate_status": [
     {
       "stanza": 1,
@@ -384,6 +384,15 @@
         "inspected_at": "2026-12-07T03:07:11Z",
         "report": "art/reviews/d090-independent-review-v2-v001.md",
         "report_sha256": "cc35869d5e440c09fff77e8af665a471d41539924aeb22de67330fdb7113a4cc"
+      },
+      "residual_decision_id": "plan-binding-gap-d090-s011-20261207",
+      "standing_rule_acceptance": {
+        "file": "artifacts/d090/s011/landscape/candidate-v004.png",
+        "version": "v004",
+        "sha256": "84c38c47724d7876a164037ed0e933b825a10f67bf326d9f41a229adeae9e9a6",
+        "plan_sha256": "8c7719ab8b84e77e63921ed19722d4505174b1bef16adced54d4c22cfbe1a412",
+        "decision_id": "plan-binding-gap-d090-s011-20261207",
+        "flaw": "Frozen plan lists the krishna-vrindavan-youth v002 contract in character_bible_refs but omits it from character_bible_bindings; the image itself passed independent exact-checksum review v2"
       }
     }
   ],

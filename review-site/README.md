@@ -1115,6 +1115,8 @@ Independent exact-checksum review v2 (`art/reviews/d090-independent-review-v2-v0
 passes S003, S004, S009, S010 and S011; S001, S002, S005, S006, S007 and S008 keep
 orange/copper skin after the repair round and are captain-accepted residuals under
 `skin-forehead-standing-rule-20261129`, labelled historical rather than cleared.
+S011 passed review but is labelled historical under `plan-binding-gap-d090-s011-20261207`
+because the frozen plan omits its Krishna contract from `character_bible_bindings`.
 The chapter keeps both unmapped Tamil text-page photos out of the scene rows. Portraits
 remain paused; publishing does not grant art approval.
 

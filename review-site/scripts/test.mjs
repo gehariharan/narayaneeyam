@@ -494,8 +494,8 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// origin/main baseline through D087 has 272 historical selections; D086 adds three captain-accepted residuals; D089 adds six captain-accepted skin/forehead residuals; D088 adds eight captain-accepted residuals; D091 adds three captain-accepted skin/forehead residuals; D090 adds six captain-accepted skin residuals.
-const expectedHistorical=298;
+// origin/main baseline through D087 has 272 historical selections; D086 adds three captain-accepted residuals; D089 adds six captain-accepted skin/forehead residuals; D088 adds eight captain-accepted residuals; D091 adds three captain-accepted skin/forehead residuals; D090 adds six captain-accepted skin residuals and one plan-binding-gap residual (S011).
+const expectedHistorical=299;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
 const d11=data.chapters.find(c=>c.id===11);
@@ -1740,7 +1740,7 @@ for(const row of full90.rows){
  const selected=selected90.rows.find(r=>r.n===row.n);assert.ok(selected);
  for(const role of ['reference','matte'])assert.equal(provenance90.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
  const matte=row.images.find(i=>i.role==='matte');assert.equal(matte.version,selected.matte.version);
- const residual=[1,2,5,6,7,8].includes(row.n);
+ const residual=[1,2,5,6,7,8,11].includes(row.n);
  assert.equal(matte.inspectionStatus,residual?'historical':'inspected');
  assert.ok(matte.inspectionLabel.toLowerCase().includes(residual?'captain-accepted residual':'not art approval'));
 }
@@ -2813,6 +2813,7 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   [6, "artifacts/d090/s006/landscape/candidate-v003.png", "v003", "8abd2ff1473d78ee5059c4175a59356290529eb10da7a9302c291951a0b0e3ae", "skin-forehead-standing-rule-20261129", "Shankara skin-only patch x=1300–1323, y=500–523 has median R−B 169 and visibly reads orange, above 145 and outside the warm-brown contract"],
   [7, "artifacts/d090/s007/landscape/candidate-v002.png", "v002", "b39eebeaecbbe7da81ff495fc5e4c855c0f9e59dda0611b0beda7076226e0a9b", "skin-forehead-standing-rule-20261129", "Brahma skin-only patch x=360–383, y=650–673 has median R−B 163 and reads orange/copper across the face and torso, above 145"],
   [8, "artifacts/d090/s008/landscape/candidate-v006.png", "v006", "8c78569beea99478b393504bb0fd21fbcc8ab41e97e5bded4784634e4ebb4a74", "skin-forehead-standing-rule-20261129", "Madhva skin-only patch x=900–923, y=220–243 has median R−B 162 and visibly reads orange rather than warm brown"],
+  [11, "artifacts/d090/s011/landscape/candidate-v004.png", "v004", "84c38c47724d7876a164037ed0e933b825a10f67bf326d9f41a229adeae9e9a6", "plan-binding-gap-d090-s011-20261207", "Frozen plan lists the krishna-vrindavan-youth v002 contract in character_bible_refs but omits it from character_bible_bindings; the image itself passed independent exact-checksum review v2"],
  ];
  const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d090-residual-'));
  try{

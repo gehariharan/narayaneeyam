@@ -303,12 +303,12 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(historicalLabels.length, 298);
-  assert.equal(labels.length - historicalLabels.length, 724);
+  assert.equal(historicalLabels.length, 299);
+  assert.equal(labels.length - historicalLabels.length, 723);
   const d090 = selectedImages(batches).filter(image => image.chapter === 90).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.equal(d090.length, 11);
-  assert.deepEqual(d090.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [1, 2, 5, 6, 7, 8]);
-  assert.deepEqual(d090.filter(item => item.review.status === 'inspected').map(item => item.image.sloka), [3, 4, 9, 10, 11]);
+  assert.deepEqual(d090.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [1, 2, 5, 6, 7, 8, 11]);
+  assert.deepEqual(d090.filter(item => item.review.status === 'inspected').map(item => item.image.sloka), [3, 4, 9, 10]);
   assert.ok(d090.every(item => item.review.label.includes(item.review.status === 'historical' ? 'Captain-accepted residual' : 'not art approval')));
   const d075 = selectedImages(batches).filter(image => image.chapter === 75).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.equal(d075.length, 10);
@@ -910,8 +910,8 @@ test('D090 comparison pins one mapped native landscape per canonical stanza', as
     assert.equal(selected[0].sha256, row.matte.sha256);
     const residual = [1, 2, 5, 6, 7, 8].includes(row.n);
     assert.equal(row.independent_review_status, residual ? 'independent exact-checksum review v2: needs-fix (skin only); captain-accepted residual' : 'independent exact-checksum review v2: pass');
-    assert.equal(row.residual_decision_id, residual ? 'skin-forehead-standing-rule-20261129' : undefined);
-    if (residual) assert.equal(row.standing_rule_acceptance.sha256, row.matte.sha256);
+    assert.equal(row.residual_decision_id, residual ? 'skin-forehead-standing-rule-20261129' : row.n === 11 ? 'plan-binding-gap-d090-s011-20261207' : undefined);
+    if (residual || row.n === 11) assert.equal(row.standing_rule_acceptance.sha256, row.matte.sha256);
   }
 });
 
@@ -970,7 +970,7 @@ test('release union with main retains expected review dataset counts including D
   assert.equal(batches.find(batch => batch.daskam_id === 91)?.rows.length, 10);
   // D091 adds ten stanzas, each with one reference and one selected matte; three are captain-accepted residual labels.
   assert.equal(batches.find(batch => batch.daskam_id === 90)?.rows.length, 11);
-  // D090 adds eleven stanzas, each with one reference and one selected matte; six are captain-accepted residual labels.
+  // D090 adds eleven stanzas, each with one reference and one selected matte; seven are captain-accepted residual labels.
   assert.equal(batches.length, 98);
   assert.equal(rowCount, 1016);
   assert.equal(mediaInputCount, 2071);
