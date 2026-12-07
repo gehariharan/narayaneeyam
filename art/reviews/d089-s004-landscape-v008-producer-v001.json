@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "reviewer_role": "producer",
+  "stanza": 4,
+  "version": "v008",
+  "candidate_path": "artifacts/d089/s004/landscape/candidate-v008.png",
+  "candidate_sha256": "732ee9ac4ffcd6709e01ae40a53db6ae860e09aa8325c112505a8010341075f6",
+  "reviewed_at_utc": "2026-12-06T16:37:55Z",
+  "native_dimensions_px": [
+    1671,
+    941
+  ],
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "character_contracts": {
+    "art/bible/characters/asuras/character.json": "00c00f503c33706c54306461c404e467e54ffcc40266f89190e0376a7d4afded",
+    "art/bible/characters/shiva/character.json": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f",
+    "art/bible/series-amendment-v001.json": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+  },
+  "reference_path": "intake/D089/nostanza-03.jpg",
+  "reference_sha256": "15010ab06f0e727d6c9f8bc955e86d691d715edfda470cedd6146b003a7b43de",
+  "inspection": "Inspected the full native candidate and enlarged Vrikasura face, both hands, torso, folded legs/feet, Shiva\u2019s face, open hand and both feet. Compared against the mapped #4 photo; the candidate follows the verse-led scene and now shows Vrikasura with one hand on his own head and the other open toward Shiva, who extends his hand in reply. No graphic injury. Vrikasura has two attached arms and two legs; his visible foot shows five toes, while the other foot is naturally occluded by his folded pose. Shiva has one face and two attached arms; his open hand has four fingers and a thumb, and both feet are inside frame. No text, watermark, rays, duplicated people or fused bodies. Skin-only 15x15 patch medians R-B: Vrikasura forearm 156 and torso 163. Both patches read orange/copper and exceed the warm-brown cap; this is the remaining image-specific skin deviation after the final content correction.",
+  "skin_samples_R_minus_B_median": {
+    "Vrikasura_forearm_patch_480_300": 156,
+    "Vrikasura_torso_patch_420_500": 163
+  },
+  "verdict": "needs-fix",
+  "finding": "The canonical gesture now reads, but Vrikasura\u2019s measured exposed skin remains orange/copper (R-B 156 and 163), above 145."
+}
