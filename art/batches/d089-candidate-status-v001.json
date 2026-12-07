@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "daskam_id": 89,
+  "batch": "art/batches/d089-comparison-v001.json",
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "review_status": "needs-review",
+  "candidate_status": [
+    {
+      "n": 1,
+      "file": "artifacts/d089/s001/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "8bad3a5f65685aa4172c66620d30d9acd1c71d45c462308c03e6e379b32973ba",
+      "producer_review": {
+        "file": "art/reviews/d089-s001-landscape-v003-producer-v001.json",
+        "sha256": "b8ce1c84c1500b4108d4a6d50839d831fbc949aa85a5b261d6fd0bd44dec3bee",
+        "outcome": "pass",
+        "reviewer_role": "producer; not independent"
+      },
+      "status": "Selected v003; producer pass after full and detail inspection. One devotee with coherent ordinary anatomy; no visible text or watermark."
+    },
+    {
+      "n": 2,
+      "file": "artifacts/d089/s002/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "dfc58257905d5a6b4e06f007fff3198c739f82360a54698e44b7a5fbe4b5d914",
+      "producer_review": {
+        "file": "art/reviews/d089-s002-landscape-v005-producer-v001.json",
+        "sha256": "d2c0dcbcf144b5281efec01093252adef1c2cbcc3cc4cb43fb51c8405fac3028",
+        "outcome": "needs-fix",
+        "reviewer_role": "producer; not independent"
+      },
+      "status": "Selected v005 after two localized edits and one fresh generation. Producer needs-fix for orange/copper Vrikasura skin: cheek and torso skin-only medians R-B=155. Native run-record and return path are missing; exact candidate bytes and prompt/reference arguments are hashed, but native-return provenance remains unresolved."
+    },
+    {
+      "n": 3,
+      "file": "artifacts/d089/s003/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "e6be9567366d2f4322c616008dfbf2ae7dec577b33c7a76b846beed811dab6c1",
+      "producer_review": {
+        "file": "art/reviews/d089-s003-landscape-v004-producer-v001.json",
+        "sha256": "a6a1877ded25bb64fc1c2c7431e8131a9bbc63e87715f66e4692d8cf567c8be9",
+        "outcome": "pass",
+        "reviewer_role": "producer; not independent"
+      },
+      "status": "Selected v004; producer pass. Two distinct figures and the dialogue scene are coherent; Narada’s gesturing palm sample R-B=127 and Vrikasura reads warm brown."
+    },
+    {
+      "n": 4,
+      "file": "artifacts/d089/s004/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "732ee9ac4ffcd6709e01ae40a53db6ae860e09aa8325c112505a8010341075f6",
+      "producer_review": {
+        "file": "art/reviews/d089-s004-landscape-v008-producer-v001.json",
+        "sha256": "ddb8f23796e5bea2e94aa820aeec28289636197854d47b81b8b4994d5f611aec",
+        "outcome": "needs-fix",
+        "reviewer_role": "producer; not independent"
+      },
+      "status": "Selected v008 after two localized edits and a final fresh generation. Canonical boon-request action is legible. Producer needs-fix for Vrikasura exposed-skin patches R-B=156 and 163; image generation v007 was safety-rejected and preserved as a failed run record, with v008 replacing it."
+    },
+    {
+      "n": 5,
+      "file": "artifacts/d089/s005/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "27470e089af33fdae953d2ef466e7a1a5ec559da5b9ff6a2f514dfdff721bca1",
+      "producer_review": {
+        "file": "art/reviews/d089-s005-landscape-v003-producer-v001.json",
+        "sha256": "6cc437c3d4e5035ea6e8d99f410992b87ffb6e0b7446bf5e4fedff5a42375d49",
+        "outcome": "uncertain",
+        "reviewer_role": "producer; not independent"
+      },
+      "status": "Selected v003 after the allowed repair attempts. Producer verdict uncertain: five distinct figures and scene read clearly, but toe counts on Shiva’s running feet and Vrikasura’s second foot cannot be confidently distinguished at enlarged scale. Native run-record and return path are missing; candidate bytes and prompt/reference arguments are hashed."
+    },
+    {
+      "n": 6,
+      "file": "artifacts/d089/s006/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "1d24e2b8f0f7b48c351a596b60c9ef88d72cc25275c3978b3b675d316c44650d",
+      "producer_review": {
+        "file": "art/reviews/d089-s006-landscape-v005-producer-v001.json",
+        "sha256": "14aff807c45dcc96f1806b3650abae395d3a41225024ae29bc92920e58bf3312",
+        "outcome": "needs-fix",
+        "reviewer_role": "producer; not independent"
+      },
+      "status": "Selected v005; the collapse action is corrected. Producer needs-fix for Vrikasura face patches R-B=150 and a Krishna forehead mark with two strokes that is not clearly the allowed U-shaped namam; both remain disclosed for independent review."
+    },
+    {
+      "n": 7,
+      "file": "artifacts/d089/s007/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "046289bdd0024bb5ad4f60bd60fa18d9f9e779a485ff1288be5b89b4b5d64e67",
+      "producer_review": {
+        "file": "art/reviews/d089-s007-landscape-v005-producer-v001.json",
+        "sha256": "5b2bc344a20ef6a00fe0342c0e0c19aabbc002afa14d0d397f3ed43a51ef957c",
+        "outcome": "pass",
+        "reviewer_role": "producer; not independent"
+      },
+      "status": "Selected v005; producer pass. Brahma’s three front-visible heads/four attached arms and Shiva’s two arms follow contracts; full feet clear the lower frame margin."
+    },
+    {
+      "n": 8,
+      "file": "artifacts/d089/s008/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "8139116e63a511db2a3386066483df0ab9cc07cb37a3fb175da347643705bdf8",
+      "producer_review": {
+        "file": "art/reviews/d089-s008-landscape-v004-producer-v001.json",
+        "sha256": "55068140928e5d357cc5b6b4ebdb5499c9438412ff8d941fb3eebc4c16aceaad",
+        "outcome": "needs-fix",
+        "reviewer_role": "producer; not independent"
+      },
+      "status": "Selected v004 after the skin repair allowance. Producer needs-fix for remaining orange/copper patches: Bhrigu upper arm R-B=165, sage1 arm R-B=165 and sage3 cheek R-B=155; composition and anatomy otherwise pass."
+    },
+    {
+      "n": 9,
+      "file": "artifacts/d089/s009/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "ddb876938cdf60db9f591b72c65b87939044801df3e68d65334073423367681b",
+      "producer_review": {
+        "file": "art/reviews/d089-s009-landscape-v003-producer-v001.json",
+        "sha256": "25f130012d1c7e119dfad4c23656e191058814cd705ad3ea0a61e8ccdce7dd2e",
+        "outcome": "pass",
+        "reviewer_role": "producer; not independent"
+      },
+      "status": "Selected v003; producer pass after comparing with caption-confirmed #9 reference. Five distinct sages, Bhrigu addressing the group, and one four-armed Vishnu; skin reads muted warm brown."
+    },
+    {
+      "n": 10,
+      "file": "artifacts/d089/s010/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "d91be17128922c014a7eda198d2afbc34aa79f14506494ffb361beebab05326c",
+      "producer_review": {
+        "file": "art/reviews/d089-s010-landscape-v005-producer-v001.json",
+        "sha256": "7406463676d3bf89b7691c2a8b7457d1164ddd86221ec2419722f2b38fd56412",
+        "outcome": "pass",
+        "reviewer_role": "producer; not independent"
+      },
+      "status": "Selected v005; producer pass after comparing with caption-confirmed #10 reference. Krishna’s two feet and all five toes per foot are inside frame; forehead has only the allowed small U-shaped namam; three gopis read distinctly."
+    }
+  ]
+}

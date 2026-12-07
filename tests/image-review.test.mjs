@@ -303,11 +303,12 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(historicalLabels.length, 263);
-  assert.equal(labels.length - historicalLabels.length, 695);
+  assert.equal(historicalLabels.length, 298);
+  assert.equal(labels.length - historicalLabels.length, 724);
   const d090 = selectedImages(batches).filter(image => image.chapter === 90).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.equal(d090.length, 11);
-  assert.deepEqual(d090.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [1, 2, 3, 4, 6, 7, 8]);
+  assert.deepEqual(d090.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [1, 2, 5, 6, 7, 8]);
+  assert.deepEqual(d090.filter(item => item.review.status === 'inspected').map(item => item.image.sloka), [3, 4, 9, 10, 11]);
   assert.ok(d090.every(item => item.review.label.includes(item.review.status === 'historical' ? 'Captain-accepted residual' : 'not art approval')));
   const d075 = selectedImages(batches).filter(image => image.chapter === 75).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.equal(d075.length, 10);
@@ -883,7 +884,7 @@ test('D090 comparison pins one mapped native landscape per canonical stanza', as
   const root = fileURLToPath(new URL('..', import.meta.url));
   const batches = await loadSelections(root);
   const batch = batches.find(item => item.daskam_id === 90);
-  assert.equal(batch?.selectionFile, 'd090-comparison-v002.json');
+  assert.equal(batch?.selectionFile, 'd090-comparison-v003.json');
   assert.equal(batch?.plan_sha256, '8c7719ab8b84e77e63921ed19722d4505174b1bef16adced54d4c22cfbe1a412');
   assert.equal(batch?.rows.length, 11);
   assert.match(batch.review_notice, /unapproved/i);
@@ -907,7 +908,10 @@ test('D090 comparison pins one mapped native landscape per canonical stanza', as
     assert.equal(selected.length, 1);
     assert.equal(selected[0].version, row.matte.version);
     assert.equal(selected[0].sha256, row.matte.sha256);
-    assert.equal(row.independent_review_status, 'pending exact-checksum re-review v002');
+    const residual = [1, 2, 5, 6, 7, 8].includes(row.n);
+    assert.equal(row.independent_review_status, residual ? 'independent exact-checksum review v2: needs-fix (skin only); captain-accepted residual' : 'independent exact-checksum review v2: pass');
+    assert.equal(row.residual_decision_id, residual ? 'skin-forehead-standing-rule-20261129' : undefined);
+    if (residual) assert.equal(row.standing_rule_acceptance.sha256, row.matte.sha256);
   }
 });
 
@@ -954,13 +958,24 @@ test('release union with main retains expected review dataset counts including D
   assert.equal(batches.find(batch => batch.daskam_id === 80)?.rows.length, 11);
   assert.equal(batches.find(batch => batch.daskam_id === 83)?.rows.length, 10);
   assert.equal(batches.find(batch => batch.daskam_id === 84)?.rows.length, 11);
+  assert.equal(batches.find(batch => batch.daskam_id === 85)?.rows.length, 11);
+  assert.equal(batches.find(batch => batch.daskam_id === 87)?.rows.length, 10);
+  // D087 adds ten stanzas, each with one reference and one selected matte.
+  assert.equal(batches.find(batch => batch.daskam_id === 86)?.rows.length, 11);
+  // D086 adds eleven stanzas, each with one reference and one selected matte.
+  assert.equal(batches.find(batch => batch.daskam_id === 89)?.rows.length, 10);
+  // D089 adds ten stanzas, each with one reference and one selected matte.
+  assert.equal(batches.find(batch => batch.daskam_id === 88)?.rows.length, 12);
+  // D088 adds twelve stanzas, each with one reference and one selected matte.
+  assert.equal(batches.find(batch => batch.daskam_id === 91)?.rows.length, 10);
+  // D091 adds ten stanzas, each with one reference and one selected matte; three are captain-accepted residual labels.
   assert.equal(batches.find(batch => batch.daskam_id === 90)?.rows.length, 11);
-  // D082, D084 and D090 contribute one reference and one selected matte per stanza.
-  assert.equal(batches.length, 92);
-  assert.equal(rowCount, 952);
-  assert.equal(mediaInputCount, 1943);
-  assert.equal(selectedImages(batches).length, 958);
-  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 90, 94, 95, 96, 97, 98, 99, 100]));
+  // D090 adds eleven stanzas, each with one reference and one selected matte; six are captain-accepted residual labels.
+  assert.equal(batches.length, 98);
+  assert.equal(rowCount, 1016);
+  assert.equal(mediaInputCount, 2071);
+  assert.equal(selectedImages(batches).length, 1022);
+  assert.deepEqual(new Set(batches.map(batch => batch.daskam_id)), new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 94, 95, 96, 97, 98, 99, 100]));
 });
 
 test('art approval accepts a passing exact review recorded for a visible alternate, and any failing exact review blocks', async t => {

@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "reviewer_role": "producer",
+  "stanza": 3,
+  "version": "v004",
+  "candidate_path": "artifacts/d089/s003/landscape/candidate-v004.png",
+  "candidate_sha256": "e6be9567366d2f4322c616008dfbf2ae7dec577b33c7a76b846beed811dab6c1",
+  "reviewed_at_utc": "2026-12-06T16:43:58Z",
+  "native_dimensions_px": [
+    1672,
+    941
+  ],
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "character_contracts": {
+    "art/bible/characters/asuras/character.json": "00c00f503c33706c54306461c404e467e54ffcc40266f89190e0376a7d4afded",
+    "art/bible/characters/narada/character.json": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806",
+    "art/bible/series-amendment-v001.json": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+  },
+  "reference_path": "intake/D089/nostanza-02.jpg",
+  "reference_sha256": "fd31b3fa4440db4cb810ad8038ebb8d7a984323649c0ec9696a0b6ae6e37d423",
+  "inspection": "Inspected the full native scene, then enlarged both faces, the asura\u2019s open gesture and hip hand, N\u0101rada\u2019s open palm, veena hand, face and forearm, and both figures\u2019 feet. Compared to the mapped #3 photo: the supplied image depicts Shiva and a bowing devotee, while the candidate follows the caption-confirmed Narada conversation in the plan and canonical verse. Vrikasura and Narada are distinct mature figures with two attached arms and legs each; both show five toes on visible feet. Their open hands each show four fingers plus thumb; no extra digits or fused limbs observed. Narada remains calm, with veena separate from his gesturing hand. No duplicate people, readable text, watermark, beams or rays. Skin-only patch medians R-B: Vrikasura chest 138, arm 133; Narada cheek patches 111 and 110, palm 127, forearm 97. Skin reads warm brown, with no orange/copper patch in the inspected areas.",
+  "skin_samples_R_minus_B_median": {
+    "Vrikasura_chest": 138,
+    "Vrikasura_arm": 133,
+    "Narada_cheek_a": 111,
+    "Narada_cheek_b": 110,
+    "Narada_open_palm": 127,
+    "Narada_forearm": 97
+  },
+  "verdict": "pass",
+  "findings": [
+    "The localized hue correction brought Narada\u2019s gesturing palm into the warm-brown range (R-B=127) while preserving the dialogue and both figures.",
+    "No other defect found in the inspected image and details."
+  ]
+}

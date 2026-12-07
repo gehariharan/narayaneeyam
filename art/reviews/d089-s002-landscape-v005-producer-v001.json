@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "reviewer_role": "producer",
+  "stanza": 2,
+  "version": "v005",
+  "candidate_path": "artifacts/d089/s002/landscape/candidate-v005.png",
+  "candidate_sha256": "dfc58257905d5a6b4e06f007fff3198c739f82360a54698e44b7a5fbe4b5d914",
+  "reviewed_at_utc": "2026-12-06T16:44:54Z",
+  "native_dimensions_px": [
+    1672,
+    941
+  ],
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "character_contracts": {
+    "art/bible/characters/asuras/character.json": "00c00f503c33706c54306461c404e467e54ffcc40266f89190e0376a7d4afded",
+    "art/bible/series-amendment-v001.json": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+  },
+  "reference_path": "intake/D089/nostanza-01.jpg",
+  "reference_sha256": "96e6c30e791b800da3bd7e2e95bc214ecc1f779f51a1b5874e11605919a90f45",
+  "inspection": "Inspected the native full image, enlarged Vrikasura\u2019s face, chin hand, hip hand and feet; compared it to mapped photo #2. The reference has a grotesque horned asura in fire; the candidate follows the plan\u2019s canonical verse-led ordinary human and keeps him distinct between two symbolic shrines. One figure, one face, exactly two attached arms and legs; hands are distinct and the visible feet show five toes each. No malformed face, extra limbs, duplicate person, text, watermark, rays or gloss observed. Skin-only face cheek patches (20x20) have R-B=155 and 155; a torso patch median is R-B=155. Exposed skin reads orange/copper, over the 145 ceiling. This is the final fresh generation after the two localized skin edits.",
+  "skin_samples_R_minus_B_median": {
+    "face_cheek_a": 155,
+    "face_cheek_b": 155,
+    "torso": 155
+  },
+  "verdict": "needs-fix",
+  "finding": "Final fresh generation still has orange/copper Vrikasura skin (face and torso R-B=155). Candidate remains a skin-only residual for independent review and Firstmate disposition.",
+  "provenance_note": "On resumption, the versioned prompt and reference-arguments file were present but run-record-v005.json and the native-return path were absent. Candidate bytes, dimensions, prompt hash, reference paths and reference hashes were verified. No generated-image store search was performed."
+}

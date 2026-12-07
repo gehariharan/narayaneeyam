@@ -1,0 +1,440 @@
+{
+  "schema_version": 1,
+  "daskam_id": 89,
+  "description": "D089 unapproved landscape reference-versus-candidate comparison batch v002. One 16:9 candidate is pinned per canonical stanza to the frozen D089 plan and mapped source reference. Candidate selection is not art approval.",
+  "review_status": "needs-review",
+  "visual_review_status": "The current selected set has exact-checksum independent reviews for all ten images: S001, S005, S009 and S010 pass; S002, S003, S004, S006, S007 and S008 retain the specific skin or forehead residuals disclosed in the report and accepted under skin-forehead-standing-rule-20261129 after the allotted repair round. S008 also has an unresolved producer concern about two similar-looking right-side sages; the independent report did not resolve it, and an image-specific tiebreak is pending. All ten remain unapproved.",
+  "review_notice": "This Dasakam 89 chapter is for artwork review only. Each canonical stanza is paired with its mapped source reference and one unapproved landscape candidate. Independent exact-checksum reviews passed S001, S005, S009 and S010. S002, S003, S004, S006, S007 and S008 retain the image-specific skin or forehead residuals disclosed in the comparison rows and accepted under skin-forehead-standing-rule-20261129 after the repair round; those images are not cleared for final publication. The S003 review also notes the mapped Shiva-with-devotee reference differs from the planned Narada conversation and is not disclosed in the frozen plan; the candidate follows the canonical verse. An image-specific tiebreak is pending on a producer uncertainty about two similar-looking right-side sages in S008. Caption-confirmed mappings and other scene choices are in the frozen plan. Portraits remain paused. Publishing is not art approval.",
+  "source_mapping_sha256": "91e7dd61426351699ac01724aeac52a83790a2817d05e5e395f2e581e6018fba",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "candidate_versions": "art/batches/d089-candidate-versions-v002.json",
+  "rows": [
+    {
+      "n": 1,
+      "concept_id": "d089-s001",
+      "scene": "A single warm-brown devotee lays aside a small pile of ochre wealth at a quiet temple threshold; shoulders soften and the face settles into humility. A lotus and balanced water bowl suggest prosperity given after inner peace. Keep Bhagwan implied by the sanctum, not an uncontracted deity figure.",
+      "matte": {
+        "file": "artifacts/d089/s001/landscape/candidate-v003.png",
+        "sha256": "8bad3a5f65685aa4172c66620d30d9acd1c71d45c462308c03e6e379b32973ba",
+        "version": "v003",
+        "label": "Landscape candidate v003",
+        "displayLabel": "Landscape candidate v003",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 89",
+      "candidate_status": "Independent exact-checksum review passed this candidate; it remains unapproved pending artwork approval.",
+      "commentarySource": "intake/D089/photo-captions.txt#1",
+      "commentary": "Bhagwan devotees are not easily blessed in this world. Wealth increases arrogance and madness. So HE makes them humble and get a balanced state of mind before offering prosperity. There is no question of Bhagwan devotee's downfall.",
+      "reference": {
+        "file": "intake/D089/001.jpg",
+        "sha256": "08a8fcfef337897f839311a4384301c429b76b5a05fb7e1ade6690741a98c79c",
+        "version": "source",
+        "label": "Original reference",
+        "displayLabel": "Original reference"
+      },
+      "producer_review": {
+        "file": "art/reviews/d089-s001-landscape-v003-producer-v001.json",
+        "sha256": "b8ce1c84c1500b4108d4a6d50839d831fbc949aa85a5b261d6fd0bd44dec3bee",
+        "outcome": "pass",
+        "reviewer_role": "producer; not independent"
+      },
+      "independent_review": {
+        "file": "art/reviews/d089-independent-review-a-v001.md",
+        "sha256": "8c04b8835ef09f0e1a20297adf69471db3e83fa8def8993e0780978f0167b48c",
+        "outcome": "pass",
+        "inspected_at": "2026-12-06T17:10:33Z"
+      }
+    },
+    {
+      "n": 2,
+      "concept_id": "d089-s002",
+      "scene": "Vrikasura, one distinct warm-brown adult asura with ordinary two-arm anatomy, stands before restrained symbolic shrines to Brahma and Shiva, turning toward the warning of short-sighted worship. Do not show a grotesque monster; the verse makes him an example of poor long-range judgment.",
+      "matte": {
+        "file": "artifacts/d089/s002/landscape/candidate-v005.png",
+        "sha256": "dfc58257905d5a6b4e06f007fff3198c739f82360a54698e44b7a5fbe4b5d914",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 89",
+      "candidate_status": "Independent exact-checksum review needs-fix; repair budget spent. Captain accepted this image's remaining skin/forehead residual under skin-forehead-standing-rule-20261129: Vrikasura skin-only patch [750,270,45,45] median R-B=157 visibly reads orange/copper. Candidate remains unapproved and is not cleared for final publication.",
+      "commentarySource": "content/sources/d089/facebook-commentary.json#captions.2",
+      "commentary": "There are people who pray Brahma and Shiva who can be easily pleased and angered, according to their nature. Due to absence of long standing goal, they are not successful in this attempt and end up angering the devatha. Vrikasuran, son of Shakuni is a best example.",
+      "reference": {
+        "file": "intake/D089/nostanza-01.jpg",
+        "sha256": "96e6c30e791b800da3bd7e2e95bc214ecc1f779f51a1b5874e11605919a90f45",
+        "version": "source",
+        "label": "Original reference",
+        "displayLabel": "Original reference"
+      },
+      "producer_review": {
+        "file": "art/reviews/d089-s002-landscape-v005-producer-v001.json",
+        "sha256": "d2c0dcbcf144b5281efec01093252adef1c2cbcc3cc4cb43fb51c8405fac3028",
+        "outcome": "needs-fix",
+        "reviewer_role": "producer; not independent"
+      },
+      "independent_review": {
+        "file": "art/reviews/d089-independent-review-d-v001.md",
+        "sha256": "d69f860dea8b14932ffe22213204fa571d6f3607c2655e8ac48f4ebf0480fcac",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-06T21:38:05Z"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+        "file": "artifacts/d089/s002/landscape/candidate-v005.png",
+        "sha256": "dfc58257905d5a6b4e06f007fff3198c739f82360a54698e44b7a5fbe4b5d914",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "Vrikasura skin-only patch [750,270,45,45] median R-B=157 visibly reads orange/copper."
+      }
+    },
+    {
+      "n": 3,
+      "concept_id": "d089-s003",
+      "scene": "In a cave-side conversation, Vrikasura asks the composed sage Narada which deity grants a boon quickly. Narada answers with a measured hand gesture toward distant Mount Kailasa and Shiva’s trident silhouette; keep Krishna absent.",
+      "matte": {
+        "file": "artifacts/d089/s003/landscape/candidate-v005.png",
+        "sha256": "4fb718c383eb43b922a918cbdacdb7398f4bba4f429611ae8cf1082d5c6c30e3",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
+        "dimensions_px": "1671x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 89",
+      "candidate_status": "Independent exact-checksum review needs-fix; repair budget spent. Captain accepted this image's remaining skin/forehead residual under skin-forehead-standing-rule-20261129: Vrikasura skin-only patch [250,260,45,45] median R-B=141 reads orange/copper rather than warm brown. Candidate remains unapproved and is not cleared for final publication. The independent reviewer also notes that the mapped Shiva-with-devotee reference differs from the planned Narada conversation; the comparison notice discloses this while the plan remains frozen.",
+      "commentarySource": "content/sources/d089/facebook-commentary.json#captions.3",
+      "commentary": "Once, Vrikasuran enquired Naradha as to which God will give darshan easily on prayers. Naradha suggested praying to Lord Shiva as Krishna Bhagwan is never happy with people possessing bad virtues.",
+      "reference": {
+        "file": "intake/D089/nostanza-02.jpg",
+        "sha256": "fd31b3fa4440db4cb810ad8038ebb8d7a984323649c0ec9696a0b6ae6e37d423",
+        "version": "source",
+        "label": "Original reference",
+        "displayLabel": "Original reference"
+      },
+      "producer_review": {
+        "file": "art/reviews/d089-s003-landscape-v005-producer-v001.json",
+        "sha256": "f57d54f407291c5ca276613cb366194b57d56e3d79ef84f3b3ac63bfbc0a697b",
+        "outcome": "pass",
+        "reviewer_role": "producer; not independent"
+      },
+      "independent_review": {
+        "file": "art/reviews/d089-independent-review-d-v001.md",
+        "sha256": "d69f860dea8b14932ffe22213204fa571d6f3607c2655e8ac48f4ebf0480fcac",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-06T21:38:09Z"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+        "file": "artifacts/d089/s003/landscape/candidate-v005.png",
+        "sha256": "4fb718c383eb43b922a918cbdacdb7398f4bba4f429611ae8cf1082d5c6c30e3",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "Vrikasura skin-only patch [250,260,45,45] median R-B=141 reads orange/copper rather than warm brown."
+      }
+    },
+    {
+      "n": 4,
+      "concept_id": "d089-s004",
+      "scene": "At Kailasa after seven days of austerity, Vrikasura raises his hand toward his own head in a non-graphic act of self-sacrifice; Shiva appears before him and the asura asks for a lethal touch-boon. Shiva is a two-armed ash-blue-grey ascetic with matted locks and crescent; Vrikasura has exactly two arms.",
+      "matte": {
+        "file": "artifacts/d089/s004/landscape/candidate-v008.png",
+        "sha256": "732ee9ac4ffcd6709e01ae40a53db6ae860e09aa8325c112505a8010341075f6",
+        "version": "v008",
+        "label": "Landscape candidate v008",
+        "displayLabel": "Landscape candidate v008",
+        "dimensions_px": "1671x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 89",
+      "candidate_status": "Independent exact-checksum review needs-fix; repair budget spent. Captain accepted this image's remaining skin/forehead residual under skin-forehead-standing-rule-20261129: Vrikasura skin-only patch [430,520,45,45] median R-B=159 visibly reads orange/copper. Candidate remains unapproved and is not cleared for final publication.",
+      "commentarySource": "content/sources/d089/facebook-commentary.json#captions.4",
+      "commentary": "Vrikasuran did severe penance for seven days and on the seventh day, he tried to cut his head. Shiva gave darshan to Vrikasuran. Immediately Vrikasuran requested cruel boon, that the person on whose head he keeps his hand, that person should die. It is quite natural for non-devotees of Krishna to not possess good thoughts or actions.",
+      "reference": {
+        "file": "intake/D089/nostanza-03.jpg",
+        "sha256": "15010ab06f0e727d6c9f8bc955e86d691d715edfda470cedd6146b003a7b43de",
+        "version": "source",
+        "label": "Original reference",
+        "displayLabel": "Original reference"
+      },
+      "producer_review": {
+        "file": "art/reviews/d089-s004-landscape-v008-producer-v001.json",
+        "sha256": "ddb8f23796e5bea2e94aa820aeec28289636197854d47b81b8b4994d5f611aec",
+        "outcome": "needs-fix",
+        "reviewer_role": "producer; not independent"
+      },
+      "independent_review": {
+        "file": "art/reviews/d089-independent-review-d-v001.md",
+        "sha256": "d69f860dea8b14932ffe22213204fa571d6f3607c2655e8ac48f4ebf0480fcac",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-06T21:38:12Z"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+        "file": "artifacts/d089/s004/landscape/candidate-v008.png",
+        "sha256": "732ee9ac4ffcd6709e01ae40a53db6ae860e09aa8325c112505a8010341075f6",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "Vrikasura skin-only patch [430,520,45,45] median R-B=159 visibly reads orange/copper."
+      }
+    },
+    {
+      "n": 5,
+      "concept_id": "d089-s005",
+      "scene": "Shiva runs along an open mountain path as Vrikasura pursues him to test the boon. At the Vaikuntha threshold youthful Krishna stands calmly before the asura as the clever brahmachari. Preserve Krishna’s deep matte indigo-blue skin, yellow dhoti, muted red-orange shawl, low gold band and one upright peacock feather; forehead bare or only a small traditional U-shaped namam/tilak.",
+      "matte": {
+        "file": "artifacts/d089/s005/landscape/candidate-v004.png",
+        "sha256": "c314fff518557753c348b702825df729d4951eee5a26ab4f543739287a5f3c3e",
+        "version": "v004",
+        "label": "Landscape candidate v004",
+        "displayLabel": "Landscape candidate v004",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 89",
+      "candidate_status": "Independent exact-checksum review passed this candidate; it remains unapproved pending artwork approval.",
+      "commentarySource": "content/sources/d089/facebook-commentary.json#captions.5",
+      "commentary": "Lord Shiva granted the boon. Immediately Vrikasuran tried to test this on Shiva himself. Shiva ran here and there to protect himself, but none in the three worlds came to his support. Finally Shiva was reaching Vaikunta. Seeing the asura running towards Vaikunta, Krishna in the guise of a clever Brahmachaari went and stood before him.",
+      "reference": {
+        "file": "intake/D089/nostanza-04.jpg",
+        "sha256": "6398f1c340045cac0dcba6c3c3c1685421490394bc619984419cfe486fb53524",
+        "version": "source",
+        "label": "Original reference",
+        "displayLabel": "Original reference"
+      },
+      "producer_review": {
+        "file": "art/reviews/d089-s005-landscape-v004-producer-v001.json",
+        "sha256": "90202c0593c5424d03e392b4d9a906d2368f7de5eb629e273a5ea64ca57f4d27",
+        "outcome": "pass",
+        "reviewer_role": "producer; not independent"
+      },
+      "independent_review": {
+        "file": "art/reviews/d089-independent-review-d-v001.md",
+        "sha256": "d69f860dea8b14932ffe22213204fa571d6f3607c2655e8ac48f4ebf0480fcac",
+        "outcome": "pass",
+        "inspected_at": "2026-12-06T21:37:16Z"
+      }
+    },
+    {
+      "n": 6,
+      "concept_id": "d089-s006",
+      "scene": "At Vaikuntha, youthful Krishna calmly gestures for Vrikasura to test the boon on himself. Show the asura’s open hand touching the crown of his own head and his knees giving way like a tree whose roots have been cut; keep the fall dignified and non-graphic. Krishna wears the contracted Vraja dress and may have bare forehead or a small traditional U-shaped namam/tilak.",
+      "matte": {
+        "file": "artifacts/d089/s006/landscape/candidate-v005.png",
+        "sha256": "1d24e2b8f0f7b48c351a596b60c9ef88d72cc25275c3978b3b675d316c44650d",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
+        "dimensions_px": "1670x942"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 89",
+      "candidate_status": "Independent exact-checksum review needs-fix; repair budget spent. Captain accepted this image's remaining skin/forehead residual under skin-forehead-standing-rule-20261129: Vrikasura skin-only patch [1290,450,45,45] median R-B=164; exposed skin reads orange/copper. Candidate remains unapproved and is not cleared for final publication.",
+      "commentarySource": "content/sources/d089/facebook-commentary.json#captions.6",
+      "commentary": "Krishna asked Vrikasuran, why he was running here and there to test the boon when he could try on his head itself. Vrikasuran attracted by the charm of the Brahmachaari, without thinking kept his hand on his head and fell like a tree whose root was cut. Such is the fate of the people who worship other deities. Thus Krishna only protected Lord Shiva.",
+      "reference": {
+        "file": "intake/D089/nostanza-05.jpg",
+        "sha256": "2c70b455a010acf722c0f528599343ca5dddc5dfa8f284d2fc2164bc9f8bc5e5",
+        "version": "source",
+        "label": "Original reference",
+        "displayLabel": "Original reference"
+      },
+      "producer_review": {
+        "file": "art/reviews/d089-s006-landscape-v005-producer-v001.json",
+        "sha256": "14aff807c45dcc96f1806b3650abae395d3a41225024ae29bc92920e58bf3312",
+        "outcome": "needs-fix",
+        "reviewer_role": "producer; not independent"
+      },
+      "independent_review": {
+        "file": "art/reviews/d089-independent-review-d-v001.md",
+        "sha256": "d69f860dea8b14932ffe22213204fa571d6f3607c2655e8ac48f4ebf0480fcac",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-06T21:39:42Z"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+        "file": "artifacts/d089/s006/landscape/candidate-v005.png",
+        "sha256": "1d24e2b8f0f7b48c351a596b60c9ef88d72cc25275c3978b3b675d316c44650d",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "Vrikasura skin-only patch [1290,450,45,45] median R-B=164; exposed skin reads orange/copper."
+      }
+    },
+    {
+      "n": 7,
+      "concept_id": "d089-s007",
+      "scene": "In two shallow horizontal story zones, Bhrigu arrives unannounced in Brahma’s court and Brahma restrains his anger; at Kailasa Shiva moves to embrace Bhrigu, who recoils, while Uma gently calms Shiva. Keep figures distinct; Brahma has exactly four heads and four attached arms.",
+      "matte": {
+        "file": "artifacts/d089/s007/landscape/candidate-v006.png",
+        "sha256": "656752928f89359e750f52422e168ea413eb84bf4ee3f7e3e06416ea3d98749b",
+        "version": "v006",
+        "label": "Landscape candidate v006",
+        "displayLabel": "Landscape candidate v006",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 89",
+      "candidate_status": "Independent exact-checksum review needs-fix; repair budget spent. Captain accepted this image's remaining skin/forehead residual under skin-forehead-standing-rule-20261129: Bhrigu has three undeclared white horizontal forehead strokes near [463,615,23,15]; Brahma has a red dot and short pale stroke near [985,148,16,20]. Candidate remains unapproved and is not cleared for final publication.",
+      "commentarySource": "content/sources/d089/facebook-commentary.json#captions.7",
+      "commentary": "Once sages living along Saraswati river got a doubt as to which God among trinities is more sattvic in nature, They sent sage Bhrigu to the three lokas on this mission. On reaching Brahma loka, Bhrigu did not pray to Brahma which angered him but then he controlled it. Next Bhrigu went to Shiva. Lord Shiva on seeing Bhrigu coming, ran towards him to hug him. Bhrigu pulled himself off which angered Shiva, however, Parvathy pacified Shiva. Then Bhrigu reached Vaikunta.",
+      "reference": {
+        "file": "intake/D089/nostanza-06.jpg",
+        "sha256": "fd16e3dad15b29b85ee01ed1393a53c393cd06f405522d86b2703760d4894a6e",
+        "version": "source",
+        "label": "Original reference",
+        "displayLabel": "Original reference"
+      },
+      "producer_review": {
+        "file": "art/reviews/d089-s007-landscape-v006-producer-v001.json",
+        "sha256": "754ff8e6edc54071cac423a75e9d7e6e2b41089b2dd9835dd50ea44e9527f016",
+        "outcome": "pass",
+        "reviewer_role": "producer; not independent"
+      },
+      "independent_review": {
+        "file": "art/reviews/d089-independent-review-d-v001.md",
+        "sha256": "d69f860dea8b14932ffe22213204fa571d6f3607c2655e8ac48f4ebf0480fcac",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-06T21:36:55Z"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+        "file": "artifacts/d089/s007/landscape/candidate-v006.png",
+        "sha256": "656752928f89359e750f52422e168ea413eb84bf4ee3f7e3e06416ea3d98749b",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "Bhrigu has three undeclared white horizontal forehead strokes near [463,615,23,15]; Brahma has a red dot and short pale stroke near [985,148,16,20]."
+      }
+    },
+    {
+      "n": 8,
+      "concept_id": "d089-s008",
+      "scene": "On Shesha’s calm couch in Vaikuntha, Bhrigu’s foot has just touched Vishnu’s chest. Vishnu rises gently from Lakshmi’s lap to soothe the sage and treats the chest mark as an honor. Preserve one continuous serpent couch; Vishnu has one face and four distinct attached arms.",
+      "matte": {
+        "file": "artifacts/d089/s008/landscape/candidate-v005.png",
+        "sha256": "1093ad1634006a786f79411bfc8e214baafcf218f5c035ed316b832a0c256f49",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 89",
+      "candidate_status": "Independent exact-checksum review needs-fix; repair budget spent. Captain accepted this image's remaining skin/forehead residual under skin-forehead-standing-rule-20261129: Bhrigu skin-only patch [1040,320,45,45] median R-B=145 reads orange/copper; three undeclared white horizontal forehead strokes remain near [1105,103,21,13]. Candidate remains unapproved and is not cleared for final publication. Producer raised uncertainty about two similar-looking right-side sages; the independent report does not resolve that question, so an image-specific tiebreak is pending and disclosed here.",
+      "commentarySource": "content/sources/d089/facebook-commentary.json#captions.8",
+      "commentary": "Krishna was sleeping on Mahalakshmi's lap. Sage Bhrigu went and kicked Bhagwan on HIS chest. Krishna got up immediately, begged pardon and said the scar made by Bhrigu's kicking will remain like a jewel in HIS chest always.",
+      "reference": {
+        "file": "intake/D089/nostanza-07.jpg",
+        "sha256": "a2bfd0e7b815449adf3e687f24b46c7b97ebfe93f93c15bb21540c887459ff87",
+        "version": "source",
+        "label": "Original reference",
+        "displayLabel": "Original reference"
+      },
+      "producer_review": {
+        "file": "art/reviews/d089-s008-landscape-v005-producer-v001.json",
+        "sha256": "1f90face1538ffd9295bb09a57fe866d5eb8b918e1bd6115e848ac7e4c146a24",
+        "outcome": "needs-fix",
+        "reviewer_role": "producer; not independent"
+      },
+      "independent_review": {
+        "file": "art/reviews/d089-independent-review-d-v001.md",
+        "sha256": "d69f860dea8b14932ffe22213204fa571d6f3607c2655e8ac48f4ebf0480fcac",
+        "outcome": "needs-fix",
+        "inspected_at": "2026-12-06T21:38:22Z"
+      },
+      "residual_decision_id": "skin-forehead-standing-rule-20261129",
+      "standing_rule_acceptance": {
+        "status": "accepted for unapproved comparison with disclosed residual",
+        "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+        "file": "artifacts/d089/s008/landscape/candidate-v005.png",
+        "sha256": "1093ad1634006a786f79411bfc8e214baafcf218f5c035ed316b832a0c256f49",
+        "decision_id": "skin-forehead-standing-rule-20261129",
+        "residual": "Bhrigu skin-only patch [1040,320,45,45] median R-B=145 reads orange/copper; three undeclared white horizontal forehead strokes remain near [1105,103,21,13]."
+      }
+    },
+    {
+      "n": 9,
+      "concept_id": "d089-s009",
+      "scene": "Beside the Sarasvati, Bhrigu reports what he witnessed to a small distinct gathering of sages. Their attention turns toward one serene four-armed Vishnu; a quiet lotus motif conveys devotion and liberation. Show one Vishnu body only.",
+      "matte": {
+        "file": "artifacts/d089/s009/landscape/candidate-v004.png",
+        "sha256": "6c6aa97dd67d9e63c5e12c5e0dd6778a2d003346bf28b0457eba162be83e275a",
+        "version": "v004",
+        "label": "Landscape candidate v004",
+        "displayLabel": "Landscape candidate v004",
+        "dimensions_px": "1672x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 89",
+      "candidate_status": "Independent exact-checksum review passed this candidate; it remains unapproved pending artwork approval.",
+      "commentarySource": "content/sources/d089/facebook-commentary.json#captions.9",
+      "commentary": "Sages at Saraswati river learnt about this incident through Bhrigu and concluded that Krishna is the only GOD to have sattvic virtue the most. The sages since then were completely devoted to Bhagwan and reached Moksham.",
+      "reference": {
+        "file": "intake/D089/nostanza-08.jpg",
+        "sha256": "d40de377194e458844db1fc8b84d9992db8426a4b4e1b8d240680b4a8861a284",
+        "version": "source",
+        "label": "Original reference",
+        "displayLabel": "Original reference"
+      },
+      "producer_review": {
+        "file": "art/reviews/d089-s009-landscape-v004-producer-v001.json",
+        "sha256": "9aafb95701f78f401a1a705eaf43683dedf93d5f94d7da3a57c8a25e1f2ae144",
+        "outcome": "needs-fix",
+        "reviewer_role": "producer; not independent"
+      },
+      "independent_review": {
+        "file": "art/reviews/d089-independent-review-d-v001.md",
+        "sha256": "d69f860dea8b14932ffe22213204fa571d6f3607c2655e8ac48f4ebf0480fcac",
+        "outcome": "pass",
+        "inspected_at": "2026-12-06T21:38:44Z"
+      }
+    },
+    {
+      "n": 10,
+      "concept_id": "d089-s010",
+      "scene": "Youthful Vraja Krishna plays his flute in a quiet pasture beside the Yamuna as a few gopis listen at a respectful distance, expressing the closing praise of the Lord who is the gopis’ fortune. Preserve deep matte indigo-blue skin, yellow dhoti, muted red-orange shawl, low gold band with one upright peacock feather; forehead bare or only a small traditional U-shaped namam/tilak.",
+      "matte": {
+        "file": "artifacts/d089/s010/landscape/candidate-v005.png",
+        "sha256": "d91be17128922c014a7eda198d2afbc34aa79f14506494ffb361beebab05326c",
+        "version": "v005",
+        "label": "Landscape candidate v005",
+        "displayLabel": "Landscape candidate v005",
+        "dimensions_px": "1671x941"
+      },
+      "alternates": [],
+      "chapter_label": "Dasakam 89",
+      "candidate_status": "Independent exact-checksum review passed this candidate; it remains unapproved pending artwork approval.",
+      "commentarySource": "content/sources/d089/facebook-commentary.json#captions.10",
+      "commentary": "Bhattathiri worshipped the Sattva form of Lord, which never had the quality of downfall from its total sattvic nature. When this universe was formed, the vedas and upanishads glorified Bhagwan. HE is the only God who is in Sat-Chit-ananda form, Advaitha form and Paramatma. Bhattathiri offered worship to Bhagwan, who is the fortune of Gopikas, to protect him from all sorrows.",
+      "reference": {
+        "file": "intake/D089/nostanza-09.jpg",
+        "sha256": "1f67001ad42ce79efeb1c1d581735573e2ccbb917cc0db8048f98ff52b668515",
+        "version": "source",
+        "label": "Original reference",
+        "displayLabel": "Original reference"
+      },
+      "producer_review": {
+        "file": "art/reviews/d089-s010-landscape-v005-producer-v001.json",
+        "sha256": "7406463676d3bf89b7691c2a8b7457d1164ddd86221ec2419722f2b38fd56412",
+        "outcome": "pass",
+        "reviewer_role": "producer; not independent"
+      },
+      "independent_review": {
+        "file": "art/reviews/d089-independent-review-c-v001.md",
+        "sha256": "875a1c4936ae695d1eda0df2664eb16a280530a63dbc50a88ba5cac8d84ee8d8",
+        "outcome": "pass",
+        "inspected_at": "2026-12-06T17:21:54Z"
+      }
+    }
+  ],
+  "candidate_status": "art/batches/d089-candidate-status-v003.json",
+  "batch_version": "v003",
+  "review_request_id": "d089-independent-review-v003"
+}

@@ -2,23 +2,27 @@
   "schema_version": 1,
   "daskam_id": 88,
   "status": "source-transcribed-needs-editorial-review",
-  "retrieved_at": "2026-11-27",
+  "retrieved_at": "2026-12-06",
   "sources": [
     {
       "role": "sanskrit",
       "publisher": "Stotra Nidhi",
       "url": "https://stotranidhi.com/hi/narayaneeyam-dasakam-88-in-sanskrit/",
-      "raw": "artifacts/d088/source-captures/stotranidhi-sanskrit.html",
-      "sha256": "d138521cc43b47775b6cf3597c0c15f48eaa8a0021cef925c5782a22d69367f1",
-      "retrieval_note": "12 numbered Devanagari stanzas transcribed stanza by stanza from the page paragraphs; publisher spelling and line-break hyphenation retained."
+      "raw": "artifacts/d088/source-captures-v002/stotranidhi-sanskrit.html",
+      "sha256": "54d57ad352bfda2792d49dcc66f12b6e981dc2b634c887ca9f28dbc97ed55b7d",
+      "capture": "content/sources/d088/canonical-sanskrit.txt",
+      "capture_sha256": "fea55cdbe5bae2361b9e075c266b521dec6f8e70098e685750d56f8492f7006d",
+      "retrieval_note": "Re-retrieved the Stotra Nidhi HTML because the earlier ignored capture was absent from this isolated worktree. All 12 numbered stanza blocks match existing D088 Sanskrit after whitespace normalization; sourced text was not changed."
     },
     {
       "role": "romanization",
       "publisher": "Stotra Nidhi",
       "url": "https://stotranidhi.com/en/narayaneeyam-dasakam-88-in-english/",
-      "raw": "artifacts/d088/source-captures/stotranidhi-romanization.html",
-      "sha256": "f6772b3c3081651eef9770b7235c0e64bd119ac3e50e187a32714567445144b5",
-      "retrieval_note": "12 numbered IAST stanzas transcribed from the parallel publisher page."
+      "raw": "artifacts/d088/source-captures-v002/stotranidhi-romanization.html",
+      "sha256": "d097a27145c43c6684f2c42b8af312711698d1ff094a5191fde07e386d4874cf",
+      "capture": "content/sources/d088/canonical-iast.txt",
+      "capture_sha256": "4b3961a90b944c8c6f31db3d713e10d025af4ad35604f961c5fd08b8174af464",
+      "retrieval_note": "Re-retrieved the Stotra Nidhi HTML because the earlier ignored capture was absent from this isolated worktree. All 12 numbered IAST stanza blocks match existing D088 IAST after whitespace normalization; sourced text was not changed."
     },
     {
       "role": "translation",
@@ -33,5 +37,5 @@
     }
   ],
   "intake_manifest": "content/sources/d088/reference-map.json",
-  "note": "Prepared for painting production: canonical text, caption commentary and reference mapping only. No art plan, candidate, review or approval exists yet. Editorial review remains pending."
+  "note": "Canonical text, caption commentary and reference mapping are retained separately from the art plan and unapproved candidates. Editorial review remains pending; no art approval has been recorded."
 }
