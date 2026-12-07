@@ -494,8 +494,8 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// origin/main baseline through D087 has 272 historical selections; D086 adds three captain-accepted residuals; D089 adds six captain-accepted skin/forehead residuals; D088 adds eight captain-accepted residuals; D091 adds three captain-accepted skin/forehead residuals; D090 adds six captain-accepted skin residuals and one captain-accepted plan-binding-gap residual (S011); D092 adds six captain-accepted skin residuals.
-const expectedHistorical=305;
+// origin/main baseline through D087 has 272 historical selections; D086 adds three captain-accepted residuals; D089 adds six captain-accepted skin/forehead residuals; D088 adds eight captain-accepted residuals; D091 adds three captain-accepted skin/forehead residuals; D090 adds six captain-accepted skin residuals and one captain-accepted plan-binding-gap residual (S011); D092 adds seven captain-accepted skin residuals (S010 passed review C but is disclosed above the ~140 R-B limit).
+const expectedHistorical=306;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
 const d11=data.chapters.find(c=>c.id===11);
@@ -1081,8 +1081,8 @@ for(const row of full92.rows){
  assert.equal(row.images.find(i=>i.role==='reference').displayLabel,'Original reference');
  const independent=visualReviews92.reviews.find(r=>r.chapter===92&&r.sloka===row.n&&r.role==='matte'&&r.file===selected.matte.file&&r.version===selected.matte.version&&r.sha256===selected.matte.sha256);assert.ok(independent,`missing exact independent D092 review S${row.n}`);
  assert.equal(independent.outcome,selected.independent_review.outcome);assert.equal(independent.contracts.find(c=>c.path==='art/plans/d092.json')?.sha256,selected92.plan_sha256);
- const residual=[1,3,4,6,7,9].includes(row.n);assert.equal(matte.inspectionStatus,residual?'historical':'inspected');
- if(residual){assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.equal(selected.residual_decision_id,'skin-forehead-standing-rule-20261129');assert.equal(selected.standing_rule_acceptance.file,selected.matte.file);assert.equal(selected.standing_rule_acceptance.sha256,selected.matte.sha256);assert.equal(selected.standing_rule_acceptance.plan_sha256,selected92.plan_sha256);assert.equal(independent.outcome,'needs-fix');assert.ok(independent.findings.length);}
+ const residual=[1,3,4,6,7,9,10].includes(row.n);assert.equal(matte.inspectionStatus,residual?'historical':'inspected');
+ if(residual){assert.ok(matte.inspectionLabel.toLowerCase().includes('captain-accepted residual'));assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));assert.equal(selected.residual_decision_id,'skin-forehead-standing-rule-20261129');assert.equal(selected.standing_rule_acceptance.file,selected.matte.file);assert.equal(selected.standing_rule_acceptance.sha256,selected.matte.sha256);assert.equal(selected.standing_rule_acceptance.plan_sha256,selected92.plan_sha256);if(row.n===10){assert.equal(independent.outcome,'pass');assert.deepEqual(independent.findings,[]);}else{assert.equal(independent.outcome,'needs-fix');assert.ok(independent.findings.length);}}
  else{assert.equal(independent.outcome,'pass');assert.deepEqual(independent.findings,[]);assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
  assert.equal(row.candidateStatus,selected.candidate_status);
 }
@@ -2869,6 +2869,7 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   [6, "artifacts/d092/s006/landscape/candidate-v004.png", "v004", "7fda12356a6ac72491788651d0b2e5ff2994175e6b39e9fbd2ff1a33ca540c32", "skin-forehead-standing-rule-20261129", "Bhattathiri skin-only patch at (455,230), 20x20, has median R-B 162, exceeds the cap, and his face and the other worshippers' exposed skin visibly read orange-copper"],
   [7, "artifacts/d092/s007/landscape/candidate-v004.png", "v004", "4e45317c5448e08d9d66847e6c118babda171d1108f9d7ab73405cb530b150a5", "skin-forehead-standing-rule-20261129", "The small standing Bhattathiri at approximately x=390-500, y=255-520 has a skin-only patch at (430,285), 12x12, with median R-B 152.5, exceeds the cap and visibly reads orange-copper"],
   [9, "artifacts/d092/s009/landscape/candidate-v003.png", "v003", "a57cb503a261df0ce207f91a3906f67d554e9db1faa2b015c03c7252fc12c56e", "skin-forehead-standing-rule-20261129", "Bhattathiri skin-only patch at (795,150), 20x20, has median R-B 170, well above the cap, and his face and torso visibly read orange-copper"],
+  [10, "artifacts/d092/s010/landscape/candidate-v003.png", "v003", "c0d59ef42b92215b69e51bc641b68c953ac8f56b16d66da8363177b49f60c069", "skin-forehead-standing-rule-20261129", "Bhattathiri's skin measures R-B 143, above the amendment's ~140 limit, reading slightly copper"],
  ];
  const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d092-residual-'));
  try{

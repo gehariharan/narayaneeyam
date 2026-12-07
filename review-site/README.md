@@ -1127,12 +1127,16 @@ D092 is an unapproved reference-versus-candidate landscape comparison chapter. T
 [comparison batch](../art/batches/d092-comparison-v003.json) pins one candidate per
 canonical stanza against numbered photos 001–010, with exact checksums and residual
 disclosures. The [version inventory](../art/batches/d092-candidate-versions-v003.json)
-retains earlier attempts, while the [visual plan](../art/plans/d092.json) remains frozen.
-Independent exact-checksum review v2 (`art/reviews/d092-independent-review-v2-v001.md`)
-passes S002 and S005, and review C (`art/reviews/d092-independent-review-c-v001.md`)
-passes S008 and S010. S001, S003, S004, S006, S007 and S009 keep orange/copper skin after
-the repair round and are captain-accepted residuals under
-`skin-forehead-standing-rule-20261129`, labelled historical rather than cleared.
+lists the ten selected versions with their checksums, prompts and producer reviews; the
+round-one leads are in `art/batches/d092-candidate-versions-v001.json` and
+`art/batches/d092-candidate-versions-v002.json`. The [visual plan](../art/plans/d092.json)
+remains frozen. Only S002, S005 and S008 are clean passes: independent exact-checksum
+review v2 (`art/reviews/d092-independent-review-v2-v001.md`) passes S002 and S005, and
+review C (`art/reviews/d092-independent-review-c-v001.md`) passes S008. Review C also
+passes S010, but its R-B 143 is above the bound amendment's ~140 limit, so S010 is
+disclosed as a captain-accepted skin residual. S001, S003, S004, S006, S007 and S009 keep
+orange/copper skin after the repair round. All seven residuals are captain-accepted under
+`skin-forehead-standing-rule-20261129` and labelled historical rather than cleared.
 Captions #7 (Vaigai) and #8 (discernment assigned to Kali) differ from the Sanskrit, which
 controls the scenes. Portraits remain paused; publishing does not grant art approval.
 
