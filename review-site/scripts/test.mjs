@@ -494,8 +494,8 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// Current origin/main baseline through D087 includes 263 historical selections; D086 adds three captain-accepted residuals.
-const expectedHistorical=266;
+// Measured origin/main baseline through D087 has 272 historical selections (the prior 263 omitted D087's nine residuals); D086 adds three captain-accepted residuals.
+const expectedHistorical=275;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
 const d11=data.chapters.find(c=>c.id===11);
@@ -1159,7 +1159,7 @@ for(const row of full86.rows){
  if([2,5,11].includes(row.n)){assert.equal(matte.inspectionStatus,'historical');assert.match(matte.inspectionLabel,/Captain-accepted residual per decision skin-forehead-standing-rule-20261129/i);assert.ok(matte.inspectionLabel.toLowerCase().includes('not cleared for final publication'));}
  else{assert.equal(matte.inspectionStatus,'inspected');assert.ok(matte.inspectionLabel.toLowerCase().includes('not art approval'));}
 }
-assert.match(full86.rows[0].candidateStatus,/photo 001.*generic battle/i);assert.match(full86.rows[8].candidateStatus,/photo 009.*Bhishma/i);
+assert.match(full86.rows[0].candidateStatus,/photo 001.*generic chariot battle/i);assert.match(full86.rows[8].candidateStatus,/photo 009.*Bhishma/i);
 assert.equal((await feedback(req({...good,daskam:86,sloka:11}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:86,sloka:12}),env)).status,400);
 console.log('Passed: D086 has eleven caption-mapped, exact-hash reference/candidate pairs with unpadded #N commentary keys, disclosed source mismatches and unapproved landscape selections.');
