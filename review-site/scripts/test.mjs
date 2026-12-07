@@ -494,7 +494,7 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaint
  }}
 const generatedSelected=data.chapters.flatMap(c=>c.rows.flatMap(r=>r.images)).filter(i=>i.role!=='reference');
 assert.equal(generatedSelected.length,expectedGenerated);
-// Measured origin/main baseline through D087 has 272 historical selections (the prior 263 omitted D087's nine residuals); D086 adds three captain-accepted residuals.
+// origin/main baseline through D087 has 272 historical selections; D086 adds three captain-accepted residuals.
 const expectedHistorical=275;
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='historical').length,expectedHistorical);
 assert.equal(generatedSelected.filter(i=>i.inspectionStatus==='inspected').length,expectedGenerated-expectedHistorical);
