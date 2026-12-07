@@ -1016,6 +1016,25 @@ assert.ok(full62.rows[5].images.find(i=>i.role==='matte').inspectionLabel.includ
 assert.equal((await feedback(req({...good,daskam:62,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
 assert.equal((await feedback(req({...good,daskam:62,sloka:11}),env)).status,400);
 
+const full92=data.chapters.find(c=>c.id===92);assert.ok(full92);assert.deepEqual(full92.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
+const content92=JSON.parse(await fs.readFile(new URL('../../content/daskams/d092.json',import.meta.url)));
+const selected92=JSON.parse(await fs.readFile(new URL('../../art/batches/d092-comparison-v002.json',import.meta.url)));
+assert.equal(selected92.rows.length,10);assert.equal(selected92.review_status,'needs-review');assert.ok(full92.reviewNotice.toLowerCase().includes('unapproved'));
+for(const row of full92.rows){
+ const stanza=content92.stanzas.find(s=>s.n===row.n);const selected=selected92.rows.find(r=>r.n===row.n);
+ assert.equal(row.commentarySource,`content/sources/d092/photo-captions.txt#${row.n}`);
+ assert.equal(row.commentary,stanza.commentary_en);
+ assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);
+ for(const role of ['reference','matte'])assert.equal(provenance.find(p=>p.key===row.images.find(i=>i.role===role).key).sourceHash,selected[role].sha256);
+ assert.equal(row.images.find(i=>i.role==='matte').version,selected.matte.version);
+ assert.equal(row.images.find(i=>i.role==='matte').inspectionStatus,'inspected');
+ assert.match(row.images.find(i=>i.role==='matte').inspectionLabel,/not art approval|Captain-accepted residual/i);
+ assert.equal(row.candidateStatus,selected.candidate_status);
+}
+assert.equal((await feedback(req({...good,daskam:92,sloka:10}),env)).status,201);assert.equal(JSON.parse(written.args[8]).length,1);
+assert.equal((await feedback(req({...good,daskam:92,sloka:11}),env)).status,400);
+console.log('Passed: D092 has ten unpadded caption-mapped, exact-hash reference/candidate comparisons with unapproved landscapes, disclosed candidate status and stanza-bounded feedback.');
+
 const full83=data.chapters.find(c=>c.id===83);assert.ok(full83);assert.deepEqual(full83.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10]);
 const content83=JSON.parse(await fs.readFile(new URL('../../content/daskams/d083.json',import.meta.url)));
 const selected83=JSON.parse(await fs.readFile(new URL('../../art/batches/d083-comparison-v003.json',import.meta.url)));
