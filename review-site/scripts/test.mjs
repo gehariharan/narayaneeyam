@@ -2689,3 +2689,30 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
+
+// Exact-checksum D091 captain-accepted residual labels are registered before the chapter selection lands.
+{
+ const residuals=[
+  [1, "artifacts/d091/s001/landscape/candidate-v006.png", "v006", "0117fec5bf796672864d1860875bd65b99143751fa898709cf400257e15c647f", "skin-forehead-standing-rule-20261129", "Bhattathiri skin-only patch at (330,300), 36x36, has median R-B 151, exceeds the cap and visibly reads orange/copper rather than warm brown"],
+  [4, "artifacts/d091/s004/landscape/candidate-v005.png", "v005", "ea58e7517523ed91f46b5ea45c222cae94847e0ea84ad53b4911f5142b436065", "skin-forehead-standing-rule-20261129", "Three other devotees have undisclosed horizontal white forehead ash marks: the bun-haired devotee behind Bhattathiri at approximately x=245-290, y=270-295; the speaking bearded elder at approximately x=1090-1135, y=275-300; and the far-right devotee at approximately x=1450-1495, y=355-385"],
+  [9, "artifacts/d091/s009/landscape/candidate-v003.png", "v003", "f05b80e6ffc82f0a0831db63b021f7f54be81f3dbbfd470b1adc954abb8ef405", "skin-forehead-standing-rule-20261129", "The elderly siddha-yogi at approximately x=210-255, y=350-385 and the white-haired seated sage at approximately x=1400-1450, y=435-470 have undisclosed horizontal white forehead stripes"],
+ ];
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d091-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  for(const [sloka,file,version,sha256,decision_id,flaw] of residuals){
+   const fixture={daskam_id:91,plan_sha256:"0b88fde72df85fcb24fedab9662b67256605d5c5f520e722ce5b21dea1cce918",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 91/${sloka}/matte/${version}`));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
