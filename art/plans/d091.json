@@ -1,0 +1,533 @@
+{
+  "schema_version": 1,
+  "daskam_id": 91,
+  "slug": "d091",
+  "chapter_label": "Dasakam 91",
+  "review_status": "needs-review",
+  "series_bible_ref": "art/bible/series-amendment-v001.json",
+  "character_bible_bindings": {
+    "krishna-vrindavan-youth": "art/bible/characters/krishna-vrindavan-youth/character-v002.json"
+  },
+  "character_bible_refs": [
+    "art/bible/characters/bhattathiri/character.json",
+    "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+    "art/bible/characters/sages/character.json"
+  ],
+  "continuity": {
+    "anchor_character": "bhattathiri",
+    "recurring_characters": [
+      "Bhattathiri",
+      "Krishna as the youthful Vraja cowherd"
+    ],
+    "locations": [
+      "quiet Vraja shrine and forest path",
+      "village courtyard",
+      "devotional gathering under a tree",
+      "elemental landscape",
+      "night meditation space",
+      "simple Kerala hermitage"
+    ],
+    "narrative_arc": "A ten-stanza devotional progression: worship at Krishna’s feet dispels fear; offer all action and thought; steady the mind through devotion; seek devotional company and ecstatic worship; recognize the Lord through the whole world; remain equanimous; practice love, friendship and compassion or shrine worship; seek refuge from Maya at the Lord’s feet; and learn from a teacher toward knowledge, devotion and relief from illness.",
+    "rendering_references": [
+      "artifacts/d001/s004/landscape/master.png",
+      "artifacts/d001/s008/landscape/master.png"
+    ],
+    "palette_arc": "Full-bleed matte South Indian temple mural with dark drawn contours, broad opaque mineral fields, warm cream, ochre, maroon and muted foliage. Human skin reads as warm brown and is measured only on skin patches; young Krishna is deep indigo-blue with blue-minus-red at least 40. No gloss, metallic gold, outer border, cinematic rays or shafts.",
+    "reference_mapping": "Each numbered Facebook group photo 001.jpg through 010.jpg has its own caption key #1 through #10 and maps to the corresponding canonical Stotra Nidhi stanza. There are no gaps, second pictures, or nostanza pictures. The stanza rows record every thematic fit or mismatch. Photo 003, 006, 007, 008, 009 and 010 need substantial re-composition to follow Sanskrit; all images remain context-only.",
+    "generation_reference_policy": "Each native ImageGen call has exactly five ordered references: the captain-selected warm-brown D049 S009 v009 anchor first; the stanza-specific Facebook group picture second; the selected Bhattathiri identity sheet third; and both primary youthful Krishna identity references (D066 S002 v004 and S010 v004) fourth and fifth. Bind D001 S004 and S008 as textual matte rendering references through the series bible; they are not attached because the five-image cap is full. The five attached paths are the actual call arguments."
+  },
+  "stanzas": [
+    {
+      "n": 1,
+      "concept_id": "d091-s001",
+      "characters": [
+        "bhattathiri",
+        "krishna-vrindavan-youth"
+      ],
+      "reference_paths": [
+        "artifacts/d049/s009/landscape/candidate-v009.png",
+        "intake/D091/001.jpg",
+        "artifacts/characters/bhattathiri/character-sheet-candidate-v002.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered reference 1 is the captain-selected warm-brown skin anchor; reference 2 is the stanza-specific Facebook group picture captioned #1; reference 3 anchors Bhattathiri; references 4 and 5 anchor youthful Krishna identity. The project D001 S004 and S008 rendering references inform the prompt text but are not attached due the five-image cap. Follow canonical Sanskrit and all shared contracts; ignore incidental source-photo composition, style, text, costume and forehead marks. The supplied image shows a woman worshipping Krishna’s feet and aligns with the core feet-devotion image. It does not show the stanza’s fear or steady path; use it for the central worship relationship only.",
+      "caption_anchor": "intake/D091/photo-captions.txt#1",
+      "caption_text_sha256": "b81b7a180d255d3b779d8af3c4f97273d7e06aeb54adac84f0af1d2e7653d5ef",
+      "canonical_alignment": "Sanskrit ties fearlessness to worshipping Krishna’s feet and says the devoted person does not stumble even on a delusive path.",
+      "reference_assessment": "The supplied image shows a woman worshipping Krishna’s feet and aligns with the core feet-devotion image. It does not show the stanza’s fear or steady path; use it for the central worship relationship only.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Bhattathiri worships the bare lotus feet of youthful Krishna at a quiet Vraja shrine. A winding forest path with a few softly suggested false turns passes behind them; Bhattathiri walks steadily with eyes gently closed while holding prayer beads, never stumbling. The image expresses safety from fear through steady worship, not a literal dangerous sprint. Krishna is calm, with both feet and Bhattathiri’s visible hands anatomically clear.",
+          "Use one continuous, native 16:9 landscape composition. Keep faces, hands, feet and important objects large enough to inspect; show complete attached ordinary anatomy wherever visible. Krishna is youthful Vraja Krishna under the bound v002 contract: deep indigo-blue skin, yellow dhoti, muted red-orange shawl, one simple low gold band with one upright peacock feather, bare forehead or small traditional U-shaped namam only. Bhattathiri is an older clean-shaven scholar with small dark tuft, horizontal sacred ash and central mark, cream Kerala dhoti, sacred thread, restrained beads and warm-brown skin.",
+          "Follow the Sanskrit over any caption/image mismatch. Full-bleed traditional matte mural, dark contours and broad opaque mineral pigments; no readable text, caption, signature, logo, watermark, photographic skin, glossy rendering, metallic gold, silk sheen, outer border, light beams, rays or shafts. Measure skin on skin-only patches; warm human skin must read brown (aim R-B 110–130; above approximately 140 is a defect), young Krishna must be deep indigo-blue with B-R at least 40."
+        ],
+        "composition": "Bhattathiri worships the bare lotus feet of youthful Krishna at a quiet Vraja shrine. A winding forest path with a few softly suggested false turns passes behind them; Bhattathiri walks steadily with eyes gently closed while holding prayer beads, never stumbling. The image expresses safety from fear through steady worship, not a literal dangerous sprint. Krishna is calm, with both feet and Bhattathiri’s visible hands anatomically clear. Recompose the scene with shallow decorative space, a clear focal point and safe margins; do not crop or extend any reference image.",
+        "tone": "Devotional, composed, legible, and emotionally distinct within a coherent temple-mural series.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark, border, glossy shading, metallic reflection, cinematic beams, rays or shafts.",
+          "No extra or missing limbs or digits, malformed connected anatomy, duplicate or fused figures, detached props, or unreadable faces.",
+          "No other Krishna forehead mark beyond a bare forehead or a small traditional U-shaped namam/tilak.",
+          "No image-specific props or scene content copied from the reference unless canonical Sanskrit supports it."
+        ]
+      },
+      "alt": "A steady surrender on a path.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 landscape. Preserve this stanza scene and all character contracts; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 2,
+      "concept_id": "d091-s002",
+      "characters": [
+        "bhattathiri",
+        "krishna-vrindavan-youth"
+      ],
+      "reference_paths": [
+        "artifacts/d049/s009/landscape/candidate-v009.png",
+        "intake/D091/002.jpg",
+        "artifacts/characters/bhattathiri/character-sheet-candidate-v002.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered reference 1 is the captain-selected warm-brown skin anchor; reference 2 is the stanza-specific Facebook group picture captioned #2; reference 3 anchors Bhattathiri; references 4 and 5 anchor youthful Krishna identity. The project D001 S004 and S008 rendering references inform the prompt text but are not attached due the five-image cap. Follow canonical Sanskrit and all shared contracts; ignore incidental source-photo composition, style, text, costume and forehead marks. The supplied picture shows a person immersed in water before a radiant Krishna; it supports devotion and surrender but not the stanza’s full offering of body, speech, mind, senses and vital energy. Recompose as a quiet daily-life offering.",
+      "caption_anchor": "intake/D091/photo-captions.txt#2",
+      "caption_text_sha256": "45572a1e4f338b12926844d80cf5ab6600ad78a25f9f5a60468cf63e241bf9ea",
+      "canonical_alignment": "The Sanskrit names body, speech, mind, actions, senses and vital energy, then contrasts devotional surrender with indifference to the Lord’s feet. Do not depict birth status as visual worth.",
+      "reference_assessment": "The supplied picture shows a person immersed in water before a radiant Krishna; it supports devotion and surrender but not the stanza’s full offering of body, speech, mind, senses and vital energy. Recompose as a quiet daily-life offering.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Bhattathiri offers his day’s work, words and thought at Krishna’s feet in a modest village courtyard. His hands are joined and a small work basket rests nearby; Krishna receives the offering with a calm open palm. Keep two anonymous people in the distance on an ordinary path, without caste markers or a hierarchy tableau.",
+          "Use one continuous, native 16:9 landscape composition. Keep faces, hands, feet and important objects large enough to inspect; show complete attached ordinary anatomy wherever visible. Krishna is youthful Vraja Krishna under the bound v002 contract: deep indigo-blue skin, yellow dhoti, muted red-orange shawl, one simple low gold band with one upright peacock feather, bare forehead or small traditional U-shaped namam only. Bhattathiri is an older clean-shaven scholar with small dark tuft, horizontal sacred ash and central mark, cream Kerala dhoti, sacred thread, restrained beads and warm-brown skin.",
+          "Follow the Sanskrit over any caption/image mismatch. Full-bleed traditional matte mural, dark contours and broad opaque mineral pigments; no readable text, caption, signature, logo, watermark, photographic skin, glossy rendering, metallic gold, silk sheen, outer border, light beams, rays or shafts. Measure skin on skin-only patches; warm human skin must read brown (aim R-B 110–130; above approximately 140 is a defect), young Krishna must be deep indigo-blue with B-R at least 40."
+        ],
+        "composition": "Bhattathiri offers his day’s work, words and thought at Krishna’s feet in a modest village courtyard. His hands are joined and a small work basket rests nearby; Krishna receives the offering with a calm open palm. Keep two anonymous people in the distance on an ordinary path, without caste markers or a hierarchy tableau. Recompose the scene with shallow decorative space, a clear focal point and safe margins; do not crop or extend any reference image.",
+        "tone": "Devotional, composed, legible, and emotionally distinct within a coherent temple-mural series.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark, border, glossy shading, metallic reflection, cinematic beams, rays or shafts.",
+          "No extra or missing limbs or digits, malformed connected anatomy, duplicate or fused figures, detached props, or unreadable faces.",
+          "No other Krishna forehead mark beyond a bare forehead or a small traditional U-shaped namam/tilak.",
+          "No image-specific props or scene content copied from the reference unless canonical Sanskrit supports it."
+        ]
+      },
+      "alt": "Offering body, speech and mind.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 landscape. Preserve this stanza scene and all character contracts; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 3,
+      "concept_id": "d091-s003",
+      "characters": [
+        "bhattathiri",
+        "krishna-vrindavan-youth"
+      ],
+      "reference_paths": [
+        "artifacts/d049/s009/landscape/candidate-v009.png",
+        "intake/D091/003.jpg",
+        "artifacts/characters/bhattathiri/character-sheet-candidate-v002.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered reference 1 is the captain-selected warm-brown skin anchor; reference 2 is the stanza-specific Facebook group picture captioned #3; reference 3 anchors Bhattathiri; references 4 and 5 anchor youthful Krishna identity. The project D001 S004 and S008 rendering references inform the prompt text but are not attached due the five-image cap. Follow canonical Sanskrit and all shared contracts; ignore incidental source-photo composition, style, text, costume and forehead marks. The supplied picture has a radiant flute-playing Krishna above a meditating figure in a cosmic cloudscape. It suggests meditation but not the stanza’s fear of duality or the mind’s vulnerability to Maya. The rays, clouds and ornate effects are not style guidance.",
+      "caption_anchor": "intake/D091/photo-captions.txt#3",
+      "caption_text_sha256": "060fb3407362a9f51d88893e8bfef4b0e3b5bdac7e0378187eea143396f90baf",
+      "canonical_alignment": "The Sanskrit links fear to a mind-imagined second and asks for freedom from fear through continuous great devotion to the Lord.",
+      "reference_assessment": "The supplied picture has a radiant flute-playing Krishna above a meditating figure in a cosmic cloudscape. It suggests meditation but not the stanza’s fear of duality or the mind’s vulnerability to Maya. The rays, clouds and ornate effects are not style guidance.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Bhattathiri sits in concentrated prayer before youthful Krishna. Between the devotee and the distant landscape, two simple, balanced mural forms appear in a shallow reflective pool, then resolve into one calm shared horizon; use no literal second Krishna or person. A muted dark veil at the pool edge suggests Maya’s disruption while Bhattathiri keeps attention on Krishna.",
+          "Use one continuous, native 16:9 landscape composition. Keep faces, hands, feet and important objects large enough to inspect; show complete attached ordinary anatomy wherever visible. Krishna is youthful Vraja Krishna under the bound v002 contract: deep indigo-blue skin, yellow dhoti, muted red-orange shawl, one simple low gold band with one upright peacock feather, bare forehead or small traditional U-shaped namam only. Bhattathiri is an older clean-shaven scholar with small dark tuft, horizontal sacred ash and central mark, cream Kerala dhoti, sacred thread, restrained beads and warm-brown skin.",
+          "Follow the Sanskrit over any caption/image mismatch. Full-bleed traditional matte mural, dark contours and broad opaque mineral pigments; no readable text, caption, signature, logo, watermark, photographic skin, glossy rendering, metallic gold, silk sheen, outer border, light beams, rays or shafts. Measure skin on skin-only patches; warm human skin must read brown (aim R-B 110–130; above approximately 140 is a defect), young Krishna must be deep indigo-blue with B-R at least 40."
+        ],
+        "composition": "Bhattathiri sits in concentrated prayer before youthful Krishna. Between the devotee and the distant landscape, two simple, balanced mural forms appear in a shallow reflective pool, then resolve into one calm shared horizon; use no literal second Krishna or person. A muted dark veil at the pool edge suggests Maya’s disruption while Bhattathiri keeps attention on Krishna. Recompose the scene with shallow decorative space, a clear focal point and safe margins; do not crop or extend any reference image.",
+        "tone": "Devotional, composed, legible, and emotionally distinct within a coherent temple-mural series.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark, border, glossy shading, metallic reflection, cinematic beams, rays or shafts.",
+          "No extra or missing limbs or digits, malformed connected anatomy, duplicate or fused figures, detached props, or unreadable faces.",
+          "No other Krishna forehead mark beyond a bare forehead or a small traditional U-shaped namam/tilak.",
+          "No image-specific props or scene content copied from the reference unless canonical Sanskrit supports it."
+        ]
+      },
+      "alt": "Devotion steadies the mind.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 landscape. Preserve this stanza scene and all character contracts; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 4,
+      "concept_id": "d091-s004",
+      "characters": [
+        "bhattathiri",
+        "krishna-vrindavan-youth"
+      ],
+      "reference_paths": [
+        "artifacts/d049/s009/landscape/candidate-v009.png",
+        "intake/D091/004.jpg",
+        "artifacts/characters/bhattathiri/character-sheet-candidate-v002.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered reference 1 is the captain-selected warm-brown skin anchor; reference 2 is the stanza-specific Facebook group picture captioned #4; reference 3 anchors Bhattathiri; references 4 and 5 anchor youthful Krishna identity. The project D001 S004 and S008 rendering references inform the prompt text but are not attached due the five-image cap. Follow canonical Sanskrit and all shared contracts; ignore incidental source-photo composition, style, text, costume and forehead marks. The supplied picture shows Krishna surrounded by devotees in a temple-town setting. It supports devotional company broadly; the planned listening exchange is more specific to the Sanskrit. Its glossy gold and palace-like treatment are not style guidance.",
+      "caption_anchor": "intake/D091/photo-captions.txt#4",
+      "caption_text_sha256": "9d366c2f88b6904c8de6c20d68a2cdda58b9bc23547acc232950cd282a5ec337",
+      "canonical_alignment": "The Sanskrit says devotion arises and grows through company of those attached to the Lord’s feet, with firm devotion growing from hearing the Lord’s greatness from them.",
+      "reference_assessment": "The supplied picture shows Krishna surrounded by devotees in a temple-town setting. It supports devotional company broadly; the planned listening exchange is more specific to the Sanskrit. Its glossy gold and palace-like treatment are not style guidance.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Bhattathiri sits among a few distinct ordinary devotees beneath a broad tree, listening as one elder devotee speaks of Krishna’s qualities. A small Krishna shrine image sits in the open courtyard behind them. Show attentive faces and a calm shared gathering; avoid a crowd or royal presentation.",
+          "Use one continuous, native 16:9 landscape composition. Keep faces, hands, feet and important objects large enough to inspect; show complete attached ordinary anatomy wherever visible. Krishna is youthful Vraja Krishna under the bound v002 contract: deep indigo-blue skin, yellow dhoti, muted red-orange shawl, one simple low gold band with one upright peacock feather, bare forehead or small traditional U-shaped namam only. Bhattathiri is an older clean-shaven scholar with small dark tuft, horizontal sacred ash and central mark, cream Kerala dhoti, sacred thread, restrained beads and warm-brown skin.",
+          "Follow the Sanskrit over any caption/image mismatch. Full-bleed traditional matte mural, dark contours and broad opaque mineral pigments; no readable text, caption, signature, logo, watermark, photographic skin, glossy rendering, metallic gold, silk sheen, outer border, light beams, rays or shafts. Measure skin on skin-only patches; warm human skin must read brown (aim R-B 110–130; above approximately 140 is a defect), young Krishna must be deep indigo-blue with B-R at least 40."
+        ],
+        "composition": "Bhattathiri sits among a few distinct ordinary devotees beneath a broad tree, listening as one elder devotee speaks of Krishna’s qualities. A small Krishna shrine image sits in the open courtyard behind them. Show attentive faces and a calm shared gathering; avoid a crowd or royal presentation. Recompose the scene with shallow decorative space, a clear focal point and safe margins; do not crop or extend any reference image.",
+        "tone": "Devotional, composed, legible, and emotionally distinct within a coherent temple-mural series.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark, border, glossy shading, metallic reflection, cinematic beams, rays or shafts.",
+          "No extra or missing limbs or digits, malformed connected anatomy, duplicate or fused figures, detached props, or unreadable faces.",
+          "No other Krishna forehead mark beyond a bare forehead or a small traditional U-shaped namam/tilak.",
+          "No image-specific props or scene content copied from the reference unless canonical Sanskrit supports it."
+        ]
+      },
+      "alt": "Devotional company deepens bhakti.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 landscape. Preserve this stanza scene and all character contracts; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 5,
+      "concept_id": "d091-s005",
+      "characters": [
+        "bhattathiri",
+        "krishna-vrindavan-youth"
+      ],
+      "reference_paths": [
+        "artifacts/d049/s009/landscape/candidate-v009.png",
+        "intake/D091/005.jpg",
+        "artifacts/characters/bhattathiri/character-sheet-candidate-v002.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered reference 1 is the captain-selected warm-brown skin anchor; reference 2 is the stanza-specific Facebook group picture captioned #5; reference 3 anchors Bhattathiri; references 4 and 5 anchor youthful Krishna identity. The project D001 S004 and S008 rendering references inform the prompt text but are not attached due the five-image cap. Follow canonical Sanskrit and all shared contracts; ignore incidental source-photo composition, style, text, costume and forehead marks. The supplied image shows Krishna amid singing and dancing villagers, a close thematic match. Recompose as matte temple mural and keep the dance legible rather than copying the crowded reference.",
+      "caption_anchor": "intake/D091/photo-captions.txt#5",
+      "caption_text_sha256": "8b4a44e5b21fb61fa830a8a287aef148242c48d8541592d2782d8fae49259f65",
+      "canonical_alignment": "The Sanskrit describes singing the Lord’s deeds and names, smiling, weeping, calling out and dancing in ecstatic devotion.",
+      "reference_assessment": "The supplied image shows Krishna amid singing and dancing villagers, a close thematic match. Recompose as matte temple mural and keep the dance legible rather than copying the crowded reference.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Bhattathiri sings Krishna’s names and dances with joyful, unselfconscious devotion in a simple village courtyard. Krishna stands nearby playing no instrument, smiling gently; a small group of distinct devotees clap or sing. Show one tear on Bhattathiri’s cheek and exuberant but connected limbs.",
+          "Use one continuous, native 16:9 landscape composition. Keep faces, hands, feet and important objects large enough to inspect; show complete attached ordinary anatomy wherever visible. Krishna is youthful Vraja Krishna under the bound v002 contract: deep indigo-blue skin, yellow dhoti, muted red-orange shawl, one simple low gold band with one upright peacock feather, bare forehead or small traditional U-shaped namam only. Bhattathiri is an older clean-shaven scholar with small dark tuft, horizontal sacred ash and central mark, cream Kerala dhoti, sacred thread, restrained beads and warm-brown skin.",
+          "Follow the Sanskrit over any caption/image mismatch. Full-bleed traditional matte mural, dark contours and broad opaque mineral pigments; no readable text, caption, signature, logo, watermark, photographic skin, glossy rendering, metallic gold, silk sheen, outer border, light beams, rays or shafts. Measure skin on skin-only patches; warm human skin must read brown (aim R-B 110–130; above approximately 140 is a defect), young Krishna must be deep indigo-blue with B-R at least 40."
+        ],
+        "composition": "Bhattathiri sings Krishna’s names and dances with joyful, unselfconscious devotion in a simple village courtyard. Krishna stands nearby playing no instrument, smiling gently; a small group of distinct devotees clap or sing. Show one tear on Bhattathiri’s cheek and exuberant but connected limbs. Recompose the scene with shallow decorative space, a clear focal point and safe margins; do not crop or extend any reference image.",
+        "tone": "Devotional, composed, legible, and emotionally distinct within a coherent temple-mural series.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark, border, glossy shading, metallic reflection, cinematic beams, rays or shafts.",
+          "No extra or missing limbs or digits, malformed connected anatomy, duplicate or fused figures, detached props, or unreadable faces.",
+          "No other Krishna forehead mark beyond a bare forehead or a small traditional U-shaped namam/tilak.",
+          "No image-specific props or scene content copied from the reference unless canonical Sanskrit supports it."
+        ]
+      },
+      "alt": "Ecstatic singing and dance.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 landscape. Preserve this stanza scene and all character contracts; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 6,
+      "concept_id": "d091-s006",
+      "characters": [
+        "bhattathiri",
+        "krishna-vrindavan-youth"
+      ],
+      "reference_paths": [
+        "artifacts/d049/s009/landscape/candidate-v009.png",
+        "intake/D091/006.jpg",
+        "artifacts/characters/bhattathiri/character-sheet-candidate-v002.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered reference 1 is the captain-selected warm-brown skin anchor; reference 2 is the stanza-specific Facebook group picture captioned #6; reference 3 anchors Bhattathiri; references 4 and 5 anchor youthful Krishna identity. The project D001 S004 and S008 rendering references inform the prompt text but are not attached due the five-image cap. Follow canonical Sanskrit and all shared contracts; ignore incidental source-photo composition, style, text, costume and forehead marks. The supplied image is a five-panel elemental tableau. It maps to the five elements, but omits birds, fish, animals, people, friends and enemies. Use it only as elemental context and make one continuous scene.",
+      "caption_anchor": "intake/D091/photo-captions.txt#6",
+      "caption_text_sha256": "f4c3a19f0c88eca10d7215d6102db6d7e7dc7d6be9915dd33f2401926346ba1f",
+      "canonical_alignment": "The Sanskrit names elements, birds, fish, animals, humans, friends and enemies as forms of the Lord, then links service to firm devotion, dispassion and knowledge.",
+      "reference_assessment": "The supplied image is a five-panel elemental tableau. It maps to the five elements, but omits birds, fish, animals, people, friends and enemies. Use it only as elemental context and make one continuous scene.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Bhattathiri stands in a quiet landscape where earth, water, wind, fire and open sky are naturally present, with a bird, a fish in a clear stream, a deer and two ordinary people—one friend greeting him and another turning away. A single youthful Krishna is seated calmly at the center as the devotional focus; no duplicated deity forms.",
+          "Use one continuous, native 16:9 landscape composition. Keep faces, hands, feet and important objects large enough to inspect; show complete attached ordinary anatomy wherever visible. Krishna is youthful Vraja Krishna under the bound v002 contract: deep indigo-blue skin, yellow dhoti, muted red-orange shawl, one simple low gold band with one upright peacock feather, bare forehead or small traditional U-shaped namam only. Bhattathiri is an older clean-shaven scholar with small dark tuft, horizontal sacred ash and central mark, cream Kerala dhoti, sacred thread, restrained beads and warm-brown skin.",
+          "Follow the Sanskrit over any caption/image mismatch. Full-bleed traditional matte mural, dark contours and broad opaque mineral pigments; no readable text, caption, signature, logo, watermark, photographic skin, glossy rendering, metallic gold, silk sheen, outer border, light beams, rays or shafts. Measure skin on skin-only patches; warm human skin must read brown (aim R-B 110–130; above approximately 140 is a defect), young Krishna must be deep indigo-blue with B-R at least 40."
+        ],
+        "composition": "Bhattathiri stands in a quiet landscape where earth, water, wind, fire and open sky are naturally present, with a bird, a fish in a clear stream, a deer and two ordinary people—one friend greeting him and another turning away. A single youthful Krishna is seated calmly at the center as the devotional focus; no duplicated deity forms. Recompose the scene with shallow decorative space, a clear focal point and safe margins; do not crop or extend any reference image.",
+        "tone": "Devotional, composed, legible, and emotionally distinct within a coherent temple-mural series.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark, border, glossy shading, metallic reflection, cinematic beams, rays or shafts.",
+          "No extra or missing limbs or digits, malformed connected anatomy, duplicate or fused figures, detached props, or unreadable faces.",
+          "No other Krishna forehead mark beyond a bare forehead or a small traditional U-shaped namam/tilak.",
+          "No image-specific props or scene content copied from the reference unless canonical Sanskrit supports it."
+        ]
+      },
+      "alt": "All beings seen as forms of the Lord.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 landscape. Preserve this stanza scene and all character contracts; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 7,
+      "concept_id": "d091-s007",
+      "characters": [
+        "bhattathiri",
+        "krishna-vrindavan-youth"
+      ],
+      "reference_paths": [
+        "artifacts/d049/s009/landscape/candidate-v009.png",
+        "intake/D091/007.jpg",
+        "artifacts/characters/bhattathiri/character-sheet-candidate-v002.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered reference 1 is the captain-selected warm-brown skin anchor; reference 2 is the stanza-specific Facebook group picture captioned #7; reference 3 anchors Bhattathiri; references 4 and 5 anchor youthful Krishna identity. The project D001 S004 and S008 rendering references inform the prompt text but are not attached due the five-image cap. Follow canonical Sanskrit and all shared contracts; ignore incidental source-photo composition, style, text, costume and forehead marks. The supplied picture places Krishna’s radiant face over a modern scholar and science imagery; it broadly suggests contemplation but misses the canonical feet and nail-moon image. Its text, books, boards and rays are not style guidance.",
+      "caption_anchor": "intake/D091/photo-captions.txt#7",
+      "caption_text_sha256": "095381e1edb8584fa3127fc14d3f847c7423e111ccf79cef4f2f6f96c9a84476",
+      "canonical_alignment": "The Sanskrit asks for an unshaken mind, free of delight and distress, cooled by the moonlike light of the Lord’s toenails.",
+      "reference_assessment": "The supplied picture places Krishna’s radiant face over a modern scholar and science imagery; it broadly suggests contemplation but misses the canonical feet and nail-moon image. Its text, books, boards and rays are not style guidance.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Bhattathiri meditates in stillness at the feet of youthful Krishna. Krishna’s feet rest on a low lotus seat; five clear toes on each visible foot, with tiny cool moonlike highlights on the toenails. The soft night landscape and calm face express freedom from thirst, aversion and elation. No beams or rays.",
+          "Use one continuous, native 16:9 landscape composition. Keep faces, hands, feet and important objects large enough to inspect; show complete attached ordinary anatomy wherever visible. Krishna is youthful Vraja Krishna under the bound v002 contract: deep indigo-blue skin, yellow dhoti, muted red-orange shawl, one simple low gold band with one upright peacock feather, bare forehead or small traditional U-shaped namam only. Bhattathiri is an older clean-shaven scholar with small dark tuft, horizontal sacred ash and central mark, cream Kerala dhoti, sacred thread, restrained beads and warm-brown skin.",
+          "Follow the Sanskrit over any caption/image mismatch. Full-bleed traditional matte mural, dark contours and broad opaque mineral pigments; no readable text, caption, signature, logo, watermark, photographic skin, glossy rendering, metallic gold, silk sheen, outer border, light beams, rays or shafts. Measure skin on skin-only patches; warm human skin must read brown (aim R-B 110–130; above approximately 140 is a defect), young Krishna must be deep indigo-blue with B-R at least 40."
+        ],
+        "composition": "Bhattathiri meditates in stillness at the feet of youthful Krishna. Krishna’s feet rest on a low lotus seat; five clear toes on each visible foot, with tiny cool moonlike highlights on the toenails. The soft night landscape and calm face express freedom from thirst, aversion and elation. No beams or rays. Recompose the scene with shallow decorative space, a clear focal point and safe margins; do not crop or extend any reference image.",
+        "tone": "Devotional, composed, legible, and emotionally distinct within a coherent temple-mural series.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark, border, glossy shading, metallic reflection, cinematic beams, rays or shafts.",
+          "No extra or missing limbs or digits, malformed connected anatomy, duplicate or fused figures, detached props, or unreadable faces.",
+          "No other Krishna forehead mark beyond a bare forehead or a small traditional U-shaped namam/tilak.",
+          "No image-specific props or scene content copied from the reference unless canonical Sanskrit supports it."
+        ]
+      },
+      "alt": "Equanimity beneath the coolness of the Lord’s feet.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 landscape. Preserve this stanza scene and all character contracts; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 8,
+      "concept_id": "d091-s008",
+      "characters": [
+        "bhattathiri",
+        "krishna-vrindavan-youth"
+      ],
+      "reference_paths": [
+        "artifacts/d049/s009/landscape/candidate-v009.png",
+        "intake/D091/008.jpg",
+        "artifacts/characters/bhattathiri/character-sheet-candidate-v002.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered reference 1 is the captain-selected warm-brown skin anchor; reference 2 is the stanza-specific Facebook group picture captioned #8; reference 3 anchors Bhattathiri; references 4 and 5 anchor youthful Krishna identity. The project D001 S004 and S008 rendering references inform the prompt text but are not attached due the five-image cap. Follow canonical Sanskrit and all shared contracts; ignore incidental source-photo composition, style, text, costume and forehead marks. The supplied picture is a four-scene collage of different devotional relationships. It touches several caption themes but is not one coherent canonical composition; use it as broad devotional context only and recompose a single scene.",
+      "caption_anchor": "intake/D091/photo-captions.txt#8",
+      "caption_text_sha256": "75991fe4cb693f8913c9020c4c4eb4adf92934e4e134b212603dd4e5ee97e732",
+      "canonical_alignment": "The Sanskrit asks for love toward the Lord, friendship toward devotees, compassion toward the dull-minded, indifference toward enemies, or deep faith in worship of the deity.",
+      "reference_assessment": "The supplied picture is a four-scene collage of different devotional relationships. It touches several caption themes but is not one coherent canonical composition; use it as broad devotional context only and recompose a single scene.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Bhattathiri offers flowers before a simple Krishna shrine. At his side, one devotee friend listens and a confused villager receives a kind gesture; an angry figure remains distant and unengaged. Keep the expressions distinct and the scene calm. The shrine is a small painting of youthful Krishna, not a second physical Krishna.",
+          "Use one continuous, native 16:9 landscape composition. Keep faces, hands, feet and important objects large enough to inspect; show complete attached ordinary anatomy wherever visible. Krishna is youthful Vraja Krishna under the bound v002 contract: deep indigo-blue skin, yellow dhoti, muted red-orange shawl, one simple low gold band with one upright peacock feather, bare forehead or small traditional U-shaped namam only. Bhattathiri is an older clean-shaven scholar with small dark tuft, horizontal sacred ash and central mark, cream Kerala dhoti, sacred thread, restrained beads and warm-brown skin.",
+          "Follow the Sanskrit over any caption/image mismatch. Full-bleed traditional matte mural, dark contours and broad opaque mineral pigments; no readable text, caption, signature, logo, watermark, photographic skin, glossy rendering, metallic gold, silk sheen, outer border, light beams, rays or shafts. Measure skin on skin-only patches; warm human skin must read brown (aim R-B 110–130; above approximately 140 is a defect), young Krishna must be deep indigo-blue with B-R at least 40."
+        ],
+        "composition": "Bhattathiri offers flowers before a simple Krishna shrine. At his side, one devotee friend listens and a confused villager receives a kind gesture; an angry figure remains distant and unengaged. Keep the expressions distinct and the scene calm. The shrine is a small painting of youthful Krishna, not a second physical Krishna. Recompose the scene with shallow decorative space, a clear focal point and safe margins; do not crop or extend any reference image.",
+        "tone": "Devotional, composed, legible, and emotionally distinct within a coherent temple-mural series.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark, border, glossy shading, metallic reflection, cinematic beams, rays or shafts.",
+          "No extra or missing limbs or digits, malformed connected anatomy, duplicate or fused figures, detached props, or unreadable faces.",
+          "No other Krishna forehead mark beyond a bare forehead or a small traditional U-shaped namam/tilak.",
+          "No image-specific props or scene content copied from the reference unless canonical Sanskrit supports it."
+        ]
+      },
+      "alt": "Love, kindness and faithful worship.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 landscape. Preserve this stanza scene and all character contracts; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 9,
+      "concept_id": "d091-s009",
+      "characters": [
+        "bhattathiri",
+        "krishna-vrindavan-youth",
+        "sages"
+      ],
+      "reference_paths": [
+        "artifacts/d049/s009/landscape/candidate-v009.png",
+        "intake/D091/009.jpg",
+        "artifacts/characters/bhattathiri/character-sheet-candidate-v002.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered reference 1 is the captain-selected warm-brown skin anchor; reference 2 is the stanza-specific Facebook group picture captioned #9; reference 3 anchors Bhattathiri; references 4 and 5 anchor youthful Krishna identity. The project D001 S004 and S008 rendering references inform the prompt text but are not attached due the five-image cap. Follow canonical Sanskrit and all shared contracts; ignore incidental source-photo composition, style, text, costume and forehead marks. The supplied image is a silhouette walking through a web toward a bright opening. It suggests Maya’s entanglement, but contains no Lord, feet, devotee or siddha-yogi. The light shaft and modern graphic look are not style guidance.",
+      "caption_anchor": "intake/D091/photo-captions.txt#9",
+      "caption_text_sha256": "a63b177d5d3a493d216fac06fd7932eda1e43c82d770cfa238f087f85b61eab3",
+      "canonical_alignment": "The Sanskrit describes Maya concealing the Lord’s form amid elements and binding beings through accumulated actions; a wise siddha-yogi says devotion to the Lord’s feet brings peace.",
+      "reference_assessment": "The supplied image is a silhouette walking through a web toward a bright opening. It suggests Maya’s entanglement, but contains no Lord, feet, devotee or siddha-yogi. The light shaft and modern graphic look are not style guidance.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "Bhattathiri kneels at Krishna’s lotus feet while an opaque web of branches, river bends and overlapping earth forms makes the distant path seem confusing. Near the feet the forms become orderly and simple. Include one elderly siddha-yogi speaking gently beside Bhattathiri, with Krishna calm and central.",
+          "Use one continuous, native 16:9 landscape composition. Keep faces, hands, feet and important objects large enough to inspect; show complete attached ordinary anatomy wherever visible. Krishna is youthful Vraja Krishna under the bound v002 contract: deep indigo-blue skin, yellow dhoti, muted red-orange shawl, one simple low gold band with one upright peacock feather, bare forehead or small traditional U-shaped namam only. Bhattathiri is an older clean-shaven scholar with small dark tuft, horizontal sacred ash and central mark, cream Kerala dhoti, sacred thread, restrained beads and warm-brown skin.",
+          "Follow the Sanskrit over any caption/image mismatch. Full-bleed traditional matte mural, dark contours and broad opaque mineral pigments; no readable text, caption, signature, logo, watermark, photographic skin, glossy rendering, metallic gold, silk sheen, outer border, light beams, rays or shafts. Measure skin on skin-only patches; warm human skin must read brown (aim R-B 110–130; above approximately 140 is a defect), young Krishna must be deep indigo-blue with B-R at least 40."
+        ],
+        "composition": "Bhattathiri kneels at Krishna’s lotus feet while an opaque web of branches, river bends and overlapping earth forms makes the distant path seem confusing. Near the feet the forms become orderly and simple. Include one elderly siddha-yogi speaking gently beside Bhattathiri, with Krishna calm and central. Recompose the scene with shallow decorative space, a clear focal point and safe margins; do not crop or extend any reference image.",
+        "tone": "Devotional, composed, legible, and emotionally distinct within a coherent temple-mural series.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark, border, glossy shading, metallic reflection, cinematic beams, rays or shafts.",
+          "No extra or missing limbs or digits, malformed connected anatomy, duplicate or fused figures, detached props, or unreadable faces.",
+          "No other Krishna forehead mark beyond a bare forehead or a small traditional U-shaped namam/tilak.",
+          "No image-specific props or scene content copied from the reference unless canonical Sanskrit supports it."
+        ]
+      },
+      "alt": "Maya obscures the world; devotion rests at the feet.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 landscape. Preserve this stanza scene and all character contracts; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    },
+    {
+      "n": 10,
+      "concept_id": "d091-s010",
+      "characters": [
+        "bhattathiri",
+        "krishna-vrindavan-youth",
+        "sages"
+      ],
+      "reference_paths": [
+        "artifacts/d049/s009/landscape/candidate-v009.png",
+        "intake/D091/010.jpg",
+        "artifacts/characters/bhattathiri/character-sheet-candidate-v002.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s002-candidate-v004.png",
+        "artifacts/d067/references/krishna-vrindavan-youth/d066-s010-candidate-v004.png"
+      ],
+      "reference_guidance": "Ordered reference 1 is the captain-selected warm-brown skin anchor; reference 2 is the stanza-specific Facebook group picture captioned #10; reference 3 anchors Bhattathiri; references 4 and 5 anchor youthful Krishna identity. The project D001 S004 and S008 rendering references inform the prompt text but are not attached due the five-image cap. Follow canonical Sanskrit and all shared contracts; ignore incidental source-photo composition, style, text, costume and forehead marks. The supplied image is an English-text graphic about a guru’s grace and liberation. It aligns with the teacher theme but is a text-heavy infographic, not a canonical scene. Keep all generated lettering out and show the teacher, seeker and small shrine.",
+      "caption_anchor": "intake/D091/photo-captions.txt#10",
+      "caption_text_sha256": "02907dbb8cd4156b6de36fd6e442abf72d135532784a7898fafc7c030cf2373d",
+      "canonical_alignment": "The Sanskrit links discernment at suffering, receiving an excellent teacher, knowledge of the Lord’s true form, devotion through hearing his qualities and deeds, crossing Maya, joy at the Lord’s feet, and a prayer for relief from disease.",
+      "reference_assessment": "The supplied image is an English-text graphic about a guru’s grace and liberation. It aligns with the teacher theme but is a text-heavy infographic, not a canonical scene. Keep all generated lettering out and show the teacher, seeker and small shrine.",
+      "scene_brief": {
+        "mode": "traditional matte temple-mural narrative",
+        "must_show": [
+          "In a quiet Kerala hermitage, an older acharya teaches Bhattathiri, who listens with a respectful joined-hand posture. A small Krishna shrine image is visible behind them. A folded cream cloth supports Bhattathiri’s unwell leg subtly and with dignity. A few ordinary people appear far beyond the verandah as the suffering Bhattathiri has witnessed; the focus remains the guru-disciple encounter and devotion.",
+          "Use one continuous, native 16:9 landscape composition. Keep faces, hands, feet and important objects large enough to inspect; show complete attached ordinary anatomy wherever visible. Krishna is youthful Vraja Krishna under the bound v002 contract: deep indigo-blue skin, yellow dhoti, muted red-orange shawl, one simple low gold band with one upright peacock feather, bare forehead or small traditional U-shaped namam only. Bhattathiri is an older clean-shaven scholar with small dark tuft, horizontal sacred ash and central mark, cream Kerala dhoti, sacred thread, restrained beads and warm-brown skin.",
+          "Follow the Sanskrit over any caption/image mismatch. Full-bleed traditional matte mural, dark contours and broad opaque mineral pigments; no readable text, caption, signature, logo, watermark, photographic skin, glossy rendering, metallic gold, silk sheen, outer border, light beams, rays or shafts. Measure skin on skin-only patches; warm human skin must read brown (aim R-B 110–130; above approximately 140 is a defect), young Krishna must be deep indigo-blue with B-R at least 40."
+        ],
+        "composition": "In a quiet Kerala hermitage, an older acharya teaches Bhattathiri, who listens with a respectful joined-hand posture. A small Krishna shrine image is visible behind them. A folded cream cloth supports Bhattathiri’s unwell leg subtly and with dignity. A few ordinary people appear far beyond the verandah as the suffering Bhattathiri has witnessed; the focus remains the guru-disciple encounter and devotion. Recompose the scene with shallow decorative space, a clear focal point and safe margins; do not crop or extend any reference image.",
+        "tone": "Devotional, composed, legible, and emotionally distinct within a coherent temple-mural series.",
+        "avoid": [
+          "No readable text, captions, signature, logo, watermark, border, glossy shading, metallic reflection, cinematic beams, rays or shafts.",
+          "No extra or missing limbs or digits, malformed connected anatomy, duplicate or fused figures, detached props, or unreadable faces.",
+          "No other Krishna forehead mark beyond a bare forehead or a small traditional U-shaped namam/tilak.",
+          "No image-specific props or scene content copied from the reference unless canonical Sanskrit supports it."
+        ]
+      },
+      "alt": "A teacher guides the seeker toward the Lord.",
+      "orientations": {
+        "landscape": {
+          "aspect_ratio": "16:9",
+          "composition_role": "native landscape comparison mural",
+          "composition_override": "Independently compose a full-bleed native 16:9 landscape. Preserve this stanza scene and all character contracts; do not crop or extend another image."
+        },
+        "portrait": {
+          "aspect_ratio": "4:5",
+          "composition_role": "portrait paused",
+          "composition_override": "Portrait production is paused; do not generate a companion in this batch."
+        }
+      }
+    }
+  ]
+}

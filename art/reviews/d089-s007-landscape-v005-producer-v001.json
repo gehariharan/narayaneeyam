@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "reviewer_role": "producer",
+  "stanza": 7,
+  "version": "v005",
+  "candidate_path": "artifacts/d089/s007/landscape/candidate-v005.png",
+  "candidate_sha256": "046289bdd0024bb5ad4f60bd60fa18d9f9e779a485ff1288be5b89b4b5d64e67",
+  "reviewed_at_utc": "2026-12-06T16:30:15Z",
+  "native_dimensions_px": [
+    1670,
+    942
+  ],
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "character_contracts": {
+    "art/bible/characters/sages/character.json": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c",
+    "art/bible/characters/brahma/character.json": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389",
+    "art/bible/characters/shiva/character.json": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f",
+    "art/bible/characters/uma-d029/character.json": "10a67fe2054d31325697e899df1f9905700e4145fed6acf4a9c8bb7ed10e8d03",
+    "art/bible/series-amendment-v001.json": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+  },
+  "reference_path": "intake/D089/nostanza-06.jpg",
+  "reference_sha256": "fd16e3dad15b29b85ee01ed1393a53c393cd06f405522d86b2703760d4894a6e",
+  "inspection": "Inspected the native full landscape, then enlarged Brahma\u2019s heads and all four attribute hands, the walking Bhrigu and three distinct upper-panel sages, Shiva\u2019s two open hands, Uma\u2019s face/shoulder contact, lower Bhrigu, and the lower-panel feet and frame margin. Compared against the mapped composite #7 image: both Brahma and Shiva test scenes are present, with no scene transfer. Bhrigu repeats only across the two planned panels. Brahma has three front-visible faces with a fourth turned/hidden as contracted, and exactly four attached arms holding a lotus, beads, scripture and pot. Shiva has one head and two arms; Uma and Bhrigu have ordinary two-arm anatomy. No duplicated or fused people, extra limbs, malformed faces, text, rays or watermark observed. Shiva\u2019s formerly edge-cut feet are now fully inside the frame with visible toes and roughly 5.5% clear bottom margin. Skin-only sampled R-B medians at fixed 15x15 or 20x20 patches: upper sage 1 cheek 86, sage 2 cheek 57, sage 3 cheek 96; upper Bhrigu cheek 94, lower Bhrigu cheek 122; Brahma torso 110; Uma cheek 97. Shiva\u2019s cheek is cool blue-grey (B-R=24). The human skin reads brown/rose-ochre at native and detail scale; these point samples include shadow and do not show orange/copper patches.",
+  "skin_samples_R_minus_B_median": {
+    "upper_sage1_cheek": 86,
+    "upper_sage2_cheek": 57,
+    "upper_sage3_cheek": 96,
+    "Bhrigu_upper_cheek": 94,
+    "Bhrigu_lower_cheek": 122,
+    "Brahma_torso_rose_ochre": 110,
+    "Uma_cheek": 97
+  },
+  "shiva_skin_sample_B_minus_R_median": {
+    "cheek": 24
+  },
+  "verdict": "pass",
+  "findings": [
+    "The lower-panel safe margin now clears the previously cut-off Shiva feet; both feet and toes are inside frame.",
+    "No other defect found in the inspected image and details."
+  ]
+}

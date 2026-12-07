@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "stanza": 3,
+  "version": "v005",
+  "candidate_path": "artifacts/d089/s003/landscape/candidate-v005.png",
+  "candidate_sha256": "4fb718c383eb43b922a918cbdacdb7398f4bba4f429611ae8cf1082d5c6c30e3",
+  "reviewer": "producer",
+  "reviewed_at": "2026-12-06T20:48:59+00:00",
+  "verdict": "pass",
+  "findings": [
+    "Full 1671x941 frame and enlarged face, hands and feet inspected after a localized edit. The conversation scene has two distinct adults; Narada has no forehead mark. Vrikasura’s hip hand and reaching hand and Narada’s open hand show five digits; visible feet show five toes. No text, signature or watermark. Skin-only 45x45 patch at (245,280) measures median pixelwise R-B=137 for Vrikasura; Narada 55x50 at (830,260) measures R-B=132. Both read warm brown and remain within the captain’s conditional tolerance. Scene follows plan stanza 3 and discloses the mapped photo’s different Shiva/devotee scene."
+  ],
+  "plan_path": "art/plans/d089.json",
+  "plan_sha256": "0e2628b2e82018489598b633d54b8d1b291f573c316c628287844581e6f45c35",
+  "contract_paths": [
+    "art/bible/characters/asuras/character.json",
+    "art/bible/characters/narada/character.json"
+  ],
+  "contract_sha256": {
+    "art/bible/characters/asuras/character.json": "00c00f503c33706c54306461c404e467e54ffcc40266f89190e0376a7d4afded",
+    "art/bible/characters/narada/character.json": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+  },
+  "run_record": "artifacts/d089/s003/prompts/run-record-v005.json",
+  "run_record_sha256": "f7d47cbe5f958a7a358c7c25a9b754b872f4c4cc6c6994079d1b00fd446afbe8"
+}
