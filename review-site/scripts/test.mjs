@@ -2736,3 +2736,33 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
+
+// Exact-checksum D090 captain-accepted residual labels are registered before the chapter selection lands.
+{
+ const residuals=[
+  [1, "artifacts/d090/s001/landscape/candidate-v005.png", "v005", "002f9c85660df2eb42d5b077a8e2813722e782eadf61219ba3282a1ccd61aac6", "skin-forehead-standing-rule-20261129", "Brahma skin-only patch x=220–243, y=445–468 has median R−B 154 and reads copper-orange on Brahma's face and skin, above the 145 ceiling"],
+  [2, "artifacts/d090/s002/landscape/candidate-v006.png", "v006", "3c457ae7738da88f08bc1acccc57fc18ab8ea1e642fa02e1985f26f7c729c533", "skin-forehead-standing-rule-20261129", "Brahma skin-only patch x=130–153, y=500–523 has median R−B 134 but visibly reads orange/copper in the face and body, not natural warm brown"],
+  [5, "artifacts/d090/s005/landscape/candidate-v005.png", "v005", "e8c3fb3aa9c279a9b32feaaf49680371277466e99d396468cf13cc65b32cc050", "skin-forehead-standing-rule-20261129", "Monk face skin-only patch x=485–508, y=300–323 has median R−B 152 and reads copper-orange, above 145 and outside the warm-brown contract"],
+  [6, "artifacts/d090/s006/landscape/candidate-v003.png", "v003", "8abd2ff1473d78ee5059c4175a59356290529eb10da7a9302c291951a0b0e3ae", "skin-forehead-standing-rule-20261129", "Shankara skin-only patch x=1300–1323, y=500–523 has median R−B 169 and visibly reads orange, above 145 and outside the warm-brown contract"],
+  [7, "artifacts/d090/s007/landscape/candidate-v002.png", "v002", "b39eebeaecbbe7da81ff495fc5e4c855c0f9e59dda0611b0beda7076226e0a9b", "skin-forehead-standing-rule-20261129", "Brahma skin-only patch x=360–383, y=650–673 has median R−B 163 and reads orange/copper across the face and torso, above 145"],
+  [8, "artifacts/d090/s008/landscape/candidate-v006.png", "v006", "8c78569beea99478b393504bb0fd21fbcc8ab41e97e5bded4784634e4ebb4a74", "skin-forehead-standing-rule-20261129", "Madhva skin-only patch x=900–923, y=220–243 has median R−B 162 and visibly reads orange rather than warm brown"],
+ ];
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d090-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  for(const [sloka,file,version,sha256,decision_id,flaw] of residuals){
+   const fixture={daskam_id:90,plan_sha256:"8c7719ab8b84e77e63921ed19722d4505174b1bef16adced54d4c22cfbe1a412",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 90/${sloka}/matte/${version}`));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
