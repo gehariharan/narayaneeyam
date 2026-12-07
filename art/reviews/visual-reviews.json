@@ -126471,6 +126471,72 @@
           "description": "The required air lesson is missing: the upper canopy leaves are static and there is no visible breeze cue; earth, water and sky are present but moving air is not depicted."
         }
       ]
+    },
+    {
+      "chapter": 93,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d093/s003/landscape/candidate-v007.png",
+      "version": "v007",
+      "sha256": "fb522cd7961020ef621f2b1848ec5dd35b48976bce33d0c93ad06ca76dec418c",
+      "reviewer": "d093-review-v3 (independent)",
+      "inspected_at": "2026-12-07T05:25:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "One standing Bhattathiri with one face, two attached arms and two legs; review applies only to this exact candidate checksum and the frozen D093 plan.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d093.json",
+          "sha256": "e9936f5af256773da8ba6c65ac6f67ac76c7ecbeff874e3a3db906186c1b7500"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d093-independent-review-v003.md",
+          "sha256": "90a399b68d5f9a9dcabb7369ba0d7a09a0e6fe5636cb1922093c274be156f591"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Clasped hands: the upper hand shows four fingers and a thumb; the lower hand shows four fingers with its thumb occluded by the overlap. Each visible foot has five toes; no extra or fused digits."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "One mature figure with two connected arms and two legs; no visible limb-proportion error and both feet fully in frame."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Coherent clean-shaven face with lined features and calm upward gaze; horizontal ash stripes and central forehead marking match Bhattathiri's contract."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Only Bhattathiri appears; no duplicated or fused person and no deity present."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo or watermark, including sky, ground, river and corners; no decorative outer frame."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Earth under the feet, open sky and a level still water vessel are present; detached leaves travelling across the sky now give a clear breeze cue. Broad colour fields carry a pronounced embossed/cross-hatch texture, a departure from the flat matte direction that does not affect legibility. Skin-only medians: face RGB (174,85,28), R−B 146; torso RGB (175,85,27), R−B 148, reading orange/copper."
+        }
+      },
+      "findings": [
+        {
+          "category": "character-contract",
+          "severity": "needs-fix",
+          "description": "Bhattathiri's face and torso skin visibly read orange/copper rather than natural warm brown (face R−B 146, torso R−B 148), exceeding the captain rule's 145 ceiling. The breeze cue repair passes."
+        }
+      ]
     }
   ]
 }
