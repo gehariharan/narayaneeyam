@@ -2,26 +2,26 @@
   "schema_version": 1,
   "daskam_id": 84,
   "status": "source-transcribed-needs-editorial-review",
-  "retrieved_at": "2026-11-27",
+  "retrieved_at": "2026-12-05",
   "sources": [
     {
       "role": "sanskrit",
       "publisher": "Stotra Nidhi",
       "url": "https://stotranidhi.com/hi/narayaneeyam-dasakam-84-in-sanskrit/",
-      "raw": "artifacts/d084/source-captures/stotranidhi-sanskrit.html",
-      "sha256": "d550d22b76786943c72ec08c6b708c3d5fd75eb6bcbd58ff0737a56dc34dbbfe",
-      "retrieval_note": "10 numbered Devanagari stanzas (84-1 through 84-10) transcribed stanza by stanza from the page paragraphs; publisher spelling and line-break hyphenation retained."
+      "raw": "artifacts/d084/source-captures/stotranidhi-sanskrit-v002.html",
+      "sha256": "00025fa981d593912aeaba910f506d5809f5a7964e0f03360c8b7eedb23468f0",
+      "retrieval_note": "Eleven Devanagari stanzas transcribed from the publisher capture. Stanzas 1–10 use chapter-prefixed markers and the final stanza uses the standalone marker ११. Publisher spelling and line-break hyphenation retained."
     },
     {
       "role": "romanization",
       "publisher": "Stotra Nidhi",
       "url": "https://stotranidhi.com/en/narayaneeyam-dasakam-84-in-english/",
-      "raw": "artifacts/d084/source-captures/stotranidhi-romanization.html",
-      "sha256": "e671b234204ee4a8fb6aa7652a89b944b3050a0ec974ca538147e269d76e7750",
-      "retrieval_note": "10 numbered IAST stanzas (84-1 through 84-10) transcribed from the parallel publisher page; stanza 11 has no IAST."
+      "raw": "artifacts/d084/source-captures/stotranidhi-romanization-v002.html",
+      "sha256": "2b430f1153182c19c99c96f75b9a15878cc7cd4440c0ce10604a9b978bd86eb7",
+      "retrieval_note": "Eleven IAST stanzas transcribed from the publisher capture. Stanzas 1–10 use chapter-prefixed markers and the final stanza uses the standalone marker 11. Publisher spelling and line-break hyphenation retained."
     },
     {
-      "role": "sanskrit-supplement",
+      "role": "sanskrit-independent-crosscheck",
       "publisher": "Narayaneeyam First Step",
       "url": "https://narayaneeyam-firststep.org/dashaka84",
       "raw": "artifacts/d084/source-captures/firststep.html",
@@ -29,7 +29,7 @@
       "stanzas": [
         11
       ],
-      "retrieval_note": "Stotra Nidhi lists only stanzas 1-10. Stanza 11 transcribed verbatim from this page (publisher marker and colon-for-visarga spelling retained); the same stanza appears on sanskritdocuments.org/doc_vishhnu/nArAyaNIyam.html. No IAST source was reachable, so stanza_roman is empty for it."
+      "retrieval_note": "Stanza 11 was formerly attributed to this page, but current Stotra Nidhi contains the canonical Sanskrit and IAST; this capture remains an independent cross-check only."
     },
     {
       "role": "translation",
@@ -44,12 +44,22 @@
     }
   ],
   "intake_manifest": "content/sources/d084/reference-map.json",
-  "note": "Prepared for painting production: canonical text, caption commentary and reference mapping only. No art plan, candidate, review or approval exists yet. Editorial review remains pending.",
-  "verse_text_retrieval": {
+  "note": "Prepared for painting production. Canonical text, caption commentary and reference mapping are sourced separately. The 2026-12-05 Stotra Nidhi captures confirmed the eleven-stanza count and the stanza 11 source verified on 2026-11-29. Editorial review remains pending.",
+  "prior_verse_text_verification": {
     "retrieved_at": "2026-11-29",
     "primary_sanskrit_source": "https://stotranidhi.com/hi/narayaneeyam-dasakam-84-in-sanskrit/",
     "published_romanization_crosscheck": "https://stotranidhi.com/en/narayaneeyam-dasakam-84-in-english/",
     "independent_sanskrit_crosscheck": "https://sanskritdocuments.org/doc_vishhnu/nArAyaNIyam_indexed.html",
     "retrieval_note": "The current Stotra Nidhi page includes stanza 84-11 in both Devanagari and IAST; its Devanagari was cross-checked against Sanskritdocuments and the already populated FirstStep stanza. IAST was generated from verified Devanagari and checked against Stotra Nidhi’s published IAST rendering."
+  },
+  "verse_text_retrieval": {
+    "retrieved_at": "2026-12-05",
+    "primary_sanskrit_source": "https://stotranidhi.com/hi/narayaneeyam-dasakam-84-in-sanskrit/",
+    "primary_romanization_source": "https://stotranidhi.com/en/narayaneeyam-dasakam-84-in-english/",
+    "sanskrit_capture": "artifacts/d084/source-captures/stotranidhi-sanskrit-v002.html",
+    "sanskrit_sha256": "00025fa981d593912aeaba910f506d5809f5a7964e0f03360c8b7eedb23468f0",
+    "romanization_capture": "artifacts/d084/source-captures/stotranidhi-romanization-v002.html",
+    "romanization_sha256": "2b430f1153182c19c99c96f75b9a15878cc7cd4440c0ce10604a9b978bd86eb7",
+    "retrieval_note": "The Stotra Nidhi captures contain eleven stanzas per script, ending with standalone ११ in Devanagari and 11 in IAST. Both December 5 transcriptions use the publisher captures for stanza 11. The prior FirstStep capture remains an independent cross-check."
   }
 }

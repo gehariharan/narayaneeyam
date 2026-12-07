@@ -370,8 +370,9 @@ feedback database and is pulled by `npm run review:pull` as usual.
 
 ## Add a newly painted dasakam
 
-Once a dasakam's batch is in `art/batches/` with passing review evidence, run in an
-asset-bearing checkout (intake and artifacts present):
+Once a dasakam's batch is in `art/batches/` and meets the
+[publication requirements](#build-and-publish), run in an asset-bearing checkout
+(intake and artifacts present):
 
 ```sh
 npm run review:add-dasakam -- --daskam=15
@@ -1090,6 +1091,18 @@ file and checksum, since earlier reports also cover superseded candidates.
 See [Build and publish](#build-and-publish) for publication rules; publishing
 does not grant art approval.
 
+## Dasakam 85
+
+D085 is an artwork comparison chapter. The active batch in the
+[selection registry](selections.mjs) records the unapproved landscape candidates
+and the disclosures shown in each card's Studio details. The
+[D085 reference map](../content/sources/d085/reference-map.json) records the
+Facebook photo and caption mappings.
+
+
+## Dasakam 87
+
+D087's reference-versus-candidate selection, review notice, and per-stanza disclosures are owned by [`art/batches/d087-comparison-v001.json`](../art/batches/d087-comparison-v001.json). That batch links the version inventory and exact-checksum review reports; its `candidate_status` fields supply each card's Studio details. See those disclosures for accepted residuals and disputed producer observations. All candidates remain unapproved; publishing does not grant art approval.
 
 ## Dasakam 94
 
