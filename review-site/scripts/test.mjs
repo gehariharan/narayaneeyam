@@ -2794,3 +2794,33 @@ console.log('Passed: anonymous live lock verifier accepts the locked Worker for 
   }
  }finally{await fs.rm(root,{recursive:true,force:true});}
 }
+
+// Exact-checksum D092 captain-accepted residual labels are registered before the chapter selection lands.
+{
+ const residuals=[
+  [1, "artifacts/d092/s001/landscape/candidate-v005.png", "v005", "bf2161d47c38d7210f57afb066aaa75d2b3774e5794fda5a5a1469538dd5cf15", "skin-forehead-standing-rule-20261129", "Bhattathiri skin-only patch at (480,425), 20x20, has median R-B 138.5, near the cap, and his face and upper torso visibly read orange-copper rather than warm brown"],
+  [3, "artifacts/d092/s003/landscape/candidate-v005.png", "v005", "d8b3d4cf1cf2ff39b2f33b5d359c5d4e346bb1eaefc935558edfd911f1f31ed7", "skin-forehead-standing-rule-20261129", "Bhattathiri cheek skin-only patch at (1115,430), 20x20, has median R-B 140, at the cap, and his face and torso visibly read orange-copper rather than warm brown"],
+  [4, "artifacts/d092/s004/landscape/candidate-v006.png", "v006", "2fce1c38530d432d3f948a80c8f46f561ec746ebe5f607234d1999cc8ac7eccc", "skin-forehead-standing-rule-20261129", "Bhattathiri skin-only patch at (630,170), 20x20, has median R-B 150, exceeds the cap and his face and torso visibly read orange-copper"],
+  [6, "artifacts/d092/s006/landscape/candidate-v004.png", "v004", "7fda12356a6ac72491788651d0b2e5ff2994175e6b39e9fbd2ff1a33ca540c32", "skin-forehead-standing-rule-20261129", "Bhattathiri skin-only patch at (455,230), 20x20, has median R-B 162, exceeds the cap, and his face and the other worshippers' exposed skin visibly read orange-copper"],
+  [7, "artifacts/d092/s007/landscape/candidate-v004.png", "v004", "4e45317c5448e08d9d66847e6c118babda171d1108f9d7ab73405cb530b150a5", "skin-forehead-standing-rule-20261129", "The small standing Bhattathiri at approximately x=390-500, y=255-520 has a skin-only patch at (430,285), 12x12, with median R-B 152.5, exceeds the cap and visibly reads orange-copper"],
+  [9, "artifacts/d092/s009/landscape/candidate-v003.png", "v003", "a57cb503a261df0ce207f91a3906f67d554e9db1faa2b015c03c7252fc12c56e", "skin-forehead-standing-rule-20261129", "Bhattathiri skin-only patch at (795,150), 20x20, has median R-B 170, well above the cap, and his face and torso visibly read orange-copper"],
+ ];
+ const root=await fs.mkdtemp(path.join(os.tmpdir(),'narayaneeyam-d092-residual-'));
+ try{
+  await fs.mkdir(path.join(root,'art/reviews'),{recursive:true});
+  await Promise.all([
+   ['art/reviews/historical-selection.json',{schema_version:1,images:[]}],
+   ['art/reviews/visual-reviews.json',{schema_version:1,reviews:[]}],
+   ['art/reviews/audit-index.json',{schema_version:1,images:[],findings:[]}]
+  ].map(async([file,value])=>fs.writeFile(path.join(root,file),JSON.stringify(value))));
+  for(const [sloka,file,version,sha256,decision_id,flaw] of residuals){
+   const fixture={daskam_id:92,plan_sha256:"735aeca16959eeb89e2825f51fe28c88bf19223ae23598687faeb93a870bd14d",rows:[{n:sloka,matte:{role:'matte',file,version,sha256}}]};
+   const exact=await validateSelections(root,[fixture]);
+   const image=exact.images[0];
+   assert.equal(reviewFor(exact,image).status,'historical');
+   assert.equal(reviewFor(exact,image).label,`Historical review material — not cleared for final publication. Captain-accepted residual per decision ${decision_id}: ${flaw}.`);
+   const mismatch=structuredClone(fixture);mismatch.rows[0].matte.sha256=sha256.replace(/^./,sha256[0]==='a'?'b':'a');
+   await assert.rejects(validateSelections(root,[mismatch]),new RegExp(`Missing or stale visual inspection: 92/${sloka}/matte/${version}`));
+  }
+ }finally{await fs.rm(root,{recursive:true,force:true});}
+}
