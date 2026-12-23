@@ -134995,8 +134995,8 @@
       "reviewer": "Codex producer visual inspection",
       "inspected_at": "2026-12-23T05:49:05Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
-      "anatomy_basis": "Removing Bhattathiri is a reviewer-directed departure from the plan's must_show. Remaining figures retain their existing plan roles; fine anatomy and the feathered edge remain uncertain.",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Removing Bhattathiri is a reviewer-directed departure from the plan's must_show. Remaining figures retain their existing plan roles; fine anatomy remains uncertain, and halos are reported at the feathered edge.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -135042,13 +135042,13 @@
       "evidence": [
         {
           "path": "art/reviews/d055-s010-landscape-v018-codex-review-v001.md",
-          "sha256": "476d417e0b298fc45eadefe06793fbc59bc9d22c2876dd43b37d2e17df799d4a"
+          "sha256": "a66c52050f7105212e4201639baee7d811445f4b4f44f998608d6139ea6edd46"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Bhattathiri is removed including the previously residual foot. Remaining figures were judged in the full frame, but not every digit was inspected at magnification."
+          "observations": "Bhattathiri is removed including the previously residual foot. Remaining figures were judged in the full frame, but not every digit was inspected at magnification. The changed area reaches y=519, near the five gopas' feet; changed pixels there were not counted, so alteration is neither confirmed nor ruled out."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -135067,18 +135067,18 @@
           "observations": "No readable text, signature, logo or watermark visible."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "Lower-left bank and plants continue in mural style. Feathered edge not independently judged at magnification."
+          "status": "needs-fix",
+          "observations": "Lower-left bank and plants continue in mural style. The captain's side reported two rounded halos at the feathered edge; the producer did not inspect that edge at magnification. Changes to the white-blossom stalks were not measured."
         }
       },
       "findings": [
         {
           "id": "D055-S010-V018-EDGE-01",
-          "severity": "low",
+          "severity": "medium",
           "confidence": "medium",
-          "status": "uncertain",
-          "observed": "Soft-blended edge has no obvious seam at native full-frame display; magnified edge quality remains unverified.",
-          "repair": "Inspect the supplied lower-left close-up at pixel magnification if exact edge clearance is required."
+          "status": "needs-fix",
+          "observed": "The captain's side reported two rounded halos at the blend edge: over the leaves above the right-hand rock, and fainter on the bank just below the boys' feet at the upper left of the corrected area. The producer viewed the full frame only and saw no obvious seam there.",
+          "repair": "Re-blend the existing Codex output as a new version (v019 or later) with a mask clear of the gopas' feet and white-blossom stalks, record its geometry and changed-pixel counts there, and inspect the whole feather boundary at 1:1 and enlarged."
         }
       ]
     }
