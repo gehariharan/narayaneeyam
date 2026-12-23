@@ -1,19 +1,61 @@
 # D055 S010 v013-codex visual review v001
 
-- Reviewer: Codex (Firstmate-managed production session)
-- Inspected: 2026-12-23, exact time not recorded (before commit bd7c499 at 05:21:50Z), individually at native resolution, side by side with source v012
-- Source: `artifacts/d055/s010/landscape/candidate-v012.png`, SHA-256 `f21b6db81733586396030458b847bb4eb947254191bf29a3f66a292095f7c208`, 1672 × 941 per the v012 producer record; the original inspection reported opening a local file at 1671 × 941 (conflict unresolved, see limits)
+- Reviewer: Claude (no-mistakes review fix round, claude-opus-5-6)
+- Inspected: 2026-12-23T05:41:51Z, opened individually at native resolution, beside its source
+- Source: `artifacts/d055/s010/landscape/candidate-v012.png`, SHA-256 `f21b6db81733586396030458b847bb4eb947254191bf29a3f66a292095f7c208`, 1672 × 941 (unselected; see Base image)
 - Candidate: `artifacts/d055/s010/landscape/candidate-v013-codex.png`, SHA-256 `d823bacf3d5a153678ee3f4c00559ebb4ca016dab515e387992700f36dd05315`, 1671 × 941
-- Generator: Codex ImageGen
-- Outcome: **needs-fix**. Bhattathiri is removed and the lower-left bank is plausibly reconstructed. The full-frame comparison also shows broad changes to water, shoreline, flowers, leaves and textures outside the target area. Other figures remain generally present, with no readable text or watermark observed. This fails the preserve-everything-else requirement. Do not approve.
-- Contracts: series `cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa`; plan `61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176`; Bhattathiri bible `85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535`.
+- Made with: Codex ImageGen
+- Outcome: **needs-fix**. Bhattathiri is fully removed and the riverbank is rebuilt cleanly. However, the edit starts from the wrong image, redraws the whole painting (1,569,490 of 1,572,411 compared pixels differ from v012, left-aligned) and changes the width by one pixel. Do not approve.
 
-## Record correction and limits
+This replaces an earlier Codex review of the same file, which had no recorded inspection time and did not judge every required contract. Hashes, dimensions and pixel counts here were measured again from the files.
 
-Corrected in a text-only review by Claude. The PNGs were not available, so nothing here is a new inspection, hash or measurement.
+## Base image
 
-- Not judged against, and therefore not bound as contracts: `art/bible/series-amendment-v001.json`, `art/bible/characters/krishna-vrindavan-youth/character-v002.json`, and the Kaliya, gopas, sages and devas `character.json` contracts. This record cannot clear the image.
-- Attempts: the Codex ImageGen and agy / Nano Banana 3 attempt counts are not recorded. Versions v014, v015 and v016 are unaccounted for: what they were, and which tool made them, is unknown. If all three were Codex attempts, this image used five by v017, over the limit of 4. Compliance with the limit is unverified.
-- Plan departure: Bhattathiri's absence is a deliberate, reviewer-directed departure from the D055 S010 plan, which still lists him under must_show and in its alt text; do not mark it as a missing figure.
-- Dimensions: the v012 producer record and the v017 report give 1672 × 941 for the v012 original; the v013 inspection reported 1671 × 941 for the same SHA-256. The original must be re-measured and re-hashed to settle this.
-- The candidate SHA-256 is the value from the original inspection; it has not been recomputed.
+The selected and captain-accepted painting is v011 (`artifacts/d055/s010/landscape/candidate-v011.png`, SHA-256 `c243add38038aac9386b578e034462d4699998f6c64b193808d5b9d6918a681c`, selected in `art/batches/d055-comparison-v016.json`). This edit was made from the unselected v012 instead, so it is not usable. Independent Review J marked v012 needs-fix: four distinct toe ends on Krishna's planted foot, and orange/copper sage and deva skin. v012 also recoloured the gopas relative to v011. A separate follow-up will redo the edit from v011.
+
+v011 was not available to open in this review, so nothing here is a comparison with v011.
+
+## Versions and attempts
+
+Per the producer, Codex ImageGen made exactly one generation for this image (v013), within the limit of 4. Every later number is local composite work, not a generator attempt:
+
+- v013: Codex ImageGen edit of v012.
+- v014: local composite variant (SHA-256 `1a8dacc3e419f1c9279a94b68a59ee3a20a4bab8740be4430ef966c94164fb5d`). It differs from v012 across the whole frame, so the mask did not confine the edit.
+- v015: local composite variant per the producer. No file was present to inspect.
+- v016: local composite variant (SHA-256 `a479c7c481a668d216a9de5852343e4f7c80a1a59f66f6f8d976879d9192c56b`). It is v013 pixel for pixel, plus the last pixel column of v012.
+- v017: local masked composite into v012.
+
+v014 to v016 are failed composites, not candidates, and have no review record. This directory holds no agy / Nano Banana 3 version, and its attempt count is not recorded here.
+
+## Contracts judged
+
+- Krishna: one youthful figure, deep blue skin, curls, low band, one feather, yellow dhoti, red-orange shawl. A small pale stroke shows on the forehead. `character.json` asks for a plain forehead; `character-v002.json`, which the plan binds, allows a small U-shaped mark. In profile I cannot confirm a U shape.
+- Kaliya: seven hoods on one connected dark body, serpent faces, no detached heads.
+- Gopas: five distinct cowherds in simple dhotis, warm brown skin.
+- Sages: four distinct bearded sages with two arms each. Devas: five crowned witnesses with two arms each, lower bodies hidden by cloud.
+- Bhattathiri: Bhattathiri's absence is a deliberate, reviewer-directed departure from the plan, which still lists him under must_show and in its alt text; do not mark it as a missing figure.
+- Series amendment (skin R-B up to about 140), 11×11 medians at the v012 producer report's coordinates: gopas 121-127; sages 143, 147, 160; devas 150, 150.
+
+- `art/bible/series.json`: `cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa`
+- `art/bible/series-amendment-v001.json`: `1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476`
+- `art/plans/d055.json`: `61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176`
+- `art/bible/characters/krishna-vrindavan-youth/character.json`: `bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d`
+- `art/bible/characters/krishna-vrindavan-youth/character-v002.json`: `eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454`
+- `art/bible/characters/kaliya/character.json`: `53e4ef84c76bb42484ce7ee3d8df72acfead8d81ca6773a8fc0085be1b4dfd71`
+- `art/bible/characters/gopas/character.json`: `06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0`
+- `art/bible/characters/sages/character.json`: `4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c`
+- `art/bible/characters/devas/character.json`: `e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138`
+- `art/bible/characters/bhattathiri/character.json`: `85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535`
+
+## Checks
+
+- limbs_hands_feet (uncertain): Krishna's lifted foot shows five toes. On the planted foot I count five toe-end highlights at 12x, but Review J recorded four on v012; that conflict is unresolved. No extra or missing limbs seen on the other figures.
+- attachment_proportions (pass): Remaining limbs are attached; Kaliya reads as one connected serpent.
+- faces (pass): Remaining faces are intact, though redrawn slightly from v012.
+- duplication_fusion (pass): One Krishna, one Kaliya, five gopas, four sages and five devas; no fusion.
+- text_artifacts (pass): No readable text, signature, logo or watermark observed.
+- scene_style_continuity (needs-fix): Made from the unselected v012, not the accepted v011. Nearly every pixel was redrawn, the width changed from 1672 to 1671, and sampled sage and deva skin (R-B 143-160) exceeds the limit of about 140.
+
+## Limits
+
+The intake photos, D001 style anchors and character reference images were not available, so the contracts were judged from their text. Close views were temporary enlargements of these exact files and were not kept.

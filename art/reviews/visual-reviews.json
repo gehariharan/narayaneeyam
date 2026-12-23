@@ -134636,11 +134636,11 @@
       "file": "artifacts/d029/s004/landscape/candidate-v004-codex.png",
       "version": "v004-codex",
       "sha256": "760d40ae1593f896f2467fea15a29744a5a602098bd0264e0dde87eff95486e0",
-      "reviewer": "Codex (Firstmate-managed production session)",
-      "inspected_at": null,
+      "reviewer": "Claude (no-mistakes review fix round, claude-opus-5-6)",
+      "inspected_at": "2026-12-23T05:41:51Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
-      "anatomy_basis": "Mohini and the seated devas and asuras are separate figures; inspect feet and attached limbs against the D029 S004 scene.",
+      "anatomy_basis": "Mohini (centre, standing); four seated devas at left (white-haired elder, moustached, clean-shaven and receiving); four seated asuras at right (one bearded, three moustached). All are ordinary two-armed, two-legged figures under the D029 S004 plan and character contracts.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -134651,6 +134651,10 @@
           "sha256": "744487e77c0c2d8a76b2e6a0ae34704a8b0a049aea95a6ef0a09c8c45c5f666a"
         },
         {
+          "path": "art/bible/characters/mohini/character.json",
+          "sha256": "bdadc3517a760c20f6c1445446484c75c9cde074c59ac7e571a6fdaa35a3591c"
+        },
+        {
           "path": "art/bible/characters/deva-asura-groups-d029/character.json",
           "sha256": "8190b96b1a2c419028926eaacd26c782fe53ed54a7874e242268864f0a1f6db1"
         }
@@ -134658,25 +134662,25 @@
       "evidence": [
         {
           "path": "art/reviews/d029-s004-landscape-v004-codex-review-v001.md",
-          "sha256": "6ee6a5e01e0f1fe2df4ca89079480e7e22a4fd8565cdb1f7f1e6c05f3b68b50a"
+          "sha256": "0a3c73ee150f8356dee6306a1a9f68213c71be7762622c0f8c460b48835cd542"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Requested Deva and Asura feet appear legible; no extra limbs were apparent at native resolution."
+          "observations": "The white-haired deva and the bearded asura each gain one bare foot with five toes. Mohini has two arms and two feet; no extra limbs."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "Figures and limbs remain attached with plausible proportions."
+          "observations": "Both new feet emerge from the folded legs at plausible size; hands trace to their owners."
         },
         "faces": {
-          "status": "uncertain",
-          "observations": "Faces are generally intact, but broad changes are visible compared with the source."
+          "status": "pass",
+          "observations": "All nine faces are intact and distinct, though redrawn slightly from v003."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Four devas and four asuras remain, with no apparent fusion."
+          "observations": "One Mohini, four devas, four asuras, one bowl and one vessel; no fusion."
         },
         "text_artifacts": {
           "status": "pass",
@@ -134684,7 +134688,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "The edit changed foliage, faces, garments and ground textures beyond the requested feet."
+          "observations": "The scene matches the plan, but 1,569,325 of 1,572,411 pixels differ from v003, 425,280 of them by more than 8 levels. Background, foliage, garments and faces were redrawn beyond the two feet."
         }
       },
       "findings": [
@@ -134693,8 +134697,8 @@
           "severity": "high",
           "confidence": "high",
           "status": "open",
-          "observed": "Broad image changes extend beyond the two requested feet.",
-          "repair": "Use a localized edit that preserves all other source pixels and mural details."
+          "observed": "The edit redraws the whole painting, not only the two feet.",
+          "repair": "Use the localized composite approach instead."
         }
       ]
     },
@@ -134705,19 +134709,47 @@
       "file": "artifacts/d055/s010/landscape/candidate-v013-codex.png",
       "version": "v013-codex",
       "sha256": "d823bacf3d5a153678ee3f4c00559ebb4ca016dab515e387992700f36dd05315",
-      "reviewer": "Codex (Firstmate-managed production session)",
-      "inspected_at": null,
+      "reviewer": "Claude (no-mistakes review fix round, claude-opus-5-6)",
+      "inspected_at": "2026-12-23T05:41:51Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
-      "anatomy_basis": "Krishna, Kaliya, ordinary gopas, sages and devas are the remaining figures of the D055 S010 plan. Bhattathiri's absence is a deliberate, reviewer-directed departure from the D055 S010 plan, which still lists him under must_show and in its alt text; do not mark it as a missing figure.",
+      "anatomy_basis": "One Krishna (two arms, two legs), one connected seven-hooded Kaliya, five gopas, four sages and five devas remain from the D055 S010 plan. Bhattathiri's absence is a deliberate, reviewer-directed departure from the plan, which still lists him under must_show and in its alt text; do not mark it as a missing figure.",
       "contracts": [
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
         },
         {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
           "path": "art/plans/d055.json",
           "sha256": "61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/kaliya/character.json",
+          "sha256": "53e4ef84c76bb42484ce7ee3d8df72acfead8d81ca6773a8fc0085be1b4dfd71"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
         },
         {
           "path": "art/bible/characters/bhattathiri/character.json",
@@ -134727,25 +134759,25 @@
       "evidence": [
         {
           "path": "art/reviews/d055-s010-landscape-v013-codex-review-v001.md",
-          "sha256": "06525c19f95dc64b40ea591bdd461ee8512f835e8f35d2a106717b2679163e4b"
+          "sha256": "55d9815c128d468cd2772b13fb4ad004c4354e9e2fae3bf8f642d6eb389ea264"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Remaining figures show no obvious missing or extra limbs in the full frame."
+          "status": "uncertain",
+          "observations": "Krishna's lifted foot shows five toes. On the planted foot I count five toe-end highlights at 12x, but Review J recorded four on v012; that conflict is unresolved. No extra or missing limbs seen on the other figures."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "Remaining figure limbs appear attached."
+          "observations": "Remaining limbs are attached; Kaliya reads as one connected serpent."
         },
         "faces": {
-          "status": "uncertain",
-          "observations": "Other figures remain generally present but have broad regenerated detail."
+          "status": "pass",
+          "observations": "Remaining faces are intact, though redrawn slightly from v012."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "No additional figure or fusion observed."
+          "observations": "One Krishna, one Kaliya, five gopas, four sages and five devas; no fusion."
         },
         "text_artifacts": {
           "status": "pass",
@@ -134753,17 +134785,25 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Water, shoreline, flowers, leaves and textures changed beyond the removal area. The source width (1671 or 1672) is unresolved."
+          "observations": "Made from the unselected v012, not the accepted v011. Nearly every pixel was redrawn, the width changed from 1672 to 1671, and sampled sage and deva skin (R-B 143-160) exceeds the limit of about 140."
         }
       },
       "findings": [
+        {
+          "id": "D055-S010-CODEX-WRONG-BASE-V013",
+          "severity": "high",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The edit was made from the unselected v012, not the selected and captain-accepted v011, and carries v012's needs-fix findings (planted-foot toe count, orange sage and deva skin).",
+          "repair": "Redo the removal from v011 as a new version in the separate follow-up."
+        },
         {
           "id": "D055-S010-CODEX-DRIFT-V013",
           "severity": "high",
           "confidence": "high",
           "status": "open",
-          "observed": "Broad image changes extend beyond Bhattathiri removal.",
-          "repair": "Use a localized edit preserving the rest of the source painting."
+          "observed": "The edit redraws the whole painting, not only the area around Bhattathiri.",
+          "repair": "Use a localized composite."
         }
       ]
     },
@@ -134774,11 +134814,11 @@
       "file": "artifacts/d029/s004/landscape/candidate-v008-codex-composite.png",
       "version": "v008-codex-composite",
       "sha256": "60fa72496dd7a20ebe9a0bb8030e3280e3a64b7ae2d7e28422eb78fbdb2afff4",
-      "reviewer": "Codex (Firstmate-managed production session)",
-      "inspected_at": null,
+      "reviewer": "Claude (no-mistakes review fix round, claude-opus-5-6)",
+      "inspected_at": "2026-12-23T05:41:51Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
-      "anatomy_basis": "Mohini and the seated devas and asuras are separate figures; inspect feet and attached limbs against the D029 S004 scene.",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Mohini (centre, standing); four seated devas at left (white-haired elder, moustached, clean-shaven and receiving); four seated asuras at right (one bearded, three moustached). All are ordinary two-armed, two-legged figures under the D029 S004 plan and character contracts.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -134789,6 +134829,10 @@
           "sha256": "744487e77c0c2d8a76b2e6a0ae34704a8b0a049aea95a6ef0a09c8c45c5f666a"
         },
         {
+          "path": "art/bible/characters/mohini/character.json",
+          "sha256": "bdadc3517a760c20f6c1445446484c75c9cde074c59ac7e571a6fdaa35a3591c"
+        },
+        {
           "path": "art/bible/characters/deva-asura-groups-d029/character.json",
           "sha256": "8190b96b1a2c419028926eaacd26c782fe53ed54a7874e242268864f0a1f6db1"
         }
@@ -134796,43 +134840,43 @@
       "evidence": [
         {
           "path": "art/reviews/d029-s004-landscape-v008-codex-composite-review-v001.md",
-          "sha256": "f08750f2bdf1cc24b099cde65dff5d77c8292928129467f4bc6fb9f5e1a19e1b"
+          "sha256": "379f78cb6e2dc3fa7d268f3f2a46f13699cff268b7cdb239a4a187ba29fbfdfc"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "The corrected Deva and Asura each have clearly attached feet and toes; no extra limbs observed."
+          "observations": "The white-haired deva and the bearded asura each gain one bare foot with five toes. Mohini has two arms and two feet; no extra limbs."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "Foot attachments and proportions appear natural at native size."
+          "observations": "Both new feet emerge from the folded legs at plausible size; hands trace to their owners."
         },
         "faces": {
           "status": "pass",
-          "observations": "Faces outside the localized masks are pixel-identical to the source."
+          "observations": "All nine faces are intact and distinct. They lie outside the correction areas, where the pixel comparison found no change from v003."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Four devas and four asuras remain distinct; no fusion observed."
+          "observations": "One Mohini, four devas, four asuras, one bowl and one vessel; no fusion."
         },
         "text_artifacts": {
           "status": "pass",
           "observations": "No readable text, signature, logo or watermark observed."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "The original inspection reported 0 changed pixels outside the expanded correction bounds. The scene was not judged against the Mohini contract, and the pixel comparison has not been re-confirmed."
+          "status": "needs-fix",
+          "observations": "0 pixels changed outside the expanded correction bounds, but the blended edge shows: the white-haired deva's knee outline breaks and shifts about 5 pixels near x=295, y=715."
         }
       },
       "findings": [
         {
-          "id": "D029-S004-CODEX-UNVERIFIED-V008",
-          "severity": "medium",
+          "id": "D029-S004-CODEX-SEAM-V008",
+          "severity": "low",
           "confidence": "high",
-          "status": "uncertain",
-          "observed": "The Mohini contract was not judged, the inspection time was not recorded, and versions v005-v007 and the attempt counts are unaccounted for.",
-          "repair": "Re-inspect the exact candidate at native resolution against every plan-bound contract, record the real UTC time, and have the producer state the attempt counts and skipped versions."
+          "status": "open",
+          "observed": "The dark outline of the white-haired deva's right-hand knee is blurred, broken and offset by about 5 pixels at the mask edge, near x=295, y=715.",
+          "repair": "Move the mask edge off the knee outline in a new composite version; no new generator attempt is needed."
         }
       ]
     },
@@ -134843,19 +134887,47 @@
       "file": "artifacts/d055/s010/landscape/candidate-v017-codex-composite.png",
       "version": "v017-codex-composite",
       "sha256": "434879e3ed038bea10d9b42dfd04e9c64c4a46b02862a190dca3f8ad4030c828",
-      "reviewer": "Codex (Firstmate-managed production session)",
-      "inspected_at": null,
+      "reviewer": "Claude (no-mistakes review fix round, claude-opus-5-6)",
+      "inspected_at": "2026-12-23T05:41:51Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
-      "anatomy_basis": "Krishna, Kaliya, ordinary gopas, sages and devas are the remaining figures of the D055 S010 plan. Bhattathiri's absence is a deliberate, reviewer-directed departure from the D055 S010 plan, which still lists him under must_show and in its alt text; do not mark it as a missing figure.",
+      "anatomy_basis": "One Krishna (two arms, two legs), one connected seven-hooded Kaliya, five gopas, four sages and five devas remain from the D055 S010 plan. Bhattathiri's absence is a deliberate, reviewer-directed departure from the plan, which still lists him under must_show and in its alt text; do not mark it as a missing figure.",
       "contracts": [
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
         },
         {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
           "path": "art/plans/d055.json",
           "sha256": "61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/kaliya/character.json",
+          "sha256": "53e4ef84c76bb42484ce7ee3d8df72acfead8d81ca6773a8fc0085be1b4dfd71"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
         },
         {
           "path": "art/bible/characters/bhattathiri/character.json",
@@ -134865,25 +134937,25 @@
       "evidence": [
         {
           "path": "art/reviews/d055-s010-landscape-v017-codex-composite-review-v001.md",
-          "sha256": "ba349389a5ff58e8ba2add2c94b22170d37502b9f281ef1ef1e388cc433ef670"
+          "sha256": "899f386fa8124d208f9f76f532dce60668417a0cb62df963e62c62f3b3eb834b"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Bhattathiri is removed, but a small brown hand-or-foot-shaped remnant remains near the lower edge of the clearing."
+          "status": "needs-fix",
+          "observations": "Part of Bhattathiri's foot, with visible toes, remains on the bank near x=190, y=915. Krishna's lifted foot shows five toes. On the planted foot I count five toe-end highlights at 12x, but Review J recorded four on v012; that conflict is unresolved."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "No attachment defect in the remaining figures; the residual shape is ambiguous."
+          "status": "needs-fix",
+          "observations": "The leftover foot is attached to no figure. Remaining figures have attached limbs, and Kaliya reads as one connected serpent."
         },
         "faces": {
           "status": "pass",
-          "observations": "Remaining faces outside the localized mask are pixel-identical to the source."
+          "observations": "Remaining faces are intact. They lie outside the correction area, where the pixel comparison found no change from v012."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "No new or fused figure observed."
+          "observations": "One Krishna, one Kaliya, five gopas, four sages and five devas; no fusion between figures."
         },
         "text_artifacts": {
           "status": "pass",
@@ -134891,17 +134963,25 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "The rest of the painting is unchanged; measured changed pixels outside expanded feather bounds: 0. The ambiguous remnant prevents clearing removal."
+          "observations": "Made from the unselected v012, not the accepted v011. 0 pixels changed outside the expanded correction bounds relative to v012, so its sage and deva skin remains (sampled R-B up to 156, above the limit of about 140)."
         }
       },
       "findings": [
         {
-          "id": "D055-S010-CODEX-RESIDUAL-V017",
-          "severity": "medium",
-          "confidence": "medium",
+          "id": "D055-S010-CODEX-WRONG-BASE-V017",
+          "severity": "high",
+          "confidence": "high",
           "status": "open",
-          "observed": "A small brown hand-or-foot-shaped form remains near the lower edge of the area cleared of Bhattathiri.",
-          "repair": "Inspect the exact area or perform another localized correction if this is confirmed as a remnant."
+          "observed": "The edit was made from the unselected v012, not the selected and captain-accepted v011, and carries v012's needs-fix findings (planted-foot toe count, orange sage and deva skin).",
+          "repair": "Redo the removal from v011 as a new version in the separate follow-up."
+        },
+        {
+          "id": "D055-S010-CODEX-RESIDUAL-V017",
+          "severity": "high",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Part of Bhattathiri's foot, with visible toes, remains near x=190, y=915.",
+          "repair": "Extend the mask over the whole foot when redoing the removal from v011."
         }
       ]
     }

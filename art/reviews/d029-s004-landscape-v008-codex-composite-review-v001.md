@@ -1,16 +1,44 @@
 # D029 S004 v008-codex-composite visual review v001
 
-- Reviewer: Codex (Firstmate-managed production session)
-- Inspected: 2026-12-23, exact time not recorded (before commit 0f3fe7d at 05:27:55Z) at native resolution, compared with exact original v003
-- Original: `artifacts/d029/s004/landscape/candidate-v003.png`, SHA-256 `48b91dbf592515b4e9c98ec72304337c7cb7f9240f1d949cea674731acb0dbf1`, 1671 × 941
+- Reviewer: Claude (no-mistakes review fix round, claude-opus-5-6)
+- Inspected: 2026-12-23T05:41:51Z, opened individually at native resolution, beside its source
+- Source: `artifacts/d029/s004/landscape/candidate-v003.png`, SHA-256 `48b91dbf592515b4e9c98ec72304337c7cb7f9240f1d949cea674731acb0dbf1`, 1671 × 941 (the selected image in `art/batches/d029-comparison-v003.json`)
 - Candidate: `artifacts/d029/s004/landscape/candidate-v008-codex-composite.png`, SHA-256 `60fa72496dd7a20ebe9a0bb8030e3280e3a64b7ae2d7e28422eb78fbdb2afff4`, 1671 × 941
-- Generator: Codex ImageGen + local masked composite
-- Outcome: **uncertain**. The original inspection reported a pass for this correction, but the Mohini contract was not judged and the reported observations below have not been re-confirmed. One Deva and one Asura have clearer attached feet and toes. Other figures, faces, garments, scene and palette remain unchanged outside the two soft-edged correction masks. A full-resolution pixel comparison found 43,148 changed pixels total and **0 changed pixels outside** the expanded feather bounds (rectangles x=210,y=720,w=125,h=110 and x=1200,y=720,w=160,h=110, each expanded by 40 pixels). No extra limbs, text or marks were observed. This review does not approve the art.
+- Made with: Codex ImageGen (v004) + local masked composite into v003
+- Outcome: **needs-fix**. The two corrected feet are good, and a full-size comparison with v003 found 43,148 changed pixels and **0 outside** the expanded bounds (x=210,y=720,w=125,h=110 and x=1200,y=720,w=160,h=110, each expanded by 40 pixels). However, the blended edge shows: the white-haired deva's knee outline breaks and shifts about 5 pixels near x=295, y=715. No visible break was found at the asura's mask edge. Do not approve.
 
-## Record correction and limits
+This replaces an earlier Codex review of the same file, which had no recorded inspection time and did not judge every required contract. Hashes, dimensions and pixel counts here were measured again from the files.
 
-Corrected in a text-only review by Claude. The PNGs were not available, so nothing here is a new inspection, hash or measurement.
+## Versions and attempts
 
-- Not judged against, and therefore not bound as contracts: `art/bible/characters/mohini/character.json`. This record cannot clear the image.
-- Attempts: the Codex ImageGen and agy / Nano Banana 3 attempt counts are not recorded. Versions v005, v006 and v007 are unaccounted for: what they were, and which tool made them, is unknown. If all three were Codex attempts, this image used five by v008, over the limit of 4. Compliance with the limit is unverified.
-- The changed-pixel counts are the original inspection's claim and have not been re-confirmed.
+Per the producer, Codex ImageGen made exactly one generation for this image (v004), within the limit of 4. Every later number is local composite work, not a generator attempt:
+
+- v004: Codex ImageGen edit of v003.
+- v005, v006, v007: local composite variants. The three files are byte-identical (SHA-256 `1a00a5cf2600bd7a3d4a4d6ecf68fdf49941ee1a5de5d30d366c324938b054d8`) and pixel-identical to v004, so the mask had no effect. They are not separate candidates and have no review record.
+- v008: local masked composite of v004 into v003.
+
+This directory holds no agy / Nano Banana 3 version, and its attempt count is not recorded here.
+
+## Contracts judged
+
+- Mohini: modest opaque maroon and cream sari, dark hair, ochre jewellery, two arms, two feet; one figure only.
+- Devas and asuras: distinct human faces, natural bodies, no horns. Shawls are maroon or brown rather than the muted blue the deva sheet also allows, unchanged from v003.
+- Plan and series: two separate rows, one bowl, one vessel, calm watching asuras, matte palette, no border.
+
+- `art/bible/series.json`: `cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa`
+- `art/plans/d029.json`: `744487e77c0c2d8a76b2e6a0ae34704a8b0a049aea95a6ef0a09c8c45c5f666a`
+- `art/bible/characters/mohini/character.json`: `bdadc3517a760c20f6c1445446484c75c9cde074c59ac7e571a6fdaa35a3591c`
+- `art/bible/characters/deva-asura-groups-d029/character.json`: `8190b96b1a2c419028926eaacd26c782fe53ed54a7874e242268864f0a1f6db1`
+
+## Checks
+
+- limbs_hands_feet (pass): The white-haired deva and the bearded asura each gain one bare foot with five toes. Mohini has two arms and two feet; no extra limbs.
+- attachment_proportions (pass): Both new feet emerge from the folded legs at plausible size; hands trace to their owners.
+- faces (pass): All nine faces are intact and distinct. They lie outside the correction areas, where the pixel comparison found no change from v003.
+- duplication_fusion (pass): One Mohini, four devas, four asuras, one bowl and one vessel; no fusion.
+- text_artifacts (pass): No readable text, signature, logo or watermark observed.
+- scene_style_continuity (needs-fix): 0 pixels changed outside the expanded correction bounds, but the blended edge shows: the white-haired deva's knee outline breaks and shifts about 5 pixels near x=295, y=715.
+
+## Limits
+
+The intake photos, D001 style anchors and character reference images were not available, so the contracts were judged from their text. Close views were temporary enlargements of these exact files and were not kept.
