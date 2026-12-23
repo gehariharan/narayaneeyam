@@ -10,7 +10,7 @@
 
 ## Correction target (unresolved)
 
-The reviewer's note does not identify which Deva and which Asura were meant. This version redrew the front receiving Deva (about x 561-643, y 731-801) and the far-right Asura (about x 1391-1479, y 762-833), chosen by counting toes. The Codex versions on main (v004, v008) instead added feet to the white-haired Deva (about x 210-335, y 720-830) and the bearded Asura (about x 1200-1360, y 720-830), so the two tools' versions are not the same correction. Which pair the reviewer meant is with the captain. If v009 has the wrong pair, a new version is needed.
+The reviewer's note does not identify which Deva and which Asura were meant. This version redrew the front receiving Deva (about x 561-643, y 731-801) and the far-right Asura (about x 1391-1479, y 762-833), chosen by counting toes. The Codex versions on main (v004 and its blends v008 and v010; v010 is the current one and supersedes v008) instead added feet to the white-haired Deva (about x 210-335, y 720-830) and the bearded Asura (about x 1200-1360, y 720-830), so the two tools' versions are not the same correction. Which pair the reviewer meant is with the captain. If v009 has the wrong pair, a new version is needed.
 
 ## Views opened
 

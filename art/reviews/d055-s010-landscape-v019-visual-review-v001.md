@@ -6,7 +6,7 @@
 - Provenance: byte-identical copy (`cmp` and SHA-256) of `artifacts/d055/s010/landscape/candidate-agy-v002.png`, made by Antigravity (`agy` 1.6.3) with Nano Banana 3. The copy exists only to give it the standard `candidate-vVVV.png` name; the agy files are preserved.
 - Original: `artifacts/d055/s010/landscape/candidate-v011.png`, SHA-256 `c243add38038aac9386b578e034462d4699998f6c64b193808d5b9d6918a681c`, 1672×941
 - Earlier producer report: `d055-s010-landscape-agy-v002-producer-review-v001.md`
-- Outcome: **needs-human-review**
+- Outcome: **needs-fix** for the sage and deva skin inherited from v011 (amended 2026-12-23 in the review fix round; originally needs-human-review for the other findings, which still need a decision)
 
 ## Views opened
 
@@ -52,10 +52,10 @@ The feather also reaches some neighbouring blossoms. Changed pixels per blossom 
 ## Findings
 
 1. `D055-S010-V019-HEAD-OUTLINE` (low severity, high confidence, needs-human-review): decide whether the faint arc is acceptable, or remove it in a new version.
-2. `D055-S010-AGY-V002-INHERITED-RESIDUAL` (carried forward): the unchanged sages and devas keep the orange-leaning skin accepted on v011 under `d055-s10-final-call`; this checksum needs its own decision.
+2. `D055-S010-AGY-V002-INHERITED-RESIDUAL` (medium severity, high confidence, open): The sages and devas are pixel-identical to v011 and keep its unresolved orange-leaning skin. The v011 producer review (needs-fix) measured sage R-B 155 and 177 and deva R-B 162 and 158; the series amendment requires a redraw above about 140. Independent Review I is also needs-fix for witness skin. Captain decision `d055-s10-final-call` accepts this residual for the exact v011 file only; whether it carries over to v019 is open for the captain. Redraw the sage and deva skin in warm brown within the series-amendment range as a new version, unless the captain separately decides on the v019 residual.
 3. `D055-S010-AGY-V002-FROZEN-PLAN-OVERRIDE` (carried forward): the frozen plan still asks for Bhattathiri, while this edit removes him as directed.
 4. `D055-S010-V019-FEATHER-ON-FEET` (low severity, high confidence, needs-human-review): decide whether the small soft-edge changes on two gopa feet are acceptable, or tighten the mask in a new version.
 
 ## Limitations
 
-The unchanged figures were viewed in the full frame but not re-inspected hand by hand. Skin colour was not re-measured. The Codex version was not available for comparison.
+The unchanged figures were viewed in the full frame but not re-inspected hand by hand. Skin colour was not re-measured; the values above are v011's recorded results. The current Codex version (v020) was not compared here.

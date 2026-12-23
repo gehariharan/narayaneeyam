@@ -8,11 +8,11 @@
 - Base original PNG: `artifacts/d029/s004/landscape/candidate-v003.png` (`v003`), SHA-256 `48b91dbf592515b4e9c98ec72304337c7cb7f9240f1d949cea674731acb0dbf1`, `1671×941` (copied read-only from OneDrive mirror and verified against `art/batches/d029-comparison-v003.json`)
 - Raw Nano Banana 3 output: `artifacts/d029/s004/landscape/candidate-agy-v001-raw.jpg`, SHA-256 `9f405b90b516dbfd444c9164893fa193c8393fef19c87ad3e41a15130fa6ab99`, `1344×756` (verified zero translation shift `dx=0, dy=0` on four unchanged anchor regions after Lanczos resize to `1671×941`)
 - Soft-edge blend verification: only the two edited feet were composited into untouched `candidate-v003.png` using Gaussian-feathered (radius 5 px) elliptical masks covering `(568,740)-(636,794)` and `(1400,770)-(1472,826)` (`11,408` pixels, `0.73%` of frame). The remaining `1,561,003` pixels (`99.27%` of frame) are verified bit-for-bit identical to `candidate-v003.png` (`0` changed pixels outside mask).
-- Outcome: **uncertain** until the correction target below is confirmed (amended 2026-12-23 in the review fix round; the producer originally recorded pass, judging only how the feet were drawn. Producer visual inspection only; does not switch the selected comparison batch or grant art approval; independent review and side-by-side comparison with the Codex ImageGen variant remain pending).
+- Outcome: **uncertain** until the correction target below is confirmed (amended 2026-12-23 in the review fix round; the producer originally recorded pass, judging only how the feet were drawn. Producer visual inspection only; does not switch the selected comparison batch or grant art approval; independent review and side-by-side comparison with the current Codex ImageGen version (v010) remain pending).
 
 ## Correction target (unresolved)
 
-The reviewer's note does not identify which Deva and which Asura were meant. This version redrew the front receiving Deva (about x 561-643, y 731-801) and the far-right Asura (about x 1391-1479, y 762-833), chosen by counting toes. The Codex versions on main (v004, v008) instead added feet to the white-haired Deva (about x 210-335, y 720-830) and the bearded Asura (about x 1200-1360, y 720-830), so the two tools' versions are not the same correction. Which pair the reviewer meant is with the captain. If v009 has the wrong pair, a new version is needed.
+The reviewer's note does not identify which Deva and which Asura were meant. This version redrew the front receiving Deva (about x 561-643, y 731-801) and the far-right Asura (about x 1391-1479, y 762-833), chosen by counting toes. The Codex versions on main (v004 and its blends v008 and v010; v010 is the current one and supersedes v008) instead added feet to the white-haired Deva (about x 210-335, y 720-830) and the bearded Asura (about x 1200-1360, y 720-830), so the two tools' versions are not the same correction. Which pair the reviewer meant is with the captain. If v009 has the wrong pair, a new version is needed.
 
 ## Views actually opened
 
@@ -52,6 +52,6 @@ Mohini (centre, standing, ordinary two-arm/two-leg feminine divine form); four s
 
 ## Limitations
 
-- Producer inspection only; independent review and comparison against the separate Codex ImageGen version are pending before any batch selection update or art approval.
+- Producer inspection only; independent review and comparison against the current Codex ImageGen version (v010) are pending before any batch selection update or art approval.
 - Portraits for D029 remain paused.
 - Local prompt, raw output, and zoomed inspection crops are gitignored under `artifacts/` and external compare scratch space; exact hashes and crop geometry are recorded above for reproducibility.

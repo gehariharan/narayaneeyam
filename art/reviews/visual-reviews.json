@@ -135310,17 +135310,17 @@
       "evidence": [
         {
           "path": "art/reviews/d029-s004-landscape-v009-visual-review-v001.md",
-          "sha256": "70cf5d3195a588ba614aa157f3918d9d37f0e147207da5ccb856ce65cc7efc0e"
+          "sha256": "cb828d31c7e4c5154ae59a2d0b67a070e51ef8599d1f7079b46ee2a22c97c404"
         },
         {
           "path": "art/reviews/d029-s004-landscape-agy-v001-producer-review-v001.md",
-          "sha256": "0f1141e252a538f80239952fd4a0d14b9145d6ae7671df3f9dcbf59e7e4e9b20"
+          "sha256": "74c587648ca03e96a597b47af11c0a94dc95644ed4d2b6fd4d25404182da0a7f"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "The reviewer's note does not identify which Deva and which Asura were meant. This version redrew the front receiving Deva (about x 561-643, y 731-801) and the far-right Asura (about x 1391-1479, y 762-833), chosen by counting toes. The Codex versions on main (v004, v008) instead added feet to the white-haired Deva (about x 210-335, y 720-830) and the bearded Asura (about x 1200-1360, y 720-830), so the two tools' versions are not the same correction. Which pair the reviewer meant is with the captain. If v009 has the wrong pair, a new version is needed. The front receiving deva's foot and the far-right asura's foot each show five separate toes; v003 showed four on each. All other limbs, hands and feet are pixel-identical to candidate-v003.png."
+          "observations": "The reviewer's note does not identify which Deva and which Asura were meant. This version redrew the front receiving Deva (about x 561-643, y 731-801) and the far-right Asura (about x 1391-1479, y 762-833), chosen by counting toes. The Codex versions on main (v004 and its blends v008 and v010; v010 is the current one and supersedes v008) instead added feet to the white-haired Deva (about x 210-335, y 720-830) and the bearded Asura (about x 1200-1360, y 720-830), so the two tools' versions are not the same correction. Which pair the reviewer meant is with the captain. If v009 has the wrong pair, a new version is needed. The front receiving deva's foot and the far-right asura's foot each show five separate toes; v003 showed four on each. All other limbs, hands and feet are pixel-identical to candidate-v003.png."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -135372,7 +135372,7 @@
       "reviewer": "Claude (Opus 5.6), automated test-step visual inspection; not the producer, not human review",
       "inspected_at": "2026-12-23T05:58:28Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
+      "outcome": "needs-fix",
       "anatomy_basis": "One youthful deep-blue Krishna (ordinary two-arm, two-leg anatomy) dancing on one connected seven-hooded Kaliya serpent body; five standing cowherd boys/gopas on the left bank; four seated sages on the right bank; five devas on upper clouds. Bhattathiri is intentionally removed from the lower-left foreground corner per the 2026-12-23 directive.",
       "contracts": [
         {
@@ -135419,11 +135419,11 @@
       "evidence": [
         {
           "path": "art/reviews/d055-s010-landscape-v019-visual-review-v001.md",
-          "sha256": "46bfcf94308aa5d60c2de181dc53b4fd5d06a82ea8689310cec605b60a21b49e"
+          "sha256": "82cafc10ce2824262a33f9ba93ca1eb2293738708330e7e9f01e481c9d9b4d56"
         },
         {
           "path": "art/reviews/d055-s010-landscape-agy-v002-producer-review-v001.md",
-          "sha256": "4f717812a1387086eda680aa7807cd1ef20058e6a73d32aab8dcb79b33f40dc3"
+          "sha256": "66bd4007b7e4646d2269bc713c08e38e67797297fbbd5ac8686b03e4f8d13aed"
         }
       ],
       "checks": {
@@ -135448,8 +135448,8 @@
           "observations": "No text, signature or watermark. A faint brown arc of the old head outline remains in the earth at about x 130-185, y 573-583; it is clear when enlarged. No hard blend edge seen."
         },
         "scene_style_continuity": {
-          "status": "needs-human-review",
-          "observations": "v019 is a byte-identical copy of candidate-agy-v002.png, made by Antigravity / Nano Banana 3. 94,605 pixels (6.013%) differ from candidate-v011.png, all within x 29-400, y 560-940; the other 1,478,747 are identical. The infill bushes are slightly softer than their surroundings. The inherited witness skin (d055-s10-final-call) and the frozen plan, which still lists Bhattathiri, need human sign-off on this checksum if selected."
+          "status": "needs-fix",
+          "observations": "v019 is a byte-identical copy of candidate-agy-v002.png, made by Antigravity / Nano Banana 3. 94,605 pixels (6.013%) differ from candidate-v011.png, all within x 29-400, y 560-940; the other 1,478,747 are identical. The infill bushes are slightly softer than their surroundings. The unchanged sage and deva skin inherits v011's recorded R-B of up to 177 and 162, above the limit of about 140; it was not re-measured here. The frozen plan still lists Bhattathiri and needs human sign-off on this checksum if selected."
         }
       },
       "findings": [
@@ -135463,11 +135463,11 @@
         },
         {
           "id": "D055-S010-AGY-V002-INHERITED-RESIDUAL",
-          "severity": "low",
+          "severity": "medium",
           "confidence": "high",
-          "status": "needs-human-review",
-          "observed": "Untouched pixels inherited from candidate-v011.png retain the orange-leaning witness skin on sages and devas previously accepted on v011 under d055-s10-final-call.",
-          "repair": "Carry forward the disclosed witness-skin residual to this exact checksum if selected after side-by-side comparison."
+          "status": "open",
+          "observed": "The sages and devas are pixel-identical to v011 and keep its unresolved orange-leaning skin. The v011 producer review (needs-fix) measured sage R-B 155 and 177 and deva R-B 162 and 158; the series amendment requires a redraw above about 140. Independent Review I is also needs-fix for witness skin. Captain decision d055-s10-final-call accepts this residual for the exact v011 file only; whether it carries over to v019 is open for the captain.",
+          "repair": "Redraw the sage and deva skin in warm brown within the series-amendment range as a new version, unless the captain separately decides on the v019 residual."
         },
         {
           "id": "D055-S010-AGY-V002-FROZEN-PLAN-OVERRIDE",
