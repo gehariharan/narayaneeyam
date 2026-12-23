@@ -1,11 +1,11 @@
 # D055 S010 v017-codex-composite visual review v001
 
 - Reviewer: Claude (no-mistakes review fix round, claude-opus-5-6)
-- Inspected: 2026-12-23T05:41:51Z, opened individually at native resolution, beside its source
+- Inspected: 2026-12-23T05:44:21Z, opened individually at native resolution, beside its source
 - Source: `artifacts/d055/s010/landscape/candidate-v012.png`, SHA-256 `f21b6db81733586396030458b847bb4eb947254191bf29a3f66a292095f7c208`, 1672 × 941 (unselected; see Base image)
 - Candidate: `artifacts/d055/s010/landscape/candidate-v017-codex-composite.png`, SHA-256 `434879e3ed038bea10d9b42dfd04e9c64c4a46b02862a190dca3f8ad4030c828`, 1672 × 941
 - Made with: Codex ImageGen (v013) + local masked composite into v012
-- Outcome: **needs-fix**. Bhattathiri's body is removed, but part of his foot with visible toes remains near x=190, y=915. A full-size comparison with the exact v012 file found 128,619 changed pixels and **0 outside** the expanded bounds (x=55,y=560,w=320,h=350, expanded by 40 pixels). That check is against v012, not the accepted v011. Do not approve.
+- Outcome: **needs-fix**. Bhattathiri's body is removed, but part of his near foot with visible toes remains near x=190, y=915; a pale strip of his dhoti hem remains beside it at about x=205-245, y=900-912; a faint sole line and toe of his other foot remain near x=300-322, y=903-909; and a faint pale trace of his dhoti's corner remains near x=60, y=850. A full-size comparison with the exact v012 file found 128,619 changed pixels and **0 outside** the expanded bounds (x=55,y=560,w=320,h=350, expanded by 40 pixels). That check is against v012, not the accepted v011. Do not approve.
 
 This replaces an earlier Codex review of the same file, which had no recorded inspection time and did not judge every required contract. Hashes, dimensions and pixel counts here were measured again from the files.
 
@@ -17,15 +17,15 @@ v011 was not available to open in this review, so nothing here is a comparison w
 
 ## Versions and attempts
 
-Per the producer, Codex ImageGen made exactly one generation for this image (v013), within the limit of 4. Every later number is local composite work, not a generator attempt:
+Codex ImageGen attempts used: **1 of 4** (v013), confirmed by the producer. Codex generated no other numbered version. v014, v015 and v016 are superseded local masked-composite variants made from the v013 image, not generator attempts, and have no review record. v017 is the final local composite.
 
 - v013: Codex ImageGen edit of v012.
-- v014: local composite variant (SHA-256 `1a8dacc3e419f1c9279a94b68a59ee3a20a4bab8740be4430ef966c94164fb5d`). It differs from v012 across the whole frame, so the mask did not confine the edit.
-- v015: local composite variant per the producer. No file was present to inspect.
-- v016: local composite variant (SHA-256 `a479c7c481a668d216a9de5852343e4f7c80a1a59f66f6f8d976879d9192c56b`). It is v013 pixel for pixel, plus the last pixel column of v012.
-- v017: local masked composite into v012.
+- v014: superseded local composite variant (SHA-256 `1a8dacc3e419f1c9279a94b68a59ee3a20a4bab8740be4430ef966c94164fb5d`). It differs from v012 across the whole frame, so the mask did not confine the edit.
+- v015: superseded local composite variant, per the producer. No file was present to inspect.
+- v016: superseded local composite variant (SHA-256 `a479c7c481a668d216a9de5852343e4f7c80a1a59f66f6f8d976879d9192c56b`). It is v013 pixel for pixel, plus the last pixel column of v012.
+- v017: final local masked composite of v013 into v012.
 
-v014 to v016 are failed composites, not candidates, and have no review record. This directory holds no agy / Nano Banana 3 version, and its attempt count is not recorded here.
+This directory holds no agy / Nano Banana 3 version, and its attempt count is not recorded here.
 
 ## Contracts judged
 
@@ -49,12 +49,12 @@ v014 to v016 are failed composites, not candidates, and have no review record. T
 
 ## Checks
 
-- limbs_hands_feet (needs-fix): Part of Bhattathiri's foot, with visible toes, remains on the bank near x=190, y=915. Krishna's lifted foot shows five toes. On the planted foot I count five toe-end highlights at 12x, but Review J recorded four on v012; that conflict is unresolved.
-- attachment_proportions (needs-fix): The leftover foot is attached to no figure. Remaining figures have attached limbs, and Kaliya reads as one connected serpent.
+- limbs_hands_feet (needs-fix): Part of Bhattathiri's near foot, with visible toes, remains near x=190, y=915, and a faint sole line and toe of his other foot remain near x=300-322, y=903-909. Krishna's lifted foot shows five toes. On the planted foot I count five toe-end highlights at 12x, but Review J recorded four on v012; that conflict is unresolved.
+- attachment_proportions (needs-fix): The leftover foot parts are attached to no figure. Remaining figures have attached limbs, and Kaliya reads as one connected serpent.
 - faces (pass): Remaining faces are intact. They lie outside the correction area, where the pixel comparison found no change from v012.
 - duplication_fusion (pass): One Krishna, one Kaliya, five gopas, four sages and five devas; no fusion between figures.
 - text_artifacts (pass): No readable text, signature, logo or watermark observed.
-- scene_style_continuity (needs-fix): Made from the unselected v012, not the accepted v011. 0 pixels changed outside the expanded correction bounds relative to v012, so its sage and deva skin remains (sampled R-B up to 156, above the limit of about 140).
+- scene_style_continuity (needs-fix): Made from the unselected v012, not the accepted v011. 0 pixels changed outside the expanded correction bounds relative to v012, so its sage and deva skin remains (sampled R-B up to 156, above the limit of about 140). A pale strip of dhoti hem remains at about x=205-245, y=900-912, and a faint trace of its corner near x=60, y=850.
 
 ## Limits
 

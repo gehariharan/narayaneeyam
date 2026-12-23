@@ -11,11 +11,11 @@ This replaces an earlier Codex review of the same file, which had no recorded in
 
 ## Versions and attempts
 
-Per the producer, Codex ImageGen made exactly one generation for this image (v004), within the limit of 4. Every later number is local composite work, not a generator attempt:
+Codex ImageGen attempts used: **1 of 4** (v004), confirmed by the producer. Codex generated no other numbered version. v005, v006 and v007 are superseded local masked-composite variants made from the v004 image, not generator attempts, and have no review record. v008 is the final local composite.
 
 - v004: Codex ImageGen edit of v003.
-- v005, v006, v007: local composite variants. The three files are byte-identical (SHA-256 `1a00a5cf2600bd7a3d4a4d6ecf68fdf49941ee1a5de5d30d366c324938b054d8`) and pixel-identical to v004, so the mask had no effect. They are not separate candidates and have no review record.
-- v008: local masked composite of v004 into v003.
+- v005, v006, v007: superseded local composite variants. The three files are byte-identical (SHA-256 `1a00a5cf2600bd7a3d4a4d6ecf68fdf49941ee1a5de5d30d366c324938b054d8`) and pixel-identical to v004, so the mask had no effect.
+- v008: final local masked composite of v004 into v003.
 
 This directory holds no agy / Nano Banana 3 version, and its attempt count is not recorded here.
 

@@ -134662,7 +134662,7 @@
       "evidence": [
         {
           "path": "art/reviews/d029-s004-landscape-v004-codex-review-v001.md",
-          "sha256": "0a3c73ee150f8356dee6306a1a9f68213c71be7762622c0f8c460b48835cd542"
+          "sha256": "5639b35265a9e1a7fd610248e8cc639f26213679062f2ca65f74e2087af665f5"
         }
       ],
       "checks": {
@@ -134759,7 +134759,7 @@
       "evidence": [
         {
           "path": "art/reviews/d055-s010-landscape-v013-codex-review-v001.md",
-          "sha256": "55d9815c128d468cd2772b13fb4ad004c4354e9e2fae3bf8f642d6eb389ea264"
+          "sha256": "1a0c600386f9ee1953db1f1dac717b62b365e429377d568639c90b7650be7957"
         }
       ],
       "checks": {
@@ -134815,7 +134815,7 @@
       "version": "v008-codex-composite",
       "sha256": "60fa72496dd7a20ebe9a0bb8030e3280e3a64b7ae2d7e28422eb78fbdb2afff4",
       "reviewer": "Claude (no-mistakes review fix round, claude-opus-5-6)",
-      "inspected_at": "2026-12-23T05:41:51Z",
+      "inspected_at": "2026-12-23T05:44:21Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Mohini (centre, standing); four seated devas at left (white-haired elder, moustached, clean-shaven and receiving); four seated asuras at right (one bearded, three moustached). All are ordinary two-armed, two-legged figures under the D029 S004 plan and character contracts.",
@@ -134840,13 +134840,13 @@
       "evidence": [
         {
           "path": "art/reviews/d029-s004-landscape-v008-codex-composite-review-v001.md",
-          "sha256": "379f78cb6e2dc3fa7d268f3f2a46f13699cff268b7cdb239a4a187ba29fbfdfc"
+          "sha256": "a4c2d8d2db0057005663710bf168bbd1efa92abb0a29be9ffc4c622e175abb7f"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "The white-haired deva and the bearded asura each gain one bare foot with five toes. Mohini has two arms and two feet; no extra limbs."
+          "observations": "The white-haired deva and the bearded asura each gain one bare foot with five toes, though blending weakens the asura's lower toes. Mohini has two arms and two feet; no extra limbs."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -134866,7 +134866,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "0 pixels changed outside the expanded correction bounds, but the blended edge shows: the white-haired deva's knee outline breaks and shifts about 5 pixels near x=295, y=715."
+          "observations": "0 pixels changed outside the expanded correction bounds, but the blended edge shows: the white-haired deva's knee outline breaks and shifts about 5 pixels near x=295, y=715; the dark contour under the asura's new foot is mostly faded into the ground and its lower toes are weakened, about x=1255-1300, y=825-835; and the contour under the deva's new toes has a milder fade, about x=250-285, y=822-828."
         }
       },
       "findings": [
@@ -134875,8 +134875,8 @@
           "severity": "low",
           "confidence": "high",
           "status": "open",
-          "observed": "The dark outline of the white-haired deva's right-hand knee is blurred, broken and offset by about 5 pixels at the mask edge, near x=295, y=715.",
-          "repair": "Move the mask edge off the knee outline in a new composite version; no new generator attempt is needed."
+          "observed": "The blended edge shows: the white-haired deva's knee outline breaks and shifts about 5 pixels near x=295, y=715; the dark contour under the asura's new foot is mostly faded into the ground and its lower toes are weakened, about x=1255-1300, y=825-835; and the contour under the deva's new toes has a milder fade, about x=250-285, y=822-828.",
+          "repair": "In a new composite version, move the mask edge off the deva's knee outline and extend its lower edge so it clears both new feet, including their toes, contours and shadows. No new generator attempt is needed."
         }
       ]
     },
@@ -134888,7 +134888,7 @@
       "version": "v017-codex-composite",
       "sha256": "434879e3ed038bea10d9b42dfd04e9c64c4a46b02862a190dca3f8ad4030c828",
       "reviewer": "Claude (no-mistakes review fix round, claude-opus-5-6)",
-      "inspected_at": "2026-12-23T05:41:51Z",
+      "inspected_at": "2026-12-23T05:44:21Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "One Krishna (two arms, two legs), one connected seven-hooded Kaliya, five gopas, four sages and five devas remain from the D055 S010 plan. Bhattathiri's absence is a deliberate, reviewer-directed departure from the plan, which still lists him under must_show and in its alt text; do not mark it as a missing figure.",
@@ -134937,17 +134937,17 @@
       "evidence": [
         {
           "path": "art/reviews/d055-s010-landscape-v017-codex-composite-review-v001.md",
-          "sha256": "899f386fa8124d208f9f76f532dce60668417a0cb62df963e62c62f3b3eb834b"
+          "sha256": "f56f51132c1d540e826bc4fb53d164aabbbdbe253cd2554e1ce295f267283d67"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Part of Bhattathiri's foot, with visible toes, remains on the bank near x=190, y=915. Krishna's lifted foot shows five toes. On the planted foot I count five toe-end highlights at 12x, but Review J recorded four on v012; that conflict is unresolved."
+          "observations": "Part of Bhattathiri's near foot, with visible toes, remains near x=190, y=915, and a faint sole line and toe of his other foot remain near x=300-322, y=903-909. Krishna's lifted foot shows five toes. On the planted foot I count five toe-end highlights at 12x, but Review J recorded four on v012; that conflict is unresolved."
         },
         "attachment_proportions": {
           "status": "needs-fix",
-          "observations": "The leftover foot is attached to no figure. Remaining figures have attached limbs, and Kaliya reads as one connected serpent."
+          "observations": "The leftover foot parts are attached to no figure. Remaining figures have attached limbs, and Kaliya reads as one connected serpent."
         },
         "faces": {
           "status": "pass",
@@ -134963,7 +134963,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Made from the unselected v012, not the accepted v011. 0 pixels changed outside the expanded correction bounds relative to v012, so its sage and deva skin remains (sampled R-B up to 156, above the limit of about 140)."
+          "observations": "Made from the unselected v012, not the accepted v011. 0 pixels changed outside the expanded correction bounds relative to v012, so its sage and deva skin remains (sampled R-B up to 156, above the limit of about 140). A pale strip of dhoti hem remains at about x=205-245, y=900-912, and a faint trace of its corner near x=60, y=850."
         }
       },
       "findings": [
@@ -134980,8 +134980,8 @@
           "severity": "high",
           "confidence": "high",
           "status": "open",
-          "observed": "Part of Bhattathiri's foot, with visible toes, remains near x=190, y=915.",
-          "repair": "Extend the mask over the whole foot when redoing the removal from v011."
+          "observed": "Traces of Bhattathiri remain: part of his near foot with visible toes remains near x=190, y=915; a pale strip of his dhoti hem remains beside it at about x=205-245, y=900-912; a faint sole line and toe of his other foot remain near x=300-322, y=903-909; and a faint pale trace of his dhoti's corner remains near x=60, y=850.",
+          "repair": "When redoing the removal from v011, extend the mask over the whole figure, including both feet, the dhoti hem and its left corner."
         }
       ]
     }

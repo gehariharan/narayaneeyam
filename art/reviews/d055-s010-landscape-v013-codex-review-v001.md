@@ -17,15 +17,15 @@ v011 was not available to open in this review, so nothing here is a comparison w
 
 ## Versions and attempts
 
-Per the producer, Codex ImageGen made exactly one generation for this image (v013), within the limit of 4. Every later number is local composite work, not a generator attempt:
+Codex ImageGen attempts used: **1 of 4** (v013), confirmed by the producer. Codex generated no other numbered version. v014, v015 and v016 are superseded local masked-composite variants made from the v013 image, not generator attempts, and have no review record. v017 is the final local composite.
 
 - v013: Codex ImageGen edit of v012.
-- v014: local composite variant (SHA-256 `1a8dacc3e419f1c9279a94b68a59ee3a20a4bab8740be4430ef966c94164fb5d`). It differs from v012 across the whole frame, so the mask did not confine the edit.
-- v015: local composite variant per the producer. No file was present to inspect.
-- v016: local composite variant (SHA-256 `a479c7c481a668d216a9de5852343e4f7c80a1a59f66f6f8d976879d9192c56b`). It is v013 pixel for pixel, plus the last pixel column of v012.
-- v017: local masked composite into v012.
+- v014: superseded local composite variant (SHA-256 `1a8dacc3e419f1c9279a94b68a59ee3a20a4bab8740be4430ef966c94164fb5d`). It differs from v012 across the whole frame, so the mask did not confine the edit.
+- v015: superseded local composite variant, per the producer. No file was present to inspect.
+- v016: superseded local composite variant (SHA-256 `a479c7c481a668d216a9de5852343e4f7c80a1a59f66f6f8d976879d9192c56b`). It is v013 pixel for pixel, plus the last pixel column of v012.
+- v017: final local masked composite of v013 into v012.
 
-v014 to v016 are failed composites, not candidates, and have no review record. This directory holds no agy / Nano Banana 3 version, and its attempt count is not recorded here.
+This directory holds no agy / Nano Banana 3 version, and its attempt count is not recorded here.
 
 ## Contracts judged
 
