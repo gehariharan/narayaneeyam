@@ -134628,6 +134628,144 @@
           "description": "Bhattathiri's face and torso skin visibly read orange/copper rather than natural warm brown (face R−B 146, torso R−B 148), exceeding the captain rule's 145 ceiling. The breeze cue repair passes."
         }
       ]
+    },
+    {
+      "chapter": 29,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d029/s004/landscape/candidate-v004-codex.png",
+      "version": "v004-codex",
+      "sha256": "760d40ae1593f896f2467fea15a29744a5a602098bd0264e0dde87eff95486e0",
+      "reviewer": "Codex (Firstmate-managed production session)",
+      "inspected_at": "2026-12-23T00:00:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Mohini and the seated devas and asuras are separate figures; inspect feet and attached limbs against the D029 S004 scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d029.json",
+          "sha256": "744487e7c0c2d8a76b2e6a0ae34704a8b0a049aea95a6ef0a09c8c45c5f666a"
+        },
+        {
+          "path": "art/bible/characters/deva-asura-groups-d029/character.json",
+          "sha256": "8190b96b1a2c419028926eaacd26c782fe53ed54a7874e242268864f0a1f6db1"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d029-s004-landscape-v004-codex-review-v001.md",
+          "sha256": "984fae7d06ff72e468304b22e485029bc6b6425c1491e43e013a25e6a2e91e69"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Requested Deva and Asura feet appear legible; no extra limbs were apparent at native resolution."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Figures and limbs remain attached with plausible proportions."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces are generally intact, but broad changes are visible compared with the source."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Four devas and four asuras remain, with no apparent fusion."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark observed."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The edit changed foliage, faces, garments and ground textures beyond the requested feet."
+        }
+      },
+      "findings": [
+        {
+          "id": "D029-S004-CODEX-DRIFT-V004",
+          "severity": "high",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Broad image changes extend beyond the two requested feet.",
+          "repair": "Use a localized edit that preserves all other source pixels and mural details."
+        }
+      ]
+    },
+    {
+      "chapter": 55,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d055/s010/landscape/candidate-v013-codex.png",
+      "version": "v013-codex",
+      "sha256": "d823bacf3d5a153678ee3f4c00559ebb4eb947254191bf29a3f66a292095f7c208",
+      "reviewer": "Codex (Firstmate-managed production session)",
+      "inspected_at": "2026-12-23T00:00:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna, ordinary gopas, sages, devas and Bhattathiri follow the D055 S010 plan and character contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d055.json",
+          "sha256": "61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d055-s010-landscape-v013-codex-review-v001.md",
+          "sha256": "13d144cbf8a11f6d475c3dcbe8dddd9bebb6d92cd9d570e4fe461e3fdab0add3"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Remaining figures show no obvious missing or extra limbs in the full frame."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Remaining figure limbs appear attached."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Other figures remain generally present but have broad regenerated detail."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No additional figure or fusion observed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark observed."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Water, shoreline, flowers, leaves and textures changed beyond the removal area; candidate dimensions differ from source record."
+        }
+      },
+      "findings": [
+        {
+          "id": "D055-S010-CODEX-DRIFT-V013",
+          "severity": "high",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Broad image changes extend beyond Bhattathiri removal.",
+          "repair": "Use a localized edit preserving the rest of the source painting."
+        }
+      ]
     }
   ]
 }
