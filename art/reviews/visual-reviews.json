@@ -135419,17 +135419,17 @@
       "evidence": [
         {
           "path": "art/reviews/d055-s010-landscape-v019-visual-review-v001.md",
-          "sha256": "c08cbf6e8f47e502145e9af9ca61bea7c5f4029557e4552bc3e0779288e1fae0"
+          "sha256": "46bfcf94308aa5d60c2de181dc53b4fd5d06a82ea8689310cec605b60a21b49e"
         },
         {
           "path": "art/reviews/d055-s010-landscape-agy-v002-producer-review-v001.md",
-          "sha256": "83f90449071b32fd06b11065e08c6530bd72c185bf347caca2dce1bf08989675"
+          "sha256": "4f717812a1387086eda680aa7807cd1ef20058e6a73d32aab8dcb79b33f40dc3"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "No limb, hand or foot of Bhattathiri remains. The other figures look unchanged; the feather starts beside the nearest cowherds' toe tips with no visible change to them."
+          "observations": "No limb, hand or foot of Bhattathiri remains. The soft feather crosses the lower part of the two leftmost visible gopa feet (y 560 and below): 278 changed pixels inside the first foot's outline (largest channel difference 22) and 349 inside the second's (largest 13). The other six visible gopa feet have no changed pixels. Their toes and outlines look unchanged when enlarged."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -135476,6 +135476,14 @@
           "status": "needs-human-review",
           "observed": "Frozen art/plans/d055.json stanza 10 still requests Bhattathiri, whereas this candidate removes Bhattathiri per the 2026-12-23 directive without mutating frozen plan bytes.",
           "repair": "Confirm plan-override acceptance on this exact checksum if selected."
+        },
+        {
+          "id": "D055-S010-V019-FEATHER-ON-FEET",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The soft feather crosses the lower part of the two leftmost visible gopa feet (y 560 and below): 278 changed pixels inside the first foot's outline (largest channel difference 22) and 349 inside the second's (largest 13). The other six visible gopa feet have no changed pixels.",
+          "repair": "Accept these soft-edge changes on this exact checksum, or tighten the mask in a new version."
         }
       ]
     }

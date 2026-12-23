@@ -14,7 +14,7 @@
       "sha256": "0c5b4f071670d3250cd5057098117bf76aa8e47e7501f2e9ef72bae6439c5733",
       "native_dimensions": "1672x941",
       "status": "superseded-by-v019",
-      "note": "Initial broader lower-left polygon blend mask slightly overlapped adjacent untouched flower tips; preserved without overwrite and superseded by tight non-flower-crossing mask in agy-v002."
+      "note": "Initial broader lower-left polygon blend mask slightly overlapped adjacent untouched flower tips; preserved without overwrite and superseded by the tighter mask in agy-v002, whose feather still reaches some blossoms."
     },
     {
       "stanza": 10,
@@ -42,7 +42,8 @@
         "dimensions": "1344x756"
       },
       "blend": {
-        "method": "soft-edge Gaussian feather (radius 7 px) around lower-left Bhattathiri silhouette only, routed below y=560 and clear of adjacent flower stalks",
+        "method": "soft-edge Gaussian feather (radius 7 px) around lower-left Bhattathiri silhouette, with changes starting at y=560; the feather overlaps two gopa feet and some neighbouring blossoms",
+        "gopa_feet_overlap": "The soft feather crosses the lower part of the two leftmost visible gopa feet (y 560 and below): 278 changed pixels inside the first foot's outline (largest channel difference 22) and 349 inside the second's (largest 13). The other six visible gopa feet have no changed pixels.",
         "modified_pixels": 98159,
         "modified_fraction_pct": 6.24,
         "untouched_identical_pixels": 1475193,
@@ -66,13 +67,13 @@
       "reference_arguments_sha256": "6aa522a5d2a151f635d788f9abdbc8e6c4eb1a609c37445953689f78f89701c8",
       "producer_review": {
         "file": "art/reviews/d055-s010-landscape-agy-v002-producer-review-v001.md",
-        "sha256": "83f90449071b32fd06b11065e08c6530bd72c185bf347caca2dce1bf08989675",
+        "sha256": "4f717812a1387086eda680aa7807cd1ef20058e6a73d32aab8dcb79b33f40dc3",
         "outcome": "needs-human-review",
         "reviewer_role": "producer; not independent and not art approval"
       },
       "visual_review": {
         "file": "art/reviews/d055-s010-landscape-v019-visual-review-v001.md",
-        "sha256": "c08cbf6e8f47e502145e9af9ca61bea7c5f4029557e4552bc3e0779288e1fae0",
+        "sha256": "46bfcf94308aa5d60c2de181dc53b4fd5d06a82ea8689310cec605b60a21b49e",
         "outcome": "needs-human-review",
         "reviewer_role": "automated test-step inspection; not human review and not art approval"
       }

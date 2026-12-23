@@ -2,14 +2,39 @@
 
 - Reviewer: Antigravity worker (`agy` 1.6.3; producer visual inspection — not independent review and not art approval)
 - Inspected at: 2026-12-23T05:36:00Z
-- Generator: Antigravity (`agy` 1.6.3) built-in `image-generator` subagent (`generate_image`), powered by **Nano Banana 3** (1 generation attempt; 2 local blend masks — initial `candidate-agy-v001.png` preserved without overwrite, superseded by tight non-flower-crossing mask in `candidate-agy-v002.png`)
+- Generator: Antigravity (`agy` 1.6.3) built-in `image-generator` subagent (`generate_image`), powered by **Nano Banana 3** (1 generation attempt; 2 local blend masks — initial `candidate-agy-v001.png` preserved without overwrite, superseded by the tighter mask in `candidate-agy-v002.png`)
 - Scene: Gopas rejoice and sages and devas shower flowers as Krishna dances on Kaliya's hoods; Bhattathiri removed from the lower-left foreground corner per the 2026-12-23 cosmetic edit directive
 - Candidate PNG: `artifacts/d055/s010/landscape/candidate-agy-v002.png` (`agy-v002`), SHA-256 `71f06ec19bc1a9d2ed1a4c7c5f65c6908f98811619b8b429850441ac4f4237df`, native dimensions `1672×941` (16:9)
 - Base original PNG: `artifacts/d055/s010/landscape/candidate-v011.png` (`v011`), SHA-256 `c243add38038aac9386b578e034462d4699998f6c64b193808d5b9d6918a681c`, `1672×941` (copied read-only from OneDrive mirror and verified against `art/batches/d055-comparison-v016.json`)
 - Raw Nano Banana 3 output: `artifacts/d055/s010/landscape/candidate-agy-v001-raw.jpg`, SHA-256 `1496e800662303fbd2b3dc6f37f1b7f6d5a73a74c1f62b8727dca1db0dff650c`, `1344×756` (verified zero translation shift `dx=0, dy=0` on four unchanged anchor regions after Lanczos resize to `1672×941`)
 - Superseded initial blend (preserved): `artifacts/d055/s010/landscape/candidate-agy-v001.png`, SHA-256 `0c5b4f071670d3250cd5057098117bf76aa8e47e7501f2e9ef72bae6439c5733` (broader mask clipped tips of adjacent untouched white blossoms; tightened in `agy-v002`)
-- Soft-edge blend verification (`agy-v002`): only the lower-left corner region occupied by Bhattathiri was composited into untouched `candidate-v011.png` using a tight Gaussian-feathered (radius 7 px) polygon mask routed strictly below `y=560` (below all five cowherd boys' feet) and cleanly clear of the untouched left and right white-blossom stalks (`98,159` pixels, `6.24%` of frame). The remaining `1,475,193` pixels (`93.76%` of frame) are verified bit-for-bit identical to `candidate-v011.png` (`0` changed pixels outside mask).
+- Soft-edge blend verification (`agy-v002`): only the lower-left corner region occupied by Bhattathiri was composited into untouched `candidate-v011.png` using a tight Gaussian-feathered (radius 7 px) polygon mask whose changes start at `y=560`. The feather overlaps two gopa feet and some neighbouring blossoms (corrected 2026-12-23; see the measured overlap below) (`98,159` pixels, `6.24%` of frame). The remaining `1,475,193` pixels (`93.76%` of frame) are verified bit-for-bit identical to `candidate-v011.png` (`0` changed pixels outside mask).
 - Outcome: **needs-human-review** (the requested Bhattathiri removal itself passes cleanly with zero visible blend edge, but `agy-v002` intentionally preserves untouched `v011` pixels that carry the previously disclosed `d055-s10-final-call` witness-skin residual and intentionally removes Bhattathiri relative to frozen `art/plans/d055.json` per the 2026-12-23 directive; human/Captain review and side-by-side comparison with the Codex ImageGen variant are required before any selection update or art approval).
+
+## Gopa feet and nearby blossoms: measured overlap
+
+Added 2026-12-23 in the review fix round by comparing the exact v011 file (SHA-256 `c243add3…a681c`) with agy-v002/v019 (SHA-256 `71f06ec1…237df`), all three 8-bit RGB channels. Boxes are inclusive `x0-x1, y0-y1`. Eight gopa feet are visible, numbered from the left; all reach below y=560.
+
+| Foot | Box | Changed pixels in box | Largest channel difference |
+| --- | --- | --- | --- |
+| 1 | 106-145, 540-573 | 354 of 1,360 | 22 |
+| 2 | 168-218, 540-573 | 510 of 1,734 | 133 |
+| 3 | 207-255, 540-573 | 114 of 1,666 | 9 |
+| 4 | 279-330, 540-570 | 0 | 0 |
+| 5 | 328-359, 540-584 | 0 | 0 |
+| 6 | 356-398, 560-600 | 0 | 0 |
+| 7 | 405-453, 540-582 | 0 | 0 |
+| 8 | 479-533, 540-577 | 0 | 0 |
+
+The boxes include ground. Inside hand-traced foot outlines (approximate at the edge):
+
+- Foot 1: 278 changed pixels, largest difference 22.
+- Foot 2: 349 changed pixels, largest difference 13. The 133 in its box is the removed head outline at (168,573), not the foot.
+- Foot 3: 0 changed pixels. The changes in its box are at the left edge, x 207-224, beside foot 2.
+
+The changes on feet 1 and 2 all lie at y 560 or below, inside the soft edge. The toes and outlines look the same when enlarged, but these two feet are not identical to v011.
+
+The feather also reaches some neighbouring blossoms. Changed pixels per blossom box: 331 of 437 near (241,613), largest 22; 146 of 990 near (276,697), largest 5; 421 of 1,085 near (85,655), largest 36; 174 of 899 near (29,825), largest 7; 437 of 440 near (54,816), largest 41.
 
 ## Views actually opened
 
@@ -37,8 +62,8 @@ One youthful deep-blue Krishna (ordinary two-arm, two-leg anatomy) dancing on on
 
 ## Observations
 
-- **Limbs, hands, feet and fingers (pass):** All figures (Krishna, 5 gopas including all feet directly above the edited corner, 4 sages, 5 devas, and connected 7-hooded Kaliya) are `100%` bit-identical to `candidate-v011.png` (whose hands and both feet passed independent Review I). No remnant toes, limbs, or drapery fragments from Bhattathiri remain in the lower-left corner.
-- **Attachment and proportions (pass):** Every figure's anatomy and attachment is pixel-identical to `candidate-v011.png`.
+- **Limbs, hands, feet and fingers (pass):** Apart from two gopa feet, all figures (Krishna, 5 gopas, 4 sages, 5 devas, and connected 7-hooded Kaliya) are bit-identical to `candidate-v011.png` (whose hands and both feet passed independent Review I). The soft feather crosses the lower part of the two leftmost visible gopa feet (y 560 and below): 278 changed pixels inside the first foot's outline (largest channel difference 22) and 349 inside the second's (largest 13). The other six visible gopa feet have no changed pixels. No visible change to their toes or outlines was found when enlarged. No remnant toes, limbs, or drapery fragments from Bhattathiri remain in the lower-left corner.
+- **Attachment and proportions (pass):** Every figure's anatomy and attachment is pixel-identical to `candidate-v011.png`, except the small soft-edge changes on two gopa feet measured above, which do not alter their shape.
 - **Faces (pass):** All 15 remaining faces are pixel-identical to `candidate-v011.png`.
 - **Duplication and fusion (pass):** No duplicated figures, fused bodies, or unintended figures introduced in the cleared corner.
 - **Text and artifacts (pass):** No readable text, signature, logo, watermark, ghosting, or visible blend seam at native resolution or 2× zoom. The newly painted riverbank earth, rounded river stones, dark-outlined olive foliage, and small five-petaled white blossoms match the surrounding original mural brushwork and dark brown contour weight seamlessly.
@@ -46,7 +71,7 @@ One youthful deep-blue Krishna (ordinary two-arm, two-leg anatomy) dancing on on
 
 ## Findings
 
-1. **`D055-S010-AGY-V002-INHERITED-RESIDUAL`** (low, high confidence, `needs-human-review`): Because every pixel outside the lower-left corner is preserved unchanged from `candidate-v011.png`, the untouched witnesses (sages and devas) retain the orange-leaning skin previously accepted on `v011` under `d055-s10-final-call`. Carry forward that disclosed residual (or accept this checksum) explicitly if `agy-v002` is selected.
+1. **`D055-S010-AGY-V002-INHERITED-RESIDUAL`** (low, high confidence, `needs-human-review`): Because every pixel outside the lower-left edit area is preserved unchanged from `candidate-v011.png`, the untouched witnesses (sages and devas) retain the orange-leaning skin previously accepted on `v011` under `d055-s10-final-call`. Carry forward that disclosed residual (or accept this checksum) explicitly if `agy-v002` is selected.
 2. **`D055-S010-AGY-V002-FROZEN-PLAN-OVERRIDE`** (low, high confidence, `needs-human-review`): Frozen `art/plans/d055.json` stanza 10 still requests Bhattathiri, while this candidate removes Bhattathiri per the 2026-12-23 directive without altering frozen plan bytes (preserving existing D055 stanza reviews). Confirm plan-override acceptance if `agy-v002` is selected.
 
 ## Limitations
