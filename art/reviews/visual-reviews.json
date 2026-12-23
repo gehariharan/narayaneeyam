@@ -134766,6 +134766,135 @@
           "repair": "Use a localized edit preserving the rest of the source painting."
         }
       ]
+    },
+    {
+      "chapter": 29,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d029/s004/landscape/candidate-v008-codex-composite.png",
+      "version": "v008-codex-composite",
+      "sha256": "60fa72496dd7a20ebe9a0bb8030e3280e3a64b7ae2d7e28422eb78fbdb2afff4",
+      "reviewer": "Codex (Firstmate-managed production session)",
+      "inspected_at": "2026-12-23T05:30:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Mohini and the seated devas and asuras are separate figures; inspect feet and attached limbs against the D029 S004 scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d029.json",
+          "sha256": "744487e7c0c2d8a76b2e6a0ae34704a8b0a049aea95a6ef0a09c8c45c5f666a"
+        },
+        {
+          "path": "art/bible/characters/deva-asura-groups-d029/character.json",
+          "sha256": "8190b96b1a2c419028926eaacd26c782fe53ed54a7874e242268864f0a1f6db1"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d029-s004-landscape-v008-codex-composite-review-v001.md",
+          "sha256": "584425bcfe15d83de34b4144c11ee358a05ea115d2bec6447b5f3676087a14ab"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "The corrected Deva and Asura each have clearly attached feet and toes; no extra limbs observed."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Foot attachments and proportions appear natural at native size."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Faces outside the localized masks are pixel-identical to the source."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Four devas and four asuras remain distinct; no fusion observed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark observed."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "The scene is unchanged outside the soft correction bounds; measured changed pixels outside expanded bounds: 0."
+        }
+      },
+      "findings": []
+    },
+    {
+      "chapter": 55,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d055/s010/landscape/candidate-v017-codex-composite.png",
+      "version": "v017-codex-composite",
+      "sha256": "434879e3ed038bea10d9b42dfd04e9c64c4a46b02862a190dca3f8ad4030c828",
+      "reviewer": "Codex (Firstmate-managed production session)",
+      "inspected_at": "2026-12-23T05:30:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna, ordinary gopas, sages, devas and Bhattathiri follow the D055 S010 plan and character contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d055.json",
+          "sha256": "61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d055-s010-landscape-v017-codex-composite-review-v001.md",
+          "sha256": "fc03a60aa9c072ac644ffa4c6817f257e5c99d137f6f10cd9da621dca049f8ec"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Bhattathiri is removed, but a small brown hand-or-foot-shaped remnant remains near the lower edge of the clearing."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "No attachment defect in the remaining figures; the residual shape is ambiguous."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Remaining faces outside the localized mask are pixel-identical to the source."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No new or fused figure observed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark observed."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The rest of the painting is unchanged; measured changed pixels outside expanded feather bounds: 0. The ambiguous remnant prevents clearing removal."
+        }
+      },
+      "findings": [
+        {
+          "id": "D055-S010-CODEX-RESIDUAL-V017",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "A small brown hand-or-foot-shaped form remains near the lower edge of the area cleared of Bhattathiri.",
+          "repair": "Inspect the exact area or perform another localized correction if this is confirmed as a remnant."
+        }
+      ]
     }
   ]
 }
