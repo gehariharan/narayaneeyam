@@ -7,11 +7,17 @@
     {
       "stanza": 4,
       "concept_id": "d029-s004",
-      "version": "agy-v001",
+      "version": "v009",
       "generator": "Antigravity (agy 1.6.3) image-generator / Nano Banana 3",
       "attempts_used": 1,
-      "file": "artifacts/d029/s004/landscape/candidate-agy-v001.png",
+      "file": "artifacts/d029/s004/landscape/candidate-v009.png",
       "sha256": "e91d341172407ba5dd54432ee0ca75b9102ac4eb4b3e3e72a0eef06f5f353bbf",
+      "byte_identical_copy_of": {
+        "version": "agy-v001",
+        "file": "artifacts/d029/s004/landscape/candidate-agy-v001.png",
+        "sha256": "e91d341172407ba5dd54432ee0ca75b9102ac4eb4b3e3e72a0eef06f5f353bbf",
+        "note": "v009 is a byte-identical copy of the Antigravity (Nano Banana 3) output under the standard candidate name; the agy file is preserved."
+      },
       "native_dimensions": "1671x941",
       "base_original": {
         "version": "v003",
@@ -28,7 +34,19 @@
         "modified_pixels": 11408,
         "modified_fraction_pct": 0.73,
         "untouched_identical_pixels": 1561003,
-        "changed_outside_mask": 0
+        "changed_outside_mask": 0,
+        "measured_difference": {
+          "changed_pixels": 8749,
+          "identical_pixels": 1563662,
+          "changed_pct": 0.556,
+          "max_channel_difference": 201,
+          "changed_bounds_xyxy_inclusive": [
+            559,
+            731,
+            1479,
+            833
+          ]
+        }
       },
       "prompt_file": "artifacts/d029/s004/prompts/landscape-edit-agy-v001.md",
       "prompt_sha256": "2a05b0d2ae169f48ac83ecb6d697b0c78ff145e6427596cff0fd5332b3ad0402",
@@ -39,6 +57,12 @@
         "sha256": "d7bbee6ff1d08d6ff351d64bce01de66bd55d7ad064e23e2a9bbde0910af2c35",
         "outcome": "pass",
         "reviewer_role": "producer; not independent and not art approval"
+      },
+      "visual_review": {
+        "file": "art/reviews/d029-s004-landscape-v009-visual-review-v001.md",
+        "sha256": "3b991a86739a5da6c8df77d09a48c8917ab1f362d3b49e5e33700626d708371d",
+        "outcome": "needs-human-review",
+        "reviewer_role": "automated test-step inspection; not human review and not art approval"
       }
     }
   ]

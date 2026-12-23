@@ -13,17 +13,23 @@
       "file": "artifacts/d055/s010/landscape/candidate-agy-v001.png",
       "sha256": "0c5b4f071670d3250cd5057098117bf76aa8e47e7501f2e9ef72bae6439c5733",
       "native_dimensions": "1672x941",
-      "status": "superseded-by-agy-v002",
+      "status": "superseded-by-v019",
       "note": "Initial broader lower-left polygon blend mask slightly overlapped adjacent untouched flower tips; preserved without overwrite and superseded by tight non-flower-crossing mask in agy-v002."
     },
     {
       "stanza": 10,
       "concept_id": "d055-s010",
-      "version": "agy-v002",
+      "version": "v019",
       "generator": "Antigravity (agy 1.6.3) image-generator / Nano Banana 3",
       "attempts_used": 1,
-      "file": "artifacts/d055/s010/landscape/candidate-agy-v002.png",
+      "file": "artifacts/d055/s010/landscape/candidate-v019.png",
       "sha256": "71f06ec19bc1a9d2ed1a4c7c5f65c6908f98811619b8b429850441ac4f4237df",
+      "byte_identical_copy_of": {
+        "version": "agy-v002",
+        "file": "artifacts/d055/s010/landscape/candidate-agy-v002.png",
+        "sha256": "71f06ec19bc1a9d2ed1a4c7c5f65c6908f98811619b8b429850441ac4f4237df",
+        "note": "v019 is a byte-identical copy of the Antigravity (Nano Banana 3) output under the standard candidate name; the agy file is preserved."
+      },
       "native_dimensions": "1672x941",
       "base_original": {
         "version": "v011",
@@ -40,7 +46,19 @@
         "modified_pixels": 98159,
         "modified_fraction_pct": 6.24,
         "untouched_identical_pixels": 1475193,
-        "changed_outside_mask": 0
+        "changed_outside_mask": 0,
+        "measured_difference": {
+          "changed_pixels": 94605,
+          "identical_pixels": 1478747,
+          "changed_pct": 6.013,
+          "max_channel_difference": 244,
+          "changed_bounds_xyxy_inclusive": [
+            29,
+            560,
+            400,
+            940
+          ]
+        }
       },
       "prompt_file": "artifacts/d055/s010/prompts/landscape-edit-agy-v001.md",
       "prompt_sha256": "2986c01d07eff6bcaa345bec3b415a5ae3f5102277a09a800bd86268557e74b3",
@@ -51,6 +69,12 @@
         "sha256": "83f90449071b32fd06b11065e08c6530bd72c185bf347caca2dce1bf08989675",
         "outcome": "needs-human-review",
         "reviewer_role": "producer; not independent and not art approval"
+      },
+      "visual_review": {
+        "file": "art/reviews/d055-s010-landscape-v019-visual-review-v001.md",
+        "sha256": "c08cbf6e8f47e502145e9af9ca61bea7c5f4029557e4552bc3e0779288e1fae0",
+        "outcome": "needs-human-review",
+        "reviewer_role": "automated test-step inspection; not human review and not art approval"
       }
     }
   ]

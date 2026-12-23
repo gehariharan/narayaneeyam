@@ -1,0 +1,35 @@
+# D055 S010 landscape candidate v019 — visual review v001
+
+- Reviewer: Claude (Opus 5.6), automated test-step visual inspection; not the producer, not a human review and not art approval
+- Inspected at: 2026-12-23T05:58:28Z
+- Candidate: `artifacts/d055/s010/landscape/candidate-v019.png`, SHA-256 `71f06ec19bc1a9d2ed1a4c7c5f65c6908f98811619b8b429850441ac4f4237df`, 1672×941
+- Provenance: byte-identical copy (`cmp` and SHA-256) of `artifacts/d055/s010/landscape/candidate-agy-v002.png`, made by Antigravity (`agy` 1.6.3) with Nano Banana 3. The copy exists only to give it the standard `candidate-vVVV.png` name; the agy files are preserved.
+- Original: `artifacts/d055/s010/landscape/candidate-v011.png`, SHA-256 `c243add38038aac9386b578e034462d4699998f6c64b193808d5b9d6918a681c`, 1672×941
+- Earlier producer report, kept unchanged: `d055-s010-landscape-agy-v002-producer-review-v001.md`
+- Outcome: **needs-human-review**
+
+## Views opened
+
+Original and candidate full frames at native size; 2× before/after of the lower-left corner (`550×441+0+500`); 4× candidate corner (`420×401+0+540`); 10× before/after of the former head area (`150×75+90+555`); a 10× amplified difference image.
+
+## Observations
+
+- **Requested fix:** Bhattathiri is gone. No face, hand, foot, body or clothing remains; plants, stones and earth fill the space.
+- **Faint outline:** a thin brown arc remains in the pink earth below the cowherds' feet, about x 130–185, y 573–583. It follows the top of the old head outline in v011. It is faint at native size and clear when enlarged. The producer report says there was no ghosting; this inspection disagrees.
+- **Infill:** the bushes where the head and shoulders were are softer and less outlined than the surrounding plants. No hard blend edge was seen.
+- **Remaining figures:** Krishna, five cowherds, four sages, five devas and the seven-hooded Kaliya look unchanged. The feather begins at y=560, beside the toe tips of the nearest cowherds; no visible change to those toes was found.
+
+## Measured difference from v011
+
+- 94,605 of 1,573,352 pixels differ (6.013%); 1,478,747 are identical in all three 8-bit channels. Largest channel difference: 244.
+- All differences lie within x 29–400, y 560–940; every pixel outside that rectangle is identical. The producer's 98,159 figure is the mask footprint, not the count of changed pixels.
+
+## Findings
+
+1. `D055-S010-V019-HEAD-OUTLINE` (low severity, high confidence, needs-human-review): decide whether the faint arc is acceptable, or remove it in a new version.
+2. `D055-S010-AGY-V002-INHERITED-RESIDUAL` (carried forward): the unchanged sages and devas keep the orange-leaning skin accepted on v011 under `d055-s10-final-call`; this checksum needs its own decision.
+3. `D055-S010-AGY-V002-FROZEN-PLAN-OVERRIDE` (carried forward): the frozen plan still asks for Bhattathiri, while this edit removes him as directed.
+
+## Limitations
+
+The unchanged figures were viewed in the full frame but not re-inspected hand by hand. Skin colour was not re-measured. The Codex version was not available for comparison.

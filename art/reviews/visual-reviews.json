@@ -135273,13 +135273,13 @@
       "chapter": 29,
       "sloka": 4,
       "role": "matte",
-      "file": "artifacts/d029/s004/landscape/candidate-agy-v001.png",
-      "version": "agy-v001",
+      "file": "artifacts/d029/s004/landscape/candidate-v009.png",
+      "version": "v009",
       "sha256": "e91d341172407ba5dd54432ee0ca75b9102ac4eb4b3e3e72a0eef06f5f353bbf",
-      "reviewer": "Antigravity worker (agy 1.6.3; producer visual inspection, not independent review)",
-      "inspected_at": "2026-12-23T05:36:00Z",
+      "reviewer": "Claude (Opus 5.6), automated test-step visual inspection; not the producer, not human review",
+      "inspected_at": "2026-12-23T05:58:28Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "Mohini (centre, standing, ordinary two-arm/two-leg feminine divine form); four seated devas at left (white-haired elder, moustached deva, clean-shaven deva, and front receiving deva); four seated asuras at right (front bearded asura and three moustached topknot asuras).",
       "contracts": [
         {
@@ -135309,6 +135309,10 @@
       ],
       "evidence": [
         {
+          "path": "art/reviews/d029-s004-landscape-v009-visual-review-v001.md",
+          "sha256": "3b991a86739a5da6c8df77d09a48c8917ab1f362d3b49e5e33700626d708371d"
+        },
+        {
           "path": "art/reviews/d029-s004-landscape-agy-v001-producer-review-v001.md",
           "sha256": "d7bbee6ff1d08d6ff351d64bce01de66bd55d7ad064e23e2a9bbde0910af2c35"
         }
@@ -135316,40 +135320,49 @@
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Both previously 4-toed exposed bare feet (front receiving Deva near the nectar pot and far-right foreground Asura) now clearly display 5 cleanly separated, anatomically natural toes. The bearded Asura's 5-toed foot, Mohini's two 5-toed feet, and all hands/fingers are bit-identical to candidate-v003.png."
+          "observations": "The front receiving deva's foot and the far-right asura's foot each show five separate toes; v003 showed four on each. All other limbs, hands and feet are pixel-identical to candidate-v003.png."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "Both redrawn feet emerge naturally from under their maroon-bordered cream dhotis with matching proportions and dark brown outline weight; zero seam or misalignment at native size and 3x zoom."
+          "observations": "Both edited feet join the leg and garment naturally, at a size matching the untouched feet."
         },
         "faces": {
           "status": "pass",
-          "observations": "All nine faces are bit-for-bit identical to already-passing candidate-v003.png."
+          "observations": "All nine faces are pixel-identical to candidate-v003.png."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "One Mohini, one vessel, one bowl, four devas, four asuras; no fused or repeated limbs or bodies."
+          "observations": "One Mohini, one vessel, one bowl, four devas and four asuras; no repeated or fused limbs or bodies seen."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "No readable text, pseudo-script, signatures, logos, watermarks, or blend edge artifacts at native size or 3x zoom."
+          "status": "needs-human-review",
+          "observations": "No text, signature or watermark. New small marks on the edited toes: a dark red dot on each of the deva's first two toes, and a short dark line and slight notch on the asura's big toe. Edited toe tips have a paler edge when enlarged."
         },
         "scene_style_continuity": {
           "status": "pass",
-          "observations": "Generated via Antigravity / Nano Banana 3 (1 attempt) and soft-edge blended into untouched candidate-v003.png across 0.73% of pixels; 99.27% (1,561,003 px) remain bit-identical. Native 1671x941 matte mineral mural style preserved."
+          "observations": "v009 is a byte-identical copy of candidate-agy-v001.png, made by Antigravity / Nano Banana 3. 8,749 pixels (0.556%) differ from candidate-v003.png, all around the two feet; the other 1,563,662 are identical. Scene, palette and framing are unchanged."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D029-S004-V009-TOE-MARKS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Small dark red dots on the deva's first two toes, near (622,754) and (621,765), and a short dark line and slight notch on the asura's big toe, near (1418,790). None is in candidate-v003.png.",
+          "repair": "Accept the marks on this exact checksum, or remove them in a new version."
+        }
+      ]
     },
     {
       "chapter": 55,
       "sloka": 10,
       "role": "matte",
-      "file": "artifacts/d055/s010/landscape/candidate-agy-v002.png",
-      "version": "agy-v002",
+      "file": "artifacts/d055/s010/landscape/candidate-v019.png",
+      "version": "v019",
       "sha256": "71f06ec19bc1a9d2ed1a4c7c5f65c6908f98811619b8b429850441ac4f4237df",
-      "reviewer": "Antigravity worker (agy 1.6.3; producer visual inspection, not independent review)",
-      "inspected_at": "2026-12-23T05:36:00Z",
+      "reviewer": "Claude (Opus 5.6), automated test-step visual inspection; not the producer, not human review",
+      "inspected_at": "2026-12-23T05:58:28Z",
       "method": "individual-native-resolution",
       "outcome": "needs-human-review",
       "anatomy_basis": "One youthful deep-blue Krishna (ordinary two-arm, two-leg anatomy) dancing on one connected seven-hooded Kaliya serpent body; five standing cowherd boys/gopas on the left bank; four seated sages on the right bank; five devas on upper clouds. Bhattathiri is intentionally removed from the lower-left foreground corner per the 2026-12-23 directive.",
@@ -135397,6 +135410,10 @@
       ],
       "evidence": [
         {
+          "path": "art/reviews/d055-s010-landscape-v019-visual-review-v001.md",
+          "sha256": "c08cbf6e8f47e502145e9af9ca61bea7c5f4029557e4552bc3e0779288e1fae0"
+        },
+        {
           "path": "art/reviews/d055-s010-landscape-agy-v002-producer-review-v001.md",
           "sha256": "83f90449071b32fd06b11065e08c6530bd72c185bf347caca2dce1bf08989675"
         }
@@ -135404,30 +135421,38 @@
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Krishna, all five gopas (including every foot above the edited corner), four sages, five devas, and seven-hooded Kaliya are bit-identical to candidate-v011.png. Bhattathiri is completely removed with no remnant limbs, toes, or cloth."
+          "observations": "No limb, hand or foot of Bhattathiri remains. The other figures look unchanged; the feather starts beside the nearest cowherds' toe tips with no visible change to them."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "All remaining figures' anatomy and attachments are bit-identical to candidate-v011.png."
+          "observations": "No visible change to the attachment or proportions of any remaining figure compared with candidate-v011.png."
         },
         "faces": {
           "status": "pass",
-          "observations": "All 15 remaining faces are bit-identical to candidate-v011.png."
+          "observations": "All 15 remaining human and divine faces are pixel-identical to candidate-v011.png."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "No duplicated figures, fused bodies, or new figures added in the cleared lower-left corner."
+          "observations": "No duplicate, fused or new figure in the cleared corner."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "No readable text, signatures, logos, watermarks, ghosting, or visible blend seam at native 1672x941 resolution or 2x zoom."
+          "status": "needs-human-review",
+          "observations": "No text, signature or watermark. A faint brown arc of the old head outline remains in the earth at about x 130-185, y 573-583; it is clear when enlarged. No hard blend edge seen."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "Generated via Antigravity / Nano Banana 3 (1 attempt) and soft-edge blended into untouched candidate-v011.png across 6.24% of pixels; 93.76% (1,475,193 px) remain bit-identical. Riverbank infill matches matte mural brushwork seamlessly. Untouched pixels retain v011's previously disclosed witness-skin residual (d055-s10-final-call) and frozen art/plans/d055.json still lists Bhattathiri; both require explicit human/Captain sign-off on this new checksum if selected."
+          "observations": "v019 is a byte-identical copy of candidate-agy-v002.png, made by Antigravity / Nano Banana 3. 94,605 pixels (6.013%) differ from candidate-v011.png, all within x 29-400, y 560-940; the other 1,478,747 are identical. The infill bushes are slightly softer than their surroundings. The inherited witness skin (d055-s10-final-call) and the frozen plan, which still lists Bhattathiri, need human sign-off on this checksum if selected."
         }
       },
       "findings": [
+        {
+          "id": "D055-S010-V019-HEAD-OUTLINE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "A faint brown arc at about x 130-185, y 573-583 follows the top of Bhattathiri's old head outline.",
+          "repair": "Accept the arc on this exact checksum, or remove it in a new version."
+        },
         {
           "id": "D055-S010-AGY-V002-INHERITED-RESIDUAL",
           "severity": "low",
