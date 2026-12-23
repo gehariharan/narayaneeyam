@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "daskam_id": 29,
+  "plan_sha256": "744487e77c0c2d8a76b2e6a0ae34704a8b0a049aea95a6ef0a09c8c45c5f666a",
+  "selection_status": "Unselected cosmetic-edit candidate generated with Antigravity (agy 1.6.3) / Nano Banana 3 for side-by-side comparison against the untouched v003 original and the separate Codex ImageGen version. Does not update d029-comparison-v003.json or art/approved/.",
+  "candidate_versions": [
+    {
+      "stanza": 4,
+      "concept_id": "d029-s004",
+      "version": "agy-v001",
+      "generator": "Antigravity (agy 1.6.3) image-generator / Nano Banana 3",
+      "attempts_used": 1,
+      "file": "artifacts/d029/s004/landscape/candidate-agy-v001.png",
+      "sha256": "e91d341172407ba5dd54432ee0ca75b9102ac4eb4b3e3e72a0eef06f5f353bbf",
+      "native_dimensions": "1671x941",
+      "base_original": {
+        "version": "v003",
+        "file": "artifacts/d029/s004/landscape/candidate-v003.png",
+        "sha256": "48b91dbf592515b4e9c98ec72304337c7cb7f9240f1d949cea674731acb0dbf1"
+      },
+      "raw_output": {
+        "file": "artifacts/d029/s004/landscape/candidate-agy-v001-raw.jpg",
+        "sha256": "9f405b90b516dbfd444c9164893fa193c8393fef19c87ad3e41a15130fa6ab99",
+        "dimensions": "1344x756"
+      },
+      "blend": {
+        "method": "soft-edge Gaussian feather (radius 5 px) around two edited feet only",
+        "modified_pixels": 11408,
+        "modified_fraction_pct": 0.73,
+        "untouched_identical_pixels": 1561003,
+        "changed_outside_mask": 0
+      },
+      "prompt_file": "artifacts/d029/s004/prompts/landscape-edit-agy-v001.md",
+      "prompt_sha256": "2a05b0d2ae169f48ac83ecb6d697b0c78ff145e6427596cff0fd5332b3ad0402",
+      "reference_arguments_file": "artifacts/d029/s004/landscape/reference-arguments-agy-v001.json",
+      "reference_arguments_sha256": "4f0d79cc6e06851163c43da41841d43a5009caf3bd8498e76b56c50a64f403ee",
+      "producer_review": {
+        "file": "art/reviews/d029-s004-landscape-agy-v001-producer-review-v001.md",
+        "sha256": "d7bbee6ff1d08d6ff351d64bce01de66bd55d7ad064e23e2a9bbde0910af2c35",
+        "outcome": "pass",
+        "reviewer_role": "producer; not independent and not art approval"
+      }
+    }
+  ]
+}
