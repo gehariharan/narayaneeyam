@@ -135173,8 +135173,8 @@
       "reviewer": "Codex (Firstmate-managed crewmate session)",
       "inspected_at": "2026-12-23T06:07:27Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
-      "anatomy_basis": "Removing Bhattathiri is a reviewer-directed departure from the plan's must_show; no change was made to art/plans/d055.json. Krishna, Kaliya, gopas, sages and devas follow their plan-bound contracts and are pixel-identical to the accepted v011 outside the removal mask.",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Removing Bhattathiri is a reviewer-directed departure from the plan's must_show; no change was made to art/plans/d055.json. Krishna, Kaliya, gopas, sages and devas are pixel-identical to v011 outside the removal mask and were not re-judged. v011 has no clearance: its sage and deva skin is an unresolved needs-fix against the series amendment, and v020 inherits it.",
       "tool": "Codex ImageGen output (existing generation, no new attempt) + local masked blend",
       "source_candidate": {
         "file": "artifacts/d055/s010/landscape/candidate-v011.png",
@@ -135229,7 +135229,7 @@
       "evidence": [
         {
           "path": "art/reviews/d055-s010-landscape-v020-codex-reblend-review-v001.md",
-          "sha256": "58c9ed1a37a8dd5f3eac6368ec4291d649e81b6909a818f2280023ee08c7da47"
+          "sha256": "08215abb517eb419d3ec229200d93732a0973b56455a6ac9ca4d508c66b0dedf"
         }
       ],
       "checks": {
@@ -135254,11 +135254,20 @@
           "observations": "No readable text, signature, logo or watermark visible."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Both v018 halos (leaves above the right-hand rock; bank below the boys' feet) are gone at 5x; the edge follows leaf and path boundaries and shows no rounded ring or ghost outline."
+          "status": "needs-fix",
+          "observations": "Both v018 halos (leaves above the right-hand rock; bank below the boys' feet) are gone at 5x; the edge follows leaf and path boundaries and shows no rounded ring or ghost outline. The unchanged sage and deva skin inherits v011's recorded R-B of up to 177 and 162, above the limit of about 140; it was not re-measured here."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D055-S010-WITNESS-SKIN-V020",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The sages and devas are pixel-identical to v011 and keep its unresolved orange-leaning skin. The v011 producer review (needs-fix) measured sage R-B 155 and 177 and deva R-B 162 and 158; the series amendment requires a redraw above about 140. Independent Review I is also needs-fix for witness skin. Captain decision d055-s10-final-call accepts this residual for the exact v011 file only; whether it carries over to v020 is open for the captain.",
+          "repair": "Redraw the sage and deva skin in warm brown within the series-amendment range as a new version, unless the captain separately decides on the v020 residual."
+        }
+      ]
     }
   ]
 }
