@@ -135081,6 +135081,193 @@
           "repair": "Re-blend the existing Codex output as a new version (v019 or later) with a mask clear of the gopas' feet and white-blossom stalks, record its geometry and changed-pixel counts there, and inspect the whole feather boundary at 1:1 and enlarged."
         }
       ]
+    },
+    {
+      "chapter": 29,
+      "sloka": 4,
+      "role": "alternate",
+      "file": "artifacts/d029/s004/landscape/candidate-v010-codex-reblend.png",
+      "version": "v010",
+      "sha256": "389d3f3b5bf8dd191e07e9996233a08eda63932980d898a6f9eb9d3e2e663c90",
+      "reviewer": "Codex (Firstmate-managed crewmate session)",
+      "inspected_at": "2026-12-23T06:07:27Z",
+      "method": "individual-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Mohini (centre, standing); four seated devas at left; four seated asuras at right. Repair limited to one Deva's foot (left) and one Asura's foot (right): each foot has five toes and a whole outline.",
+      "tool": "Codex ImageGen output (existing generation, no new attempt) + local masked blend",
+      "source_candidate": {
+        "file": "artifacts/d029/s004/landscape/candidate-v003.png",
+        "sha256": "48b91dbf592515b4e9c98ec72304337c7cb7f9240f1d949cea674731acb0dbf1"
+      },
+      "generated_intermediate": {
+        "file": "artifacts/d029/s004/landscape/candidate-v004-codex.png",
+        "sha256": "760d40ae1593f896f2467fea15a29744a5a602098bd0264e0dde87eff95486e0"
+      },
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d029.json",
+          "sha256": "744487e77c0c2d8a76b2e6a0ae34704a8b0a049aea95a6ef0a09c8c45c5f666a"
+        },
+        {
+          "path": "content/daskams/d029.json",
+          "sha256": "d072f04cd4067e506339a618b9523d956b4894eb37b6778470c74103d03d4ef4"
+        },
+        {
+          "path": "content/sources/d029/reference-map.json",
+          "sha256": "99682e746ce5a9ccad1ea3bdd8e4e66500bd3421fc7b79a6357ac12917a3bdba"
+        },
+        {
+          "path": "art/bible/characters/mohini/character.json",
+          "sha256": "bdadc3517a760c20f6c1445446484c75c9cde074c59ac7e571a6fdaa35a3591c"
+        },
+        {
+          "path": "art/bible/characters/deva-asura-groups-d029/character.json",
+          "sha256": "8190b96b1a2c419028926eaacd26c782fe53ed54a7874e242268864f0a1f6db1"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d029-s004-landscape-v010-codex-reblend-review-v001.md",
+          "sha256": "93fa4f09a942d2f9506913e49c8a42df6cae57067972519999e3a18d3308e511"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Both new feet inspected at 5x: each shows five toes, ankle attached under the garment, outline unbroken under toes, heel and sole. All other hands and feet are pixel-identical to v003."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Each foot emerges from its own figure's folded leg; the soft edge lies in plain cloth or ground and no outline is cut."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "No face changed: zero changed pixels outside the two foot masks (measured), so faces are identical to v003."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No figure added or merged; one Mohini, one vessel, one bowl."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark in the repaired areas or elsewhere."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Foot, cloth and ground match the surrounding mural style; far-left Deva's knee and hand are identical to v003 (0 changed pixels), so the v008 knee seam is gone."
+        }
+      },
+      "findings": []
+    },
+    {
+      "chapter": 55,
+      "sloka": 10,
+      "role": "alternate",
+      "file": "artifacts/d055/s010/landscape/candidate-v020-codex-reblend.png",
+      "version": "v020",
+      "sha256": "c1df9e7a7f6b03cc401c7f3b1393ed0c6c0020022ddef39cbc004d14ff7d5838",
+      "reviewer": "Codex (Firstmate-managed crewmate session)",
+      "inspected_at": "2026-12-23T06:07:27Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Removing Bhattathiri is a reviewer-directed departure from the plan's must_show; no change was made to art/plans/d055.json. Krishna, Kaliya, gopas, sages and devas are pixel-identical to v011 outside the removal mask and were not re-judged. v011 has no clearance: its sage and deva skin is an unresolved needs-fix against the series amendment, and v020 inherits it.",
+      "tool": "Codex ImageGen output (existing generation, no new attempt) + local masked blend",
+      "source_candidate": {
+        "file": "artifacts/d055/s010/landscape/candidate-v011.png",
+        "sha256": "c243add38038aac9386b578e034462d4699998f6c64b193808d5b9d6918a681c"
+      },
+      "generated_intermediate": {
+        "file": "artifacts/d055/s010/landscape/candidate-v018-codex.png",
+        "sha256": "2511075df0d5ec28b5dede8bc34410030907cff1f610436e2bd12e4fa76f4c6c"
+      },
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d055.json",
+          "sha256": "61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/kaliya/character.json",
+          "sha256": "53e4ef84c76bb42484ce7ee3d8df72acfead8d81ca6773a8fc0085be1b4dfd71"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d055-s010-landscape-v020-codex-reblend-review-v001.md",
+          "sha256": "08215abb517eb419d3ec229200d93732a0973b56455a6ac9ca4d508c66b0dedf"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Bhattathiri's hands and both feet are fully removed with no fragment left; the five cowherd boys' feet are untouched (0 changed pixels in the protected boxes)."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "No figure was added; remaining figures are unchanged from v011 outside the mask."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Bhattathiri's face is removed; every remaining face is identical to v011 (0 changed pixels outside the mask)."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No new person or duplicate; the bank is plain plants, path and rocks."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Both v018 halos (leaves above the right-hand rock; bank below the boys' feet) are gone at 5x; the edge follows leaf and path boundaries and shows no rounded ring or ghost outline. The unchanged sage and deva skin inherits v011's recorded R-B of up to 177 and 162, above the limit of about 140; it was not re-measured here."
+        }
+      },
+      "findings": [
+        {
+          "id": "D055-S010-WITNESS-SKIN-V020",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The sages and devas are pixel-identical to v011 and keep its unresolved orange-leaning skin. The v011 producer review (needs-fix) measured sage R-B 155 and 177 and deva R-B 162 and 158; the series amendment requires a redraw above about 140. Independent Review I is also needs-fix for witness skin. Captain decision d055-s10-final-call accepts this residual for the exact v011 file only; whether it carries over to v020 is open for the captain.",
+          "repair": "Redraw the sage and deva skin in warm brown within the series-amendment range as a new version, unless the captain separately decides on the v020 residual."
+        }
+      ]
     }
   ]
 }
