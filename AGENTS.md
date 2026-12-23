@@ -5,7 +5,7 @@ This repository is an offline-first editorial and art studio. The website is a l
 ## Non-negotiable workflow
 
 - Do not add OpenAI API calls, image-generation endpoints, an admin panel, Vercel Blob, or another remote store. OneDrive is permitted only as the non-destructive mirror documented in `STUDIO.md`; local files remain authoritative.
-- Generate artwork through Codex ImageGen in the working session. Save results under `artifacts/`; never put generated masters directly in `public/`.
+- Generate artwork in the working session with the image tools named in `STUDIO.md` (Chapter workflow, step 5). Save results under `artifacts/`; never put generated masters directly in `public/`.
 - Read `STUDIO.md`, `art/bible/series.json`, the relevant character bible, and `art/plans/dNNN.json` before generating.
 - Keep source text, editorial text, visual plans, candidates, and approvals separate. Never silently rewrite sourced Sanskrit, transliteration, or translations.
 - Never overwrite a candidate or master. Use a new version. Only an explicit user approval may update `art/approved/dNNN.json`.

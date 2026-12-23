@@ -2,7 +2,7 @@
 
 An offline-first editorial and image-production studio for a Narayaneeyam coffee-table book and downloadable digital edition. The project combines sourced verses and commentary with consistent temple-mural-inspired artwork.
 
-The current milestone is content quality. There is no image-generation API, admin panel, or deployment requirement. Codex ImageGen is used interactively; local files remain authoritative and are mirrored to OneDrive for durable storage.
+The current milestone is content quality. There is no image-generation API, admin panel, or deployment requirement. Artwork is made interactively with the image tools named in [STUDIO.md](STUDIO.md#chapter-workflow); local files remain authoritative and are mirrored to OneDrive for durable storage.
 
 ## Start here
 

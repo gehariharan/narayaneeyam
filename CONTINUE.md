@@ -187,7 +187,8 @@ candidate is newest. Make revisions as new versions, inspect anatomy/style,
 update the review selection, upload new derivatives, then deploy. Explicit user
 approval is still required before updating `art/approved/`.
 
-Generate art only through the session's Codex ImageGen tool. No OpenAI API calls
+Generate art only through the in-session tools named in `STUDIO.md`, Chapter
+workflow step 5. No OpenAI API calls
 or web generation endpoint. If unavailable on the remote agent, do not silently
 substitute an API or a different generator.
 
