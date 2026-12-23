@@ -33,5 +33,33 @@
     }
   ],
   "intake_manifest": "content/sources/d055/reference-map.json",
-  "note": "Prepared for painting production: canonical text, caption commentary and reference mapping only. No art plan, candidate, review or approval exists yet. Editorial review remains pending."
+  "note": "Prepared for painting production: canonical text, caption commentary and reference mapping only. No art plan, candidate, review or approval exists yet. Editorial review remains pending.",
+  "corrections": [
+    {
+      "date": "2026-12-23",
+      "stanza": 8,
+      "field": "commentary_en",
+      "change": "\"freed himself\" -> \"freed HIMSELF\" (capitalised as the reviewer asked). No other words changed.",
+      "evidence": [
+        {
+          "path": "art/feedback/d055.json",
+          "entry": "note 70aaba36-bf15-4c1b-8842-d1005cc91e2e (Text issue, S08)",
+          "note": "reviewer: \"HIMSELF instead of himself\""
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "stanza": 9,
+      "field": "commentary_en",
+      "change": "Capitalised the four pronouns the reviewer listed, in order: \"his tender\" -> \"HIS tender\", \"He danced\" -> \"HE danced\", \"his anklets\" -> \"HIS anklets\", \"his wrists\" -> \"HIS wrists\". No other words changed.",
+      "evidence": [
+        {
+          "path": "art/feedback/d055.json",
+          "entry": "note 7b80ed00-33f3-4ce5-8ce4-726efd59fb7e (Text issue, S09)",
+          "note": "reviewer: \"HIS, HE, HIS, HIS - to be corrected in all these 4 places\""
+        }
+      ]
+    }
+  ]
 }
