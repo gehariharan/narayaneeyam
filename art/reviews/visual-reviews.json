@@ -135268,6 +135268,224 @@
           "repair": "Redraw the sage and deva skin in warm brown within the series-amendment range as a new version, unless the captain separately decides on the v020 residual."
         }
       ]
+    },
+    {
+      "chapter": 29,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d029/s004/landscape/candidate-v009.png",
+      "version": "v009",
+      "sha256": "e91d341172407ba5dd54432ee0ca75b9102ac4eb4b3e3e72a0eef06f5f353bbf",
+      "reviewer": "Claude (Opus 5.6), automated test-step visual inspection; not the producer, not human review",
+      "inspected_at": "2026-12-23T05:58:28Z",
+      "method": "individual-native-resolution",
+      "outcome": "uncertain",
+      "anatomy_basis": "Mohini (centre, standing, ordinary two-arm/two-leg feminine divine form); four seated devas at left (white-haired elder, moustached deva, clean-shaven deva, and front receiving deva); four seated asuras at right (front bearded asura and three moustached topknot asuras).",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d029.json",
+          "sha256": "744487e77c0c2d8a76b2e6a0ae34704a8b0a049aea95a6ef0a09c8c45c5f666a"
+        },
+        {
+          "path": "content/daskams/d029.json",
+          "sha256": "d072f04cd4067e506339a618b9523d956b4894eb37b6778470c74103d03d4ef4"
+        },
+        {
+          "path": "content/sources/d029/reference-map.json",
+          "sha256": "99682e746ce5a9ccad1ea3bdd8e4e66500bd3421fc7b79a6357ac12917a3bdba"
+        },
+        {
+          "path": "art/bible/characters/mohini/character.json",
+          "sha256": "bdadc3517a760c20f6c1445446484c75c9cde074c59ac7e571a6fdaa35a3591c"
+        },
+        {
+          "path": "art/bible/characters/deva-asura-groups-d029/character.json",
+          "sha256": "8190b96b1a2c419028926eaacd26c782fe53ed54a7874e242268864f0a1f6db1"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d029-s004-landscape-v009-visual-review-v001.md",
+          "sha256": "cb828d31c7e4c5154ae59a2d0b67a070e51ef8599d1f7079b46ee2a22c97c404"
+        },
+        {
+          "path": "art/reviews/d029-s004-landscape-agy-v001-producer-review-v001.md",
+          "sha256": "74c587648ca03e96a597b47af11c0a94dc95644ed4d2b6fd4d25404182da0a7f"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "The reviewer's note does not identify which Deva and which Asura were meant. This version redrew the front receiving Deva (about x 561-643, y 731-801) and the far-right Asura (about x 1391-1479, y 762-833), chosen by counting toes. The Codex versions on main (v004 and its blends v008 and v010; v010 is the current one and supersedes v008) instead added feet to the white-haired Deva (about x 210-335, y 720-830) and the bearded Asura (about x 1200-1360, y 720-830), so the two tools' versions are not the same correction. Which pair the reviewer meant is with the captain. If v009 has the wrong pair, a new version is needed. The front receiving deva's foot and the far-right asura's foot each show five separate toes; v003 showed four on each. All other limbs, hands and feet are pixel-identical to candidate-v003.png."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Both edited feet join the leg and garment naturally, at a size matching the untouched feet."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "All nine faces are pixel-identical to candidate-v003.png."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Mohini, one vessel, one bowl, four devas and four asuras; no repeated or fused limbs or bodies seen."
+        },
+        "text_artifacts": {
+          "status": "needs-human-review",
+          "observations": "No text, signature or watermark. New small marks on the edited toes: a dark red dot on each of the deva's first two toes, and a short dark line and slight notch on the asura's big toe. Edited toe tips have a paler edge when enlarged."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "v009 is a byte-identical copy of candidate-agy-v001.png, made by Antigravity / Nano Banana 3. 8,749 pixels (0.556%) differ from candidate-v003.png, all around the two feet; the other 1,563,662 are identical. Scene, palette and framing are unchanged."
+        }
+      },
+      "findings": [
+        {
+          "id": "D029-S004-V009-CORRECTION-TARGET",
+          "severity": "high",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "The reviewer's note does not identify which Deva and which Asura were meant, and the agy and Codex versions redrew different pairs.",
+          "repair": "Captain to confirm which pair the reviewer meant. If v009 has the wrong pair, make a new version."
+        },
+        {
+          "id": "D029-S004-V009-TOE-MARKS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Small dark red dots on the deva's first two toes, near (622,754) and (621,765), and a short dark line and slight notch on the asura's big toe, near (1418,790). None is in candidate-v003.png.",
+          "repair": "Accept the marks on this exact checksum, or remove them in a new version."
+        }
+      ]
+    },
+    {
+      "chapter": 55,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d055/s010/landscape/candidate-v019.png",
+      "version": "v019",
+      "sha256": "71f06ec19bc1a9d2ed1a4c7c5f65c6908f98811619b8b429850441ac4f4237df",
+      "reviewer": "Claude (Opus 5.6), automated test-step visual inspection; not the producer, not human review",
+      "inspected_at": "2026-12-23T05:58:28Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "One youthful deep-blue Krishna (ordinary two-arm, two-leg anatomy) dancing on one connected seven-hooded Kaliya serpent body; five standing cowherd boys/gopas on the left bank; four seated sages on the right bank; five devas on upper clouds. Bhattathiri is intentionally removed from the lower-left foreground corner per the 2026-12-23 directive.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d055.json",
+          "sha256": "61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/kaliya/character.json",
+          "sha256": "53e4ef84c76bb42484ce7ee3d8df72acfead8d81ca6773a8fc0085be1b4dfd71"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d055-s010-landscape-v019-visual-review-v001.md",
+          "sha256": "82cafc10ce2824262a33f9ba93ca1eb2293738708330e7e9f01e481c9d9b4d56"
+        },
+        {
+          "path": "art/reviews/d055-s010-landscape-agy-v002-producer-review-v001.md",
+          "sha256": "66bd4007b7e4646d2269bc713c08e38e67797297fbbd5ac8686b03e4f8d13aed"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "No limb, hand or foot of Bhattathiri remains. The soft feather crosses the lower part of the two leftmost visible gopa feet (y 560 and below): 278 changed pixels inside the first foot's outline (largest channel difference 22) and 349 inside the second's (largest 13). The other six visible gopa feet have no changed pixels. Their toes and outlines look unchanged when enlarged."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "No visible change to the attachment or proportions of any remaining figure compared with candidate-v011.png."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "All 15 remaining human and divine faces are pixel-identical to candidate-v011.png."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicate, fused or new figure in the cleared corner."
+        },
+        "text_artifacts": {
+          "status": "needs-human-review",
+          "observations": "No text, signature or watermark. A faint brown arc of the old head outline remains in the earth at about x 130-185, y 573-583; it is clear when enlarged. No hard blend edge seen."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "v019 is a byte-identical copy of candidate-agy-v002.png, made by Antigravity / Nano Banana 3. 94,605 pixels (6.013%) differ from candidate-v011.png, all within x 29-400, y 560-940; the other 1,478,747 are identical. The infill bushes are slightly softer than their surroundings. The unchanged sage and deva skin inherits v011's recorded R-B of up to 177 and 162, above the limit of about 140; it was not re-measured here. The frozen plan still lists Bhattathiri and needs human sign-off on this checksum if selected."
+        }
+      },
+      "findings": [
+        {
+          "id": "D055-S010-V019-HEAD-OUTLINE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "A faint brown arc at about x 130-185, y 573-583 follows the top of Bhattathiri's old head outline.",
+          "repair": "Accept the arc on this exact checksum, or remove it in a new version."
+        },
+        {
+          "id": "D055-S010-AGY-V002-INHERITED-RESIDUAL",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The sages and devas are pixel-identical to v011 and keep its unresolved orange-leaning skin. The v011 producer review (needs-fix) measured sage R-B 155 and 177 and deva R-B 162 and 158; the series amendment requires a redraw above about 140. Independent Review I is also needs-fix for witness skin. Captain decision d055-s10-final-call accepts this residual for the exact v011 file only; whether it carries over to v019 is open for the captain.",
+          "repair": "Redraw the sage and deva skin in warm brown within the series-amendment range as a new version, unless the captain separately decides on the v019 residual."
+        },
+        {
+          "id": "D055-S010-AGY-V002-FROZEN-PLAN-OVERRIDE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Frozen art/plans/d055.json stanza 10 still requests Bhattathiri, whereas this candidate removes Bhattathiri per the 2026-12-23 directive without mutating frozen plan bytes.",
+          "repair": "Confirm plan-override acceptance on this exact checksum if selected."
+        },
+        {
+          "id": "D055-S010-V019-FEATHER-ON-FEET",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The soft feather crosses the lower part of the two leftmost visible gopa feet (y 560 and below): 278 changed pixels inside the first foot's outline (largest channel difference 22) and 349 inside the second's (largest 13). The other six visible gopa feet have no changed pixels.",
+          "repair": "Accept these soft-edge changes on this exact checksum, or tighten the mask in a new version."
+        }
+      ]
     }
   ]
 }
