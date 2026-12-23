@@ -134984,6 +134984,103 @@
           "repair": "When redoing the removal from v011, extend the mask over the whole figure, including both feet, the dhoti hem and its left corner."
         }
       ]
+    },
+    {
+      "chapter": 55,
+      "sloka": 10,
+      "role": "alternate",
+      "file": "artifacts/d055/s010/landscape/candidate-v018-codex-blended.png",
+      "version": "v018",
+      "sha256": "97f6a9b82c4b838cfde40edc1b8b643eaea8e03710a1c6e71ca46b285c7680d2",
+      "reviewer": "Codex producer visual inspection",
+      "inspected_at": "2026-12-23T05:49:05Z",
+      "method": "individual-native-resolution",
+      "outcome": "uncertain",
+      "anatomy_basis": "Removing Bhattathiri is a reviewer-directed departure from the plan's must_show. Remaining figures retain their existing plan roles; fine anatomy and the feathered edge remain uncertain.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d055.json",
+          "sha256": "61c0235c3c25944e5dc0d9c3234b9c8b9010ed61b42b8cfbb17f00f57c634176"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/kaliya/character.json",
+          "sha256": "53e4ef84c76bb42484ce7ee3d8df72acfead8d81ca6773a8fc0085be1b4dfd71"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d055-s010-landscape-v018-codex-review-v001.md",
+          "sha256": "476d417e0b298fc45eadefe06793fbc59bc9d22c2876dd43b37d2e17df799d4a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Bhattathiri is removed including the previously residual foot. Remaining figures were judged in the full frame, but not every digit was inspected at magnification."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "No obvious detached or fused figure was seen at full frame; small joints were not individually resolved."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Remaining faces appear distinct at full frame; fine facial details not inspected at magnification."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No new person or duplicate was introduced; the remaining scene reads as distinct figures."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark visible."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Lower-left bank and plants continue in mural style. Feathered edge not independently judged at magnification."
+        }
+      },
+      "findings": [
+        {
+          "id": "D055-S010-V018-EDGE-01",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Soft-blended edge has no obvious seam at native full-frame display; magnified edge quality remains unverified.",
+          "repair": "Inspect the supplied lower-left close-up at pixel magnification if exact edge clearance is required."
+        }
+      ]
     }
   ]
 }
