@@ -135279,7 +135279,7 @@
       "reviewer": "Claude (Opus 5.6), automated test-step visual inspection; not the producer, not human review",
       "inspected_at": "2026-12-23T05:58:28Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
+      "outcome": "uncertain",
       "anatomy_basis": "Mohini (centre, standing, ordinary two-arm/two-leg feminine divine form); four seated devas at left (white-haired elder, moustached deva, clean-shaven deva, and front receiving deva); four seated asuras at right (front bearded asura and three moustached topknot asuras).",
       "contracts": [
         {
@@ -135310,17 +135310,17 @@
       "evidence": [
         {
           "path": "art/reviews/d029-s004-landscape-v009-visual-review-v001.md",
-          "sha256": "3b991a86739a5da6c8df77d09a48c8917ab1f362d3b49e5e33700626d708371d"
+          "sha256": "70cf5d3195a588ba614aa157f3918d9d37f0e147207da5ccb856ce65cc7efc0e"
         },
         {
           "path": "art/reviews/d029-s004-landscape-agy-v001-producer-review-v001.md",
-          "sha256": "d7bbee6ff1d08d6ff351d64bce01de66bd55d7ad064e23e2a9bbde0910af2c35"
+          "sha256": "0f1141e252a538f80239952fd4a0d14b9145d6ae7671df3f9dcbf59e7e4e9b20"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "The front receiving deva's foot and the far-right asura's foot each show five separate toes; v003 showed four on each. All other limbs, hands and feet are pixel-identical to candidate-v003.png."
+          "status": "uncertain",
+          "observations": "The reviewer's note does not identify which Deva and which Asura were meant. This version redrew the front receiving Deva (about x 561-643, y 731-801) and the far-right Asura (about x 1391-1479, y 762-833), chosen by counting toes. The Codex versions on main (v004, v008) instead added feet to the white-haired Deva (about x 210-335, y 720-830) and the bearded Asura (about x 1200-1360, y 720-830), so the two tools' versions are not the same correction. Which pair the reviewer meant is with the captain. If v009 has the wrong pair, a new version is needed. The front receiving deva's foot and the far-right asura's foot each show five separate toes; v003 showed four on each. All other limbs, hands and feet are pixel-identical to candidate-v003.png."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -135344,6 +135344,14 @@
         }
       },
       "findings": [
+        {
+          "id": "D029-S004-V009-CORRECTION-TARGET",
+          "severity": "high",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "The reviewer's note does not identify which Deva and which Asura were meant, and the agy and Codex versions redrew different pairs.",
+          "repair": "Captain to confirm which pair the reviewer meant. If v009 has the wrong pair, make a new version."
+        },
         {
           "id": "D029-S004-V009-TOE-MARKS",
           "severity": "low",
