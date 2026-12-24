@@ -1,25 +1,26 @@
-# D032 S002 v003 hand and foot repair inspection (interim)
+# D032 S002 v003 hand and foot repair inspection (INTERIM)
 
-- Reviewer: Codex in Firstmate repair task; awaiting the two independent checkers.
-- Exact source: `/home/gehariharan/firstmate-nara/data/nara-fixes/out/d032/s002/candidate-v003.png`
+- Status: INTERIM. Rejected try; v002 is retained. The independent checker pass is pending; this is not final clearance.
+- Reviewer: Codex, Firstmate repair task (producer); crop re-read in the review fix round. Neither is an independent check.
+- Exact source: `artifacts/d032/s002/landscape/candidate-v003.png` (canonical path; the file is still in the external repair task folder)
 - SHA-256: `b4cac234f3a5203523b41fbab9a77a4ccf9b7f8ba509e0efb348730a149093a8`
 - Base: `v002`
 - Dimensions: 1671×941
-- Tool: Built-in ImageGen followed by local soft-mask blend
-- Real tries: one ImageGen generation and one blend attempt
-- Viewing: individual enlarged target crop at 4× (34-4 target viewed at 3×); full-image/native review and independent check are pending.
-- Target observation: The far foot reads as five toes in the enlarged crop. The near foot also reads as five. This was a localized crop inspection; hands and the rest of the image were not fully recounted, so the overall limb check remains uncertain.
-- Scope: this interim check does not clear the image.
+- Tool: Built-in ImageGen, then local soft-mask blend
+- Try number: ImageGen generation 1 of 2, blend 1
+- Viewing: Focused enlarged target crop only, compared with the same crop of the base. Native whole-image inspection and independent checking are pending.
+- Changed area against the base: x 59–280, y 724–844; every pixel outside that box is identical.
 
 ## Provisional checks
 
-- Hands and feet: uncertain; The far foot reads as five toes in the enlarged crop. The near foot also reads as five. This was a localized crop inspection; hands and the rest of the image were not fully recounted, so the overall limb check remains uncertain.
-- Attachments and proportions: uncertain; only the target crop was examined for this pass.
-- Faces: uncertain; not reviewed in this localized repair pass.
-- Duplication and fusion: uncertain; not reviewed across the complete image.
-- Text artifacts: uncertain; not reviewed across the complete image.
-- Scene and style continuity: uncertain; only the edited region and nearby edge were checked.
+- Hands and feet: needs-fix. The far foot shows eight toe shapes: new upper toes were added while the old v002 toes remain below them. One of the middle toes is a ghost. The base v002 foot has four. Hands were not recounted.
+- Attachments and proportions: needs-fix. The new sole edge fades out mid-foot and does not join the toes.
+- Faces: uncertain. Faces were not reviewed in this focused crop.
+- Duplication and fusion: needs-fix. Old and new toes are both present on one foot, with a ghosted toe between them.
+- Text artifacts: uncertain. Text and artifacts were not checked across the whole image.
+- Scene and style continuity: needs-fix. The redrawn foot is smoother than the textured near foot beside it.
 
-## Finding
+## Reason rejected
 
-- Uncertain, pending independent whole-image inspection: The enlarged target crop supports a five-toe reading, but whole-image hand and foot review is pending.
+- One foot has eight toe shapes, with a ghosted toe and a sole edge that fades out mid-foot; it is worse than v002.
+- Next step: Keep v002. One ImageGen try remains (2 of 2), only after this run and kept only if clearly better.
