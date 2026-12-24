@@ -139753,10 +139753,10 @@
       "file": "artifacts/d058/s003/landscape/candidate-v005.png",
       "version": "v005",
       "sha256": "517a25658f0fe0f29e140763a92da179b77d07c3394119e6b84061463da88b0b",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:29:36Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:29:36Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Krishna is a youthful two-armed deity; gopas are ordinary humans with two arms and two legs.",
       "contracts": [
         {
@@ -139783,13 +139783,13 @@
       "evidence": [
         {
           "path": "art/reviews/d058-s003-landscape-v005-review-v001.md",
-          "sha256": "83e3df87923f4f78134e9a33a844258c1aede91a0419f6940c42b31dbfce1075"
+          "sha256": "509e9acffaf9a0be133faab754c918a13c6662ac14fa8e5608c74a0c9a959658"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Krishna and 3 gopas: 4 heads, 8 hands and 8 feet are visible. Curled gopa fingers and rear-foot toes cannot be fully counted."
+          "status": "needs-fix",
+          "observations": "Krishna and 3 gopas: 4 heads, 8 hands and 8 feet are visible. The lowered hand of the olive-shawled gopa shows four digits, not five. Krishna's rear foot shows four clear toes. Curled gopa fingers and the other rear-foot toes cannot be fully counted."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -139809,7 +139809,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "Bound plan asks for small separated fire fronts at the outer forest edges. The picture shows a broad continuous fire front across the frame, with flames among the reeds near the cows. The picture note asked for more fire, and the commentary describes a huge fire surrounding everyone. Point samples of gopa skin read R-B 156, 127, 161 and 163; three of four exceed the bound amendment limit of about 140."
+          "observations": "Bound plan asks for small separated fire fronts at the outer forest edges. The picture shows a broad continuous fire front across the frame, with flames among the reeds near the cows. The picture note asked for more fire, and the commentary describes a huge fire surrounding everyone. Point samples of gopa skin read R-B 156, 127, 161 and 163; three of four exceed the plan's accepted limit of about 145."
         }
       },
       "findings": [
@@ -139818,7 +139818,7 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Krishna and 3 gopas: 4 heads, 8 hands and 8 feet are visible. Curled gopa fingers and rear-foot toes cannot be fully counted.",
+          "observed": "Krishna and 3 gopas: 4 heads, 8 hands and 8 feet are visible. The lowered hand of the olive-shawled gopa shows four digits, not five. Krishna's rear foot shows four clear toes. Curled gopa fingers and the other rear-foot toes cannot be fully counted.",
           "repair": "Independent check of the details marked uncertain before any selection."
         },
         {
@@ -139834,8 +139834,16 @@
           "severity": "medium",
           "confidence": "medium",
           "status": "open",
-          "observed": "Point samples of gopa skin read R-B 156, 127, 161 and 163; three of four exceed the bound amendment limit of about 140.",
-          "repair": "Take a full skin-only patch measurement and obtain an owner decision; the bound series amendment asks for a redraw above about 140."
+          "observed": "Point samples of gopa skin read R-B 156, 127, 161 and 163; three of four exceed the plan's accepted limit of about 145.",
+          "repair": "Take a full skin-only patch measurement and obtain an owner decision; the bound plan accepts readings up to about 145 when the skin reads warm brown."
+        },
+        {
+          "id": "d058-s003-v005-four-digit-hand",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The lowered hand of the olive-shawled gopa (about x 435-525, y 470-530) shows four separate digits, not five.",
+          "repair": "Owner decision required: repair this area in a new version or accept the fault. No image was changed in this records-only recheck."
         }
       ]
     },
@@ -139846,8 +139854,8 @@
       "file": "artifacts/d058/s004/landscape/candidate-v004.png",
       "version": "v004",
       "sha256": "61dde587d316896e1f34d59ffa493e80e91967fed3f5d7122bbfd3edc2b14396",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:29:36Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:29:36Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Krishna is a youthful two-armed deity; gopas are ordinary humans with two arms and two legs.",
@@ -139876,7 +139884,7 @@
       "evidence": [
         {
           "path": "art/reviews/d058-s004-landscape-v004-review-v001.md",
-          "sha256": "15d14ff9e6705abc8cb7010af751be699d24998a91dc4aa45aa7706f3ddad727"
+          "sha256": "74958539b50d4a25419999c75feb770848ef7ffe7c03a31514827711481db7cd"
         }
       ],
       "checks": {
@@ -139902,7 +139910,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "Bound plan asks for fire beyond a clear safe gap. Flames surround the group and no clear safe gap is apparent; a stream of fire also tapers to a point at the back of Krishna's neck. The picture note asked for a redraw following the reference photo, and the commentary describes fire blazing in all directions. Point samples of gopa skin read R-B 172, 167 and 146, above the bound amendment limit of about 140."
+          "observations": "Bound plan asks for fire beyond a clear safe gap. Flames surround the group and no clear safe gap is apparent; a stream of fire also tapers to a point at the back of Krishna's neck. The picture note asked for a redraw following the reference photo, and the commentary describes fire blazing in all directions. Point samples of gopa skin read R-B 172, 167 and 146. The first two exceed the plan's accepted limit of about 145; 146 is at the limit, not a clear breach."
         }
       },
       "findings": [
@@ -139927,8 +139935,8 @@
           "severity": "medium",
           "confidence": "medium",
           "status": "open",
-          "observed": "Point samples of gopa skin read R-B 172, 167 and 146, above the bound amendment limit of about 140.",
-          "repair": "Take a full skin-only patch measurement and obtain an owner decision; the bound series amendment asks for a redraw above about 140."
+          "observed": "Point samples of gopa skin read R-B 172, 167 and 146. The first two exceed the plan's accepted limit of about 145; 146 is at the limit, not a clear breach.",
+          "repair": "Take a full skin-only patch measurement and obtain an owner decision; the bound plan accepts readings up to about 145 when the skin reads warm brown."
         }
       ]
     },
@@ -139939,8 +139947,8 @@
       "file": "artifacts/d066/s004/landscape/candidate-v002.png",
       "version": "v002",
       "sha256": "1af569f2f099e1a0220758ff885d437c3cef20a55d5689cf0143f96d3e9def27",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:45:26Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -139965,7 +139973,7 @@
       "evidence": [
         {
           "path": "art/reviews/d066-s004-landscape-v002-review-v001.md",
-          "sha256": "ea7b83c4614dfaec808c9ee304bddafb711c274c9292a9cf271cd82705153810"
+          "sha256": "53fde62c6d5aa8afa31173f19ee5707b06795b077c90b5e9e757bcad81236856"
         }
       ],
       "checks": {
@@ -140020,10 +140028,10 @@
       "file": "artifacts/d066/s007/landscape/candidate-v002.png",
       "version": "v002",
       "sha256": "90484c3c6cd296feb6dbf17bf103831be3f6b56bf0351db661a0b9bae3c00537",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:45:26Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
       "contracts": [
         {
@@ -140046,13 +140054,13 @@
       "evidence": [
         {
           "path": "art/reviews/d066-s007-landscape-v002-review-v001.md",
-          "sha256": "77c66802494ff7eb7a5df29753957f608f90716d1527c4e68cd723e89d9ec28d"
+          "sha256": "fbaa46c23a244d84ed259101b37f5f7d2b43fe9b1ec871282795094c57151cb3"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. Several fingers in the dance poses and some toes cannot be separated."
+          "status": "needs-fix",
+          "observations": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. Green-dressed Gopika: four digits on each hand. Cream-dressed Gopika: four digits on each hand. Yellow-dressed Gopika: four digits on the lowered hand and only three clear digits on the raised hand. The red-dressed Gopika's hands and some toes are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140081,7 +140089,7 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. Several fingers in the dance poses and some toes cannot be separated.",
+          "observed": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. Green-dressed Gopika: four digits on each hand. Cream-dressed Gopika: four digits on each hand. Yellow-dressed Gopika: four digits on the lowered hand and only three clear digits on the raised hand. The red-dressed Gopika's hands and some toes are uncertain.",
           "repair": "Independent check of the details marked uncertain before any selection."
         },
         {
@@ -140099,6 +140107,14 @@
           "status": "open",
           "observed": "Point samples of Gopika skin read R-B about 195 to 203. The D066 plan does not bind the numeric amendment, but the Gopika contract asks for warm brown and the skin reads light orange.",
           "repair": "Owner decision on whether the Gopika skin tone is acceptable for D066."
+        },
+        {
+          "id": "d066-s007-v002-missing-digits",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Hands with fewer than five digits: green-dressed Gopika lowered (about x 335-405, y 475-525) and raised (about x 165-240, y 205-260), four each; cream-dressed Gopika lowered (about x 635-700, y 465-520) and raised (about x 465-545, y 210-265), four each; yellow-dressed Gopika lowered (about x 1280-1350, y 500-550), four, and raised (about x 1495-1580, y 280-330), three clear digits.",
+          "repair": "Owner decision required: repair this area in a new version or accept the fault. No image was changed in this records-only recheck."
         }
       ]
     },
@@ -140109,8 +140125,8 @@
       "file": "artifacts/d066/s010/landscape/candidate-v005.png",
       "version": "v005",
       "sha256": "e694c031f509fb240cc9e39b7874d0a897dbf87529f6a5b3fa878d1064d8e16e",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:45:26Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -140135,7 +140151,7 @@
       "evidence": [
         {
           "path": "art/reviews/d066-s010-landscape-v005-review-v001.md",
-          "sha256": "8730d51596080c3ec0a105e5a30dc5dce012b2d2b707da88a8681d26d247ed78"
+          "sha256": "7045a74bc47e64eb61fd5d6c97bf6f27f8e21f341cfeb79fadc11d037c5193b9"
         }
       ],
       "checks": {
@@ -140182,10 +140198,10 @@
       "file": "artifacts/d056/s003/landscape/candidate-v013.png",
       "version": "v013",
       "sha256": "5f7f7219a3b11b3391a7d84729acd1609495ad180cf4119d643899897e784cee",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:45:26Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Krishna is a youthful two-armed, two-legged deity. Kaliya's Naga wives have two arms and serpent coils instead of legs. Kaliya is one serpent with several hoods.",
       "contracts": [
         {
@@ -140224,13 +140240,13 @@
       "evidence": [
         {
           "path": "art/reviews/d056-s003-landscape-v013-review-v001.md",
-          "sha256": "14e30310ad73690747397d9a1dfd3e4752b05926c39e6780c1a54c047e19612b"
+          "sha256": "f6595aba078a69a0a8860f78983a6e8993b6f4b81151bc614b051507dcdca3fa"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Krishna and Kaliya's 3 Naga wives, who rise from the water with serpent coils: 4 main heads and 8 hands. The sheet total of 8 feet is wrong for this cast: only Krishna's 2 feet are visible, and the wives have serpent coils, not legs. Krishna's edited hands appear to show five digits each and his feet five toes each. 7 lowered serpent heads can be seen. The wives' joined fingers and the tiny distant figures on the bank are uncertain."
+          "status": "needs-fix",
+          "observations": "Krishna and Kaliya's 3 Naga wives, who rise from the water with serpent coils: 4 main heads and 8 hands. The sheet total of 8 feet is wrong for this cast: only Krishna's 2 feet are visible, and the wives have serpent coils, not legs. Krishna's edited hands show five digits each and his feet five toes each, but translucent old fingertips remain beside his hand on the right of the frame. 7 lowered serpent heads can be seen. The wives' joined fingers and the tiny distant figures on the bank are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140241,8 +140257,8 @@
           "observations": "Primary faces are distinct and legible; no duplicated face apparent."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "No clear fused body seen; small and overlapping figures limit complete separation count."
+          "status": "needs-fix",
+          "observations": "No clear fused body seen; small and overlapping figures limit complete separation count. Translucent old thumb and fingertips remain beside the new, smaller fingers of Krishna's edited hand on the right of the frame (about x 1090-1120, y 360-425)."
         },
         "text_artifacts": {
           "status": "pass",
@@ -140259,8 +140275,16 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Krishna and Kaliya's 3 Naga wives, who rise from the water with serpent coils: 4 main heads and 8 hands. The sheet total of 8 feet is wrong for this cast: only Krishna's 2 feet are visible, and the wives have serpent coils, not legs. Krishna's edited hands appear to show five digits each and his feet five toes each. 7 lowered serpent heads can be seen. The wives' joined fingers and the tiny distant figures on the bank are uncertain.",
+          "observed": "Krishna and Kaliya's 3 Naga wives, who rise from the water with serpent coils: 4 main heads and 8 hands. The sheet total of 8 feet is wrong for this cast: only Krishna's 2 feet are visible, and the wives have serpent coils, not legs. Krishna's edited hands show five digits each and his feet five toes each, but translucent old fingertips remain beside his hand on the right of the frame. 7 lowered serpent heads can be seen. The wives' joined fingers and the tiny distant figures on the bank are uncertain.",
           "repair": "Independent check of the details marked uncertain before any selection."
+        },
+        {
+          "id": "d056-s003-v013-blend-ghost",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Translucent old thumb and fingertips remain beside the new, smaller fingers of Krishna's edited hand on the right of the frame (about x 1090-1120, y 360-425).",
+          "repair": "Owner decision required: repair this area in a new version or accept the fault. No image was changed in this records-only recheck."
         }
       ]
     },
@@ -140271,8 +140295,8 @@
       "file": "artifacts/d056/s008/landscape/candidate-v004.png",
       "version": "v004",
       "sha256": "d4aa21022fb23d9eb44e8678f53c7dcf33737fa2588a1d1f09d4ffddaa8c1d9e",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:45:26Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -140313,7 +140337,7 @@
       "evidence": [
         {
           "path": "art/reviews/d056-s008-landscape-v004-review-v001.md",
-          "sha256": "1b687b6d809f9f78f53c2b68d4f219d337669248c477423bf0c2c2600bb9544d"
+          "sha256": "d698c8fb38f941b6d7497162bf186934e4ed495277aa37fa1858b2f4246de59f"
         }
       ],
       "checks": {
@@ -140360,8 +140384,8 @@
       "file": "artifacts/d056/s010/landscape/candidate-v003.png",
       "version": "v003",
       "sha256": "e0656c73b8c9816cbbd60d7b1520e9d332f0b60caea60041bc12bc9a3fcf82cb",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:45:26Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -140402,13 +140426,13 @@
       "evidence": [
         {
           "path": "art/reviews/d056-s010-landscape-v003-review-v001.md",
-          "sha256": "e59f8d7d5c7622d39432123f2389253a1ed1f75f61757d03dfe8c3b27d92d8bb"
+          "sha256": "fd04b8c4d50cbe3a5118c812bf2b13961f935a942f813c76037f5e0abacbd65c"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Krishna, Agni and 3 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The turbaned gopa shows only part of one hand and no feet. Krishna and Agni each show 2 feet; the two front gopas' crossed feet are partly covered. Joined fingers and small toes are uncertain."
+          "observations": "Krishna, Agni and 3 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The turbaned gopa shows only part of one hand and no feet. Krishna and Agni each show 2 feet; the two front gopas' crossed feet are partly covered. Krishna's hand at his waist shows four digits, with the thumb hidden or missing. Joined fingers and small toes are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140428,7 +140452,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "The owner's picture note asked for Krishna and Agni together. The bound plan's S010 cast is only Krishna and the gopas, and it asks for a small painted ochre flame remnant without glow. The picture adds Agni and a yellow glow around Krishna, and no ochre flame remnant is apparent on the ground. A point sample of Agni's skin reads R-B 202, light orange rather than the warm brown in the celestial witness contract. Gopa samples read 131 to 137, within the bound limit."
+          "observations": "The owner's picture note asked for Krishna and Agni together. The bound plan's S010 cast is only Krishna and the gopas, and it asks for a small painted ochre flame remnant without glow. The picture adds Agni and a yellow glow around Krishna, and no ochre flame remnant is apparent on the ground. A point sample of Agni's skin reads R-B 202, light orange rather than the warm brown in the celestial witness contract. Gopa samples read 131 to 137, within the plan's accepted limit of about 145."
         }
       },
       "findings": [
@@ -140437,7 +140461,7 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Krishna, Agni and 3 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The turbaned gopa shows only part of one hand and no feet. Krishna and Agni each show 2 feet; the two front gopas' crossed feet are partly covered. Joined fingers and small toes are uncertain.",
+          "observed": "Krishna, Agni and 3 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The turbaned gopa shows only part of one hand and no feet. Krishna and Agni each show 2 feet; the two front gopas' crossed feet are partly covered. Krishna's hand at his waist shows four digits, with the thumb hidden or missing. Joined fingers and small toes are uncertain.",
           "repair": "Independent check of the details marked uncertain before any selection."
         },
         {
@@ -140453,7 +140477,7 @@
           "severity": "low",
           "confidence": "medium",
           "status": "open",
-          "observed": "A point sample of Agni's skin reads R-B 202, light orange rather than the warm brown in the celestial witness contract. Gopa samples read 131 to 137, within the bound limit.",
+          "observed": "A point sample of Agni's skin reads R-B 202, light orange rather than the warm brown in the celestial witness contract. Gopa samples read 131 to 137, within the plan's accepted limit of about 145.",
           "repair": "Owner decision on whether Agni's skin tone is acceptable."
         },
         {
@@ -140473,8 +140497,8 @@
       "file": "artifacts/d069/s002/landscape/candidate-v006.png",
       "version": "v006",
       "sha256": "2f15186aff2ec720010452bbae920224db9f4503d13cf6aa43b7a6f09cf0b415",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:45:26Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Each Krishna form and each Gopika should have two arms and two legs. The commentary describes many Krishna forms; the plan requires one, so the number of forms awaits an owner decision.",
@@ -140523,7 +140547,7 @@
       "evidence": [
         {
           "path": "art/reviews/d069-s002-landscape-v006-review-v001.md",
-          "sha256": "268ee9c59900ed8b67bfdd3c83699b575843e0a6f1ec712ee433e3cbc69faa0d"
+          "sha256": "875725aca19f1e830909d14a255a4a9d799b753d319d944e76f6a746826b04fa"
         }
       ],
       "checks": {
@@ -140549,7 +140573,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "The stanza commentary says Krishna took many forms, standing between two Gopikas with one Gopika between two of his forms. The picture follows it with 8 Krishna forms. The bound plan and Krishna character contract instead require one physical Krishna and no duplicates. Point samples of Gopika skin read R-B 181 and 185, above the bound amendment limit of about 140."
+          "observations": "The stanza commentary says Krishna took many forms, standing between two Gopikas with one Gopika between two of his forms. The picture follows it with 8 Krishna forms. The bound plan and Krishna character contract instead require one physical Krishna and no duplicates. Point samples of Gopika skin read R-B 181 and 185, above the plan's accepted limit of about 145."
         }
       },
       "findings": [
@@ -140574,8 +140598,8 @@
           "severity": "medium",
           "confidence": "medium",
           "status": "open",
-          "observed": "Point samples of Gopika skin read R-B 181 and 185, above the bound amendment limit of about 140.",
-          "repair": "Take a full skin-only patch measurement and obtain an owner decision; the bound series amendment asks for a redraw above about 140."
+          "observed": "Point samples of Gopika skin read R-B 181 and 185, above the plan's accepted limit of about 145.",
+          "repair": "Take a full skin-only patch measurement and obtain an owner decision; the bound plan accepts readings up to about 145 when the skin reads warm brown."
         },
         {
           "id": "d069-s002-v006-size-mismatch",
@@ -140594,8 +140618,8 @@
       "file": "artifacts/d069/s004/landscape/candidate-v007.png",
       "version": "v007",
       "sha256": "a726f7526cbfc695e2a01f46da63fd8d903403996911e992fb9a9792a28f3cf3",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:45:26Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -140644,7 +140668,7 @@
       "evidence": [
         {
           "path": "art/reviews/d069-s004-landscape-v007-review-v001.md",
-          "sha256": "41322daf22c4c53968c00052c480beda2b187c49f67aa2b74d93582239c162b2"
+          "sha256": "2dfe4d1251b514f5b2033e8ed92213b8b5a91c742df2bc2753fd6406b6280609"
         }
       ],
       "checks": {
@@ -140691,10 +140715,10 @@
       "file": "artifacts/d069/s007/landscape/candidate-v005.png",
       "version": "v005",
       "sha256": "a6ca0de98a8a2cfb619d2c67033c04cfd35538deb63805530ce8c566b067b477",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:45:26Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
       "contracts": [
         {
@@ -140741,25 +140765,25 @@
       "evidence": [
         {
           "path": "art/reviews/d069-s007-landscape-v005-review-v001.md",
-          "sha256": "76987183a1a975e458040f9c2e5e700e7b91a041ef08b8fd5481de9a8f71a696"
+          "sha256": "d7cf6e0a27ce2a277bd1ebad1a9fe226415df0f4a3339d7ba8b9dcc9e5631a48"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Krishna and 4 Gopikas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. 7 hands are visible: Krishna 1, the Gopika beside him 1, the left Gopika 1 and the two right Gopikas 2 each. No feet are in frame. The edited shoulder hand appears to show five digits and is attached; other digits are uncertain."
+          "status": "needs-fix",
+          "observations": "Krishna and 4 Gopikas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. 7 hands are visible: Krishna 1, the Gopika beside him 1, the left Gopika 1 and the two right Gopikas 2 each. No feet are in frame. The edited shoulder hand shows five digits, but a smeared old wrist outline remains above the bangle. The raised hands of the left Gopika and the purple-dressed Gopika show only three digits each. Other digits are uncertain."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "Main visible limbs attach at shoulders/hips; small overlapping joints prevent complete confirmation."
+          "status": "needs-fix",
+          "observations": "Main visible limbs attach at shoulders/hips; small overlapping joints prevent complete confirmation. The old wrist outline remains as a smeared second edge above the bangle on the edited shoulder hand (about x 800-830, y 755-800)."
         },
         "faces": {
           "status": "pass",
           "observations": "Primary faces are distinct and legible; no duplicated face apparent."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "No clear fused body seen; small and overlapping figures limit complete separation count."
+          "status": "needs-fix",
+          "observations": "No clear fused body seen; small and overlapping figures limit complete separation count. The old wrist outline remains as a smeared second edge above the bangle on the edited shoulder hand (about x 800-830, y 755-800)."
         },
         "text_artifacts": {
           "status": "pass",
@@ -140776,8 +140800,24 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Krishna and 4 Gopikas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. 7 hands are visible: Krishna 1, the Gopika beside him 1, the left Gopika 1 and the two right Gopikas 2 each. No feet are in frame. The edited shoulder hand appears to show five digits and is attached; other digits are uncertain.",
+          "observed": "Krishna and 4 Gopikas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. 7 hands are visible: Krishna 1, the Gopika beside him 1, the left Gopika 1 and the two right Gopikas 2 each. No feet are in frame. The edited shoulder hand shows five digits, but a smeared old wrist outline remains above the bangle. The raised hands of the left Gopika and the purple-dressed Gopika show only three digits each. Other digits are uncertain.",
           "repair": "Independent check of the details marked uncertain before any selection."
+        },
+        {
+          "id": "d069-s007-v005-blend-ghost",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The old wrist outline remains as a smeared second edge above the bangle on the edited shoulder hand (about x 800-830, y 755-800).",
+          "repair": "Owner decision required: repair this area in a new version or accept the fault. No image was changed in this records-only recheck."
+        },
+        {
+          "id": "d069-s007-v005-missing-digits",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The raised hands of the left Gopika (about x 230-350, y 85-155) and the purple-dressed Gopika (about x 1225-1345, y 40-105) show only three digits each. Both are outside the edited area and unchanged from the source picture.",
+          "repair": "Owner decision required: repair this area in a new version or accept the fault. No image was changed in this records-only recheck."
         }
       ]
     },
@@ -140788,8 +140828,8 @@
       "file": "artifacts/d069/s009/landscape/candidate-v004.png",
       "version": "v004",
       "sha256": "0b07fbbf5fe00ad18671aed9b23067e728d40acf2682e7292292687c5a8392d1",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T20:45:26Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:06:42Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -140838,13 +140878,13 @@
       "evidence": [
         {
           "path": "art/reviews/d069-s009-landscape-v004-review-v001.md",
-          "sha256": "678874ba7d881bf2ae3c1ff2cf6d23b28fd66fa50796cfe6ad590273c13b419e"
+          "sha256": "719803d07a4927511c72bb3955853ac3b277f41e9a0412f479a7c716734647ca"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Krishna and 4 Gopikas: 5 heads and 10 hands. The sheet total of 10 feet is the expected number; 3 feet are visible: Krishna 2 and the right Gopika 1. Krishna's edited feet show five toes each. Overlapping joined fingers are uncertain."
+          "observations": "Krishna and 4 Gopikas: 5 heads and 10 hands. The sheet total of 10 feet is the expected number; 3 feet are visible: Krishna 2 and the right Gopika 1. Krishna's edited front foot shows five toes. His edited rear foot shows four clear toes; the fifth is partly covered and uncertain. Overlapping joined fingers are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140873,7 +140913,7 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Krishna and 4 Gopikas: 5 heads and 10 hands. The sheet total of 10 feet is the expected number; 3 feet are visible: Krishna 2 and the right Gopika 1. Krishna's edited feet show five toes each. Overlapping joined fingers are uncertain.",
+          "observed": "Krishna and 4 Gopikas: 5 heads and 10 hands. The sheet total of 10 feet is the expected number; 3 feet are visible: Krishna 2 and the right Gopika 1. Krishna's edited front foot shows five toes. His edited rear foot shows four clear toes; the fifth is partly covered and uncertain. Overlapping joined fingers are uncertain.",
           "repair": "Independent check of the details marked uncertain before any selection."
         }
       ]

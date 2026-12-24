@@ -3,6 +3,8 @@
 - Source: `artifacts/d056/s008/landscape/candidate-v004.png`
 - SHA-256: `d4aa21022fb23d9eb44e8678f53c7dcf33737fa2588a1d1f09d4ffddaa8c1d9e`
 - Dimensions: 1670 × 941
+- Original reviewer: Codex, 2026-12-24T20:45:26Z.
+- Rechecked by: Claude Opus 5.6, 2026-12-24T21:06:42Z. The counts, scene conflicts and findings below come from the recheck.
 - Method: individual native-resolution inspection in session, including enlarged target region.
 - Generation/edit: Codex native ImageGen; 1 Codex ImageGen attempt(s) for this picture; best result retained.
 - Outcome: uncertain where stated below.
@@ -17,7 +19,7 @@ Blend boundary verification: every pixel outside the crop blend area is identica
 
 ## 3x sheet recheck (2026-12-24)
 
-- Rechecked by: Claude Opus 5.6 (no-mistakes review fix).
 - Sheet: `/home/gehariharan/firstmate-nara/data/nara-fix-g/sheets/d056-s008-hands.jpg`. It enlarges the full frame 3x; it does not contain separate crops for each limb.
 - Sheet summary: 4 humans (Krishna + 3 sleeping gopas); 8 hands, sleeping gopa edited hand digits not fully separated; 8 feet, most feet covered.
+- Edited areas checked in enlarged crops: no leftover outlines seen.
 - Counts above are what can be seen on the sheet. Unclear or hidden details stay uncertain.
