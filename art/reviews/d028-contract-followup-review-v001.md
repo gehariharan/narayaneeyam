@@ -18,7 +18,7 @@ The plan, series bible and the character contracts for each scene's cast were re
 - v004 has the full crown band, earrings, necklaces, both armlets, bangles and waist ornament, but it is a full-frame repaint: 1,570,217 of 1,573,352 pixels differ from v003.
 - v006 changes 80,662 pixels. Its ornaments are incomplete: the crown band stops part-way on the viewer's left, a stray earring fragment sits below the earring at the viewer's right, only a fragment of one armlet is present, the bangles are unchanged, and the necklace and waist ornament fade out on the viewer's left. The earlier report listed armlets and bangles as visible.
 
-Firstmate keeps v006 as the retained version of D028 S003. The jewelry note is not resolved: the stray earring fragment, partial armlet, unchanged bangles, broken crown band and faded ornament edges stay open for human review. v004 is a full-frame repaint and is not the retained alternative.
+D028 S003 v006 is retained for this PR; Firstmate's reviewer accepted it. The jewelry note is not resolved. The stray earring fragment, partial armlet, unchanged bangles, broken crown band and faded ornament edges stay open as needs-human-review findings, not passes. v004 is a full-frame repaint and is not the retained alternative.
 
 Recorded Codex ImageGen results for D028 S003: v004 and v006. v005 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture.
 
@@ -33,7 +33,7 @@ The feet of both figures are visible; the earlier report said they were outside 
 
 v003 is a full-frame repaint: 1,570,430 of 1,573,352 pixels differ from v002. The lower hand at the viewer's right shows a thumb plus four fingers, as in v002. The malformed lower hand at the viewer's left still shows two thumb-like digits plus four fingers, as in v002.
 
-Firstmate keeps v007 as the retained version of D028 S007 with both hand defects open: six digits on the edited hand at the viewer's right, and a doubled thumb on the unchanged hand at the viewer's left. The hand note is not resolved. Firstmate has authorized a local repair of both lower hands. No reviewed new candidate exists yet, so both defects stay open.
+D028 S007 v007 is retained for this PR. Both lower Vishnu hand defects stay open as needs-human-review findings: six digits on the edited hand at the viewer's right, and a doubled thumb on the unchanged hand at the viewer's left. Neither hand shows a natural thumb plus four fingers, so the hand note is not resolved. Firstmate has authorized a local repair of both hands; the repair based on v011, with the ghost tip covered, will be recorded in a follow-up and is not part of these records.
 
 Recorded Codex ImageGen results for D028 S007: v003 and v007. Image files for v005 and v006 exist in the fix output folder but have no review record, and v004 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture.
 
