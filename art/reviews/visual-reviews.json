@@ -143081,6 +143081,91 @@
     },
     {
       "chapter": 34,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d034/s009/landscape/candidate-v010.png",
+      "version": "v010",
+      "sha256": "fda8ba9ea7397becfb539840429f7cfba09051612209783d13cb253ee42ec96c",
+      "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T23:50:00Z",
+      "method": "focused-target-crop-only",
+      "outcome": "uncertain",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/sita/character.json",
+          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
+        },
+        {
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s009-landscape-v010-repair-interim-v001.md",
+          "sha256": "f3ce1fa7ac0586e6dd46e9567b25ae3e256917f408d66d466cd8b5b1b4848fb1"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-pixel-pass-v001.md",
+          "sha256": "4fb85bcd857a62160bfe26584a648a9ae2ea7f9a326808d1055c91ff1c4a91f3"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "No hand or foot was edited and none was recounted. Both lower legs run in one even grey from knee to anklet, with both gold anklets intact."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Leg outlines are the original's; the grey ends on the original knee curve at the rear knee. Whole-image attachments were not checked."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No ghost, doubled outline or orange patch seen on either shin at 6x; v004's orange streak and rear-knee seam are gone."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Leg grey matches the feet's sampled colour; a thin orange fringe remains along the hem line at the rear knee at 10x. The full scene was not checked."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S009-v010-INTERIM",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "INTERIM. Tool: PIL pixel copy from original-v002 recoloured to the feet's grey; no image model (ImageGen count unchanged at 3 rejected crops). Base: v004. v009 was a superseded earlier pixel copy. Both legs read as one even grey with outlines intact; a thin orange fringe remains at the rear-knee hem line.",
+          "repair": "Independent checkers to inspect the exact candidate, both legs, the knee edges and all hands and feet."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
       "sloka": 10,
       "role": "matte",
       "file": "artifacts/d034/s010/landscape/candidate-v004.png",
