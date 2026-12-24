@@ -8,18 +8,18 @@ INTERIM. The independent checker pass is pending for everything below. Nothing h
 |---|---|---|---|---|
 | D032 S008 | v006 | 4 of 4 | 0 | The musicians' hands are muddy and merge with the armlet and gold blob. |
 | D034 S009 | v004 | 3 of 4 | 4 of 4 | The running Rama's legs still have an orange patch and a seam, and are not one even blue. |
-| D034 S003 | v005 | 1 of 2 | 0 | Rama's drawing hand shows only four clear digits. |
+| D034 S003 | v005 | 1 of 2 | 0 | Rama's drawing hand shows only four clear digits. His viewer-left foot also shows four toes, not five (open finding in the v005 record; no try has been made on it). |
+| D034 S004 | v002 | 0 | 1 of 4 | Kaikeyi's left foot has smears and ghost marks at the toe tips. The original v001 drawing has four toe shapes; the v002 record says five toes, which conflicts with that. |
 | D032 S010 v015 | v015 | 1 of 2 | 0 | Brahma's book-support hand has merged fingers. |
 | D032 S002 | v002 | 1 of 2 | 0 | The far foot has four toes. |
-| D057 S001 | v007 | 1 of 2 | 0 | Krishna's raised rear foot shows four toes. |
+| D057 S001 | v007 | 1 of 2 | 0 | Krishna's raised rear foot shows four toes, as in v006. The earlier v007 pass, which recorded five, is disputed; its verdict text is kept and a clearance blocker is now on that record. |
 
 "ImageGen" counts generations; blending a generated crop into the base is not counted as a PIL try. The D034 S009 split follows the producer's final report (four PIL recolours, v005–v008, and three ImageGen crops). An earlier progress note counted v005 with the ImageGen tries.
 
-After this run's PR, D032 S002 and D057 S001 may each have one final try (2 of 2), kept only if clearly better.
+After this run's PR, D032 S002 and D057 S001 may each have one final try (2 of 2), kept only if clearly better. A further pixel try for D034 S004 is also allowed only after the PR.
 
 ## Interim candidates with open faults
 
-- D034 S004 v003 (base v002): broken and smeared ankle outline, coarser and yellower restored texture, and a small split toe shape.
 - D032 S010 v017 (base v010): fading wrist outline, and a translucent smudge where the fingertips cross the cloth.
 - D034 S010 v004 (base v003): the front foot reads as five toes in the crop; the rest of the image is unchecked.
 
@@ -35,7 +35,7 @@ After this run's PR, D032 S002 and D057 S001 may each have one final try (2 of 2
 | D032 S010 | v017 | v010 | Built-in ImageGen, then local soft-mask blend | ImageGen generation 1 of 2, blend 2 of 2 (same generated crop as v016) | Kept as an interim candidate: The finger contours are clearer than in v010, but the wrist outline fades and a translucent smudge remains where the fingertips cross the cloth. |
 | D032 S010 | v018 | v015 | Built-in ImageGen, then local soft-mask blend | ImageGen generation 1 of 2, blend 1 | Rejected: Rejected by the producer because five clear digits were not established; the later crop reading differs, so the count needs an independent look. |
 | D034 S003 | v006 | v005 | Built-in ImageGen, then local soft-mask blend | ImageGen generation 1 of 2, blend 1 | Rejected: Old and new fingers overlap as translucent ghosts, and a fifth digit is not clearly established. |
-| D034 S004 | v003 | v002 | PIL restoration from original-v001 inside a soft mask | PIL restoration 1 of 4 | Kept as an interim candidate: The v002 toe-tip haze is gone, but the ankle outline is broken and smeared, the restored texture is coarser and yellower than the leg, and a small split toe shape remains. |
+| D034 S004 | v003 | v002 | PIL restoration from original-v001 inside a soft mask | PIL restoration 1 of 4 | Rejected: The original foot is restored cleanly, but the ankle join has a visible seam with dark blotches at the top and bottom, and the restored texture is coarser and yellower than the leg. The foot has four toe shapes, as in the original v001 drawing; the v002 record of five toes conflicts with that. |
 | D034 S009 | v005 | v004 | PIL recolour inside a soft mask | PIL recolour 1 of 4 for this picture (limit 4). Three separate ImageGen crops for this picture were also rejected and never became candidates | Rejected: The blue mask spills beyond both legs, an orange strip remains, and the feet stay grey. |
 | D034 S009 | v006 | v004 | PIL recolour inside a soft mask | PIL recolour 2 of 4 for this picture (limit 4). Three separate ImageGen crops for this picture were also rejected and never became candidates | Rejected: Blue spills onto the hem and anklet, the outline is speckled, and the legs do not match the grey feet. |
 | D034 S009 | v007 | v004 | PIL recolour inside a soft mask | PIL recolour 3 of 4 for this picture (limit 4). Three separate ImageGen crops for this picture were also rejected and never became candidates | Rejected: Only patches of each leg turn blue; the grey areas and the orange patch remain. |
@@ -51,5 +51,6 @@ These labels replace the ones on the first external sheet, `nara-repair-b-now-re
 
 - D032 S002: retained, unresolved v002. The sheet's "repaired v003" is a rejected try.
 - D057 S001: retained, unresolved v007. v008 is a rejected try.
+- D034 S004: retained, unresolved v002. The sheet's "repaired v003" is a rejected try.
 - D032 S008 v006, D032 S010 v015, D034 S003 v005 and D034 S009 v004: retained, unresolved.
-- D032 S010 v017, D034 S004 v003 and D034 S010 v004: interim repairs, not cleared.
+- D032 S010 v017 and D034 S010 v004: interim repairs, not cleared.

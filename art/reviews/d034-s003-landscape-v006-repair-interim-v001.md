@@ -13,7 +13,7 @@
 
 ## Provisional checks
 
-- Hands and feet: needs-fix. Rama's drawing hand does not have a countable fifth digit: a new curled finger crosses an old extended one. Other hands and feet were not recounted.
+- Hands and feet: needs-fix. Rama's drawing hand does not have a countable fifth digit: a new curled finger crosses an old extended one. Carried over from v005, outside this edit: Rama's viewer-left foot shows four toes, not five. Other hands and feet were not recounted.
 - Attachments and proportions: needs-fix. The forearm line is doubled and its ends are smeared.
 - Faces: uncertain. Faces were not reviewed in this focused crop.
 - Duplication and fusion: needs-fix. Translucent old and new fingers overlap near the fingertips.
@@ -23,4 +23,5 @@
 ## Reason rejected
 
 - Old and new fingers overlap as translucent ghosts, and a fifth digit is not clearly established.
+- Carried over from v005, outside this edit: Rama's viewer-left foot shows four toes, not five. This finding stays open.
 - Next step: Keep v005. One ImageGen try remains (2 of 2).
