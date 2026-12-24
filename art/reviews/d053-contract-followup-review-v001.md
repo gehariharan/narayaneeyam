@@ -34,3 +34,5 @@ Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls
 - v015 changes 83,469 pixels, all within x=1186..1557, y=46..552. Its ornaments are incomplete: the crown's top is cut off, the armlet at the viewer's left has a clipped edge, the arm at the viewer's right has no armlet, and the lowest pendant fades into the cloth.
 
 Firstmate chose v015 as the retained version of D053 S007. The ornament note stays open: the crown, armlets and lowest pendant are incomplete. v013 is a full-frame repaint and is not the retained alternative.
+
+Recorded Codex ImageGen results for D053 S007: v013 and v015. v014 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture.

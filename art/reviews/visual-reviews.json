@@ -140047,7 +140047,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -140163,7 +140163,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -140210,7 +140210,8 @@
           "repair": "Not retained; v015 is the retained version, with its ornament defects open."
         }
       ],
-      "tool": "Codex ImageGen"
+      "tool": "Codex ImageGen",
+      "generation_disclosure": "Recorded Codex ImageGen results for D053 S007: v013 and v015. v014 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
     },
     {
       "chapter": 28,
@@ -140253,7 +140254,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
@@ -140300,7 +140301,8 @@
           "repair": "Not retained; v006 is the retained version, with its ornament defects open."
         }
       ],
-      "tool": "Codex ImageGen"
+      "tool": "Codex ImageGen",
+      "generation_disclosure": "Recorded Codex ImageGen results for D028 S003: v004 and v006. v005 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
     },
     {
       "chapter": 28,
@@ -140309,8 +140311,8 @@
       "file": "artifacts/d028/s007/landscape/v002/candidate-v003.png",
       "version": "v003",
       "sha256": "20d2c1446893b243109ffaefd018a7147e29fb1b5beeba0def544cc6e99fdcdc",
-      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z and 2026-12-24T20:29:00Z",
-      "inspected_at": "2026-12-24T20:29:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z, 2026-12-24T20:29:00Z and 2026-12-24T20:36:00Z",
+      "inspected_at": "2026-12-24T20:36:00Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Apply the stanza plan and character contract; ordinary figures have two arms, Vishnu and Brahma retain four attached arms where specified.",
@@ -140343,17 +140345,17 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Vishnu has four attached arms and Lakshmi two. The lower hand at the viewer's right shows one thumb and four fingers, nearly the same as in v002, so no correction is visible there. The earlier review recorded one lower palm as malformed. Small digits are not certified."
+          "observations": "Vishnu has four attached arms and Lakshmi two. The malformed lower hand at the viewer's left still shows two thumb-like digits plus four fingers, as in v002. The lower hand at the viewer's right shows a thumb plus four fingers, as in v002. Other small digits are not certified."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "Vishnu's four arms and Lakshmi's two trace to their shoulders. Lakshmi's hands overlap the garland, so their contact points are not certified."
+          "status": "needs-fix",
+          "observations": "Vishnu's four arms and Lakshmi's two trace to their shoulders. The malformed lower hand at the viewer's left still shows two thumb-like digits plus four fingers, as in v002. Lakshmi's hands overlap the garland, so their contact points are not certified."
         },
         "faces": {
           "status": "uncertain",
@@ -140378,7 +140380,7 @@
           "severity": "high",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Vishnu has four attached arms and Lakshmi two. The lower hand at the viewer's right shows one thumb and four fingers, nearly the same as in v002, so no correction is visible there. The earlier review recorded one lower palm as malformed.",
+          "observed": "Vishnu has four attached arms and Lakshmi two. The malformed lower hand at the viewer's left still shows two thumb-like digits plus four fingers, as in v002. The lower hand at the viewer's right shows a thumb plus four fingers, as in v002.",
           "repair": "Make a new version addressing the stated defect, then inspect native resolution and exact pixel locality."
         },
         {
@@ -140387,10 +140389,11 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "Full-frame repaint: 1,570,430 of 1,573,352 pixels differ from v002, although the note allowed only a local edit.",
-          "repair": "Not retained; v007 is the retained version."
+          "repair": "Not retained; v007 is the retained version, with both hand defects open."
         }
       ],
-      "tool": "Codex ImageGen"
+      "tool": "Codex ImageGen",
+      "generation_disclosure": "Recorded Codex ImageGen results for D028 S007: v003 and v007. Image files for v005 and v006 exist in the fix output folder but have no review record, and v004 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
     },
     {
       "chapter": 28,
@@ -140433,7 +140436,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
@@ -140548,7 +140551,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -140673,7 +140676,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -140721,7 +140724,8 @@
         }
       ],
       "tool": "Codex ImageGen with PIL local soft-mask composition",
-      "retention": "Firstmate chose v015 as the retained version of D053 S007. The ornament note stays open: the crown, armlets and lowest pendant are incomplete. v013 is a full-frame repaint and is not the retained alternative."
+      "retention": "Firstmate chose v015 as the retained version of D053 S007. The ornament note stays open: the crown, armlets and lowest pendant are incomplete. v013 is a full-frame repaint and is not the retained alternative.",
+      "generation_disclosure": "Recorded Codex ImageGen results for D053 S007: v013 and v015. v014 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
     },
     {
       "chapter": 28,
@@ -140764,7 +140768,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
@@ -140812,7 +140816,8 @@
         }
       ],
       "tool": "Codex ImageGen with PIL local soft-mask composition",
-      "retention": "Firstmate chose v006 as the retained version of D028 S003. The jewelry note stays open: the crown band, armlets, bangles and faded ornament edges are incomplete. v004 is a full-frame repaint and is not the retained alternative."
+      "retention": "Firstmate chose v006 as the retained version of D028 S003. The jewelry note stays open: the crown band, armlets, bangles and faded ornament edges are incomplete. v004 is a full-frame repaint and is not the retained alternative.",
+      "generation_disclosure": "Recorded Codex ImageGen results for D028 S003: v004 and v006. v005 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
     },
     {
       "chapter": 28,
@@ -140821,10 +140826,10 @@
       "file": "artifacts/d028/s007/landscape/v002/candidate-v007.png",
       "version": "v007",
       "sha256": "63240d557e312dd21bb0d374c55f2425795453f72262170a5189fcab2b7de778",
-      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
-      "inspected_at": "2026-12-24T20:20:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z and 2026-12-24T20:36:00Z",
+      "inspected_at": "2026-12-24T20:36:00Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Scene and character contracts; ordinary figures have two attached arms, while Vishnu/Brahma retain their specified four arms.",
       "contracts": [
         {
@@ -140855,17 +140860,17 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Vishnu and Lakshmi: 2 heads, Vishnu 4 attached arms and Lakshmi 2, 6 hands total. Target lower Vishnu hand enlarged: one thumb and four distinct fingers visible. Both feet of both figures are visible, but toes are not certified; other hand digits are small. Soft hand mask changed 12,638 pixels; zero pixels outside mask differ from original v002."
+          "status": "needs-fix",
+          "observations": "Vishnu has four attached arms and Lakshmi two, six hands in all. The edited lower hand at the viewer's right shows a thumb plus five fingers, six digits in all. In v002 the same hand had a thumb plus four fingers, so the edit added a finger. The lower hand at the viewer's left shows two thumb-like digits plus four fingers. It is unchanged from v002, because all 12,638 changed pixels lie within x=806..942, y=463..587. Both feet of both figures are visible, but toes are not certified."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Vishnu's four arms and Lakshmi's two each trace to a shoulder. The corrected lower hand at the viewer's right joins its wrist below the bangles, with one thumb and four separate fingers."
+          "status": "needs-fix",
+          "observations": "Vishnu's four arms and Lakshmi's two each trace to a shoulder, but both of Vishnu's lower hands are malformed. The edited lower hand at the viewer's right shows a thumb plus five fingers, six digits in all. In v002 the same hand had a thumb plus four fingers, so the edit added a finger. The lower hand at the viewer's left shows two thumb-like digits plus four fingers. It is unchanged from v002, because all 12,638 changed pixels lie within x=806..942, y=463..587."
         },
         "faces": {
           "status": "pass",
@@ -140880,22 +140885,31 @@
           "observations": "No lettering, caption, signature, logo, watermark or outer border observed at native size."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "The requested local hand or ornament correction is visible; original framing, palette and scene remain intact outside the localized mask."
+          "status": "needs-fix",
+          "observations": "Framing, palette and scene match v002 outside the 12,638-pixel edit, but the requested hand correction is not achieved."
         }
       },
       "findings": [
         {
           "id": "D028-S007-v007-LOCAL-REVIEW",
-          "severity": "medium",
-          "confidence": "medium",
-          "status": "uncertain",
-          "observed": "Vishnu and Lakshmi: 2 heads, Vishnu 4 attached arms and Lakshmi 2, 6 hands total. Target lower Vishnu hand enlarged: one thumb and four distinct fingers visible. Both feet of both figures are visible, but toes are not certified; other hand digits are small. Soft hand mask changed 12,638 pixels; zero pixels outside mask differ from original v002.",
-          "repair": "Keep the candidate unapproved; owner review or a new corrected version is required."
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The edited lower hand at the viewer's right shows a thumb plus five fingers, six digits in all. In v002 the same hand had a thumb plus four fingers, so the edit added a finger.",
+          "repair": "Owner to decide after Firstmate settles whether to authorize a new local edit of both hands."
+        },
+        {
+          "id": "D028-S007-v007-LEFT-HAND",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The lower hand at the viewer's left shows two thumb-like digits plus four fingers. It is unchanged from v002, because all 12,638 changed pixels lie within x=806..942, y=463..587.",
+          "repair": "Owner to decide after Firstmate settles whether to authorize a new local edit of both hands."
         }
       ],
       "tool": "Codex ImageGen with PIL local soft-mask composition",
-      "retention": "Firstmate chose v007 as the retained version of D028 S007. The corrected hand shows one thumb and four fingers; toes and small digits are not certified."
+      "retention": "Firstmate keeps v007 as the retained version of D028 S007 with both hand defects open: six digits on the edited hand at the viewer's right, and a doubled thumb on the unchanged hand at the viewer's left. The hand note is not resolved.",
+      "generation_disclosure": "Recorded Codex ImageGen results for D028 S007: v003 and v007. Image files for v005 and v006 exist in the fix output folder but have no review record, and v004 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
     },
     {
       "chapter": 28,
@@ -140942,7 +140956,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
@@ -141058,7 +141072,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -141152,7 +141166,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
@@ -141237,7 +141251,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
@@ -141322,7 +141336,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
@@ -141407,7 +141421,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
@@ -141516,7 +141530,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -141634,7 +141648,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -141752,7 +141766,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -141870,7 +141884,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -141989,7 +142003,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -142108,7 +142122,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -142227,7 +142241,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
+          "sha256": "ab5c74121567ba87f2d2887838e389bc464f7b93a3c32e6e9e20f796ba03664e"
         }
       ],
       "checks": {
@@ -142322,7 +142336,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
@@ -142408,7 +142422,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {
@@ -142494,7 +142508,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
+          "sha256": "11ca8235488e705069fb11e9f57a120c3829f2086136cbc919300f53ea3ed26f"
         }
       ],
       "checks": {

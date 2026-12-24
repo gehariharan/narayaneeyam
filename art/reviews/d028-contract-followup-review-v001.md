@@ -1,7 +1,7 @@
 # D028 S003, S007 and S008 contract follow-up
 
 - Reviewer: no-mistakes review-fix agent (Claude)
-- Inspected at: 2026-12-24T20:20:00Z; the S007 v003 hand was enlarged again at 2026-12-24T20:29:00Z
+- Inspected at: 2026-12-24T20:20:00Z; the S007 v003 hand was enlarged again at 2026-12-24T20:29:00Z, and both lower hands in S007 v002, v003 and v007 at 2026-12-24T20:36:00Z
 - Method: each candidate's SHA-256 was matched to its record. Main versions were opened individually at native size and enlarged at the areas named below; the local S008 repair versions v016-v022 were compared with v007 by pixel difference and in enlarged crops of the forearm area.
 - This report supplements the earlier reports, which are kept unchanged. Where they disagree, this report takes precedence. It clears nothing and approves nothing.
 
@@ -20,13 +20,22 @@ The plan, series bible and the character contracts for each scene's cast were re
 
 Firstmate chose v006 as the retained version of D028 S003. The jewelry note stays open: the crown band, armlets, bangles and faded ornament edges are incomplete. v004 is a full-frame repaint and is not the retained alternative.
 
+Recorded Codex ImageGen results for D028 S003: v004 and v006. v005 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture.
+
 ## S007 hand
 
-In v007 the lower hand at the viewer's right shows one thumb and four separate fingers. The feet of both figures are visible; the earlier report said they were outside the frame. Toes are not certified here.
+- v007, viewer's right: The edited lower hand at the viewer's right shows a thumb plus five fingers, six digits in all. In v002 the same hand had a thumb plus four fingers, so the edit added a finger.
+- v007, viewer's left: The lower hand at the viewer's left shows two thumb-like digits plus four fingers. It is unchanged from v002, because all 12,638 changed pixels lie within x=806..942, y=463..587.
 
-v003 is a full-frame repaint: 1,570,430 of 1,573,352 pixels differ from v002. Its lower hand at the viewer's right shows one thumb and four fingers, nearly the same as in v002, so no correction is visible there.
+This replaces the count of one thumb and four fingers in d028-s007-landscape-v007-fix-review-v002.md, which is wrong. That report is kept unchanged as history. The requested correction to a natural thumb plus four fingers is not achieved. Both hands need human review.
 
-Firstmate chose v007 as the retained version of D028 S007. The corrected hand shows one thumb and four fingers; toes and small digits are not certified.
+The feet of both figures are visible; the earlier report said they were outside the frame. Toes are not certified here.
+
+v003 is a full-frame repaint: 1,570,430 of 1,573,352 pixels differ from v002. The lower hand at the viewer's right shows a thumb plus four fingers, as in v002. The malformed lower hand at the viewer's left still shows two thumb-like digits plus four fingers, as in v002.
+
+Firstmate keeps v007 as the retained version of D028 S007 with both hand defects open: six digits on the edited hand at the viewer's right, and a doubled thumb on the unchanged hand at the viewer's left. The hand note is not resolved.
+
+Recorded Codex ImageGen results for D028 S007: v003 and v007. Image files for v005 and v006 exist in the fix output folder but have no review record, and v004 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture.
 
 ## S008 forearm
 
