@@ -8,7 +8,7 @@
 - Dimensions: 1672×941
 - Tool: PIL restoration from original-v001 inside a soft mask
 - Try number: PIL restoration 1 of 4
-- Viewing: Focused enlarged target crop only, compared with the same crop of the base and of original-v001. Native whole-image inspection and independent checking are pending.
+- Viewing: Focused enlarged target crop only, compared with the same crop of the base and of original-v001. Native whole-image inspection is pending.
 - Changed area against the base: x 20–132, y 838–941; every pixel outside that box is identical.
 
 ## Provisional checks

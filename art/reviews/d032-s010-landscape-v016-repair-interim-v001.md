@@ -8,7 +8,7 @@
 - Dimensions: 1671×941
 - Tool: Built-in ImageGen, then local soft-mask blend
 - Try number: ImageGen generation 1 of 2, blend 1 of 2
-- Viewing: Focused enlarged target crop only, compared with the same crop of the base. Native whole-image inspection and independent checking are pending.
+- Viewing: Focused enlarged target crop only, compared with the same crop of the base. Native whole-image inspection is pending.
 - Changed area against the base: x 1145–1306, y 491–591; every pixel outside that box is identical.
 
 ## Provisional checks

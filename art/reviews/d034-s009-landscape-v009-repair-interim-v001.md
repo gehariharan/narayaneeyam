@@ -8,7 +8,7 @@
 - Dimensions: 1672×941
 - Tool: PIL pixel copy from original-v002, recoloured to grey. No image model. Firstmate's final written rule (`data/nara-fixes/review-13-plan-and-limit.md`, 24 December 2026, external task folder): the limit counts image-model outputs; plain pixel copying from the original or an earlier version does not count, and D034 S009 is explicitly allowed that copy.
 - Try number: pixel try, not counted. Image-model outputs: 4, at the limit; no more are allowed. Firstmate's count of 4 is three rejected ImageGen crops plus v005. The v005 report and the producer's final report call v005 a PIL recolour, which would make it 3; the difference is not resolved here.
-- Viewing: Focused 8× target crop only, compared with the same crop of v004 and v010. Native whole-image inspection and independent checking are pending.
+- Viewing: Focused 8× target crop only, compared with the same crop of v004 and v010. Native whole-image inspection is pending.
 - Changed area against the base: x 145–299, y 469–522; every pixel outside that box is identical.
 
 ## Provisional checks
