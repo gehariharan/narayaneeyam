@@ -141970,7 +141970,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s002-landscape-v007-review-v001.md",
-          "sha256": "2faeb43588b3db46bc16b67267f614fe8c968db5019348f7b14eaed2ca5015d2"
+          "sha256": "d36de5f288ef96becc2f7256b5a6039a2bfc8e1bb4c8e426724efdffcc9e9e0f"
         }
       ],
       "checks": {
@@ -141996,17 +141996,17 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "The calves are absent and Krishna searches with half-eaten rice. Most of the boys’ exposed skin reads warm brown by eye, but the upper-left boy’s second arm is still pale peach at the shoulder edge and from elbow to forearm. No R-B skin readings were taken for v007. The orange strip under the foreground boy’s hand is gone; a small gold bracelet remnant remains on his raised wrist, and pale flecks remain on the boys’ hands, feet and lower leg. Krishna, clothing, forest and ground are unchanged outside the edit masks."
+          "observations": "The calves are absent and Krishna searches with half-eaten rice. Most of the boys’ exposed skin reads warm brown, median R-B 125 to 134 at the seven v003 points, within the limit of about 140 to 145. Both of the upper-left boy’s arms are only partly recoloured: the staff arm’s elbow and the second arm’s shoulder edge, elbow and forearm are still pale peach, R-B 168 to 176, with a hard seam on the staff arm at about x 205 and greyish patches. The orange strip under the foreground boy’s hand is gone; a small gold bracelet remnant remains on his raised wrist, and pale flecks remain on the boys’ hands, arms, feet and lower legs. Krishna, clothing, forest and ground are unchanged outside the edit masks."
         }
       },
       "findings": [
         {
-          "id": "D052-S002-V007-PALE-ARM",
+          "id": "D052-S002-V007-PALE-ARMS",
           "severity": "major",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "The upper-left boy’s second arm is still pale peach at the shoulder edge and from elbow to forearm, about x 326-365, y 371-428, beside a brown patch.",
-          "repair": "Recolour the whole arm to match his face and body in a new version."
+          "observed": "Both of the upper-left boy’s arms are only partly recoloured. The staff arm’s elbow, about x 180-205, y 370-402, is still pale peach (R-B 173 at (190,385), 168 at (195,375)) and ends in a hard vertical seam at about x 205, with a greyish patch above it and a fainter seam across the staff hand at about x 184. The second arm is pale peach at the shoulder edge and from elbow to forearm, about x 326-365, y 371-428 (R-B 176 at (345,400) and (350,415)), beside a greyish-brown patch.",
+          "repair": "Recolour both whole arms and the staff hand evenly to match his face and body in a new version."
         },
         {
           "id": "D052-S002-V007-TOES",
@@ -142015,14 +142015,6 @@
           "status": "needs-fix",
           "observed": "The foreground boy’s front foot and the right boy’s rear foot each appear to show only four toes, as in v003; this version did not repair them.",
           "repair": "Correct both feet to five toes in a new version."
-        },
-        {
-          "id": "D052-S002-V007-SKIN-UNMEASURED",
-          "severity": "low",
-          "confidence": "high",
-          "status": "uncertain",
-          "observed": "No R-B skin readings were taken for v007; v003 failed the limit of about 140 to 145.",
-          "repair": "Measure the boys’ skin on this exact file or its next version."
         },
         {
           "id": "D052-S002-V007-KRISHNA-TOES",
@@ -142045,7 +142037,7 @@
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Pale flecks remain on the right boy’s lowered hand, feet and lower leg and on the foreground boy’s raised hand and rear heel; a small gold bracelet remnant remains on the foreground boy’s raised wrist, near (361,438).",
+          "observed": "Pale flecks remain on the right boy’s lowered hand, feet and lower legs, on the foreground boy’s raised hand, forearm and rear heel, and at the upper-left boy’s staff-arm elbow. A small gold bracelet remnant remains on the foreground boy’s raised wrist, near (361,438). A small peach sliver below the upper-left boy’s cloth, about x 185-200, y 486-501, may be cloth or skin.",
           "repair": "Clean these marks when a new version is made."
         }
       ],
@@ -142061,7 +142053,7 @@
       "reviewer": "Codex",
       "inspected_at": "2026-12-24T22:24:09Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Krishna and the three cowherd figures are ordinary two-armed people; the horse has one head and four legs, and the background cattle are ordinary bovines.",
       "contracts": [
         {
@@ -142112,17 +142104,17 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s002-landscape-v005-review-v001.md",
-          "sha256": "1e89186f851f43aef2eaa9a8212b42c6344078a3d03664a744f9ea6ad5c7a624"
+          "sha256": "1e50a6451da9baadd9f3f302272b5bcb71b7e7c0ff76e1b5503cf899f93e74aa"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Four people each have one head and two arms, for eight arms and eight hands. The repaired middle cowherd forward hand shows a thumb and four fingers. Krishna’s hanging hand shows a thumb and four fingers; his other hand is closed. The other middle and right raised hands are small or overlapped. Each person has two legs and two feet; Krishna’s two feet show five toe forms each, while the cowherd toes are small or side-facing. The horse has four legs; four cattle have partly hidden legs. No tusks or serpents."
+          "status": "needs-fix",
+          "observations": "Four people each have one head and two arms, for eight arms and eight hands. The repaired middle cowherd forward hand shows a thumb and four fingers. Krishna’s hanging hand shows a thumb and four fingers; his other hand is closed. The copy left broken, stepped finger lines on the right cowherd’s raised hand at about x 789-793, y 486-503, which v002 and v003 do not have. That hand and the middle cowherd’s other hand are too small or overlapped for exact counts. Each person has two legs and two feet; Krishna’s two feet show five toe forms each, while the cowherd toes are small or side-facing. The horse has four legs; four cattle have partly hidden legs. No tusks or serpents."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "The copied hand joins the middle cowherd’s wrist with a continuous outline; the other visible arms and legs attach naturally. The horse’s four legs remain attached."
+          "status": "needs-fix",
+          "observations": "The copied hand joins the middle cowherd’s wrist with a continuous outline, but on the right cowherd’s raised hand the copied v002 fingertips do not line up with the v003 fingers. The visible arms and legs attach naturally. The horse’s four legs remain attached."
         },
         "faces": {
           "status": "pass",
@@ -142137,11 +142129,19 @@
           "observations": "No lettering, signature, logo, watermark or border is visible."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Keśī rears before Krishna while Gokula residents retreat, matching the stanza and plan. The direct copy changes only the cowherd’s forward hand region; the rest of the image remains byte-identical to v003."
+          "status": "needs-fix",
+          "observations": "Keśī rears before Krishna while Gokula residents retreat, matching the stanza and plan. The direct copy changes the middle cowherd’s forward hand, the fingertips of the right cowherd’s raised hand and the leaves between them, and cuts a leaf flat along y 480 at about x 766-781. Pixels outside the copied rectangle are identical to v003."
         }
       },
       "findings": [
+        {
+          "id": "D071-S002-V005-COPY-DAMAGE",
+          "severity": "major",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The rectangular copy from v002 also covered the right cowherd’s raised hand and nearby leaves. That hand now has broken, stepped fingertip lines at about x 789-793, y 486-503, and a leaf above the hands is cut flat along y 480 at about x 766-781. Neither flaw is in v002 or v003.",
+          "repair": "Make a new version from v003 that copies only the middle cowherd’s forward hand from v002 with a shaped mask, leaving the neighbouring hand and the leaf as in v003."
+        },
         {
           "id": "D071-S002-V005-SMALL-COUNTS",
           "severity": "low",
@@ -142159,7 +142159,7 @@
           "repair": "Owner to decide whether the inherited shape needs a separate scene correction."
         }
       ],
-      "notes": "OneDrive already contains a distinct candidate-v004.png for D071 S002, so the non-reused next version is v005. A plain pixel copy from v002 restored the middle cowherd forward hand; 661 pixels changed inside the 42 × 27 pixel copy box and zero pixels changed outside it. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final."
+      "notes": "OneDrive already contains a distinct candidate-v004.png for D071 S002, so the non-reused next version is v005. A plain pixel copy from v002 restored the middle cowherd forward hand; 661 pixels changed inside the 42 × 27 pixel copy box and zero pixels changed outside it. The copy also damaged the right cowherd’s raised fingertips and clipped a leaf, so the picture repair is not complete. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final. Copy damage recorded on 2026-12-24 by the review-fix agent (Claude) from enlarged crops of the exact v002, v003 and v005 files; not an independent review."
     }
   ]
 }
