@@ -4,10 +4,14 @@ Reviewer: Codex. Viewed individually at native resolution, 1670 × 941. Candidat
 
 Tool: crop edit blended into base v006; the generating tool for this superseded version was not recorded.
 
-The one-area crop edit changed 4,485 pixels, all within the soft mask; changed pixels outside the mask: 0.
+Record-correction inspection, 2026-12-24: the review-fix agent opened the file matching this checksum, whole and in enlarged crops of the hands, feet and skin. The counts and readings below come from that inspection and replace earlier counts that were wrong. This is not an independent review or art approval.
 
-Six people are visible: Narayana, Lakshmi, Brahma and three sages. Narayana and Brahma each have four arms; Lakshmi has two; the sages have two each. The seven cobra heads are visible on one serpent body. The discus hand has a thumb and four distinct fingers after the edit. The visible feet show toe forms, but the smallest toe outlines remain uncertain. No readable lettering, signature, logo, watermark or border is present. The scene, palette and figures outside the localized hand area remain unchanged.
+Pixel comparison with v006: 4,485 changed pixels; changed pixels outside the soft mask: 0. Superseded for comparison by v008.
 
-No enlarged count was recorded for this version. It is superseded for comparison by v008, which has its own enlarged count; that count does not apply to these bytes.
+Count: six people (Narayana, Lakshmi, Brahma and three sages). Three of Brahma's four heads are visible from the front; the fourth is hidden behind. Narayana has four arms and hands, Brahma four, Lakshmi two and each sage two: 16 in total. One serpent body has seven visible cobra heads. Narayana's two feet and the front sage's one foot are visible; the feet of Lakshmi, Brahma and the other two sages are hidden. No tusks.
 
-Outcome: uncertain because the toes and remaining digits were not counted enlarged.
+Discus hand: this correction failed. It shows a thumb, one raised index finger and four curled fingers. That is five fingers plus a thumb, one finger too many. A sliver of the old outline remains to the right of the hand.
+
+Narayana's upper foot shows five toes. His lower foot shows four; any fifth would be under Lakshmi's hand. Other object grips and the sages' joined palms have overlapping digits, so exact finger counts on those hands are uncertain. No lettering, signature or border was seen.
+
+Outcome: needs-fix for the six-digit discus hand and the leftover outline; toes or digits that are covered remain uncertain.

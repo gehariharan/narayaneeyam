@@ -139756,8 +139756,8 @@
       "reviewer": "Codex",
       "inspected_at": "2026-12-24T19:33:19Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
-      "anatomy_basis": "Krishna and two cowherd boys are ordinary two-armed figures; no calves are present.",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and three cowherd boys are ordinary two-armed figures; no calves are present.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -139815,48 +139815,65 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s002-landscape-v003-review-v001.md",
-          "sha256": "da964f4050475d63e1fe3b2efe7e6f5ad4a9179b0a7b0b083145b5298773a303"
+          "sha256": "222a9dcdf6da4b8cf0a4736dc02d1debcb47ca7c0e28e6ff60d787e17be54e30"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Enlarged: three people, each with one head, two arms and hands, and two legs and feet. Krishna's feet show five toe forms each and his open hand a thumb and four fingers. Digits on the rice-holding hand and the boys' folded fingers overlap, so those exact counts are uncertain. No calves, tusks or serpents."
+          "status": "needs-fix",
+          "observations": "Four people, four heads, eight arms. Seven hands are visible (upper-left boy's second hand hidden) and six legs and feet (his legs hidden). Krishna's front foot shows five toes; his rear foot three clear toes and a possible fourth. The lower-left boy's front foot and right boy's rear foot each appear to show only four toes. Digits on overlapped hands are uncertain. No calves, tusks or serpents."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "All six visible arms attach to shoulders and all six legs attach to hips; no detached or fused limb is apparent at native display scale."
+          "observations": "All eight arms attach to shoulders and all six visible legs attach naturally; the upper-left boy's legs are hidden. No detached or fused limb is apparent."
         },
         "faces": {
           "status": "pass",
-          "observations": "Three distinct faces are visible with no apparent duplicate or malformed face."
+          "observations": "Four distinct faces are visible with no apparent duplicate or malformed face."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Exactly three people are visible; no calves remain and no figures appear fused."
+          "observations": "Exactly four people are visible; no calves remain and no figures appear fused."
         },
         "text_artifacts": {
           "status": "pass",
           "observations": "No lettering, signature, logo, watermark or border is visible."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Krishna retains deep blue skin, yellow dhoti, orange shawl and peacock feather. The midday forest mural shows him searching with a half-eaten rice ball and worried boys; no calves are visible."
+          "status": "needs-fix",
+          "observations": "The boys' skin reads pale peach-orange, median R-B 167.5 to 176 across seven patches, above the bound limits of about 140 (series amendment) and 145 (plan). Krishna retains deep blue skin, yellow dhoti, orange shawl and peacock feather, and searches with a half-eaten rice ball; no calves are visible."
         }
       },
       "findings": [
+        {
+          "id": "D052-S002-V003-BOYS-SKIN",
+          "severity": "major",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The three boys' skin reads pale peach-orange; seven patch medians give R-B 167.5 to 176, above the limit of about 140 to 145.",
+          "repair": "Recolour the boys' skin to a clear warm brown in a new version."
+        },
+        {
+          "id": "D052-S002-V003-BOYS-TOES",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "The lower-left boy's front foot and the right boy's rear foot each appear to show only four toes.",
+          "repair": "Correct both feet to five toes in a new version."
+        },
         {
           "id": "D052-S002-V003-DIGITS",
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "In enlarged crops, overlap hides the exact finger count on Krishna's rice-holding hand and some folded fingers of the boys.",
-          "repair": "Owner to judge the overlapped fingers from the before and after pictures, or request a new version."
+          "observed": "Krishna's rear foot shows three clear toes and a possible fourth, and digits overlap on the staff hand, shading hand and right boy's outstretched hand.",
+          "repair": "Check these areas again when a new version is made."
         }
       ],
       "disclosed_deviations": [
-        "The plan allows cowherd boys as distant, hidden context; the candidate places two boys with Krishna during the search."
-      ]
+        "The plan allows cowherd boys as distant, hidden context; the candidate places three boys with Krishna during the search."
+      ],
+      "notes": "Counts and skin readings corrected on 2026-12-24 by the review-fix agent from enlarged crops of this exact file; not an independent review."
     },
     {
       "chapter": 71,
@@ -139919,17 +139936,17 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s006-landscape-v006-review-v001.md",
-          "sha256": "206ee6fcc71d740699ea43dcc9c79429ab63c55be373d95349b75d6ad4abed23"
+          "sha256": "d2729edfb3825938d5cb3ff81e5cec897671769d543e8100055ba223bb5f8133"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Enlarged: nine people, each with one head, two arms and hands, and two legs and feet. Krishna's open hand shows a thumb and four fingers; his other hand is partly obscured. Digits on joined palms are uncertain where they merge. The fallen horse has one head and at least two visible legs; its total cannot be counted confidently. No tusks or serpents."
+          "observations": "Nine people, each with one head and two arms and hands. Eight show two legs and feet; the central deva's are hidden by cloud. Both of Krishna's hands are open with a thumb and four fingers each. Digits on joined palms, some small toes and the outermost toe of one Krishna foot are uncertain. The fallen horse has one head and at least two visible legs; its total is uncertain. No tusks or serpents."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "Krishna’s arms and legs attach at the expected shoulders and hips. The smaller figures are separately silhouetted."
+          "observations": "Krishna’s arms and legs attach at the expected shoulders and hips. The other figures are separately silhouetted; the central deva's lower body is hidden by cloud."
         },
         "faces": {
           "status": "pass",
@@ -139945,30 +139962,39 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Five adorned devas in the sky praise Krishna after Keshi's fall. Their skin no longer reads pale beige as in v005, but reads warm gold/peach: cheek patch (490,110) RGB (250,160,70), R-B 180, above the bound limit of about 140 and not the clearly brown skin the plan requires."
+          "observations": "Five adorned devas in the sky praise Krishna after Keshi's fall. Their skin no longer reads pale beige as in v005, but reads warm gold/peach: cheek pixel (490,110) RGB (250,160,70), R-B 180; face patch medians 171 to 180, above the bound limit of about 140. The cowherds read brown at R-B 147 to 150, slightly above it."
         }
       },
       "findings": [
         {
           "id": "D071-S006-V006-DEVA-SKIN",
           "severity": "major",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Deva skin reads warm gold/peach; cheek pixel (490,110) is RGB (250,160,70), R-B 180, and five face patch medians give R-B 171 to 180, above the bound limit of about 140.",
+          "repair": "Recolour deva skin to a clear warm brown in a new version."
+        },
+        {
+          "id": "D071-S006-V006-COWHERD-SKIN",
+          "severity": "low",
           "confidence": "medium",
           "status": "needs-fix",
-          "observed": "Deva skin reads warm gold/peach; cheek patch (490,110) is RGB (250,160,70), R-B 180, above the bound limit of about 140.",
-          "repair": "Repaint or recolour deva skin to a clear warm brown in a new version, or obtain an owner decision on the tone."
+          "observed": "The three cowherds' arm patches give R-B 147 to 150, slightly above the bound limit of about 140, although the skin reads brown.",
+          "repair": "Bring the cowherds' skin within the limit in the same new version, or obtain an owner decision."
         },
         {
           "id": "D071-S006-V006-DIGITS",
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "In enlarged crops, joined palms, Krishna's obscured hand and the horse's merged legs prevent complete finger and leg counts.",
-          "repair": "Owner to judge these areas from the before and after pictures."
+          "observed": "Joined palms, small toes and the horse's merged legs prevent complete finger, toe and leg counts.",
+          "repair": "Check these areas again when a new version is made."
         }
       ],
       "disclosed_deviations": [
         "The plan describes three devas with open hands; the candidate shows five devas with joined palms and adds three cowherds."
-      ]
+      ],
+      "notes": "Counts and skin readings corrected on 2026-12-24 by the review-fix agent from enlarged crops of this exact file; not an independent review."
     },
     {
       "chapter": 71,
@@ -139981,7 +140007,7 @@
       "inspected_at": "2026-12-24T19:42:04Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
-      "anatomy_basis": "Krishna and Vyomasura are ordinary two-armed figures; cowherd boys are ordinary children and cows have four legs.",
+      "anatomy_basis": "Krishna and Vyomasura are ordinary two-armed figures; cowherd boys are ordinary children and cows are ordinary bovines whose legs are hidden here.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -140031,17 +140057,17 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s009-landscape-v005-review-v001.md",
-          "sha256": "c0b146a384993481f4ac788c3c1fb67ac53e1a72f6898e008a39ec69c9e46378"
+          "sha256": "b05c53cb35282ac0daed8b21d433e5cefd1e8c8233e3e1a04fed9f10ba75c345"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Enlarged: Krishna, Vyomasura and three cowherd boys each have one head, two arms and hands, and two legs and feet; two cows each have one head, two horns and four legs. Exact digits on small or overlapped hands and toes are uncertain. No tusks or serpents."
+          "observations": "Krishna and Vyomasura each show two arms and hands and two legs and feet. The front cave boy shows two hands; the two rear boys' hands, all three boys' legs and feet, and both cows' legs are hidden. Each cow shows one head and two horns. Krishna's front foot shows five toes; his rear toes are hidden. Vyomasura's hands show a thumb and four fingers each and his feet five toe forms each. Folded digits on Krishna's and the front boy's hands are uncertain. No tusks or serpents."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Large arm attachments are visible; Krishna and Vyomasura’s gripping arms overlap clothing and each other, limiting close finger inspection."
+          "observations": "Krishna's and Vyomasura's arms and legs attach naturally. The cave boys' and cows' lower bodies are hidden, so their attachments cannot be checked."
         },
         "faces": {
           "status": "pass",
@@ -140057,7 +140083,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Vyomasura's skin still reads copper-orange/brown: face patch (1430,435) RGB (212,117,56), R-B 156, above the bound limit of about 140. A large boulder blocks part of the lower-right cave mouth and the captives are visible inside. Krishna’s blue skin, yellow dhoti and orange shawl match D071 continuity."
+          "observations": "Vyomasura's skin still reads copper-orange/brown: face pixel (1430,435) RGB (212,117,56), R-B 156; five patch areas give medians of 155 to 158, above the bound limit of about 140. A large boulder blocks part of the lower-right cave mouth and the captives are visible inside. Krishna’s blue skin, yellow dhoti and orange shawl match D071 continuity."
         }
       },
       "findings": [
@@ -140066,21 +140092,22 @@
           "severity": "major",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Vyomasura's skin still reads copper-orange/brown; face patch (1430,435) is RGB (212,117,56), R-B 156, so the v004 defect is not corrected.",
-          "repair": "Recolour his skin to a clear warm brown in a new version, or obtain an owner decision on the tone."
+          "observed": "Vyomasura's skin still reads copper-orange/brown; face pixel (1430,435) is RGB (212,117,56), R-B 156, and patch medians give 155 to 158, so the v004 defect is not corrected.",
+          "repair": "Recolour his skin to a clear warm brown in a new version."
         },
         {
           "id": "D071-S009-V005-DIGITS",
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "In enlarged views, small and overlapped hands and toes cannot all be counted.",
-          "repair": "Owner to judge these areas from the before and after pictures."
+          "observed": "Krishna's gripping hands and the front boy's hands have folded or hidden digits, so exact counts are uncertain.",
+          "repair": "Check these hands again when a new version is made."
         }
       ],
       "disclosed_deviations": [
         "The plan asks for a stone that closes the cave entrance; the boulder blocks only part of the cave mouth."
-      ]
+      ],
+      "notes": "Counts and skin readings corrected on 2026-12-24 by the review-fix agent from enlarged crops of this exact file; not an independent review."
     },
     {
       "chapter": 52,
@@ -140092,8 +140119,8 @@
       "reviewer": "Codex",
       "inspected_at": "2026-12-24T19:45:27Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
-      "anatomy_basis": "Narayana and Brahma each require four attached arms; Lakshmi and each sage are ordinary two-armed figures; one seven-headed serpent body is planned.",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Narayana has four arms; Brahma has four arms and four heads, three of them visible from the front; Lakshmi and the sages have two arms. The serpent has seven heads on one body.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -140151,25 +140178,25 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s008-landscape-v007-review-v001.md",
-          "sha256": "2823a8c90b93943b3e6a24383dd224f77277f83c7284a18828276ba89bf3df4d"
+          "sha256": "bd861651108da9f67fdf1e62564b09097e583db48cdd969e3542d82916b34f76"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Narayana and Brahma each show four arms; Lakshmi and three sages each show two. The edited discus hand now shows thumb plus four fingers. Toe details remain small and uncertain."
+          "status": "needs-fix",
+          "observations": "The discus hand has six digits: one raised index, four curled fingers and a thumb. 16 arms and hands in total (Narayana four, Brahma four, Lakshmi two, three sages two each). Narayana's upper foot shows five toes and his lower foot four, with Lakshmi's hand covering the rest. Lakshmi's, Brahma's and two sages' feet are hidden. Exact digits on object grips and joined palms are uncertain. No tusks."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "All main arms attach to shoulders and legs attach at hips; the localized hand edit remains attached to the wrist."
+          "status": "needs-fix",
+          "observations": "A leftover sliver of the old hand and wrist outline shows to the right of the edited discus hand, so its edge and wrist join read doubled. Other visible limbs attach naturally."
         },
         "faces": {
           "status": "pass",
-          "observations": "Six distinct faces are visible: Narayana, Lakshmi, Brahma and three sages."
+          "observations": "Six people have distinct faces: Narayana, Lakshmi, Brahma with three of four heads visible, and three sages."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "One Narayana, one Lakshmi, one Brahma and three sages are distinct. Seven cobra heads share one serpent body; none are detached."
+          "observations": "Six people are distinct. One serpent has seven visible heads on a shared body; no detached heads or fused people. The extra discus-hand finger is recorded under limbs_hands_feet."
         },
         "text_artifacts": {
           "status": "pass",
@@ -140182,14 +140209,39 @@
       },
       "findings": [
         {
+          "id": "D052-S008-V007-DISCUS-HAND",
+          "severity": "major",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The edited discus hand has six digits: one raised index, four curled fingers and a thumb.",
+          "repair": "Make a new version from v006 with one raised index, three curled fingers and a thumb."
+        },
+        {
+          "id": "D052-S008-V007-WRIST-OUTLINE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A sliver of the old hand and wrist outline remains to the right of the edited discus hand.",
+          "repair": "Remove the old outline in the same new version."
+        },
+        {
           "id": "D052-S008-V007-TOES",
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Toe outlines are small at native display size and cannot all be verified confidently.",
-          "repair": "Superseded for comparison by v008; inspect enlarged foot crops if v007 is ever reconsidered."
+          "observed": "Narayana's lower foot shows four toes; any fifth would be under Lakshmi's hand.",
+          "repair": "Superseded for comparison by v008, which changed the feet."
+        },
+        {
+          "id": "D052-S008-V007-GRIP-DIGITS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Digits overlap on the other object grips and the sages' joined palms, so exact finger counts on those hands are uncertain.",
+          "repair": "Check these hands again when a new version is made."
         }
-      ]
+      ],
+      "notes": "Counts and skin readings corrected on 2026-12-24 by the review-fix agent from enlarged crops of this exact file; not an independent review."
     },
     {
       "chapter": 52,
@@ -140201,8 +140253,8 @@
       "reviewer": "Codex",
       "inspected_at": "2026-12-24T19:55:44Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
-      "anatomy_basis": "Narayana has four arms; Brahma has four arms and four heads; Lakshmi and the sages have two arms. The serpent has seven heads on one body.",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Narayana has four arms; Brahma has four arms and four heads, three of them visible from the front; Lakshmi and the sages have two arms. The serpent has seven heads on one body.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -140260,25 +140312,25 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s008-landscape-v008-review-v001.md",
-          "sha256": "9cb5161064f95270e5eb643fc8b9398402529bd60873fdef2cfc9c4cd73a2af3"
+          "sha256": "14b4f850831443497b429128f460e61aa6b29f9f63a62c5e6d9d0857e7382f74"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Enlarged: 16 arms and hands (Narayana four, Brahma four, Lakshmi two, three sages two each). The discus hand shows a thumb and four fingers; Narayana's two feet show five toe forms each, one partly overlapped by Lakshmi's hand. Exact digits on other object grips and joined palms are uncertain. No tusks or additional legs."
+          "status": "needs-fix",
+          "observations": "The discus hand has six digits: one raised index, four curled fingers and a thumb. 16 arms and hands in total (Narayana four, Brahma four, Lakshmi two, three sages two each). Narayana's upper foot shows five toes and his lower foot five toe forms, one mostly covered by Lakshmi's hand. Lakshmi's, Brahma's and two sages' feet are hidden. Exact digits on object grips and joined palms are uncertain. No tusks."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "All main arms and legs attach at shoulders and hips; localized hand and foot edits remain attached."
+          "status": "needs-fix",
+          "observations": "A leftover sliver of the old hand and wrist outline shows to the right of the edited discus hand, so its edge and wrist join read doubled. Other visible limbs attach naturally."
         },
         "faces": {
           "status": "pass",
-          "observations": "Six people have distinct faces: Narayana, Lakshmi, Brahma with four heads, and three sages."
+          "observations": "Six people have distinct faces: Narayana, Lakshmi, Brahma with three of four heads visible, and three sages."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Six people are distinct. One serpent has seven visible heads on a shared body; no detached heads or fused people."
+          "observations": "Six people are distinct. One serpent has seven visible heads on a shared body; no detached heads or fused people. The extra discus-hand finger is recorded under limbs_hands_feet."
         },
         "text_artifacts": {
           "status": "pass",
@@ -140291,12 +140343,28 @@
       },
       "findings": [
         {
+          "id": "D052-S008-V008-DISCUS-HAND",
+          "severity": "major",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The edited discus hand has six digits: one raised index, four curled fingers and a thumb.",
+          "repair": "Make a new version from v006 with one raised index, three curled fingers and a thumb."
+        },
+        {
+          "id": "D052-S008-V008-WRIST-OUTLINE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A sliver of the old hand and wrist outline remains to the right of the edited discus hand.",
+          "repair": "Remove the old outline in the same new version."
+        },
+        {
           "id": "D052-S008-V008-FOOT-OCCLUSION",
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "In enlarged crops, one foot edge is partly overlapped by Lakshmi’s hand, so toe separation at the overlap is not fully visible.",
-          "repair": "Owner to judge the overlapped foot edge from the before and after pictures."
+          "observed": "One toe of Narayana's lower foot is mostly covered by Lakshmi's hand, so its shape is not fully visible.",
+          "repair": "Check the lower foot again when a new version is made."
         },
         {
           "id": "D052-S008-V008-GRIP-DIGITS",
@@ -140304,9 +140372,10 @@
           "confidence": "medium",
           "status": "uncertain",
           "observed": "Digits overlap on the other object grips and the sages' joined palms, so exact finger counts on those hands are uncertain.",
-          "repair": "Owner to judge these hands from the before and after pictures."
+          "repair": "Check these hands again when a new version is made."
         }
-      ]
+      ],
+      "notes": "Counts and skin readings corrected on 2026-12-24 by the review-fix agent from enlarged crops of this exact file; not an independent review."
     },
     {
       "chapter": 71,
@@ -140319,7 +140388,7 @@
       "inspected_at": "2026-12-24T19:55:44Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
-      "anatomy_basis": "Krishna and three cowherd boys are ordinary two-armed figures; the horse is one head with four legs.",
+      "anatomy_basis": "Krishna and three cowherd figures, one a moustached adult, are ordinary two-armed figures; the horse has one head and four legs; four background cattle are ordinary bovines.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -140369,13 +140438,13 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s002-landscape-v003-review-v001.md",
-          "sha256": "18178c61f1963a8f1e5c4dd510d27761b1a71d24541edd43394c92318cd3ac04"
+          "sha256": "5b78aef7824690da3d491f679fa624f61ec80449d819f6d2addd01d20d79ebe7"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Enlarged: four people, each with one head, two arms and hands, and two legs and feet; one horse with one head and four legs. Krishna's feet show five toe forms each. Distinct finger forms are present on Krishna's and the boys' hands, but exact counts on closed or overlapping hands are uncertain. No tusks or serpents."
+          "observations": "Four people, each with one head, two arms and hands, and two legs and feet; one horse with one head and four legs; four white cattle with partly hidden legs. Krishna's feet show five toes each. The adult's hands, Krishna's hanging hand and the right cowherd's lowered hand each show a thumb and four fingers. Krishna's fist, the other cowherd hands and the cowherds' small toes are uncertain. No tusks or serpents."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140383,11 +140452,11 @@
         },
         "faces": {
           "status": "pass",
-          "observations": "Krishna and three gopas retain distinct faces; no duplicate face is apparent."
+          "observations": "Krishna and three cowherd figures, one a moustached adult, retain distinct faces; no duplicate face is apparent."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Four people and one horse are visible. No fused figures; the horse retains one head and four legs."
+          "status": "uncertain",
+          "observations": "Four people, one horse and four white cattle are visible, with no fused figures. An ear-like shape and two horn-like tips behind one cow at about (905,432) have no visible head or body; they are also in v002."
         },
         "text_artifacts": {
           "status": "pass",
@@ -140395,7 +140464,7 @@
         },
         "scene_style_continuity": {
           "status": "pass",
-          "observations": "The edits are confined to hands and feet; Krishna’s blue skin and yellow clothing, the gopas, horse and setting remain unchanged."
+          "observations": "The edits are confined to hands and feet; Krishna’s blue skin and yellow clothing, the cowherds, horse, cattle and setting remain unchanged. Cowherd skin reads warm brown, R-B 126 to 132 across five patches."
         }
       },
       "findings": [
@@ -140404,10 +140473,19 @@
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "In separate 3x crops, some of Krishna's and the cowherd boys' hands are closed or overlapping, so not every finger can be counted.",
-          "repair": "Owner to judge the closed and overlapping hands from the before and after pictures."
+          "observed": "Krishna's fist, the middle cowherd's hands and the right cowherd's raised hand are closed or overlapping, and the cowherds' small toes overlap, so not every digit can be counted.",
+          "repair": "Owner to judge these areas from the before and after pictures."
+        },
+        {
+          "id": "D071-S002-V003-CATTLE-SHAPE",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "An ear-like shape and two horn-like tips behind one cow at about (905,432) have no visible head or body. Also present in v002.",
+          "repair": "Owner to decide whether to remove the shape in a new version."
         }
-      ]
+      ],
+      "notes": "Counts and skin readings corrected on 2026-12-24 by the review-fix agent from enlarged crops of this exact file; not an independent review."
     }
   ]
 }

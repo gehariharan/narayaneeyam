@@ -4,10 +4,16 @@ Reviewer: Codex. Viewed individually at native resolution, 1672 × 941. Candidat
 
 Tool: Codex native ImageGen, full repaint from base v002, with accepted D052 S001 v017 as the style and Krishna identity anchor. The number of tries was not recorded.
 
-Close views: after the native view, the same candidate file was inspected enlarged, with separate 3x crops for small anatomy. The time of that follow-up was not recorded.
+Record-correction inspection, 2026-12-24: the review-fix agent opened the file matching this checksum, whole and in enlarged crops of the hands, feet and skin. The counts and readings below come from that inspection and replace earlier counts that were wrong. This is not an independent review or art approval.
 
-Count: three people (Krishna and two cowherd boys), each with one head, two arms and hands, and two legs and feet. No calves, tusks or serpents. Krishna's two feet show five toe forms each. His open hand shows a thumb and four fingers. The rice-holding hand has visible digits around the rice, but overlap makes the exact count uncertain. The boys' visible hands each have five finger forms where separated; some folds overlap.
+Count: four people, Krishna and three cowherd boys: one at upper left with a staff, one at lower left shading his eyes and one at right. Four heads and eight arms. Seven hands are visible; the upper-left boy's second hand is hidden behind the lower-left boy's raised hand. Six legs and feet are visible; the upper-left boy's legs are hidden. No calves, tusks or serpents.
 
-The note is answered: there are no calves, and forest floor, rocks, path and plants fill the former animal areas. Krishna searches with a half-eaten rice ball and keeps his deep blue skin, yellow dhoti, orange shawl and peacock feather. The plan allows cowherd boys as distant, hidden context; this repaint instead places two boys with Krishna. No lettering, signature or border was seen.
+Hands: Krishna's open hand shows a thumb and four fingers. His rice-holding hand shows four fingers; its thumb is hidden behind the rice. The lowered hands of the lower-left and right boys each show a thumb and four fingers. The staff hand, the shading hand and the right boy's outstretched hand have overlapping digits, so their exact counts are uncertain.
 
-Outcome: uncertain, only for the digits overlapped by the rice and the boys' folded fingers.
+Feet: Krishna's front foot shows five toes. His rear foot shows three clear toes and a possible fourth at the edge. The lower-left boy's front foot and the right boy's rear foot each appear to show only four toes. The other two boys' feet are seen from the side, with fewer toes visible.
+
+Skin: the boys read pale peach-orange. Median R-B of 12x12 patches: cheeks (290,265) 174, (270,470) 167.5, (900,360) 171, (895,375) 176; bodies (215,560) 171, (860,430) 172, (730,700) 174. The limit is about 140 in `art/bible/series-amendment-v001.json` and about 145 in the D052 plan, so this needs a fix.
+
+The calf note is answered: there are no calves, and Krishna searches with a half-eaten rice ball. He keeps his deep blue skin, yellow dhoti, orange shawl and peacock feather. The plan allows cowherd boys as distant, hidden context; this repaint places three boys with Krishna. No lettering, signature or border was seen.
+
+Outcome: needs-fix for the boys' skin tone and the four-toed feet; overlapped digits and Krishna's rear toes remain uncertain.
