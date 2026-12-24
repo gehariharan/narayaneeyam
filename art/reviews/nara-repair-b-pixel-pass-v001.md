@@ -1,0 +1,12 @@
+# Pixel-only pass after the Codex usage limit (INTERIM)
+
+No image model was used in this pass. Image-model output counts per picture are unchanged. Firstmate's final written rule (`data/nara-fixes/review-13-plan-and-limit.md`, 24 December 2026, external task folder): the limit counts image-model outputs; plain pixel copying from the original or an earlier version does not count, and D034 S009 is explicitly allowed that copy. D034 S009 has 4 image-model outputs, at the limit; its pixel tries are listed, not counted.
+
+| Picture | Result |
+|---|---|
+| D034 S009 | New v010, which failed the independent check (pixel copy of both lower legs from original-v002, recoloured to the feet's grey). Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78). Grey matches his feet and the rest of his skin, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending. Orange-red fringes, a thin broken outline under the rear calf and a soft rear-knee edge remain. v009 was an earlier pixel copy, superseded by v010. v004 stays the retained base, and a pixel clean-up follows as a new version. See `d034-s009-landscape-v010-repair-interim-v001.md` and `d034-s009-landscape-v009-repair-interim-v001.md`. |
+| D032 S008 | No new version. The original v003 has the sages' hands resting on their laps, in a different pose and place from the musician pose in v006, so there are no original pixels to copy. Stopped for this picture; v006 stays retained and unresolved. |
+| D032 S002 | No new version. Only the original v001 exists before the retained v002, and its far foot has four toes, so there is no five-toed foot to copy. v002 stays retained and unresolved (ImageGen 1 of 2 used). |
+| D057 S001 | No new version. Only the original v006 exists before the retained v007, and its raised rear foot has four toes, so there is no five-toed foot to copy. v007 stays retained and unresolved (ImageGen 1 of 2 used). |
+
+Independent check of D034 S009 v010: FAIL: the rear knee still shows a seam, a rounded grey patch with a visible edge cut into the yellow dhoti; the outlines of both legs are orange and dotted; a small orange fragment sits at the standing knee. Source: checker nara-recheck-book, 24 December 2026, `data/nara-recheck-book/report.md` in the external task folder, SHA-256 `8bf2cfbacf4df1809af7e572c1d5d6c57e01ab4162f0abcabdbd751ef0ef33ac`. v009 was not given a verdict.

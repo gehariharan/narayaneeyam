@@ -135573,6 +135573,7 @@
           "observations": "Answers 57-1 lasadveṣaḥ attire note with matte mineral-ochre ornaments and floral vanamala garland matching D057 flat temple-mural style; 0 pixels outside mask changed."
         }
       },
+      "clearance_blocker": "Independent hand check 2026-12-24: raised rear foot shows four toes (inherited from v006); earlier pass disputed; repair try pending.",
       "findings": [],
       "tool": "Nano Banana (Antigravity image-generator, localized crop edit blended into untouched v006)"
     },
@@ -145494,6 +145495,2354 @@
       ],
       "notes": "Based on v007. By RGB comparison 978 pixels changed: leaf and hoof ghosts replaced with v002 pixels, and three short outline strokes drawn on the middle cowherd's rear forearm and the right cowherd's lowered wrist. The D071 S002 v007 leaf-ghost finding is resolved in this version. Delivered on 2026-12-24 to /home/gehariharan/firstmate-nara/data/nara-fixes/out/d071/s002/candidate-v008.png with the same sha256; the report holds the exact rebuild recipe and the before/after sheet hash. The reviewer also made the pixels, so this is not an independent review. This is inspection evidence, not art approval. Interim record: v008 still needs the independent check before it is final.",
       "tool": "PIL pixel copy from v002 and three drawn outline strokes; 0 image-model outputs for v008"
+    },
+    {
+      "chapter": 32,
+      "sloka": 2,
+      "role": "matte",
+      "file": "artifacts/d032/s002/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "b4cac234f3a5203523b41fbab9a77a4ccf9b7f8ba509e0efb348730a149093a8",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D032 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d032.json",
+          "sha256": "6dea2b03d529fb84e5677b5c3ff753d0085eabb1a64d7cc3e288cd423bb7201b"
+        },
+        {
+          "path": "art/bible/characters/d032-scene-contracts.json",
+          "sha256": "bf457ddf32dfa55cb806b9a57f3a4497aec0a5de90ec8f5aa2706677c339c02a"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/hayagriva/character.json",
+          "sha256": "d1cbba2411fc526337381186fb194fa8a33c0adaea3896d47571535142fec0ec"
+        },
+        {
+          "path": "art/bible/characters/matsya/character.json",
+          "sha256": "a9a4c1bb33d50c6ad9f6f58c43e256647e6f4393193e99ae0d4919d485b58ff9"
+        },
+        {
+          "path": "art/bible/characters/saptarishis/character.json",
+          "sha256": "d546da0691ca3da5fe131d593cbc80e8c8c940f188ff2bbb15ae8926cf2be601"
+        },
+        {
+          "path": "art/bible/characters/satyavrata/character.json",
+          "sha256": "b9cbb4b1c11f957ebcd2e62dd0b134d5949773999316e9422cbc661361ef4a61"
+        },
+        {
+          "path": "art/bible/characters/vasuki/character.json",
+          "sha256": "0f35452ba9fd49fd0a0cce002f7830d3da3446a88e10e72d6c1ff04f83706228"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d032-s002-landscape-v003-repair-interim-v001.md",
+          "sha256": "aa12e99ed6af6ac280856f12d0b97a2fc226f64bebbc2f63e3d60bccaae4feb2"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "The far foot shows eight toe shapes: new upper toes were added while the old v002 toes remain below them. One of the middle toes is a ghost. The base v002 foot has four. Hands were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The new sole edge fades out mid-foot and does not join the toes."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Old and new toes are both present on one foot, with a ghosted toe between them."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The redrawn foot is smoother than the textured near foot beside it."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D032-S002-v003-INTERIM",
+          "severity": "high",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: Built-in ImageGen, then local soft-mask blend. Base: v002. Try: ImageGen generation 1 of 2, blend 1. Reason: One foot has eight toe shapes, with a ghosted toe and a sole edge that fades out mid-foot; it is worse than v002.",
+          "repair": "Keep v002. One ImageGen try remains (2 of 2), only after this run and kept only if clearly better."
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d032/s008/landscape/candidate-v007.png",
+      "version": "v007",
+      "sha256": "bcf1cebc97cb437afbb336337e3a2bf6771845658c35262378bd0011daaba031",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D032 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d032.json",
+          "sha256": "6dea2b03d529fb84e5677b5c3ff753d0085eabb1a64d7cc3e288cd423bb7201b"
+        },
+        {
+          "path": "art/bible/characters/d032-scene-contracts.json",
+          "sha256": "bf457ddf32dfa55cb806b9a57f3a4497aec0a5de90ec8f5aa2706677c339c02a"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/hayagriva/character.json",
+          "sha256": "d1cbba2411fc526337381186fb194fa8a33c0adaea3896d47571535142fec0ec"
+        },
+        {
+          "path": "art/bible/characters/matsya/character.json",
+          "sha256": "a9a4c1bb33d50c6ad9f6f58c43e256647e6f4393193e99ae0d4919d485b58ff9"
+        },
+        {
+          "path": "art/bible/characters/saptarishis/character.json",
+          "sha256": "d546da0691ca3da5fe131d593cbc80e8c8c940f188ff2bbb15ae8926cf2be601"
+        },
+        {
+          "path": "art/bible/characters/satyavrata/character.json",
+          "sha256": "b9cbb4b1c11f957ebcd2e62dd0b134d5949773999316e9422cbc661361ef4a61"
+        },
+        {
+          "path": "art/bible/characters/vasuki/character.json",
+          "sha256": "0f35452ba9fd49fd0a0cce002f7830d3da3446a88e10e72d6c1ff04f83706228"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d032-s008-landscape-v007-repair-interim-v001.md",
+          "sha256": "2dfa9053ae83bff33fcb7565373d9b10b2aceb8a53bb929bf3eb0ab1957d28bb"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "The middle musician's fretting hand is redrawn, but its fingertips dissolve into the gold blob and it has no reliable finger count. The other sages' hands were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The hand beside the drum has a translucent forearm with stray lines through it."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "The gold blob is still merged with the fingertips; faint remains of the old instrument show around it."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The instrument is lost, the brown wrap is repainted yellow and a large new armlet appears, so the edit changed the composition."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D032-S008-v007-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: Built-in ImageGen, then local soft-mask blend. Base: v006. Try: ImageGen generation 1 of 4 for this picture (limit 4); blend 1 of 3. Reason: Muddy hand merged with the gold blob, a translucent neighbouring arm, and a visible change of composition.",
+          "repair": "Keep v006. The ImageGen limit is used up; list as unresolved."
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d032/s008/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "4c6ff01741b8bbb771f7efaa4d079ff1dbe368c5be77d97e5e91a350ecec3ba6",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D032 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d032.json",
+          "sha256": "6dea2b03d529fb84e5677b5c3ff753d0085eabb1a64d7cc3e288cd423bb7201b"
+        },
+        {
+          "path": "art/bible/characters/d032-scene-contracts.json",
+          "sha256": "bf457ddf32dfa55cb806b9a57f3a4497aec0a5de90ec8f5aa2706677c339c02a"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/hayagriva/character.json",
+          "sha256": "d1cbba2411fc526337381186fb194fa8a33c0adaea3896d47571535142fec0ec"
+        },
+        {
+          "path": "art/bible/characters/matsya/character.json",
+          "sha256": "a9a4c1bb33d50c6ad9f6f58c43e256647e6f4393193e99ae0d4919d485b58ff9"
+        },
+        {
+          "path": "art/bible/characters/saptarishis/character.json",
+          "sha256": "d546da0691ca3da5fe131d593cbc80e8c8c940f188ff2bbb15ae8926cf2be601"
+        },
+        {
+          "path": "art/bible/characters/satyavrata/character.json",
+          "sha256": "b9cbb4b1c11f957ebcd2e62dd0b134d5949773999316e9422cbc661361ef4a61"
+        },
+        {
+          "path": "art/bible/characters/vasuki/character.json",
+          "sha256": "0f35452ba9fd49fd0a0cce002f7830d3da3446a88e10e72d6c1ff04f83706228"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d032-s008-landscape-v008-repair-interim-v001.md",
+          "sha256": "7b8876cbc593277d6b136f9ff768e8c5d4fa13d8dab39173461d47cc3cb16dbd"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "The middle musician's hand closes on a gold disc; its fingers cannot be counted reliably. The other sages' hands were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The hand has no clear hold on an instrument; the gold disc merges into the neighbouring blob."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Hand, gold disc and the old gold blob are fused, with a loose gold curl below the hand."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The stringed instrument is replaced by plain brown drapery."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D032-S008-v008-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: Built-in ImageGen, then local soft-mask blend. Base: v006. Try: ImageGen generation 2 of 4 for this picture (limit 4); blend 2 of 3. Reason: The armlet and gold blob still merge with the hand, and the instrument is lost.",
+          "repair": "Keep v006. The ImageGen limit is used up; list as unresolved."
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d032/s008/landscape/candidate-v009.png",
+      "version": "v009",
+      "sha256": "5b585cc4ede432f3c529e3d4e8a597d9c6b0250dd8fa73d02d8814935650201e",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D032 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d032.json",
+          "sha256": "6dea2b03d529fb84e5677b5c3ff753d0085eabb1a64d7cc3e288cd423bb7201b"
+        },
+        {
+          "path": "art/bible/characters/d032-scene-contracts.json",
+          "sha256": "bf457ddf32dfa55cb806b9a57f3a4497aec0a5de90ec8f5aa2706677c339c02a"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/hayagriva/character.json",
+          "sha256": "d1cbba2411fc526337381186fb194fa8a33c0adaea3896d47571535142fec0ec"
+        },
+        {
+          "path": "art/bible/characters/matsya/character.json",
+          "sha256": "a9a4c1bb33d50c6ad9f6f58c43e256647e6f4393193e99ae0d4919d485b58ff9"
+        },
+        {
+          "path": "art/bible/characters/saptarishis/character.json",
+          "sha256": "d546da0691ca3da5fe131d593cbc80e8c8c940f188ff2bbb15ae8926cf2be601"
+        },
+        {
+          "path": "art/bible/characters/satyavrata/character.json",
+          "sha256": "b9cbb4b1c11f957ebcd2e62dd0b134d5949773999316e9422cbc661361ef4a61"
+        },
+        {
+          "path": "art/bible/characters/vasuki/character.json",
+          "sha256": "0f35452ba9fd49fd0a0cce002f7830d3da3446a88e10e72d6c1ff04f83706228"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d032-s008-landscape-v009-repair-interim-v001.md",
+          "sha256": "700dacfadb050057b4fef3063a39cdc9623fe09b36c077a92ecfaeec7fb618bc"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "The middle musician's hand is redrawn lower and empty; the hand beside the drum is still unreadable. The other sages' hands were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The gold object now floats without a hand holding it, and the hand beside the drum is faint at its edge."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "The gold blob remains fused with the neighbouring musician's hand."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The stringed instrument is lost, and a smear surrounds the gold blob."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D032-S008-v009-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: Built-in ImageGen, then local soft-mask blend. Base: v006. Try: ImageGen generation 4 of 4 for this picture (limit 4); blend 3 of 3. Generation 3 was rejected as a source crop and never became a candidate. Reason: The gold blob is still merged and smeared, the neighbouring hand is unclear, and the instrument is lost.",
+          "repair": "Keep v006. The ImageGen limit is used up; list as unresolved."
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d032/s010/landscape/candidate-v016.png",
+      "version": "v016",
+      "sha256": "5aaaa341157d1da20c5d352c60a258e6f2db74dae463b80add83218570d40288",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D032 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d032.json",
+          "sha256": "6dea2b03d529fb84e5677b5c3ff753d0085eabb1a64d7cc3e288cd423bb7201b"
+        },
+        {
+          "path": "art/bible/characters/d032-scene-contracts.json",
+          "sha256": "bf457ddf32dfa55cb806b9a57f3a4497aec0a5de90ec8f5aa2706677c339c02a"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/hayagriva/character.json",
+          "sha256": "d1cbba2411fc526337381186fb194fa8a33c0adaea3896d47571535142fec0ec"
+        },
+        {
+          "path": "art/bible/characters/matsya/character.json",
+          "sha256": "a9a4c1bb33d50c6ad9f6f58c43e256647e6f4393193e99ae0d4919d485b58ff9"
+        },
+        {
+          "path": "art/bible/characters/saptarishis/character.json",
+          "sha256": "d546da0691ca3da5fe131d593cbc80e8c8c940f188ff2bbb15ae8926cf2be601"
+        },
+        {
+          "path": "art/bible/characters/satyavrata/character.json",
+          "sha256": "b9cbb4b1c11f957ebcd2e62dd0b134d5949773999316e9422cbc661361ef4a61"
+        },
+        {
+          "path": "art/bible/characters/vasuki/character.json",
+          "sha256": "0f35452ba9fd49fd0a0cce002f7830d3da3446a88e10e72d6c1ff04f83706228"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d032-s010-landscape-v016-repair-interim-v001.md",
+          "sha256": "e9897409f2e6facf368bdcef9312d91b2ffc92eb2be3bdf785780db9973024d8"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Brahma's book-support hand shows a thumb and only two clear fingers, with a smudge where the others should be. Other hands and feet were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The hand outline fades at the wrist."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "A translucent smudge of the old fingers remains at the fingertips."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The smudge and faded wrist outline are visible at the blend edge."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D032-S010-v016-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: Built-in ImageGen, then local soft-mask blend. Base: v010. Try: ImageGen generation 1 of 2, blend 1 of 2. Reason: The blend mask cut off part of the new hand, leaving a thumb, two clear fingers and a smudge.",
+          "repair": "Superseded by the second blend, v017, which failed the independent check. Keep v010."
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d032/s010/landscape/candidate-v017.png",
+      "version": "v017",
+      "sha256": "f85536e0d37fc56a0d67caf5301fd929352c7fc02ce58419ec0cfe2d89fd530b",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check by nara-recheck-book recorded)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D032 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d032.json",
+          "sha256": "6dea2b03d529fb84e5677b5c3ff753d0085eabb1a64d7cc3e288cd423bb7201b"
+        },
+        {
+          "path": "art/bible/characters/d032-scene-contracts.json",
+          "sha256": "bf457ddf32dfa55cb806b9a57f3a4497aec0a5de90ec8f5aa2706677c339c02a"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/hayagriva/character.json",
+          "sha256": "d1cbba2411fc526337381186fb194fa8a33c0adaea3896d47571535142fec0ec"
+        },
+        {
+          "path": "art/bible/characters/matsya/character.json",
+          "sha256": "a9a4c1bb33d50c6ad9f6f58c43e256647e6f4393193e99ae0d4919d485b58ff9"
+        },
+        {
+          "path": "art/bible/characters/saptarishis/character.json",
+          "sha256": "d546da0691ca3da5fe131d593cbc80e8c8c940f188ff2bbb15ae8926cf2be601"
+        },
+        {
+          "path": "art/bible/characters/satyavrata/character.json",
+          "sha256": "b9cbb4b1c11f957ebcd2e62dd0b134d5949773999316e9422cbc661361ef4a61"
+        },
+        {
+          "path": "art/bible/characters/vasuki/character.json",
+          "sha256": "0f35452ba9fd49fd0a0cce002f7830d3da3446a88e10e72d6c1ff04f83706228"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d032-s010-landscape-v017-repair-interim-v001.md",
+          "sha256": "5db5a669aa949ed9b5fa9b3460f35e554fcb4c0f9542830b81f1f1d0e4de6c61"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "The independent check counts four digits on Brahma's book-support hand: a thumb and three long fingers. The producer had read a thumb and four finger contours. All other hands and feet were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The thumb looks detached, and the hand outline fades at the wrist. Whole-image attachments were not checked."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Ghost streaks sit across the yellow cloth at the left of the hand and on the wrist at the right."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The faded wrist outline, the ghost streaks and a blurred smear below the wrist are visible blend faults. The full scene was not checked."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D032-S010-v017-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Independent check: FAIL: the hand has a thumb and three long fingers (four digits), and the thumb looks detached; ghost streaks sit across the yellow cloth and on the wrist, and a blurred smear sits below the wrist. Source: checker nara-recheck-book, 24 December 2026, data/nara-recheck-book/report.md in the external task folder, SHA-256 8bf2cfbacf4df1809af7e572c1d5d6c57e01ab4162f0abcabdbd751ef0ef33ac.",
+          "repair": "Keep v010; its merged-finger hand stays open."
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d032/s010/landscape/candidate-v018.png",
+      "version": "v018",
+      "sha256": "2f87976a042cfc9bd3fb4e81e9025b8e0122af54f1f7937462afff8acbe12dac",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D032 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d032.json",
+          "sha256": "6dea2b03d529fb84e5677b5c3ff753d0085eabb1a64d7cc3e288cd423bb7201b"
+        },
+        {
+          "path": "art/bible/characters/d032-scene-contracts.json",
+          "sha256": "bf457ddf32dfa55cb806b9a57f3a4497aec0a5de90ec8f5aa2706677c339c02a"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/hayagriva/character.json",
+          "sha256": "d1cbba2411fc526337381186fb194fa8a33c0adaea3896d47571535142fec0ec"
+        },
+        {
+          "path": "art/bible/characters/matsya/character.json",
+          "sha256": "a9a4c1bb33d50c6ad9f6f58c43e256647e6f4393193e99ae0d4919d485b58ff9"
+        },
+        {
+          "path": "art/bible/characters/saptarishis/character.json",
+          "sha256": "d546da0691ca3da5fe131d593cbc80e8c8c940f188ff2bbb15ae8926cf2be601"
+        },
+        {
+          "path": "art/bible/characters/satyavrata/character.json",
+          "sha256": "b9cbb4b1c11f957ebcd2e62dd0b134d5949773999316e9422cbc661361ef4a61"
+        },
+        {
+          "path": "art/bible/characters/vasuki/character.json",
+          "sha256": "0f35452ba9fd49fd0a0cce002f7830d3da3446a88e10e72d6c1ff04f83706228"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d032-s010-landscape-v018-repair-interim-v001.md",
+          "sha256": "7abe135d4cebabb7e8dac2df7c76dc1bb3239f64c034f203441210c4364ed3b7"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Brahma's book-support hand: the producer rejected it as short of five clear digits. In the crop re-read for this record, a thumb and four stacked fingertips can be traced, so the count is disputed and not established. Other hands and feet were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The fingers overlap tightly under the books; separate attachment to the palm is not clear."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "The outer fingers sit close together and were read as merged by the producer."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "No strong seam was seen in the crop; the full scene was not checked."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D032-S010-v018-INTERIM",
+          "severity": "medium",
+          "confidence": "low",
+          "status": "uncertain",
+          "observed": "INTERIM. Rejected try. Tool: Built-in ImageGen, then local soft-mask blend. Base: v015. Try: ImageGen generation 1 of 2, blend 1. Reason: Rejected by the producer because five clear digits were not established; the later crop reading differs, so the count needs an independent look.",
+          "repair": "Keep v015. Independent checkers to look at the finger count; one ImageGen try remains (2 of 2)."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d034/s003/landscape/candidate-v006.png",
+      "version": "v006",
+      "sha256": "fc9be36a0f8f7be2064b369b5f13061a27b81efc0797a2fbeae6fa957fb1292d",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/lakshmana/character.json",
+          "sha256": "51f7a4f47deb0affa85d261ab4e60fcd39d733f80dd6724a739f033a6f20ae54"
+        },
+        {
+          "path": "art/bible/characters/vishvamitra/character.json",
+          "sha256": "9328c762a55bc9a70a4b47b21d8888ff98f8af9649587f7aa69398b90900f21f"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s003-landscape-v006-repair-interim-v001.md",
+          "sha256": "c6091abe54cccbcbe8cb281b37440d4c3ca6a7ad9edfe0b51a0615103b9ac951"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Rama's drawing hand does not have a countable fifth digit: a new curled finger crosses an old extended one. Carried over from v005, outside this edit: Rama's viewer-left foot shows four toes, not five. Other hands and feet were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The forearm line is doubled and its ends are smeared."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Translucent old and new fingers overlap near the fingertips."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The ghosted fingers and doubled forearm line are visible blend faults."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S003-v006-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: Built-in ImageGen, then local soft-mask blend. Base: v005. Try: ImageGen generation 1 of 2, blend 1. Reason: Old and new fingers overlap as translucent ghosts, and a fifth digit is not clearly established.",
+          "repair": "Keep v005. One ImageGen try remains (2 of 2)."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d034/s004/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "26e5c2a8e8187575e6082206c755d5b744dca604ad4642b45669fc4490d73dab",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:42:34Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/dasharatha/character.json",
+          "sha256": "bf6cef81086eb6a39f144e0b1b28ab9fec92c4d014407f9269e0ceee5f89b813"
+        },
+        {
+          "path": "art/bible/characters/kaikeyi/character.json",
+          "sha256": "97d3667a7156c2999b66ed3adfea17f29af550fc674c02d6c0eb9bf24d475313"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s004-landscape-v003-repair-interim-v001.md",
+          "sha256": "1116c5a3e99a7cccc2b7b46cd5050b176c7e0f0d65c086fd21a06a2261a580ee"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Kaikeyi's left foot matches the original v001 drawing: four toe shapes, plus a small split shape between the third and last toes. The v002 record says this foot has five toes, which conflicts with the original drawing. Hands and Dasharatha's feet were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "A visible seam crosses the ankle join: the outline is broken and smeared, with dark blotches at the top and bottom."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "The small split toe shape is also in the original v001 drawing. The rest of the image was not checked."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The restored foot has a coarser, yellower texture than the leg, which makes the ankle seam more visible. The full scene was not checked."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S004-v003-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: PIL restoration from original-v001 inside a soft mask. Base: v002. Try: PIL restoration 1 of 4. Reason: The original foot is restored cleanly, but the ankle join has a visible seam with dark blotches at the top and bottom, and the restored texture is coarser and yellower than the leg. The foot has four toe shapes, as in the original v001 drawing; the v002 record of five toes conflicts with that.",
+          "repair": "Superseded by the second pixel try, v004, which failed the independent check. Keep v002."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d034/s009/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "5ee8575db3b5bdf4554054d483bc4385eea1dab112771397ee6867b8c92ca47e",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/sita/character.json",
+          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
+        },
+        {
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s009-landscape-v005-repair-interim-v001.md",
+          "sha256": "fcddc1da0845e94c2bf6aa770944acafe0671eef7fa07313a9a14aff5012a355"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "The feet and toes were not edited and were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The blue crosses the leg outlines at the shin, knee and anklet."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Blue is spilled over the garment hem, the foliage and the anklet."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "An orange strip remains on the standing shin, and the blue legs do not match the grey feet."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S009-v005-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 1 of 4 made; the limit counts image-model outputs only. Three separate ImageGen crops for this picture were also rejected and never became candidates. Firstmate's count of image-model outputs for this picture is 4 and includes this version; the producer's report calls it a PIL recolour, and the difference is not resolved here. Reason: The blue mask spills beyond both legs, an orange strip remains, and the feet stay grey.",
+          "repair": "v004 stays the retained base; v010 is the latest interim candidate and still needs fixes. No more image-model tries; pixel copying does not count towards the limit (firstmate's final rule, 24 December 2026)."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d034/s009/landscape/candidate-v006.png",
+      "version": "v006",
+      "sha256": "e84e771659aa02515b883f2d8a39d5c92a54572a963e7de82dfda4af065999e4",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/sita/character.json",
+          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
+        },
+        {
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s009-landscape-v006-repair-interim-v001.md",
+          "sha256": "fd64d7b8113650bbec97a6238913d1747c5ccc5b917671f9b6aae52123401264"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "The feet and toes were not edited and were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The leg outline is broken into speckles along the standing shin."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Blue is spilled over the garment hem and tints the anklet."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "A dark blue block sits against grey feet, with an uneven edge along the standing shin."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S009-v006-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 2 of 4 made; the limit counts image-model outputs only. Three separate ImageGen crops for this picture were also rejected and never became candidates. Reason: Blue spills onto the hem and anklet, the outline is speckled, and the legs do not match the grey feet.",
+          "repair": "v004 stays the retained base; v010 is the latest interim candidate and still needs fixes. No more image-model tries; pixel copying does not count towards the limit (firstmate's final rule, 24 December 2026)."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d034/s009/landscape/candidate-v007.png",
+      "version": "v007",
+      "sha256": "dee0151f03a6c96415f82a8a5dbfe46d9d09588fb2ee84b0dbcd93287c02a0d5",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/sita/character.json",
+          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
+        },
+        {
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s009-landscape-v007-repair-interim-v001.md",
+          "sha256": "3906798580ecd46166e41b6b56662d5eaa975fecfe510cdcf3890e7f07105aeb"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "The feet and toes were not edited and were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The blue covers only the middle of each lower leg."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "A little blue crosses the hem at the rear knee."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Each leg shows separate blue, grey and orange areas, so the original patch and seam remain."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S009-v007-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 3 of 4 made; the limit counts image-model outputs only. Three separate ImageGen crops for this picture were also rejected and never became candidates. Reason: Only patches of each leg turn blue; the grey areas and the orange patch remain.",
+          "repair": "v004 stays the retained base; v010 is the latest interim candidate and still needs fixes. No more image-model tries; pixel copying does not count towards the limit (firstmate's final rule, 24 December 2026)."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d034/s009/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "629877a8bbf6d80c9333fad17b3aac22b14b826d31871546049d296bafe569b1",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/sita/character.json",
+          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
+        },
+        {
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s009-landscape-v008-repair-interim-v001.md",
+          "sha256": "d54ace0823f7d9ff2b8cfc23b9c214ab47412513c2aece45559e5e60a1c6fdab"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "The feet and toes were not edited and were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The outline of the standing leg is speckled along the shin."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Blue is spilled over the garment hem at both knees."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "An orange strip remains on the standing shin, and the blue legs do not match the grey feet."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S009-v008-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 4 of 4 made; the limit counts image-model outputs only. Three separate ImageGen crops for this picture were also rejected and never became candidates. Reason: Blue spills onto the hem, an orange strip remains on the shin, and the legs do not match the grey feet.",
+          "repair": "v004 stays the retained base; v010 is the latest interim candidate and still needs fixes. No more image-model tries; pixel copying does not count towards the limit (firstmate's final rule, 24 December 2026)."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d034/s009/landscape/candidate-v009.png",
+      "version": "v009",
+      "sha256": "26582466f1fb21e5124b8e25a02ac93e0105285bd80a29e87f439fbe191b866c",
+      "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T23:34:13Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/sita/character.json",
+          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
+        },
+        {
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s009-landscape-v009-repair-interim-v001.md",
+          "sha256": "48b12715d7afc7e3bbb72cae82f7bb1e62da57ccf90341734aea17de3e24284f"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-pixel-pass-v001.md",
+          "sha256": "46a743baaf41788d4cd2b15d49d4957d46bd3a745f1f5e2e1bba1f3bae3eaa7a"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "No hand or foot was edited and none was recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The grey ends in a nearly straight vertical cut at the rear knee, through the original's knee shading, with no ink line against the orange."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Thin orange-red fringes run along the edges of both calves and the top of the front knee."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The legs are warm grey, not the blue firstmate asked for, and the cut at the rear knee breaks the drawing."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S009-v009-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: PIL pixel copy from original-v002, recoloured to grey; no image model. Base: v004. Pixel try, not counted. Image-model outputs: 4, at the limit; no more are allowed. Reason: its knee edge is a straight vertical cut; superseded by v010. Thin orange-red fringes run along the edges of both calves and the top of the front knee.",
+          "repair": "None for this version; see v010. v004 stays the retained base."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d034/s009/landscape/candidate-v010.png",
+      "version": "v010",
+      "sha256": "fda8ba9ea7397becfb539840429f7cfba09051612209783d13cb253ee42ec96c",
+      "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check by nara-recheck-book recorded)",
+      "inspected_at": "2026-12-24T23:28:00Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/sita/character.json",
+          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
+        },
+        {
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s009-landscape-v010-repair-interim-v001.md",
+          "sha256": "a8651fab9c3aced2612392255ffcd815b0dd08dabe7620acaec11bf209ad75ce"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-pixel-pass-v001.md",
+          "sha256": "46a743baaf41788d4cd2b15d49d4957d46bd3a745f1f5e2e1bba1f3bae3eaa7a"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "No hand or foot was edited and none was recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The dark outline under the rear calf is thinner and broken compared with v004. At the rear knee the grey ends in a soft rounded edge with no ink line, directly against orange. Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78). Grey matches his feet and the rest of his skin, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending. Whole-image attachments were not checked. The independent check failed the rear-knee seam."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Thin orange-red fringes run along both sides of the standing calf, along the hem and top of the front knee, and along the upper and lower edges of the rear calf. v004's broad orange streak on the standing shin is no longer there. The independent check failed the dotted orange outlines."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78). Grey matches his feet and the rest of his skin, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending. The orange-red fringes and the rear-knee edge break the line style. The full scene was not checked."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S009-v010-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Tool: PIL pixel copy from original-v002 recoloured to the feet's grey; no image model. Base: v004. Firstmate's final written rule (`data/nara-fixes/review-13-plan-and-limit.md`, 24 December 2026, external task folder): the limit counts image-model outputs; plain pixel copying from the original or an earlier version does not count, and D034 S009 is explicitly allowed that copy. Image-model outputs: 4, at the limit; no more are allowed. Pixel tries, listed but not counted: v006-v010. Firstmate's count of 4 is three rejected ImageGen crops plus v005. The v005 report and the producer's final report call v005 a PIL recolour, which would make it 3; the difference is not resolved here. Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78). Grey matches his feet and the rest of his skin, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending. Thin orange-red fringes run along both sides of the standing calf, along the hem and top of the front knee, and along the upper and lower edges of the rear calf. The dark outline under the rear calf is thinner and broken compared with v004. At the rear knee the grey ends in a soft rounded edge with no ink line, directly against orange. Independent check: FAIL: the rear knee still shows a seam, a rounded grey patch with a visible edge cut into the yellow dhoti; the outlines of both legs are orange and dotted; a small orange fragment sits at the standing knee. Source: checker nara-recheck-book, 24 December 2026, data/nara-recheck-book/report.md in the external task folder, SHA-256 8bf2cfbacf4df1809af7e572c1d5d6c57e01ab4162f0abcabdbd751ef0ef33ac.",
+          "repair": "Keep v004. A pixel clean-up of the outlines and the rear-knee edge follows as a new version; firstmate to decide whether grey is acceptable."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d034/s010/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "cf8658dbc2bc5602197394b08937c9a2df725da9210f6aa524239b70a04028f1",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check by nara-recheck-book recorded)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "uncertain",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/lakshmana/character.json",
+          "sha256": "51f7a4f47deb0affa85d261ab4e60fcd39d733f80dd6724a739f033a6f20ae54"
+        },
+        {
+          "path": "art/bible/characters/jatayu/character.json",
+          "sha256": "fb057c458e76bce59fba78af8255a69342b4f87fe19fbf7da314582546fdef19"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s010-landscape-v004-repair-interim-v001.md",
+          "sha256": "fefb3ca8f1ebaffe2cd91cf78a54b8fa22d3ac42dfffff4afa550f0a4908ffa0"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Rama's front foot has five toes. The independent check found his two hands on Jatayu and Lakshmana's joined hands and feet unchanged from the base."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "No seam at the ankle. The independent check counted two arms each for Rama and Lakshmana."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "The independent check found no ghost or leftover toe at the repaired foot, and everything outside the repair area is identical to the base."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "The redrawn foot is slightly lighter and smoother than the leg above it, with no visible join at normal size. The full scene was not checked."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S010-v004-INTERIM",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Independent hand and foot check: PASS: Rama's front foot has five toes, with no seam at the ankle and no ghost; his two hands on Jatayu and Lakshmana's hands and feet are unchanged from the base. The independent check covered hands, feet, arms and the repair edges; it did not report on faces, text or the wider scene, so the full rubric is not complete. Source: checker nara-recheck-book, 24 December 2026, data/nara-recheck-book/report.md in the external task folder, SHA-256 8bf2cfbacf4df1809af7e572c1d5d6c57e01ab4162f0abcabdbd751ef0ef33ac.",
+          "repair": "Use v004 as the final version for this hand and foot repair. The full visual rubric and the owner's approval are still needed before it is selected."
+        }
+      ]
+    },
+    {
+      "chapter": 57,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d057/s001/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "94b570ada47983daf71305fb6afa898340a9abbb9398fa153294b87cd2b38090",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T22:37:46Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D057 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d057.json",
+          "sha256": "b51505d5cc24ec8e742ae2e892af7db1f58425ffc6dbe6ace812e97a4fdef831"
+        },
+        {
+          "path": "art/bible/characters/d057-pralamba-asura/character.json",
+          "sha256": "1a4dd903c3992a843e6ccfd91ecd6a2abd653f9c5a39b312baf4d8189d62b06f"
+        },
+        {
+          "path": "art/bible/characters/d057-shridama/character.json",
+          "sha256": "8c4d72f474416f0f440d4c6b40384ba59430bc77ee535f486d063a7d40093963"
+        },
+        {
+          "path": "art/bible/characters/d057-vraja-boys/character.json",
+          "sha256": "88a827c1f5cd95b8fe2435edf1e5c458d27f30e96b18dbe681c086ee6b40b07d"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d057-s001-landscape-v008-repair-interim-v001.md",
+          "sha256": "c657e720039f617e75cc020833b3dcd9f8648b112bab0c759801a03545e20719"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Krishna's raised rear foot: five toes are not established. Other hands and feet were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The foot joins the ankle, but a gradient band crosses the leg above the anklet."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No duplicate toe was seen in the crop. The rest of the image was not checked."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The foot and ankle are dark navy, unlike the rest of Krishna, with a gradient band above the anklet and lighter toes."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D057-S001-v008-INTERIM",
+          "severity": "high",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: Built-in ImageGen, then local soft-mask blend. Base: v007. Try: ImageGen generation 1 of 2, blend 1. Reason: The foot turned dark navy with a gradient band above the anklet, and five toes are still not established; it is worse than v007.",
+          "repair": "Keep v007. One ImageGen try remains (2 of 2), only after this run and kept only if clearly better."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d034/s004/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "c8b8b3bf96e833e74389e709d798a591e8f75a82bdd6967df4dca1ed0df6b42b",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check by nara-recheck-book recorded)",
+      "inspected_at": "2026-12-24T23:10:00Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/dasharatha/character.json",
+          "sha256": "bf6cef81086eb6a39f144e0b1b28ab9fec92c4d014407f9269e0ceee5f89b813"
+        },
+        {
+          "path": "art/bible/characters/kaikeyi/character.json",
+          "sha256": "97d3667a7156c2999b66ed3adfea17f29af550fc674c02d6c0eb9bf24d475313"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s004-landscape-v004-repair-interim-v001.md",
+          "sha256": "6cb7454a4b237ce383f0c19da5b159d69f0b446bcfd5e3309bab0d156d6efe64"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Kaikeyi's left foot shows four main toe shapes in the crop, and the independent check reads it as the original's four-toe shape. The small split shape that the v003 record notes in original-v001 is expected to remain but was not confirmed. The v002 record says this foot has five toes, which conflicts with the original drawing. Other hands and feet were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The contour runs up to the sari and bracelet edge. Whole-image attachments were not checked."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "The independent check found a faint brown ghost outside the toe outline at the left. The small split toe shape recorded in original-v001 is expected to remain and was not confirmed."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The independent check found a greenish-yellow haze under the arch and at the heel, which the original does not have. Pixels outside the mask are identical to v002."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S004-v004-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Tool: PIL restoration from original-v001 inside a feathered polygon mask. Base: v002. Try: PIL restoration 2 of 4. Independent check: FAIL: a greenish-yellow haze remains under the arch and at the heel, and a faint brown ghost sits outside the toe outline at the left. It confirms that the toe smear is gone and that the foot is the original's four-toe shape. Source: checker nara-recheck-book, 24 December 2026, data/nara-recheck-book/report.md in the external task folder, SHA-256 8bf2cfbacf4df1809af7e572c1d5d6c57e01ab4162f0abcabdbd751ef0ef33ac.",
+          "repair": "Keep v002. A pixel clean-up of the haze and the ghost follows as a new version. No approval manifest change."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d025/s008/landscape/candidate-v012.png",
+      "version": "v012",
+      "sha256": "f4d51fc330ba921c1c812bf478a2a27376373ada5139d5686cb9bcb7f977b2eb",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:50:35Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "INTERIM: rejected try, given no independent verdict; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v008.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Scroll hand visibly wraps the scroll. Lotus hand holds the stem but has semi-transparent second finger outlines on its left, so its fingers cannot be counted cleanly. The lotus stem is pale cream above the fist and bright green below it. Other hands and feet were not rechecked. Inherited from the base: Narasimha has eight arms against two in the character contract and plan."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The lotus forearm meets the body. The scroll forearm's lower outline fades out in mid-air near (1450,405) and does not reach the body, so the arm is open there. Both wrists have a new gold bangle."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Brahma's right-hand face lies inside the changed area and was altered: the pale spot at the lips is gone and the lip line is softer than in v008. Other faces were not rechecked."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Ghosted second finger outlines left of the lotus hand and a smear to its right; the rest of the picture was not rechecked."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Outside the ordered repair, the pillar's stepped ledge behind the scroll and the small ledge beside the lotus wrist are erased, the lower petals of the green flower are faded, and low-level changes reach the praying attendant's arm. Full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S008-v012-LOTUS-HAND-GHOST",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Semi-transparent second finger outlines remain left of the lotus hand, with a smear to its right. The lotus stem does not match: pale cream above the fist, bright green below it.",
+          "repair": "v012 is rejected for its faults and v008 remains the accepted candidate. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands."
+        },
+        {
+          "id": "D025-S008-v012-SCROLL-ARM-OUTLINE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The scroll forearm's lower outline fades out in mid-air near (1450,405) and does not reach the body, leaving the forearm open. A separate short, faint stray stroke lies beside it near (1447,402).",
+          "repair": "v012 is rejected for its faults and v008 remains the accepted candidate. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands."
+        },
+        {
+          "id": "D025-S008-v012-COLLATERAL-CHANGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The edit changed areas outside the ordered repair. Brahma's right-hand face and mouth are altered, the pillar's stepped ledge behind the scroll and the small ledge beside the lotus wrist are erased, the lower petals of the green flower are faded, and low-level changes reach the praying attendant's arm.",
+          "repair": "v012 is rejected for its faults and v008 remains the accepted candidate. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands."
+        },
+        {
+          "id": "D025-S008-v012-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S008-v008-ARM-COUNT, outside the edited area: Narasimha has eight arms. The reviewer asked for the accepted D025 S4 form in S6-S10, but narasimha character-v001 limits this stanza to two arms, as does the plan.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D025-S008-v012-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S008-v008-LIMITS for the parts not covered by the findings above: The distant devas are not individually countable; Shiva, Brahma and Indra were not individually identified, and faces, attachments, fingers and toes were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
+        },
+        {
+          "id": "D025-S008-v012-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker gave no verdict on this rejected try (data/nara-recheck-book/report.md, 24 Dec 2026).",
+          "repair": "None while it stays rejected; an independent check is needed if it is ever put forward again."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d025/s009/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "3756bedb0a7ec678addd5cf67af2856ca82fcb5718332b1c8ad7c049cc2bc0dd",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:50:39Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "INTERIM: rejected try, given no independent verdict; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v006.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Four fingertips and a thumb are countable over the hair; v006 shows three fingertips and a thumb, with the little finger hidden as in the original. In v008 the two left fingertips are doubled and a brown smudge sits below the third. Other hands and feet were not rechecked. Inherited from the base: Narasimha has eight arms against two in the character contract and plan."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Edited hand joins the wrist at the bangles; no detached piece seen there."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Doubled fingertips on the two left fingers; the rest of the picture was not rechecked."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The edited area was compared with its base; full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S009-v008-DOUBLED-FINGERTIPS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The two left fingers have ghosted, doubled fingertips.",
+          "repair": "Firstmate's decision: v008 is rejected and v006 is kept. v006 shows the original's three fingertips with the little finger hidden; v008's doubled fingertips and smudge make it not clearly better overall, and both allowed tries are used."
+        },
+        {
+          "id": "D025-S009-v008-FINGERTIP-SMUDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A brown smudge sits below the third fingertip.",
+          "repair": "v008 is rejected; keep v006."
+        },
+        {
+          "id": "D025-S009-v008-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S009-v006-ARM-COUNT, outside the edited area: Narasimha has eight arms. The reviewer asked for the accepted D025 S4 form in S6-S10, but narasimha character-v001 limits this stanza to two arms, and the plan asks for two arms per figure.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D025-S009-v008-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S009-v006-LIMITS, outside the edited area: Legs, fingers, toes, faces and proportions were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
+        },
+        {
+          "id": "D025-S009-v008-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker gave no verdict on this rejected try (data/nara-recheck-book/report.md, 24 Dec 2026).",
+          "repair": "None while it stays rejected; an independent check is needed if it is ever put forward again."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d027/s007/landscape/candidate-v007.png",
+      "version": "v007",
+      "sha256": "01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:50:42Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "INTERIM: passed one independent check; owner decision pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v005.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d027.json",
+          "sha256": "460a75c84f61d3c66a94ad9303ebe2c14787c508ff5702b49177061ba1711002"
+        },
+        {
+          "path": "art/bible/characters/d027/scene-contracts.json",
+          "sha256": "d2783b2dac71cd777a732cfca5d9ea1e1f06729b9468ee90345c0d98efc52fa4"
+        },
+        {
+          "path": "art/bible/characters/d027-kurma/character.json",
+          "sha256": "0e88aac21ec005cc069c7f0e7a467bfbf64d8e795978c20ea47ae0ea14a525b6"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Raised palm shows four fingers and a thumb; the faded pink-to-blue wrist seam is gone and a firm dark line closes the base of the palm. Other hands and feet were not rechecked. Inherited from the base: Vishnu has four arms, which his contract does not list for this stanza."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Edited palm meets the blue wrist above the bangles; no detached stroke seen."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No ghost or doubled outline seen in the edited area; the rest of the picture was not rechecked."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The edited area was compared with its base: the palm creases were redrawn slightly, and low-level changes reach the bangles and nearby background; full-picture continuity was not judged. Inherited from the base: Vishnu is outside the Kurma-only cast of the plan and scene contract."
+        }
+      },
+      "findings": [
+        {
+          "id": "D027-S007-v007-VISHNU-PRESENCE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D027-S007-v005-VISHNU-PRESENCE, outside the edited area: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but the plan cast is Kurma only, scene contract 7 names only Kurma, and d027-vishnu lists four arms only for S2-S4 and S9.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D027-S007-v007-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D027-S007-v005-LIMITS, outside the edited area: Faces, fingers, toes and proportions were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
+        },
+        {
+          "id": "D027-S007-v007-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker passed v007 (data/nara-recheck-book/report.md, 24 Dec 2026). That is one checker's report; the order asks for two.",
+          "repair": "Second independent look, then the owner's decision on this exact picture."
+        }
+      ]
+    },
+    {
+      "chapter": 30,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d030/s007/landscape/candidate-v017.png",
+      "version": "v017",
+      "sha256": "96f3876aada21f1a91f49ff62429e93dc05912ff00c877cfa8f71aeb43fe3b1b",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:51:04Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "INTERIM: rejected try, given no independent verdict; not final. The bound plan and character contracts were consulted; judgments cover the edited front foot, compared with v014 and with the unchanged rear foot.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d030.json",
+          "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "The front foot shows five separate toes with five nails, but it has the same toe order as the unchanged rear foot: little toe nearest the viewer, big toe farthest, both pointing right. The figure therefore has two right feet. Hands were not rechecked."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The edited foot joins the ankle with a continuous outline, but it is a right foot on the left leg."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No ghost or doubled outline seen in the edited area; the rest of the picture was not rechecked."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "The edited area was compared with its base; full-picture continuity was not judged."
+        }
+      },
+      "findings": [
+        {
+          "id": "D030-S007-v017-TWO-RIGHT-FEET",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The new front foot and the unchanged rear foot both point right with the little toe nearest the viewer and the big toe farthest, so both are right feet. v014 had the correct left-foot order, with the big toe nearest. The new foot has five cream nails, while the four smaller rear nails are bluish.",
+          "repair": "v017 is rejected. v019, made from v014, is the repair candidate and corrects the toe order. All four image tries are used and no further try is wanted."
+        },
+        {
+          "id": "D030-S007-v017-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker gave no verdict on this rejected try (data/nara-recheck-book/report.md, 24 Dec 2026).",
+          "repair": "None while it stays rejected; an independent check is needed if it is ever put forward again."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d025/s008/landscape/candidate-v013.png",
+      "version": "v013",
+      "sha256": "6ae832a290039fff6e2a2642d21206cadc14076d4b9ab239cc99af03d6aed169",
+      "reviewer": "Claude (nara-repair-a, relaunched worker)",
+      "inspected_at": "2026-12-24T23:21:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "INTERIM: failed the independent check; rejected. Tool: PIL plain pixel copy from original-v006 onto base v008, no image model. Judgments cover the edited box only. Inspected at 3x at the recorded time; the review-fix session later compared it with its base at 4x to 5x.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "The pixel copy brought in the original's lap arm with its open hand, and a ghost forearm over the praying arms, so Brahma reads as having five arms. The lotus hand and the scroll hand with its scroll are drawn. Other hands and feet were not rechecked. Inherited from the base: Narasimha has eight arms against two in the character contract and plan."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The elbow of the praying arm is cut away and its outline fades out where the copied lap arm crosses it."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Brahma's right-hand face lies inside the changed area and was altered from v008. Other faces were not rechecked."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "An extra lap arm and a ghost forearm lie over the praying arms, a seam crosses the thigh, and a patch fades out at the devotee's arm. The changed pixels lie in x 1333-1499, y 350-439; nothing outside that box differs from v008."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The green flower is cut off at the patch edge and the pillar ledge on the scroll side is changed. Full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S008-v013-FIFTH-ARM",
+          "severity": "high",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The copy from original v006 brought in the original's lap arm and a ghost forearm over the praying arms, so Brahma reads as having five arms. The elbow of the praying arm is cut away.",
+          "repair": "v013 is rejected and v008 stands. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands. Image-model outputs for 25-8 are three by the best figure: v009, v010 and v012. v011 and v013 are pixel work and do not count. The previous worker's notes list v011 as an image try, which would make four; the report gives the evidence."
+        },
+        {
+          "id": "D025-S008-v013-PATCH-EDGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A seam crosses the thigh, a patch fades out at the devotee's arm, and the green flower is cut off at the patch edge.",
+          "repair": "v013 is rejected and v008 stands. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands."
+        },
+        {
+          "id": "D025-S008-v013-COLLATERAL-CHANGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The copy changed areas outside the ordered repair: Brahma's right-hand face and the pillar ledge on the scroll side.",
+          "repair": "v013 is rejected and v008 stands. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands."
+        },
+        {
+          "id": "D025-S008-v013-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S008-v008-ARM-COUNT, outside the edited area: Narasimha has eight arms. The reviewer asked for the accepted D025 S4 form in S6-S10, but narasimha character-v001 limits this stanza to two arms, as does the plan.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D025-S008-v013-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S008-v008-LIMITS for the parts not covered by the findings above: The distant devas are not individually countable; Shiva, Brahma and Indra were not individually identified, and faces, attachments, fingers and toes were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
+        },
+        {
+          "id": "D025-S008-v013-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker failed v013 (data/nara-recheck-book/report.md, 24 Dec 2026).",
+          "repair": "v013 is rejected and v008 stands. A new version needs its own independent check."
+        }
+      ]
+    },
+    {
+      "chapter": 30,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d030/s007/landscape/candidate-v019.png",
+      "version": "v019",
+      "sha256": "bb310f8a1a4c982cdd4a5aa55dabec4d90763f884ed806dc1951e37922428933",
+      "reviewer": "Claude (nara-repair-a, relaunched worker)",
+      "inspected_at": "2026-12-24T23:24:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "INTERIM: passed one independent check; owner decision pending; not final. Tool: Codex native ImageGen crop edit with local masked blend onto base v014. Judgments cover the edited front foot, compared with v014 and the unchanged rear foot. Inspected at 3x at the recorded time; the review-fix session later compared it with its base at 4x to 5x.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d030.json",
+          "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Krishna's front foot (left foot) at 3x: five separate toes with five bluish nails, big toe nearest the viewer, small toes stepping down and away; the ankle outline continues into the foot. The rear foot was not changed. Hands were not rechecked."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The heel outline is slightly thicker than in v014 and the foot is a little longer; judged acceptable at 3x but not measured."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "duplication_fusion": {
+          "status": "needs-human-review",
+          "observations": "No ghost or doubled outline seen. The ground above and right of the toes, about x 825-875, y 830-875, has lost its line texture and reads as a flat orange patch. Changed pixels lie within x 714-873, y 818-908; every pixel outside that box is identical to v014 (measured)."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The foot's blue is flatter and more saturated than in v014, and the ground beside the toes is smoother than the ground around it. Full-picture continuity was not judged."
+        }
+      },
+      "findings": [
+        {
+          "id": "D030-S007-v019-TOE-ORDER",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Five toes read clearly and, unlike v017, the big toe is nearest the viewer. Heel outline is a little heavier than v014; uncertain.",
+          "repair": "Keep v019 as the repair candidate for owner review. Image-model outputs for 30-7 are v015, v017, v018 and v019, so all four tries are used. v015 was rejected; it differs from v014 in 24,518 pixels. v016 was a PIL pixel edit and does not count. No further try is wanted."
+        },
+        {
+          "id": "D030-S007-v019-GROUND-PATCH",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The ground above and right of the toes, about x 825-875, y 830-875, lost its line texture and reads as a flat orange patch. The foot's blue is flatter and more saturated than in v014.",
+          "repair": "The independent checker passed v019, but this finding stays open for the owner to judge."
+        },
+        {
+          "id": "D030-S007-v019-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker passed v019 (data/nara-recheck-book/report.md, 24 Dec 2026). That is one checker's report; the order asks for two.",
+          "repair": "Second independent look, then the owner's decision on this exact picture."
+        }
+      ]
     }
   ]
 }
