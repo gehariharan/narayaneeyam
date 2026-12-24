@@ -4,7 +4,7 @@
 - SHA-256: `e694c031f509fb240cc9e39b7874d0a897dbf87529f6a5b3fa878d1064d8e16e`
 - Dimensions: 1672 × 941
 - Method: individual native-resolution inspection in session, including enlarged target region.
-- Generation/edit: Codex native ImageGen; one attempt for this correction.
+- Generation/edit: Codex native ImageGen; 1 Codex ImageGen attempt(s) for this picture; best result retained.
 - Outcome: uncertain where stated below.
 
 ## Observations
