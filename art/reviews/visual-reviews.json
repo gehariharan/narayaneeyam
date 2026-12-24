@@ -141954,13 +141954,13 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "444fbea66f8c79f95083dbe698cd6ab7aa2c85ee0b17b20935786ef593dfb37a"
+          "sha256": "b8adc058661b09f4163135e1c0f449b84602c2e04ff56e12c1fb74c2c5b582e7"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Scroll hand visibly wraps the scroll. Lotus hand holds the stem but has semi-transparent second finger outlines on its left, so its fingers cannot be counted cleanly. Other hands and feet were not rechecked."
+          "status": "needs-human-review",
+          "observations": "Scroll hand visibly wraps the scroll. Lotus hand holds the stem but has semi-transparent second finger outlines on its left, so its fingers cannot be counted cleanly. Other hands and feet were not rechecked. Inherited from the base: Narasimha has eight arms against two in the character contract and plan."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -141979,8 +141979,8 @@
           "observations": "Not rechecked in this target-only pass."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "The edited area was compared with its base; full-picture continuity was not judged."
+          "status": "needs-human-review",
+          "observations": "The edited area was compared with its base; full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
         }
       },
       "findings": [
@@ -141999,6 +141999,22 @@
           "status": "needs-human-review",
           "observed": "Stray strokes remain below the scroll arm.",
           "repair": "Remove in the same later plain-pixel cleanup, then independent check."
+        },
+        {
+          "id": "D025-S008-v012-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S008-v008-ARM-COUNT, outside the edited area: Narasimha has eight arms. The reviewer asked for the accepted D025 S4 form in S6-S10, but narasimha character-v001 limits this stanza to two arms, as does the plan.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D025-S008-v012-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S008-v008-LIMITS, outside the edited area: The distant devas are not individually countable; Shiva, Brahma and Indra were not individually identified, and faces, attachments, fingers and toes were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
         },
         {
           "id": "D025-S008-v012-INDEPENDENT-CHECK",
@@ -142067,13 +142083,13 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "444fbea66f8c79f95083dbe698cd6ab7aa2c85ee0b17b20935786ef593dfb37a"
+          "sha256": "b8adc058661b09f4163135e1c0f449b84602c2e04ff56e12c1fb74c2c5b582e7"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Four fingers and a thumb are countable over the hair, but the two left fingertips are doubled and a brown smudge sits below the third. Other hands and feet were not rechecked."
+          "status": "needs-human-review",
+          "observations": "Four fingers and a thumb are countable over the hair, but the two left fingertips are doubled and a brown smudge sits below the third. Other hands and feet were not rechecked. Inherited from the base: Narasimha has eight arms against two in the character contract and plan."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -142092,8 +142108,8 @@
           "observations": "Not rechecked in this target-only pass."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "The edited area was compared with its base; full-picture continuity was not judged."
+          "status": "needs-human-review",
+          "observations": "The edited area was compared with its base; full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
         }
       },
       "findings": [
@@ -142103,7 +142119,7 @@
           "confidence": "high",
           "status": "needs-human-review",
           "observed": "The two left fingers have ghosted, doubled fingertips.",
-          "repair": "Not clearly better than v006 and both allowed tries are used: keep v006."
+          "repair": "v008 is rejected and v006 is kept: v008 is not clearly better and both allowed tries are used."
         },
         {
           "id": "D025-S009-v008-FINGERTIP-SMUDGE",
@@ -142111,7 +142127,23 @@
           "confidence": "high",
           "status": "needs-human-review",
           "observed": "A brown smudge sits below the third fingertip.",
-          "repair": "Keep v006."
+          "repair": "v008 is rejected; keep v006."
+        },
+        {
+          "id": "D025-S009-v008-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S009-v006-ARM-COUNT, outside the edited area: Narasimha has eight arms. The reviewer asked for the accepted D025 S4 form in S6-S10, but narasimha character-v001 limits this stanza to two arms, and the plan asks for two arms per figure.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D025-S009-v008-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S009-v006-LIMITS, outside the edited area: Legs, fingers, toes, faces and proportions were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
         },
         {
           "id": "D025-S009-v008-INDEPENDENT-CHECK",
@@ -142160,13 +142192,13 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "444fbea66f8c79f95083dbe698cd6ab7aa2c85ee0b17b20935786ef593dfb37a"
+          "sha256": "b8adc058661b09f4163135e1c0f449b84602c2e04ff56e12c1fb74c2c5b582e7"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Raised palm shows four fingers and a thumb; the faded pink-to-blue wrist seam is gone and a firm dark line closes the base of the palm. Other hands and feet were not rechecked."
+          "status": "needs-human-review",
+          "observations": "Raised palm shows four fingers and a thumb; the faded pink-to-blue wrist seam is gone and a firm dark line closes the base of the palm. Other hands and feet were not rechecked. Inherited from the base: Vishnu has four arms, which his contract does not list for this stanza."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -142185,11 +142217,27 @@
           "observations": "Not rechecked in this target-only pass."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "The edited area was compared with its base; full-picture continuity was not judged."
+          "status": "needs-human-review",
+          "observations": "The edited area was compared with its base; full-picture continuity was not judged. Inherited from the base: Vishnu is outside the Kurma-only cast of the plan and scene contract."
         }
       },
       "findings": [
+        {
+          "id": "D027-S007-v007-VISHNU-PRESENCE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D027-S007-v005-VISHNU-PRESENCE, outside the edited area: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but the plan cast is Kurma only, scene contract 7 names only Kurma, and d027-vishnu lists four arms only for S2-S4 and S9.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D027-S007-v007-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D027-S007-v005-LIMITS, outside the edited area: Faces, fingers, toes and proportions were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
+        },
         {
           "id": "D027-S007-v007-INDEPENDENT-CHECK",
           "severity": "medium",
@@ -142208,10 +142256,10 @@
       "version": "v017",
       "sha256": "96f3876aada21f1a91f49ff62429e93dc05912ff00c877cfa8f71aeb43fe3b1b",
       "reviewer": "Claude (no-mistakes review-fix session)",
-      "inspected_at": "2026-12-24T22:26:48Z",
+      "inspected_at": "2026-12-24T22:31:55Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
-      "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v014.",
+      "outcome": "needs-fix",
+      "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover the edited front foot, compared with v014 and with the unchanged rear foot.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -142265,17 +142313,17 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "444fbea66f8c79f95083dbe698cd6ab7aa2c85ee0b17b20935786ef593dfb37a"
+          "sha256": "b8adc058661b09f4163135e1c0f449b84602c2e04ff56e12c1fb74c2c5b582e7"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Front foot shows five separate toes with five nails. The largest toe is now farthest from the viewer, whereas in v014 the big toe was nearest. Other hands and feet were not rechecked."
+          "status": "needs-fix",
+          "observations": "The front foot shows five separate toes with five nails, but it has the same toe order as the unchanged rear foot: little toe nearest the viewer, big toe farthest, both pointing right. The figure therefore has two right feet. Hands were not rechecked."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "Edited foot joins the ankle with a continuous outline; toe order for this foot remains to be judged."
+          "status": "needs-fix",
+          "observations": "The edited foot joins the ankle with a continuous outline, but it is a right foot on the left leg."
         },
         "faces": {
           "status": "uncertain",
@@ -142296,12 +142344,12 @@
       },
       "findings": [
         {
-          "id": "D030-S007-v017-TOE-ORDER",
+          "id": "D030-S007-v017-TWO-RIGHT-FEET",
           "severity": "medium",
-          "confidence": "low",
-          "status": "uncertain",
-          "observed": "The largest toe is on the far side of the front foot; in v014 the big toe was on the near side.",
-          "repair": "Independent checker to judge whether the toe order suits this foot."
+          "confidence": "high",
+          "status": "open",
+          "observed": "The new front foot and the unchanged rear foot both point right with the little toe nearest the viewer and the big toe farthest, so both are right feet. v014 had the correct left-foot order, with the big toe nearest. The new foot has five cream nails, while the four smaller rear nails are bluish.",
+          "repair": "v017 is rejected and v014 stands. Any further try needs five toes with the big toe nearest the viewer and nails matching the rear foot."
         },
         {
           "id": "D030-S007-v017-INDEPENDENT-CHECK",
