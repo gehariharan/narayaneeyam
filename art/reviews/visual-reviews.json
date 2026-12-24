@@ -144849,6 +144849,132 @@
         }
       ],
       "tool": "Codex ImageGen"
+    },
+    {
+      "chapter": 37,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d037/s001/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "2e59bb2fe1bc207de308fc7a84fb79fb09ee575458a10088bddf26a3b5f51310",
+      "reviewer": "Codex (visual inspection)",
+      "inspected_at": "2026-12-24T22:44:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Brahma has four attached arms under the D037 scene and Brahma contract; Bhudevi and each deva have two. The edit was meant to remove the extra wind-holding arm on Vayu, the far-left deva, and keep his joined hands.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d037.json",
+          "sha256": "824e4c8ccdae6209da165f36559d4c61d9187f6a90bd360b971d059719c31052"
+        },
+        {
+          "path": "content/daskams/d037.json",
+          "sha256": "ad3c93f01db5a0e569e4079bb2ddd1ac3254ce8bf15f3aee47e0e0a3a755f86c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/bhudevi/character.json",
+          "sha256": "8fba662e0bf6f7257c4b09e3efd6d75a78fa242728f66fa5e39a73562dad04bf"
+        },
+        {
+          "path": "art/bible/characters/vasudeva/character.json",
+          "sha256": "b48f743c0d11b884adecf7f61e0d33d26f5f58a5b58dbb21197c1469c54d0ec8"
+        },
+        {
+          "path": "art/bible/characters/devaki/character.json",
+          "sha256": "bec219a76ee6e61b859a8232e6951090c35ac83ecca1471d00b40e607c064dd6"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        },
+        {
+          "path": "art/bible/characters/yogamaya/character.json",
+          "sha256": "759bed23397912cc03a765560ac613ef4e7d5dca8c5b2e7c937b06034bd02122"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/d037/scene-contracts.json",
+          "sha256": "fe11ed8228d1b3c9faafb8b29731ecbbdbad2f28f9a0d3ceae3db6fd19d0cb1e"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d037-s001-landscape-v005-fix-review-v001.md",
+          "sha256": "2226e6b3079c2c3bf6f25f4957c4ba50d789e943510b99f8ea89627ee73b45ed"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Six people are visible: Brahma, Bhūdevī and four devas. Brahma has four attached arms and four hands, Bhūdevī and each deva have two arms and two hands; Brahma has two seated legs and the other five figures have ten legs total. Brahma’s foot shows five separated toes at 8x. Other small fingers and toes were not individually counted."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The 8x close view shows Vayu’s joined hands and one connected shoulder/arm contour. The elbow ghost and doubled shoulder stub noted in v004 are no longer visible. The lower scarf fold still fades without a complete edge."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Brahma has four heads total with three visible from the front. Bhūdevī and the four devas each have one head; no face was added or removed."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Six distinct people remain: one Brahma, one Bhūdevī and four devas. No duplicated or fused person is visible."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable lettering, caption, signature, logo, watermark or outer border is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The scene retains its warm matte palette, clothing, figures and framing. Compared with v004, 422 pixels changed within (434,302)-(452,407), with zero changed pixels outside feather bounds (431,299)-(455,407). The scarf-fold fade remains open, as does the inherited cut petal edge beside Brahma’s foot near (1384,690)."
+        }
+      },
+      "findings": [
+        {
+          "id": "D037-S001-v005-SCARF-FOLD-FADE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The lower pale-scarf fold fades into the background without a complete drawn edge near the repaired shoulder area.",
+          "repair": "Repair or explicitly inspect the scarf edge in a new version."
+        },
+        {
+          "id": "D037-S001-v005-PETAL-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The petal line beside Brahma’s foot terminates at an inherited cut vertical edge near (1384,690).",
+          "repair": "Inspect or repair the petal edge in a new version."
+        },
+        {
+          "id": "D037-S001-v005-SMALL-DIGITS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Brahma’s foot shows five separate toes at 8x; other small fingers and toes were not individually counted.",
+          "repair": "Use a larger print-scale proof if conclusive counts of all small digits are required."
+        }
+      ],
+      "tool": "Local pixel retouch using neighboring pixels; 3 px feather, compared against v004."
     }
   ]
 }
