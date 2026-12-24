@@ -141901,29 +141901,70 @@
       "chapter": 25,
       "sloka": 8,
       "role": "matte",
-      "file": "/home/gehariharan/firstmate-nara/data/nara-fixes/out/d025/s008/candidate-v012.png",
+      "file": "artifacts/d025/s008/landscape/candidate-v012.png",
       "version": "v012",
       "sha256": "f4d51fc330ba921c1c812bf478a2a27376373ada5139d5686cb9bcb7f977b2eb",
-      "reviewer": "Codex (Firstmate-managed production session)",
-      "inspected_at": "2026-12-24T22:14:00Z",
-      "method": "square-crop built-in ImageGen edit, registered soft-mask blend, target crop inspection",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:26:40Z",
+      "method": "individual-native-resolution",
       "outcome": "needs-human-review",
-      "anatomy_basis": "Independent hand/foot repair check; only the edited target crop was reviewed in this pass.",
-      "contracts": [],
+      "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v008.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "ad03f17e5c3fbc99190c1d8c9514d4b485dd3431c11f421245edb16fabd35195"
+          "sha256": "444fbea66f8c79f95083dbe698cd6ab7aa2c85ee0b17b20935786ef593dfb37a"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Lotus and scroll hands visually hold their objects; scroll distinct at 4x. Other hands and feet in the picture were not rechecked; second checker review pending."
+          "observations": "Scroll hand visibly wraps the scroll. Lotus hand holds the stem but has semi-transparent second finger outlines on its left, so its fingers cannot be counted cleanly. Other hands and feet were not rechecked."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Target attachment and mask edge were inspected; remaining hands and feet in the full picture were not rechecked."
+          "observations": "Both edited forearms meet the body, with a new gold bangle at each wrist; stray strokes remain below the scroll arm."
         },
         "faces": {
           "status": "uncertain",
@@ -141931,7 +141972,7 @@
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Not rechecked in this target-only pass."
+          "observations": "Ghosted second finger outlines left of the lotus hand and a smear to its right; the rest of the picture was not rechecked."
         },
         "text_artifacts": {
           "status": "uncertain",
@@ -141939,38 +141980,104 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Target crop inspected; full-picture continuity review pending."
+          "observations": "The edited area was compared with its base; full-picture continuity was not judged."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D025-S008-v012-LOTUS-HAND-GHOST",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Semi-transparent second finger outlines remain left of the lotus hand, with a smear to its right.",
+          "repair": "Later plain-pixel cleanup, then independent check. v012 is the best try; v008 remains the accepted candidate."
+        },
+        {
+          "id": "D025-S008-v012-SCROLL-ARM-STROKES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Stray strokes remain below the scroll arm.",
+          "repair": "Remove in the same later plain-pixel cleanup, then independent check."
+        },
+        {
+          "id": "D025-S008-v012-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "INTERIM: independent checker pass pending; not final.",
+          "repair": "Independent exact-checksum check of this picture by the two checkers."
+        }
+      ]
     },
     {
       "chapter": 25,
       "sloka": 9,
       "role": "matte",
-      "file": "/home/gehariharan/firstmate-nara/data/nara-fixes/out/d025/s009/candidate-v008.png",
+      "file": "artifacts/d025/s009/landscape/candidate-v008.png",
       "version": "v008",
       "sha256": "3756bedb0a7ec678addd5cf67af2856ca82fcb5718332b1c8ad7c049cc2bc0dd",
-      "reviewer": "Codex (Firstmate-managed production session)",
-      "inspected_at": "2026-12-24T22:14:00Z",
-      "method": "square-crop built-in ImageGen edit, registered soft-mask blend, target crop inspection",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:26:43Z",
+      "method": "individual-native-resolution",
       "outcome": "needs-human-review",
-      "anatomy_basis": "Independent hand/foot repair check; only the edited target crop was reviewed in this pass.",
-      "contracts": [],
+      "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v006.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "ad03f17e5c3fbc99190c1d8c9514d4b485dd3431c11f421245edb16fabd35195"
+          "sha256": "444fbea66f8c79f95083dbe698cd6ab7aa2c85ee0b17b20935786ef593dfb37a"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Four fingertips and thumb visible over hair at 3x; blend edge remains slightly soft. Other hands and feet were not rechecked; second checker review pending."
+          "observations": "Four fingers and a thumb are countable over the hair, but the two left fingertips are doubled and a brown smudge sits below the third. Other hands and feet were not rechecked."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Target attachment and mask edge were inspected; remaining hands and feet in the full picture were not rechecked."
+          "observations": "Edited hand joins the wrist at the bangles; no detached piece seen there."
         },
         "faces": {
           "status": "uncertain",
@@ -141978,7 +142085,7 @@
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Not rechecked in this target-only pass."
+          "observations": "Doubled fingertips on the two left fingers; the rest of the picture was not rechecked."
         },
         "text_artifacts": {
           "status": "uncertain",
@@ -141986,38 +142093,84 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Target crop inspected; full-picture continuity review pending."
+          "observations": "The edited area was compared with its base; full-picture continuity was not judged."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D025-S009-v008-DOUBLED-FINGERTIPS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The two left fingers have ghosted, doubled fingertips.",
+          "repair": "Not clearly better than v006 and both allowed tries are used: keep v006."
+        },
+        {
+          "id": "D025-S009-v008-FINGERTIP-SMUDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "A brown smudge sits below the third fingertip.",
+          "repair": "Keep v006."
+        },
+        {
+          "id": "D025-S009-v008-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "INTERIM: independent checker pass pending; not final.",
+          "repair": "Independent exact-checksum check of this picture by the two checkers."
+        }
+      ]
     },
     {
       "chapter": 27,
       "sloka": 7,
       "role": "matte",
-      "file": "/home/gehariharan/firstmate-nara/data/nara-fixes/out/d027/s007/candidate-v007.png",
+      "file": "artifacts/d027/s007/landscape/candidate-v007.png",
       "version": "v007",
       "sha256": "01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9",
-      "reviewer": "Codex (Firstmate-managed production session)",
-      "inspected_at": "2026-12-24T22:14:00Z",
-      "method": "square-crop built-in ImageGen edit, registered soft-mask blend, target crop inspection",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:26:45Z",
+      "method": "individual-native-resolution",
       "outcome": "needs-human-review",
-      "anatomy_basis": "Independent hand/foot repair check; only the edited target crop was reviewed in this pass.",
-      "contracts": [],
+      "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v005.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d027.json",
+          "sha256": "460a75c84f61d3c66a94ad9303ebe2c14787c508ff5702b49177061ba1711002"
+        },
+        {
+          "path": "art/bible/characters/d027/scene-contracts.json",
+          "sha256": "d2783b2dac71cd777a732cfca5d9ea1e1f06729b9468ee90345c0d98efc52fa4"
+        },
+        {
+          "path": "art/bible/characters/d027-kurma/character.json",
+          "sha256": "0e88aac21ec005cc069c7f0e7a467bfbf64d8e795978c20ea47ae0ea14a525b6"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        }
+      ],
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "ad03f17e5c3fbc99190c1d8c9514d4b485dd3431c11f421245edb16fabd35195"
+          "sha256": "444fbea66f8c79f95083dbe698cd6ab7aa2c85ee0b17b20935786ef593dfb37a"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Five raised-hand fingers visible; pink-to-blue wrist boundary crisp at 4x. Other hands and feet were not rechecked; second checker review pending."
+          "observations": "Raised palm shows four fingers and a thumb; the faded pink-to-blue wrist seam is gone and a firm dark line closes the base of the palm. Other hands and feet were not rechecked."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Target attachment and mask edge were inspected; remaining hands and feet in the full picture were not rechecked."
+          "observations": "Edited palm meets the blue wrist above the bangles; no detached stroke seen."
         },
         "faces": {
           "status": "uncertain",
@@ -142025,7 +142178,7 @@
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Not rechecked in this target-only pass."
+          "observations": "No ghost or doubled outline seen in the edited area; the rest of the picture was not rechecked."
         },
         "text_artifacts": {
           "status": "uncertain",
@@ -142033,38 +142186,96 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Target crop inspected; full-picture continuity review pending."
+          "observations": "The edited area was compared with its base; full-picture continuity was not judged."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D027-S007-v007-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "INTERIM: independent checker pass pending; not final.",
+          "repair": "Independent exact-checksum check of this picture by the two checkers."
+        }
+      ]
     },
     {
       "chapter": 30,
       "sloka": 7,
       "role": "matte",
-      "file": "/home/gehariharan/firstmate-nara/data/nara-fixes/out/d030/s007/candidate-v017.png",
+      "file": "artifacts/d030/s007/landscape/candidate-v017.png",
       "version": "v017",
       "sha256": "96f3876aada21f1a91f49ff62429e93dc05912ff00c877cfa8f71aeb43fe3b1b",
-      "reviewer": "Codex (Firstmate-managed production session)",
-      "inspected_at": "2026-12-24T22:14:00Z",
-      "method": "square-crop built-in ImageGen edit, registered soft-mask blend, target crop inspection",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:26:48Z",
+      "method": "individual-native-resolution",
       "outcome": "needs-human-review",
-      "anatomy_basis": "Independent hand/foot repair check; only the edited target crop was reviewed in this pass.",
-      "contracts": [],
+      "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v014.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d030.json",
+          "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
+        }
+      ],
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "ad03f17e5c3fbc99190c1d8c9514d4b485dd3431c11f421245edb16fabd35195"
+          "sha256": "444fbea66f8c79f95083dbe698cd6ab7aa2c85ee0b17b20935786ef593dfb37a"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Five toenails and separate toe contours visible at 4x; target-mask edges checked. Other hands and feet were not rechecked; second checker review pending."
+          "observations": "Front foot shows five separate toes with five nails. The largest toe is now farthest from the viewer, whereas in v014 the big toe was nearest. Other hands and feet were not rechecked."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Target attachment and mask edge were inspected; remaining hands and feet in the full picture were not rechecked."
+          "observations": "Edited foot joins the ankle with a continuous outline; toe order for this foot remains to be judged."
         },
         "faces": {
           "status": "uncertain",
@@ -142072,7 +142283,7 @@
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Not rechecked in this target-only pass."
+          "observations": "No ghost or doubled outline seen in the edited area; the rest of the picture was not rechecked."
         },
         "text_artifacts": {
           "status": "uncertain",
@@ -142080,10 +142291,27 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Target crop inspected; full-picture continuity review pending."
+          "observations": "The edited area was compared with its base; full-picture continuity was not judged."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D030-S007-v017-TOE-ORDER",
+          "severity": "medium",
+          "confidence": "low",
+          "status": "uncertain",
+          "observed": "The largest toe is on the far side of the front foot; in v014 the big toe was on the near side.",
+          "repair": "Independent checker to judge whether the toe order suits this foot."
+        },
+        {
+          "id": "D030-S007-v017-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "INTERIM: independent checker pass pending; not final.",
+          "repair": "Independent exact-checksum check of this picture by the two checkers."
+        }
+      ]
     }
   ]
 }

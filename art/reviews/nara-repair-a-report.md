@@ -1,21 +1,93 @@
 # Narayaneeyam repair A hand and foot review
 
-The comparison sheet is `/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/nara-repair-a-now-repaired.jpg`. Every candidate keeps the base image dimensions (1672x941). Pixel changes are confined to each stated mask; pixels outside the mask are identical to the base.
+Status: INTERIM. independent checker pass pending; not final.
 
-## Reviewed attempts and outcomes
+The independent checkers have not yet looked at these repaired pictures. Nothing below is a clearance or an approval.
 
-| Picture | Base | Final candidate | Real tries | Tool and result | Anatomy and edge check |
-|---|---|---|---:|---|---|
-| 25-6 | v011 | none | 3 | Built-in ImageGen candidates v012, v013, v014; all rejected. Output paths: `/home/gehariharan/.codex/generated_images/01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-2c5b8fdb-c128-44c7-b48c-c7c755b343be.png`, `/home/gehariharan/.codex/generated_images/01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-8d146b4d-018a-4e4d-bd39-4b4c2e411b0a.png`, `/home/gehariharan/.codex/generated_images/01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-27d45688-5ef2-4a24-9784-490da27eecf7.png` | The right claw hand still does not read cleanly as four fingers plus thumb. Registration left soft or fused outlines. Unrepaired. |
-| 25-7 | v006 | none | 3 | PIL v006 retouch and built-in ImageGen v007, v008; all rejected. ImageGen output paths: `/home/gehariharan/.codex/generated_images/01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-8eab3cc1-0fea-4bab-a00d-4bbdbe0e9d1d.png` (v007 path recorded in session output), `/home/gehariharan/.codex/generated_images/01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-6d2a1cc4-a4b0-44eb-af4e-c7353489960b.png` | Lower-left hand retained four claws; lower-right hand has four claws with no clear thumb. PIL left detached contour strokes; generated blends shifted or softened outlines. Unrepaired. |
-| 25-8 | v008 | v012 | 5 reported attempts including prior v009-v011 and pixel-registration attempt | Built-in ImageGen output `/home/gehariharan/.codex/generated_images/01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-f33154bd-65f3-4682-ab89-303a19ac06b8.png`; local masked blend | Lotus hand and scroll hand visibly hold their objects; scroll is distinct. 4x crop shows attached fingers. Other limbs not rechecked here. |
-| 25-9 | v006 | v008 | 2 | Built-in ImageGen v007 and v008. Output for v007: `/home/gehariharan/.codex/generated_images/01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-de81f9c7-bdf0-406f-923f-bee273df6b26.png`. Output for v008: `/home/gehariharan/.codex/generated_images/01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-84cb2b46-097e-4351-b512-cc3b1d64b370.png` | Four fingertips appear over hair plus thumb; 3x crop is clearer than original. Slight softness remains at the blend edge. |
-| 27-7 | v005 | v007 | 2 | PIL v006 rejected; built-in ImageGen output `/home/gehariharan/.codex/generated_images/01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-28287100-b623-442e-8ad0-b2f579adbb0d.png`; local masked blend | Five fingers remain visible. 4x wrist crop shows crisp pink-to-blue boundary and no detached stroke. Other limbs not rechecked here. |
-| 30-7 | v014 | v017 | 3 | v015 was pixel-identical; PIL v016 rejected; built-in ImageGen output `/home/gehariharan/.codex/generated_images/01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-3bf5a19e-6d5a-477e-a0e1-ee747ec32ee8.png`; local masked blend | Five toenails and five separate toe contours visible at 4x. Edges around the foot mask inspected; other limbs not rechecked here. |
+## Scope
 
-## Final names
+This report covers 25-6, 25-7, 25-8, 25-9, 27-7 and 30-7. The other ordered pictures, 32-2, 32-8, 32-10, 34-3, 34-4, 34-9, 34-10 and 57-1, are handled by the parallel lane `fm/nara-repair-b` in its own records. Their outcomes are not stated here.
 
-- Keep as repair candidates for owner review: `d025/s008/candidate-v012.png`, `d025/s009/candidate-v008.png`, `d027/s007/candidate-v007.png`, `d030/s007/candidate-v017.png`.
-- Unrepaired and retained as-is: `d025/s006/candidate-v011.png` and `d025/s007/candidate-v006.png`. Their rejected attempts remain beside them with new version numbers.
+## Comparison sheet
 
-These are review candidates only. No art approval manifest, master, source content, published preview, or book image was replaced.
+`/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/nara-repair-a-now-repaired.jpg` (SHA-256 `de50726befc1e3a20cff0e75c55a1ed5cb7c14fd1839f0c163476df9ed86a808`) shows each base beside the latest try. Each crop contains the whole changed area:
+
+| Picture | Shown | Crop on both sides (x, y) |
+|---|---|---|
+| 25-6 | v011 / v014 | (850,435)-(1050,590) |
+| 25-7 | v006 / v008 | (245,300)-(420,455) |
+| 25-8 | v008 / v012 | (1321,324)-(1507,438) |
+| 25-9 | v006 / v008 | (433,328)-(626,455) |
+| 27-7 | v005 / v007 | (662,258)-(781,380) |
+| 30-7 | v014 / v017 | (707,810)-(880,916) |
+
+## Measured changes
+
+Dimensions are 1672x941, except 25-7 v006, v007 and v008, which are 1671x941. Each try has the same dimensions as its base. The original mask files were not kept. The bounds below are the bounding box of every RGB pixel that differs from the base, with exclusive right and lower edges; pixels outside each box are identical to the base.
+
+| Picture | Base | Try | Changed pixels | Changed area |
+|---|---|---|---:|---|
+| 25-6 | v011 | v012 | 17,628 | (860,460)-(1040,575) |
+| 25-6 | v011 | v013 | 14,503 | (869,452)-(1021,577) |
+| 25-6 | v011 | v014 | 15,950 | (862,443)-(1022,580) |
+| 25-7 | v006 | v007 | 15,383 | (253,310)-(409,448) |
+| 25-7 | v006 | v008 | 11,098 | (266,319)-(398,440) |
+| 25-8 | v008 | v009 | 23,756 | (1314,310)-(1520,497) |
+| 25-8 | v008 | v010 | 8,450 | (1311,321)-(1513,479) |
+| 25-8 | v008 | v011 | 18,907 | (1315,320)-(1511,481) |
+| 25-8 | v008 | v012 | 7,465 | (1331,334)-(1497,428) |
+| 25-9 | v006 | v007 | 11,587 | (438,341)-(610,438) |
+| 25-9 | v006 | v008 | 12,949 | (443,338)-(616,445) |
+| 27-7 | v005 | v006 | 78 | (700,328)-(734,341) |
+| 27-7 | v005 | v007 | 6,224 | (678,273)-(765,365) |
+| 30-7 | v014 | v015 | 24,518 | (711,780)-(914,931) |
+| 30-7 | v014 | v016 | 204 | (815,851)-(856,871) |
+| 30-7 | v014 | v017 | 9,404 | (717,820)-(870,906) |
+
+## Attempts and outcomes
+
+ImageGen output paths are relative to `/home/gehariharan/.codex/generated_images/`.
+
+| Picture | Tries by tool | Result |
+|---|---|---|
+| 25-6 | ImageGen 3: v012, v013, v014 | All rejected; v011 stays. The claw hand still has soft or doubled outlines. |
+| 25-7 | ImageGen 2: v007, v008. Plain pixel: 1 reported, no output file kept | All rejected; v006 stays. v007 misplaced hand pieces and v008 left soft doubled outlines at the thumb and wrist. |
+| 25-8 | ImageGen 4 candidate outputs: v009, v010, v011, v012. Plain pixel 2: the registration try and v011 | v012 is the best try, with ghost faults open. v008 stays the accepted candidate pending a later plain-pixel cleanup and independent check. |
+| 25-9 | ImageGen 2: v007, v008 | v008 is not clearly better, and both allowed tries are used. Reverted to v006. |
+| 27-7 | ImageGen 3: two earlier outputs that were not kept as candidates, then v007. Plain pixel 1: v006, rejected | v007 is the repair candidate. |
+| 30-7 | ImageGen 2: v015, rejected, and v017. Plain pixel 1: v016, rejected | v017 is the repair candidate, with toe order still to be judged. |
+
+- **25-7 base:** v006 (SHA-256 `f3742b6143e527a6e011fbc0c153fb0a89f3e1c743dc891debd3f84f039ea57b`) is an ImageGen edit of v004, written at 18:04:32Z before this repair round. It is the base, not a rejected try from this round. The earlier report named a "PIL v006 retouch"; no such separate file was found, so that try cannot be checked.
+- **25-8 counts:** counts are kept separate by tool, and no tool exceeded its four-try limit. v011 appears in both categories because it is a pixel-registered blend of generated art, so the two counts must not be added together. Counted once each, there are five tries: the registration try and v009 to v012. No separate file was kept for the registration try.
+- **25-8 raw outputs:** three were found: `01a2a9f5-6b7b-7af3-9ce2-2dd10ade1783/exec-923ed49b-223a-4561-9108-6a1128d632cc.png`, `01a2a9f5-6b7b-7af3-9ce2-2dd10ade1783/exec-4e568247-5ade-4f06-b74b-2a13fc768397.png` and `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-f33154bd-65f3-4682-ab89-303a19ac06b8.png`. The last is the source of v012.
+- **27-7 raw outputs:** `01a2a9ff-3098-76e2-83bf-675501608005/exec-4747cdb4-4d87-4ec0-a65f-53ba7baf1eab.png`, `01a2a9ff-3098-76e2-83bf-675501608005/exec-01eab767-c599-4249-b977-6e40e2c8084b.png` and, for v007, `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-28287100-b623-442e-8ad0-b2f579adbb0d.png`.
+- **30-7 raw outputs:** v015 `01a2a9ff-3098-76e2-83bf-675501608005/exec-7e51d8b0-1f8a-44c1-b594-eb959508cf80.png`; v017 `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-3bf5a19e-6d5a-477e-a0e1-ee747ec32ee8.png`.
+- **Other raw outputs**, all in `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/`: 25-6 v012 `exec-2c5b8fdb-c128-44c7-b48c-c7c755b343be.png`, v013 `exec-8d146b4d-018a-4e4d-bd39-4b4c2e411b0a.png`, v014 `exec-27d45688-5ef2-4a24-9784-490da27eecf7.png`; 25-7 v007 `exec-8eab3cc1-0fea-4bab-a00d-4bbdbe0e9d1d.png`, v008 `exec-6d2a1cc4-a4b0-44eb-af4e-c7353489960b.png`; 25-9 v007 `exec-de81f9c7-bdf0-406f-923f-bee273df6b26.png`, v008 `exec-84cb2b46-097e-4351-b512-cc3b1d64b370.png`.
+
+## Reinspection of the four recorded files
+
+Reviewer: Claude (no-mistakes review-fix session). This is not the independent checker pass. Each exact file was opened whole at 1672x941, and its edited area was compared with the base at 5x to 9x enlargement. The times are when each whole file was opened, after it was created. They replace the earlier shared 22:14:00Z entry, which was earlier than two of the files. Judgments cover the edited area only; other hands and feet, faces and full-picture anatomy were not checked.
+
+| File | SHA-256 | File written (UTC) | Inspected (UTC) |
+|---|---|---|---|
+| `artifacts/d025/s008/landscape/candidate-v012.png` | `f4d51fc330ba921c1c812bf478a2a27376373ada5139d5686cb9bcb7f977b2eb` | 2026-12-24T22:11:53Z | 2026-12-24T22:26:40Z |
+| `artifacts/d025/s009/landscape/candidate-v008.png` | `3756bedb0a7ec678addd5cf67af2856ca82fcb5718332b1c8ad7c049cc2bc0dd` | 2026-12-24T22:16:17Z | 2026-12-24T22:26:43Z |
+| `artifacts/d027/s007/landscape/candidate-v007.png` | `01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9` | 2026-12-24T22:14:49Z | 2026-12-24T22:26:45Z |
+| `artifacts/d030/s007/landscape/candidate-v017.png` | `96f3876aada21f1a91f49ff62429e93dc05912ff00c877cfa8f71aeb43fe3b1b` | 2026-12-24T22:10:43Z | 2026-12-24T22:26:48Z |
+
+- **25-8 v012:** the scroll and the hand around it read clearly. Semi-transparent second finger outlines remain left of the lotus hand, there is a smear to its right, and stray strokes remain below the scroll arm. The edit also adds a gold bangle to each of these two wrists.
+- **25-9 v008:** four fingers and a thumb can be counted. The two left fingertips are doubled, and there is a brown smudge below the third.
+- **27-7 v007:** the faded pink-to-blue wrist seam is gone, with no ghost or detached stroke seen. A firm dark line now closes the base of the palm.
+- **30-7 v017:** five toes with five nails can be counted, and no ghost or seam was seen at the edge of the area. The largest toe is now farthest from the viewer; in v014 the big toe was nearest. The independent check must judge whether that order suits this foot.
+
+The `artifacts/` paths are the project's canonical candidate paths and are ignored by git. Byte-identical copies were placed there in the review worktree. The working originals are under `/home/gehariharan/firstmate-nara/data/nara-fixes/out/dNNN/sNNN/`, and must be copied to the same `artifacts/` paths in any other checkout that needs them.
+
+## Interim standing
+
+independent checker pass pending; not final.
+
+- Repair candidates: 27-7 v007 and 30-7 v017.
+- Best try with faults open: 25-8 v012. The accepted candidate remains v008.
+- Unrepaired and kept as they are: 25-6 v011, 25-7 v006 and 25-9 v006.
+
+All tries remain beside their bases under their own version numbers. No art approval manifest, master, source content, published preview or book image was replaced.
