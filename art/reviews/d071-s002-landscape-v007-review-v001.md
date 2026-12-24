@@ -24,6 +24,8 @@ Count: four people (Krishna and three cowherds), four heads, eight arms and eigh
 
 In the enlarged crop, the right cowherd's finger lines are clean and match v003. The middle cowherd's second fingertip is not clipped and the third fingertip keeps its full outline. The leaf above the hands is no longer cut flat, and the doubled leaf edge beside the right hand is gone. The two hands' outlines meet at about x 786-789, y 491-498, as in v005. The existing ear-like form and two horn-like tips behind one cow are still visible and were present in v002 and v003. The scene remains Keśī rearing before Krishna while Gokula residents retreat, matching the stanza and plan. No lettering, signature, logo, watermark or border is visible.
 
-Outcome: uncertain for small cowherd hand/toe counts and the inherited unclear shape behind one cow. The v005 copy-damage finding is resolved in v007.
+Ghost lines, added 2026-12-24 by the test-fix agent (Claude) from enlarged crops of the exact v002, v003, v005, v006 and v007 files; not an independent review: Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks came in with v003 and those pixels are identical in v007.
+
+Outcome: needs-fix for the ghosted leaf tops and hoof inherited from v003; uncertain for small cowherd hand/toe counts and the inherited unclear shape behind one cow. The v005 copy-damage finding is resolved in v007.
 
 Status: interim. Independent checker pass pending; not final.

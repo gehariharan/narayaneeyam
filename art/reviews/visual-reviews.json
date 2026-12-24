@@ -140584,7 +140584,7 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s002-landscape-v003-review-v001.md",
-          "sha256": "e1e3b6ef4a4403bd593ff2233977725bbeb9d1f207cb5ebbd19bedb228504e20"
+          "sha256": "bcf121e74a949ee5e43b5bfc687eda7742264af457dac6d8311f18dc2917ffcb"
         }
       ],
       "checks": {
@@ -140609,8 +140609,8 @@
           "observations": "No lettering, signature, logo, watermark or border."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "The edits are confined to hands and feet; Krishna’s blue skin and yellow clothing, the cowherds, horse, cattle and setting remain unchanged. Cowherd skin reads warm brown, R-B 126 to 132 across five patches."
+          "status": "needs-fix",
+          "observations": "The edits cover hands and feet, but their soft masks also marked the leaves and a hoof beside the hands; Krishna’s blue skin and yellow clothing, the horse and the rest of the setting remain unchanged. Cowherd skin reads warm brown, R-B 126 to 132 across five patches. Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks first appear in v003."
         }
       },
       "findings": [
@@ -140637,9 +140637,17 @@
           "status": "uncertain",
           "observed": "An ear-like shape and two horn-like tips behind one cow at about (905,432) have no visible head or body. Also present in v002.",
           "repair": "Owner to decide whether to remove the shape in a new version."
+        },
+        {
+          "id": "D071-S002-V003-LEAF-GHOST",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks first appear in v003.",
+          "repair": "Owner to decide whether to clean these marks in a new version. The leaves sit a few pixels lower from v003 on, so a plain copy from v002 may not line up."
         }
       ],
-      "notes": "Counts and skin readings corrected on 2026-12-24 by the review-fix agent from enlarged crops of this exact file; not an independent review."
+      "notes": "Counts and skin readings corrected on 2026-12-24 by the review-fix agent from enlarged crops of this exact file; not an independent review. Leaf and hoof ghost lines recorded on 2026-12-24 by the test-fix agent (Claude) from enlarged crops; not an independent review."
     },
     {
       "chapter": 58,
@@ -142104,7 +142112,7 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s002-landscape-v005-review-v001.md",
-          "sha256": "1e50a6451da9baadd9f3f302272b5bcb71b7e7c0ff76e1b5503cf899f93e74aa"
+          "sha256": "dc94668ea491e0a6c97da5fe9c989d964ccfb005cbd97f2c15da3987e4a5a98b"
         }
       ],
       "checks": {
@@ -142130,7 +142138,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Keśī rears before Krishna while Gokula residents retreat, matching the stanza and plan. The direct copy changes the middle cowherd’s forward hand, the fingertips of the right cowherd’s raised hand and the leaves between them, and cuts a leaf flat along y 480 at about x 766-781. Pixels outside the copied rectangle are identical to v003."
+          "observations": "Keśī rears before Krishna while Gokula residents retreat, matching the stanza and plan. The direct copy changes the middle cowherd’s forward hand, the fingertips of the right cowherd’s raised hand and the leaves between them, and cuts a leaf flat along y 480 at about x 766-781. Pixels outside the copied rectangle are identical to v003. Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks came in with v003 and those pixels are identical in v005."
         }
       },
       "findings": [
@@ -142157,9 +142165,17 @@
           "status": "uncertain",
           "observed": "An ear-like form and two horn-like tips are visible behind one cow without a visible head or body; they are present in v002 and v003.",
           "repair": "Owner to decide whether the inherited shape needs a separate scene correction."
+        },
+        {
+          "id": "D071-S002-V005-LEAF-GHOST",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks came in with v003 and those pixels are identical in v005.",
+          "repair": "Owner to decide whether to clean these marks in a new version. The leaves sit a few pixels lower from v003 on, so a plain copy from v002 may not line up."
         }
       ],
-      "notes": "OneDrive already contains a distinct candidate-v004.png for D071 S002, so the non-reused next version is v005. A plain pixel copy from v002 restored the middle cowherd forward hand; 661 pixels changed inside the 42 × 27 pixel copy box and zero pixels changed outside it. The copy also damaged the right cowherd’s raised fingertips and clipped a leaf, so the picture repair is not complete. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final. Copy damage recorded on 2026-12-24 by the review-fix agent (Claude) from enlarged crops of the exact v002, v003 and v005 files; not an independent review."
+      "notes": "OneDrive already contains a distinct candidate-v004.png for D071 S002, so the non-reused next version is v005. A plain pixel copy from v002 restored the middle cowherd forward hand; 661 pixels changed inside the 42 × 27 pixel copy box and zero pixels changed outside it. The copy also damaged the right cowherd’s raised fingertips and clipped a leaf, so the picture repair is not complete. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final. Copy damage recorded on 2026-12-24 by the review-fix agent (Claude) from enlarged crops of the exact v002, v003 and v005 files; not an independent review. Leaf and hoof ghost lines recorded on 2026-12-24 by the test-fix agent (Claude) from enlarged crops; not an independent review."
     },
     {
       "chapter": 37,
@@ -145175,7 +145191,7 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s002-landscape-v006-review-v001.md",
-          "sha256": "6bd5c0c9c5719749fdaf7c5e1eca56c1633cf88851ac461d26b0f952efc03d7c"
+          "sha256": "02b558107e59fe050c8c93849cd9f0090c76823653d2ce96eeed7580d4ebacee"
         }
       ],
       "checks": {
@@ -145201,7 +145217,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Keśī rears before Krishna while Gokula residents retreat, matching the stanza and plan. The warm matte mural palette and composition are unchanged. The leaf above the hands is no longer cut flat and the neighboring raised hand lines match v003, but a faint second leaf edge from v005 remains at about x 789-791, y 480-488. The inherited unclear form behind one cow remains uncertain."
+          "observations": "Keśī rears before Krishna while Gokula residents retreat, matching the stanza and plan. The warm matte mural palette and composition are unchanged. The leaf above the hands is no longer cut flat and the neighboring raised hand lines match v003, but a faint second leaf edge from v005 remains at about x 789-791, y 480-488. The inherited unclear form behind one cow remains uncertain. Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks came in with v003 and those pixels are identical in v006."
         }
       },
       "findings": [
@@ -145236,9 +145252,17 @@
           "status": "uncertain",
           "observed": "An ear-like form and two horn-like tips remain behind one cow without a visible head or body; this is inherited from v002 and v003.",
           "repair": "Owner to decide whether the inherited shape needs a separate scene correction."
+        },
+        {
+          "id": "D071-S002-V006-LEAF-GHOST",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks came in with v003 and those pixels are identical in v006.",
+          "repair": "Owner to decide whether to clean these marks in a new version. The leaves sit a few pixels lower from v003 on, so a plain copy from v002 may not line up."
         }
       ],
-      "notes": "Rejected try, kept unchanged; v007 is the corrected version. Based on v005. Restored the right cowherd raised hand and the cut leaf from v003 with a soft mask that spilled onto the middle cowherd's fingertips. By RGB comparison with v005, 291 pixels changed, within x 762-792, y 480-503. The fingertip and leaf-edge findings were added on 2026-12-24 by the review-fix agent (Claude) from enlarged crops; this is not an independent review. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final.",
+      "notes": "Rejected try, kept unchanged; v007 is the corrected version. Based on v005. Restored the right cowherd raised hand and the cut leaf from v003 with a soft mask that spilled onto the middle cowherd's fingertips. By RGB comparison with v005, 291 pixels changed, within x 762-792, y 480-503. The fingertip and leaf-edge findings were added on 2026-12-24 by the review-fix agent (Claude) from enlarged crops; this is not an independent review. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final. Leaf and hoof ghost lines recorded on 2026-12-24 by the test-fix agent (Claude) from enlarged crops; not an independent review.",
       "tool": "PIL direct pixel copy; 0 image-model outputs for v006"
     },
     {
@@ -145251,7 +145275,7 @@
       "reviewer": "Claude (no-mistakes review fix round, claude-opus-5-6)",
       "inspected_at": "2026-12-24T23:08:32Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Krishna and the three cowherd figures are ordinary two-armed people; the horse has one head and four legs, and the background cattle are ordinary bovines.",
       "contracts": [
         {
@@ -145302,7 +145326,7 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s002-landscape-v007-review-v001.md",
-          "sha256": "f02ec8b4a5a7460754fd589d53e501863509feb0826f26cb0bf0ce76c1ecf126"
+          "sha256": "b491dfbf73b1b2c81530edee57886ef73579d7be364bddbafd5e9486d0a37b0c"
         }
       ],
       "checks": {
@@ -145327,8 +145351,8 @@
           "observations": "No lettering, signature, logo, watermark or border is visible in the native image."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "Keśī rears before Krishna while Gokula residents retreat, matching the stanza and plan. The warm matte mural palette and composition are unchanged. The leaf above the hands is no longer cut flat, the doubled leaf edge beside the right hand is gone, and the neighboring raised hand lines match v003. The inherited unclear form behind one cow remains uncertain."
+          "status": "needs-fix",
+          "observations": "Keśī rears before Krishna while Gokula residents retreat, matching the stanza and plan. The warm matte mural palette and composition are unchanged. The leaf above the hands is no longer cut flat, the doubled leaf edge beside the right hand is gone, and the neighboring raised hand lines match v003. The inherited unclear form behind one cow remains uncertain. Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks came in with v003 and those pixels are identical in v007."
         }
       },
       "findings": [
@@ -145347,9 +145371,17 @@
           "status": "uncertain",
           "observed": "An ear-like form and two horn-like tips remain behind one cow without a visible head or body; this is inherited from v002 and v003.",
           "repair": "Owner to decide whether the inherited shape needs a separate scene correction."
+        },
+        {
+          "id": "D071-S002-V007-LEAF-GHOST",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks came in with v003 and those pixels are identical in v007.",
+          "repair": "Owner to decide whether to clean these marks in a new version. The leaves sit a few pixels lower from v003 on, so a plain copy from v002 may not line up."
         }
       ],
-      "notes": "Based on v005. Restored the right cowherd raised hand and the cut leaf from v003 through two separate shaped soft masks that are zero over the middle cowherd's hand. By RGB comparison with v005, 213 pixels changed, all within the 214-pixel mask support, with zero changed pixels outside. The D071 S002 v005 copy-damage finding is resolved in this version. Replaces v006 (sha256 49824383c4a4c59968514789805eb8734e6c86d9bb963aec732295ea1b5de4e5), a rejected try that clipped the middle cowherd's fingertips and is kept unchanged. The reviewer also made the corrected pixels, so this is not an independent review. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final.",
+      "notes": "Based on v005. Restored the right cowherd raised hand and the cut leaf from v003 through two separate shaped soft masks that are zero over the middle cowherd's hand. By RGB comparison with v005, 213 pixels changed, all within the 214-pixel mask support, with zero changed pixels outside. The D071 S002 v005 copy-damage finding is resolved in this version. Replaces v006 (sha256 49824383c4a4c59968514789805eb8734e6c86d9bb963aec732295ea1b5de4e5), a rejected try that clipped the middle cowherd's fingertips and is kept unchanged. The reviewer also made the corrected pixels, so this is not an independent review. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final. Leaf and hoof ghost lines recorded on 2026-12-24 by the test-fix agent (Claude) from enlarged crops; not an independent review.",
       "tool": "PIL pixel copy through two shaped soft masks; 0 image-model outputs for v007"
     }
   ]
