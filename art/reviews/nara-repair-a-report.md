@@ -108,3 +108,14 @@ INTERIM: independent checker pass pending; not final
 - Later follow-up for 25-6 and 25-7: their remaining tries, counted above, after the Codex window resets at 00:14Z.
 
 All tries remain beside their bases under their own version numbers. No art approval manifest, master, source content, published preview or book image was replaced.
+
+## Interim follow-up (24 Dec 2026, after the Codex allowance stopped)
+
+Image-model outputs only count towards a picture's try limit; pixel copies do not.
+
+| Picture | New version | Base | Tool | Result |
+|---|---|---|---|---|
+| 25-8 | v013 | v008 | PIL pixel copy from original v006, no image model | Rejected on my 3x check: ghost outline ring left of the lap hand and haze round the attendant's arm. Changed pixels lie in x 1333-1499, y 350-439 only. v008 stands. Image-model count 3 or 4 (uncertain, see the v013 record); no more image-model tries per firstmate. |
+| 30-7 | v019 | v014 | Codex ImageGen crop edit with soft-mask blend (output exec-c75ab446, saved 23:03) | Five toes, big toe nearest the viewer, no seam or ghost at 3x; changed pixels in x 714-873, y 818-908 only. Candidate for owner review, independent check pending. Image-model count 4 (v015 attribution uncertain, v017, v018, v019); limit reached. |
+
+25-6 and 25-7 still have image-model tries left (25-6 used 3 of 4, 25-7 used 2 of 4 image-model outputs plus one PIL try). They will be made after the Codex allowance returns, and are not part of this change. Every candidate listed here is a review candidate beside its original; nothing in the book was replaced.

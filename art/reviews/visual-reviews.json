@@ -146348,7 +146348,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "18d360ac17bcc212f1ede932515613e426926df2405231d45444938554bcba48"
+          "sha256": "c22b94774232b1ddc80dd592dbb92866a516e4c58f1704f26f902a4052eebec0"
         }
       ],
       "checks": {
@@ -146485,7 +146485,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "18d360ac17bcc212f1ede932515613e426926df2405231d45444938554bcba48"
+          "sha256": "c22b94774232b1ddc80dd592dbb92866a516e4c58f1704f26f902a4052eebec0"
         }
       ],
       "checks": {
@@ -146594,7 +146594,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "18d360ac17bcc212f1ede932515613e426926df2405231d45444938554bcba48"
+          "sha256": "c22b94774232b1ddc80dd592dbb92866a516e4c58f1704f26f902a4052eebec0"
         }
       ],
       "checks": {
@@ -146715,7 +146715,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "18d360ac17bcc212f1ede932515613e426926df2405231d45444938554bcba48"
+          "sha256": "c22b94774232b1ddc80dd592dbb92866a516e4c58f1704f26f902a4052eebec0"
         }
       ],
       "checks": {
@@ -146755,6 +146755,224 @@
         },
         {
           "id": "D030-S007-v017-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "INTERIM: independent checker pass pending; not final.",
+          "repair": "Independent exact-checksum check of this picture by the two checkers."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d025/s008/landscape/candidate-v013.png",
+      "version": "v013",
+      "sha256": "6ae832a290039fff6e2a2642d21206cadc14076d4b9ab239cc99af03d6aed169",
+      "reviewer": "Claude (nara-repair-a, relaunched worker)",
+      "inspected_at": "2026-12-24T23:50:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "INTERIM: independent checker pass pending; not final. Tool: PIL plain pixel copy from original-v006 onto base v008, no image model. Judgments cover the edited box only.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "c22b94774232b1ddc80dd592dbb92866a516e4c58f1704f26f902a4052eebec0"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Plain pixel copy of Brahma's two upper hands and the scroll from the original v006 into v008. Viewed at 3x: the scroll and the scroll hand are drawn, but the lotus hand at the left is faint and its fingers cannot be counted cleanly. The other hands and feet were not rechecked."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The copied arms meet the shoulders at 3x; the copy and v008 offsets were not measured per hand. Not judged further."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "At 3x a faint second outline ring sits left of Brahma's lap hand (about x 1300-1340, y 380-410) and a haze outlines the praying attendant's near arm. These are ghosts of the original v006 pixels over v008. The changed pixels lie in the box x 1333-1499, y 350-439; nothing outside it differs from v008."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Only the edited box was compared with v008; full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S008-v013-PIXEL-COPY-GHOSTS",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Plain pixel copy from v006 leaves a ghost outline ring left of the lap hand and a haze around the attendant's arm; the lotus hand stays faint.",
+          "repair": "v013 is not accepted; v008 stands. Image-model count for 25-8: v009, v010, v011 per the previous worker's notes, and v012 (file times show output exec-f33154bd saved at 22:11, so 3 or 4 is uncertain). The v013 copy is pixel work and does not count. Firstmate's later decision allows no more image-model tries on 25-8, so it stays unrepaired and listed."
+        },
+        {
+          "id": "D025-S008-v013-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "INTERIM: independent checker pass pending; not final.",
+          "repair": "Independent exact-checksum check of this picture by the two checkers, if the owner wants it kept."
+        }
+      ]
+    },
+    {
+      "chapter": 30,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d030/s007/landscape/candidate-v019.png",
+      "version": "v019",
+      "sha256": "bb310f8a1a4c982cdd4a5aa55dabec4d90763f884ed806dc1951e37922428933",
+      "reviewer": "Claude (nara-repair-a, relaunched worker)",
+      "inspected_at": "2026-12-24T23:50:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "uncertain",
+      "anatomy_basis": "INTERIM: independent checker pass pending; not final. Tool: Codex native ImageGen crop edit with local masked blend onto base v014. Judgments cover the edited front foot, compared with v014 and the unchanged rear foot.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d030.json",
+          "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "c22b94774232b1ddc80dd592dbb92866a516e4c58f1704f26f902a4052eebec0"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Krishna's front foot (left foot) at 3x: five separate toes with five bluish nails, big toe nearest the viewer, small toes stepping down and away; the ankle outline continues into the foot. The rear foot was not changed. Hands were not rechecked."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The heel outline is slightly thicker than in v014 and the foot is a little longer; judged acceptable at 3x but not measured."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No ghost, seam or colour patch seen at 3x on the edit box edges. Changed pixels lie within x 714-873, y 818-908; every pixel outside that box is identical to v014 (measured)."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "The edit was compared with v014 only; full-picture continuity was not judged."
+        }
+      },
+      "findings": [
+        {
+          "id": "D030-S007-v019-TOE-ORDER",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Five toes read clearly and, unlike v017, the big toe is nearest the viewer. Heel outline is a little heavier than v014; uncertain.",
+          "repair": "Keep v019 as the repair candidate for owner review. Tool and counts: v019 was an image-model crop edit (file time 23:03 matches Codex output exec-c75ab446) with a soft-mask blend; v018 (23:02, exec-c5292cfc) likewise. Image-model outputs for 30-7 across this task: v015 (attribution by file times only, uncertain; its result was pixel-identical), v017, v018, v019, so 4. v016 was PIL and does not count. The limit is reached."
+        },
+        {
+          "id": "D030-S007-v019-INDEPENDENT-CHECK",
           "severity": "medium",
           "confidence": "high",
           "status": "open",
