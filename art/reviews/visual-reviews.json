@@ -145120,9 +145120,9 @@
       "role": "matte",
       "file": "artifacts/d071/s002/landscape/candidate-v006.png",
       "version": "v006",
-      "sha256": "49824383c4a4c59968514789805eb8734e6c86d9bb963aec732295ea1b5de4e5",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T23:02:42Z",
+      "sha256": "1dc0c3ed89c0831a0de549c1e540c7381766b3fe5dbc8491b3fa000f2035fe4a",
+      "reviewer": "Claude (no-mistakes review fix round, claude-opus-5-6)",
+      "inspected_at": "2026-12-24T23:08:32Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Krishna and the three cowherd figures are ordinary two-armed people; the horse has one head and four legs, and the background cattle are ordinary bovines.",
@@ -145175,17 +145175,17 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s002-landscape-v006-review-v001.md",
-          "sha256": "b51d08e76aa0ea92d94d0ff0b399d198e8f72e7058096819a4eb8aa4c98e3981"
+          "sha256": "c2889ad9c54c446a73ca125c8cb9ab5afc3eb64bac1b39d2bf739203cc5e7f52"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Four people have four heads, eight arms and eight hands. Krishna’s hanging hand shows a thumb and four fingers; his other hand is closed. The middle cowherd’s repaired forward hand shows a thumb and four finger forms. The restored right cowherd raised hand shows five digit forms in the enlarged crop, though the small overlapping details remain difficult to separate. Each person has two legs and two feet; Krishna’s two feet show five toe forms each. The cowherds’ small or side-facing toes remain uncertain. One horse has four legs; cattle legs are partly hidden. No tusks or serpents."
+          "observations": "Four people have four heads, eight arms and eight hands. Krishna’s hanging hand shows a thumb and four fingers; his other hand is closed. The middle cowherd’s repaired forward hand shows a thumb and four finger forms, with every fingertip identical to v005. The restored right cowherd raised hand shows five digit forms in the enlarged crop, though the small overlapping details remain difficult to separate. Each person has two legs and two feet; Krishna’s two feet show five toe forms each. The cowherds’ small or side-facing toes remain uncertain. One horse has four legs; cattle legs are partly hidden. No tusks or serpents."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "The restored right cowherd raised hand has continuous fingertip outlines again. The middle cowherd’s repaired hand remains attached at the wrist. Visible arms, legs and the horse’s four legs remain connected; the copy-back changed no pixels outside its local soft-mask support."
+          "observations": "The right cowherd’s raised hand has continuous fingertip outlines matching v003. The middle cowherd’s repaired hand is identical to v005: its fingertips are not clipped and it remains attached at the wrist. Visible arms, legs and the horse’s four legs remain connected; no pixels changed outside the two shaped masks."
         },
         "faces": {
           "status": "pass",
@@ -145201,7 +145201,7 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Keśī rears before Krishna while Gokula residents retreat, matching the stanza and plan. The warm matte mural palette and composition are unchanged. The leaf above the hands is continuous again, and the neighboring raised hand lines match v003. The inherited unclear form behind one cow remains uncertain."
+          "observations": "Keśī rears before Krishna while Gokula residents retreat, matching the stanza and plan. The warm matte mural palette and composition are unchanged. The leaf above the hands is no longer cut flat, the doubled leaf edge beside the right hand is gone, and the neighboring raised hand lines match v003. The inherited unclear form behind one cow remains uncertain."
         }
       },
       "findings": [
@@ -145222,8 +145222,8 @@
           "repair": "Owner to decide whether the inherited shape needs a separate scene correction."
         }
       ],
-      "notes": "Based on v005. Restored the right cowherd raised hand and the cut leaf from v003 with a soft mask. Measured 283 changed pixels, all within the 1,720-pixel mask support, with zero changed pixels outside. The D071 S002 v005 copy-damage finding is resolved in this version. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final.",
-      "tool": "PIL direct pixel copy; 0 image-model outputs for v006"
+      "notes": "Based on v005. Restored the right cowherd raised hand and the cut leaf from v003 through two separate shaped soft masks that are zero over the middle cowherd's hand. By RGB comparison with v005, 213 pixels changed, all within the 214-pixel mask support, with zero changed pixels outside. The D071 S002 v005 copy-damage finding is resolved in this version. Replaces the first v006 pixels (sha256 49824383c4a4c59968514789805eb8734e6c86d9bb963aec732295ea1b5de4e5), which clipped the middle cowherd's fingertips; the output-folder copy still held those pixels when this was written and must be replaced with the corrected file. The reviewer also made the corrected pixels, so this is not an independent review. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final.",
+      "tool": "PIL pixel copy through two shaped soft masks; 0 image-model outputs for v006"
     }
   ]
 }
