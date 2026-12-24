@@ -3,12 +3,24 @@
 - Source: `artifacts/d058/s003/landscape/candidate-v005.png`
 - SHA-256: `517a25658f0fe0f29e140763a92da179b77d07c3394119e6b84061463da88b0b`
 - Dimensions: 1672 × 941
-- Method: opened individually at native resolution in the session; reviewed at full frame.
+- Method: opened individually at native resolution in the session; reviewed at full frame, then on the 3x full-frame sheet.
 - Generation: Codex native ImageGen, one attempt.
 - Before: `artifacts/d058/s003/landscape/candidate-v004.png`
 
-## Findings
+## Observations
 
-S3 repaint: forest fire dominates, dry ochre reeds replace lush green, three gopas look grave/alert and cows are distressed. Krishna and each gopa show one head, two arms and two legs. Visible feet appear five-toed; small fingers need a closer count.
+Krishna and 3 gopas: 4 heads, 8 hands and 8 feet are visible. Curled gopa fingers and rear-foot toes cannot be fully counted.
 
-No lettering, signature, logo or border is visible. The requested scene change is present. Fine hand and toe details are not fully verifiable at this viewing scale; outcome remains uncertain.
+No lettering, signature, logo or border is visible. The requested scene change is present.
+
+## 3x sheet recheck (2026-12-24)
+
+- Rechecked by: Claude Opus 5.6 (no-mistakes review fix).
+- Sheet: `/home/gehariharan/firstmate-nara/data/nara-fix-g/sheets/d058-s003-hands.jpg`. It enlarges the full frame 3x; it does not contain separate crops for each limb.
+- Sheet summary: 4 humans (Krishna + 3 gopas); 8 hands, fingers on distant hands unclear; 8 feet, toes on distant feet unclear.
+- Counts above are what can be seen on the sheet. Unclear or hidden details stay uncertain.
+
+## For the owner
+
+- `d058-s003-v005-plan-conflict-fire`: Bound plan asks for small separated fire fronts at the outer forest edges. The picture shows a broad continuous fire front across the frame, with flames among the reeds near the cows. The picture note asked for more fire, and the commentary describes a huge fire surrounding everyone.
+- `d058-s003-v005-skin-tone`: Point samples of gopa skin read R-B 156, 127, 161 and 163; three of four exceed the bound amendment limit of about 140.

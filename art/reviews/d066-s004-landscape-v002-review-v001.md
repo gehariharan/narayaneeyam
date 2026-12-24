@@ -9,8 +9,19 @@
 
 ## Observations
 
-scene: 1 Krishna plus 4 Gopikas, each apparently one head, two arms and two legs; small digits and some folded feet unclear. Moonlit river scene is clear and distinct.
+Krishna and 4 Gopikas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. 5 feet are visible: Krishna 1, cream-dressed Gopika 2, red-dressed Gopika 2. The other feet and several folded hands are hidden or overlapped.
 
 No lettering, signature, logo or border was visible.
 
 Attempt note: first draft had suspect extra hand anatomy; second draft retained.
+
+## 3x sheet recheck (2026-12-24)
+
+- Rechecked by: Claude Opus 5.6 (no-mistakes review fix).
+- Sheet: `/home/gehariharan/firstmate-nara/data/nara-fix-g/sheets/d066-s004-hands.jpg`. It enlarges the full frame 3x; it does not contain separate crops for each limb.
+- Sheet summary: 5 humans (Krishna + 4 Gopikas); 10 hands, some folded or overlapping digits unclear; 10 feet, some toes occluded.
+- Counts above are what can be seen on the sheet. Unclear or hidden details stay uncertain.
+
+## For the owner
+
+- `d066-s004-v002-skin-tone`: Point samples of Gopika skin read R-B about 199 to 206. The D066 plan does not bind the numeric amendment, but the Gopika contract asks for warm brown and the skin reads light orange.

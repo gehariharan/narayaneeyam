@@ -9,6 +9,19 @@
 
 ## Observations
 
-scene: Krishna, Agni and 3 gopas, each one head, two arms and two legs visible. Agni is clearly beside Krishna. Some joined hands overlap and individual fingers are uncertain.
+Krishna, Agni and 3 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The turbaned gopa shows only part of one hand and no feet. Krishna and Agni each show 2 feet; the two front gopas' crossed feet are partly covered. Joined fingers and small toes are uncertain.
 
 No lettering, signature, logo or border was visible.
+
+## 3x sheet recheck (2026-12-24)
+
+- Rechecked by: Claude Opus 5.6 (no-mistakes review fix).
+- Sheet: `/home/gehariharan/firstmate-nara/data/nara-fix-g/sheets/d056-s010-hands.jpg`. It enlarges the full frame 3x; it does not contain separate crops for each limb.
+- Sheet summary: 5 humans (Krishna + Agni + 3 gopas); 10 hands, prayer hands overlap; 10 feet, toes small.
+- Counts above are what can be seen on the sheet. Unclear or hidden details stay uncertain.
+
+## For the owner
+
+- `d056-s010-v003-plan-conflict-agni`: The owner's picture note asked for Krishna and Agni together. The bound plan's S010 cast is only Krishna and the gopas, and it asks for a small painted ochre flame remnant without glow. The picture adds Agni and a yellow glow around Krishna, and no ochre flame remnant is apparent on the ground.
+- `d056-s010-v003-skin-tone`: A point sample of Agni's skin reads R-B 202, light orange rather than the warm brown in the celestial witness contract. Gopa samples read 131 to 137, within the bound limit.
+- `d056-s010-v003-size-mismatch`: Observed size is 1672x941; the replaced original v002 is 1671x941, one pixel narrower.

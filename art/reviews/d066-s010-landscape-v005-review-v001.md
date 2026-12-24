@@ -9,8 +9,15 @@
 
 ## Observations
 
-scene: 1 Krishna and 1 devotee, each one head and two arms; Krishna has two legs and visible edited foot has five toes. Edited resting hand shows thumb plus four fingers; devotee joined hands overlap.
+Krishna and Bhattathiri: 2 heads and 4 hands. The sheet total of 4 feet is the expected number; 2 feet are visible, one per figure. Krishna's edited foot shows five toes and his resting hand shows a thumb plus four fingers. Bhattathiri's joined fingers and most of his toes are uncertain.
 
 No lettering, signature, logo or border was visible.
 
 Blend boundary verification: every pixel outside the crop blend area is identical to the source (changed pixels: 0; maximum channel difference: 0).
+
+## 3x sheet recheck (2026-12-24)
+
+- Rechecked by: Claude Opus 5.6 (no-mistakes review fix).
+- Sheet: `/home/gehariharan/firstmate-nara/data/nara-fix-g/sheets/d066-s010-hands.jpg`. It enlarges the full frame 3x; it does not contain separate crops for each limb.
+- Sheet summary: 2 humans (Krishna + Bhattathiri); 4 hands, Bhattathiri joined hands overlap; 4 feet, Krishna edited foot shows five toes.
+- Counts above are what can be seen on the sheet. Unclear or hidden details stay uncertain.

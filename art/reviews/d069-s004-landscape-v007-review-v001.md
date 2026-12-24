@@ -9,8 +9,15 @@
 
 ## Observations
 
-scene: one Krishna and 3 Gopikas, each one head and two arms; corrected flute hand appears attached with thumb plus four fingers. Other small hands are unclear.
+Krishna and 3 Gopikas: 4 heads, 8 hands and 8 feet are visible. The edited flute hand appears attached with a thumb plus four fingers. Small fingers and toes on other figures are uncertain.
 
 No lettering, signature, logo or border was visible.
 
 Blend boundary verification: every pixel outside the crop blend area is identical to the source (changed pixels: 0; maximum channel difference: 0).
+
+## 3x sheet recheck (2026-12-24)
+
+- Rechecked by: Claude Opus 5.6 (no-mistakes review fix).
+- Sheet: `/home/gehariharan/firstmate-nara/data/nara-fix-g/sheets/d069-s004-hands.jpg`. It enlarges the full frame 3x; it does not contain separate crops for each limb.
+- Sheet summary: 4 humans (Krishna + 3 Gopikas); 8 hands, flute grip edited to five digits; 8 feet, toes small.
+- Counts above are what can be seen on the sheet. Unclear or hidden details stay uncertain.

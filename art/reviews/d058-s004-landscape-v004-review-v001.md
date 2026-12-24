@@ -3,12 +3,24 @@
 - Source: `artifacts/d058/s004/landscape/candidate-v004.png`
 - SHA-256: `61dde587d316896e1f34d59ffa493e80e91967fed3f5d7122bbfd3edc2b14396`
 - Dimensions: 1672 × 941
-- Method: opened individually at native resolution in the session; reviewed at full frame.
+- Method: opened individually at native resolution in the session; reviewed at full frame, then on the 3x full-frame sheet.
 - Generation: Codex native ImageGen, one attempt.
 - Before: `artifacts/d058/s004/landscape/candidate-v003.png`
 
-## Findings
+## Observations
 
-S4 repaint: flames surround the group; four gopas and multiple cows turn toward Krishna. Krishna shows one head, two arms and two legs; gopas each appear one head, two arms and two legs. Overlapping hands prevent reliable finger counts; toe details need close inspection.
+Krishna and 4 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The gopa holding the calf shows one hand. Krishna shows 2 feet and the front kneeling gopa shows 2, partly overlapped; the other gopas' feet are hidden. Joined fingers and overlapped toes are uncertain.
 
-No lettering, signature, logo or border is visible. The requested scene change is present. Fine hand and toe details are not fully verifiable at this viewing scale; outcome remains uncertain.
+No lettering, signature, logo or border is visible. The requested scene change is present.
+
+## 3x sheet recheck (2026-12-24)
+
+- Rechecked by: Claude Opus 5.6 (no-mistakes review fix).
+- Sheet: `/home/gehariharan/firstmate-nara/data/nara-fix-g/sheets/d058-s004-hands.jpg`. It enlarges the full frame 3x; it does not contain separate crops for each limb.
+- Sheet summary: 5 humans (Krishna + 4 gopas); 10 hands, joined or overlapping digits unclear; 10 feet, visible toe details unclear.
+- Counts above are what can be seen on the sheet. Unclear or hidden details stay uncertain.
+
+## For the owner
+
+- `d058-s004-v004-plan-conflict-fire`: Bound plan asks for fire beyond a clear safe gap. Flames surround the group and no clear safe gap is apparent; a stream of fire also tapers to a point at the back of Krishna's neck. The picture note asked for a redraw following the reference photo, and the commentary describes fire blazing in all directions.
+- `d058-s004-v004-skin-tone`: Point samples of gopa skin read R-B 172, 167 and 146, above the bound amendment limit of about 140.

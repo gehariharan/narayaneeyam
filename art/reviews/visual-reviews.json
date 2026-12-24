@@ -93997,7 +93997,7 @@
       "evidence": [
         {
           "path": "art/reviews/d066-s004-landscape-v001-review-v001.md",
-          "sha256": "551ab327773f27b4cbee2807cb559f7e1e9ee6848db8cf0d1569f51f955f8dda"
+          "sha256": "6a37bd07a6b5012bb0da40bf0e2cbda6e555fc2c4145505c9610f7dab0e1e369"
         },
         {
           "path": "art/reviews/d066-s004-landscape-v001-review-v002.md",
@@ -94204,7 +94204,7 @@
       "evidence": [
         {
           "path": "art/reviews/d066-s007-landscape-v001-review-v001.md",
-          "sha256": "a789b53911decb802aff3e6daf84d336448f7b2528cf95dd52e58159f7ffec57"
+          "sha256": "6bc53af2126d74fbb852140c19badfb75b5c7d1b4185c06e340a5982a9d64b8a"
         },
         {
           "path": "art/reviews/d066-s007-landscape-v001-review-v002.md",
@@ -139766,18 +139766,30 @@
         {
           "path": "art/plans/d058.json",
           "sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d058-s003-landscape-v005-review-v001.md",
-          "sha256": "b811a29a2eba24e668c63b35a917583f7a32c899291d4b67fd37795f620d3644"
+          "sha256": "83e3df87923f4f78134e9a33a844258c1aede91a0419f6940c42b31dbfce1075"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "S3 repaint: forest fire dominates, dry ochre reeds replace lush green, three gopas look grave/alert and cows are distressed. Krishna and each gopa show one head, two arms and two legs. Visible feet appear five-toed; small fingers need a closer count."
+          "observations": "Krishna and 3 gopas: 4 heads, 8 hands and 8 feet are visible. Curled gopa fingers and rear-foot toes cannot be fully counted."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -139796,8 +139808,8 @@
           "observations": "No lettering, signature, logo, watermark or outer border visible."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Matte mural style and Krishna palette remain consistent with D058; flames/reeds answer the note."
+          "status": "needs-human-review",
+          "observations": "Bound plan asks for small separated fire fronts at the outer forest edges. The picture shows a broad continuous fire front across the frame, with flames among the reeds near the cows. The picture note asked for more fire, and the commentary describes a huge fire surrounding everyone. Point samples of gopa skin read R-B 156, 127, 161 and 163; three of four exceed the bound amendment limit of about 140."
         }
       },
       "findings": [
@@ -139806,8 +139818,24 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Small hand and toe detail cannot be fully counted from current viewing scale.",
-          "repair": "Enlarge hands and feet for independent check before any selection."
+          "observed": "Krishna and 3 gopas: 4 heads, 8 hands and 8 feet are visible. Curled gopa fingers and rear-foot toes cannot be fully counted.",
+          "repair": "Independent check of the details marked uncertain before any selection."
+        },
+        {
+          "id": "d058-s003-v005-plan-conflict-fire",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Bound plan asks for small separated fire fronts at the outer forest edges. The picture shows a broad continuous fire front across the frame, with flames among the reeds near the cows. The picture note asked for more fire, and the commentary describes a huge fire surrounding everyone.",
+          "repair": "Owner decision required: accept this departure or commission a new version. The record does not settle the question."
+        },
+        {
+          "id": "d058-s003-v005-skin-tone",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Point samples of gopa skin read R-B 156, 127, 161 and 163; three of four exceed the bound amendment limit of about 140.",
+          "repair": "Take a full skin-only patch measurement and obtain an owner decision; the bound series amendment asks for a redraw above about 140."
         }
       ]
     },
@@ -139831,18 +139859,30 @@
         {
           "path": "art/plans/d058.json",
           "sha256": "f92fecbca169993df1f44132f90ce902ef25743ce7a6296d6cc2bda4994bcb64"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d058-s004-landscape-v004-review-v001.md",
-          "sha256": "d720aa8b85adfa12687118353aef29b288d0e203194bd4ddf0dbe3e56f4850ae"
+          "sha256": "15d14ff9e6705abc8cb7010af751be699d24998a91dc4aa45aa7706f3ddad727"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "S4 repaint: flames surround the group; four gopas and multiple cows turn toward Krishna. Krishna shows one head, two arms and two legs; gopas each appear one head, two arms and two legs. Overlapping hands prevent reliable finger counts; toe details need close inspection."
+          "observations": "Krishna and 4 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The gopa holding the calf shows one hand. Krishna shows 2 feet and the front kneeling gopa shows 2, partly overlapped; the other gopas' feet are hidden. Joined fingers and overlapped toes are uncertain."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -139861,8 +139901,8 @@
           "observations": "No lettering, signature, logo, watermark or outer border visible."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Matte mural style and Krishna palette remain consistent with D058; flames/reeds answer the note."
+          "status": "needs-human-review",
+          "observations": "Bound plan asks for fire beyond a clear safe gap. Flames surround the group and no clear safe gap is apparent; a stream of fire also tapers to a point at the back of Krishna's neck. The picture note asked for a redraw following the reference photo, and the commentary describes fire blazing in all directions. Point samples of gopa skin read R-B 172, 167 and 146, above the bound amendment limit of about 140."
         }
       },
       "findings": [
@@ -139871,8 +139911,24 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Small hand and toe detail cannot be fully counted from current viewing scale.",
-          "repair": "Enlarge hands and feet for independent check before any selection."
+          "observed": "Krishna and 4 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The gopa holding the calf shows one hand. Krishna shows 2 feet and the front kneeling gopa shows 2, partly overlapped; the other gopas' feet are hidden. Joined fingers and overlapped toes are uncertain.",
+          "repair": "Independent check of the details marked uncertain before any selection."
+        },
+        {
+          "id": "d058-s004-v004-plan-conflict-fire",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Bound plan asks for fire beyond a clear safe gap. Flames surround the group and no clear safe gap is apparent; a stream of fire also tapers to a point at the back of Krishna's neck. The picture note asked for a redraw following the reference photo, and the commentary describes fire blazing in all directions.",
+          "repair": "Owner decision required: accept this departure or commission a new version. The record does not settle the question."
+        },
+        {
+          "id": "d058-s004-v004-skin-tone",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Point samples of gopa skin read R-B 172, 167 and 146, above the bound amendment limit of about 140.",
+          "repair": "Take a full skin-only patch measurement and obtain an owner decision; the bound series amendment asks for a redraw above about 140."
         }
       ]
     },
@@ -139896,18 +139952,26 @@
         {
           "path": "art/plans/d066.json",
           "sha256": "5d1cd0ab6b0bb85e8744ae2ee5cb958282ed81e90257a6171b65daf9fa73a922"
+        },
+        {
+          "path": "art/bible/characters/d066-krishna-youth/character.json",
+          "sha256": "5f3de6ff35412a51394d591887b03418e391bfe309845bb550ccd553ce831234"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d066-s004-landscape-v002-review-v001.md",
-          "sha256": "b926f7ff21aec18581894f882e48aae6d1041f0f4928ec08177ddb6392a31c31"
+          "sha256": "ea7b83c4614dfaec808c9ee304bddafb711c274c9292a9cf271cd82705153810"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "scene: 1 Krishna plus 4 Gopikas, each apparently one head, two arms and two legs; small digits and some folded feet unclear. Moonlit river scene is clear and distinct."
+          "observations": "Krishna and 4 Gopikas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. 5 feet are visible: Krishna 1, cream-dressed Gopika 2, red-dressed Gopika 2. The other feet and several folded hands are hidden or overlapped."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -139926,8 +139990,8 @@
           "observations": "No readable text, signature, logo, watermark or border visible."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Scene answers the stanza note and keeps the chapter mural palette; composition is visually distinct."
+          "status": "needs-human-review",
+          "observations": "Moonlit Yamuna companionship matches the plan. Point samples of Gopika skin read R-B about 199 to 206. The D066 plan does not bind the numeric amendment, but the Gopika contract asks for warm brown and the skin reads light orange."
         }
       },
       "findings": [
@@ -139936,8 +140000,16 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "scene: 1 Krishna plus 4 Gopikas, each apparently one head, two arms and two legs; small digits and some folded feet unclear. Moonlit river scene is clear and distinct.",
-          "repair": "Independent enlarged visual check of small anatomy and all counts before selection."
+          "observed": "Krishna and 4 Gopikas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. 5 feet are visible: Krishna 1, cream-dressed Gopika 2, red-dressed Gopika 2. The other feet and several folded hands are hidden or overlapped.",
+          "repair": "Independent check of the details marked uncertain before any selection."
+        },
+        {
+          "id": "d066-s004-v002-skin-tone",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Point samples of Gopika skin read R-B about 199 to 206. The D066 plan does not bind the numeric amendment, but the Gopika contract asks for warm brown and the skin reads light orange.",
+          "repair": "Owner decision on whether the Gopika skin tone is acceptable for D066."
         }
       ]
     },
@@ -139961,18 +140033,26 @@
         {
           "path": "art/plans/d066.json",
           "sha256": "5d1cd0ab6b0bb85e8744ae2ee5cb958282ed81e90257a6171b65daf9fa73a922"
+        },
+        {
+          "path": "art/bible/characters/d066-krishna-youth/character.json",
+          "sha256": "5f3de6ff35412a51394d591887b03418e391bfe309845bb550ccd553ce831234"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d066-s007-landscape-v002-review-v001.md",
-          "sha256": "c6167c8474237da12f4751d05f8aebae40f484412ab3d35e7b0e320ac3257d7d"
+          "sha256": "77c66802494ff7eb7a5df29753957f608f90716d1527c4e68cd723e89d9ec28d"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "scene: 1 Krishna plus 4 Gopikas, each one head; Krishna has 2 arms and 2 legs. The dance arrangement is distinct and nighttime is clear. Several small hand digits are hard to separate."
+          "observations": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. Several fingers in the dance poses and some toes cannot be separated."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -139991,8 +140071,8 @@
           "observations": "No readable text, signature, logo, watermark or border visible."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Scene answers the stanza note and keeps the chapter mural palette; composition is visually distinct."
+          "status": "needs-human-review",
+          "observations": "Bound plan asks for a serene gathering with one neatly folded opaque cloth as the symbol of the fulfilled promise. The picture stages a moonlit rasa dance instead, and no folded cloth is visible. The owner directed a moonlit night, and the commentary says the promise made on the clothes-taking day is fulfilled in bliss. Point samples of Gopika skin read R-B about 195 to 203. The D066 plan does not bind the numeric amendment, but the Gopika contract asks for warm brown and the skin reads light orange."
         }
       },
       "findings": [
@@ -140001,8 +140081,24 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "scene: 1 Krishna plus 4 Gopikas, each one head; Krishna has 2 arms and 2 legs. The dance arrangement is distinct and nighttime is clear. Several small hand digits are hard to separate.",
-          "repair": "Independent enlarged visual check of small anatomy and all counts before selection."
+          "observed": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. Several fingers in the dance poses and some toes cannot be separated.",
+          "repair": "Independent check of the details marked uncertain before any selection."
+        },
+        {
+          "id": "d066-s007-v002-plan-conflict-rasa",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Bound plan asks for a serene gathering with one neatly folded opaque cloth as the symbol of the fulfilled promise. The picture stages a moonlit rasa dance instead, and no folded cloth is visible. The owner directed a moonlit night, and the commentary says the promise made on the clothes-taking day is fulfilled in bliss.",
+          "repair": "Owner decision required: accept this departure or commission a new version. The record does not settle the question."
+        },
+        {
+          "id": "d066-s007-v002-skin-tone",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Point samples of Gopika skin read R-B about 195 to 203. The D066 plan does not bind the numeric amendment, but the Gopika contract asks for warm brown and the skin reads light orange.",
+          "repair": "Owner decision on whether the Gopika skin tone is acceptable for D066."
         }
       ]
     },
@@ -140026,18 +140122,26 @@
         {
           "path": "art/plans/d066.json",
           "sha256": "5d1cd0ab6b0bb85e8744ae2ee5cb958282ed81e90257a6171b65daf9fa73a922"
+        },
+        {
+          "path": "art/bible/characters/d066-bhattathiri/character.json",
+          "sha256": "60b4d4f4302e60f5f16c65c05dcb97c2b7a8158777a16dd4110f96ac22485025"
+        },
+        {
+          "path": "art/bible/characters/d066-krishna-youth/character.json",
+          "sha256": "5f3de6ff35412a51394d591887b03418e391bfe309845bb550ccd553ce831234"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d066-s010-landscape-v005-review-v001.md",
-          "sha256": "fd5a72ff08fe01a2ea6570fbfc134112be563602e4184deffce0c9ce38989128"
+          "sha256": "8730d51596080c3ec0a105e5a30dc5dce012b2d2b707da88a8681d26d247ed78"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "scene: 1 Krishna and 1 devotee, each one head and two arms; Krishna has two legs and visible edited foot has five toes. Edited resting hand shows thumb plus four fingers; devotee joined hands overlap."
+          "observations": "Krishna and Bhattathiri: 2 heads and 4 hands. The sheet total of 4 feet is the expected number; 2 feet are visible, one per figure. Krishna's edited foot shows five toes and his resting hand shows a thumb plus four fingers. Bhattathiri's joined fingers and most of his toes are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140066,8 +140170,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "scene: 1 Krishna and 1 devotee, each one head and two arms; Krishna has two legs and visible edited foot has five toes. Edited resting hand shows thumb plus four fingers; devotee joined hands overlap.",
-          "repair": "Independent enlarged visual check of small anatomy and all counts before selection."
+          "observed": "Krishna and Bhattathiri: 2 heads and 4 hands. The sheet total of 4 feet is the expected number; 2 feet are visible, one per figure. Krishna's edited foot shows five toes and his resting hand shows a thumb plus four fingers. Bhattathiri's joined fingers and most of his toes are uncertain.",
+          "repair": "Independent check of the details marked uncertain before any selection."
         }
       ]
     },
@@ -140082,7 +140186,7 @@
       "inspected_at": "2026-12-24T20:45:26Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
-      "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
+      "anatomy_basis": "Krishna is a youthful two-armed, two-legged deity. Kaliya's Naga wives have two arms and serpent coils instead of legs. Kaliya is one serpent with several hoods.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -140091,18 +140195,42 @@
         {
           "path": "art/plans/d056.json",
           "sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d056-kaliya/character.json",
+          "sha256": "39c53d882b334b1bfb76b600b8958fe05e374387dde49fdf83d3fb6abc15c7b2"
+        },
+        {
+          "path": "art/bible/characters/d056-naga-wives/character.json",
+          "sha256": "ec09c81912b6d0914d8d702c49578d89dec2d132a8f1e218400d2fd2360d0666"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d056-s003-landscape-v013-review-v001.md",
-          "sha256": "18f20b33ef829c95581660bba01a8a7aae0d5559b1b5696ddd477744b91a8d19"
+          "sha256": "14e30310ad73690747397d9a1dfd3e4752b05926c39e6780c1a54c047e19612b"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "scene: Krishna plus 3 Gopikas and serpent hood group. Krishna has one head, two arms, two legs; corrected hands appear thumb plus four fingers and feet five toes. Serpent hood count and individual fingers are difficult to resolve."
+          "observations": "Krishna and Kaliya's 3 Naga wives, who rise from the water with serpent coils: 4 main heads and 8 hands. The sheet total of 8 feet is wrong for this cast: only Krishna's 2 feet are visible, and the wives have serpent coils, not legs. Krishna's edited hands appear to show five digits each and his feet five toes each. 7 lowered serpent heads can be seen. The wives' joined fingers and the tiny distant figures on the bank are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140122,17 +140250,17 @@
         },
         "scene_style_continuity": {
           "status": "pass",
-          "observations": "Scene answers the stanza note and keeps the chapter mural palette; composition is visually distinct."
+          "observations": "Checked against the plan cast: Krishna stands on Kaliya's lowered hoods while 3 Naga wives surrender with joined hands. The strong red-ochre river is unchanged from the source picture."
         }
       },
       "findings": [
         {
-          "id": "d056-s003-v012-review-uncertain",
+          "id": "d056-s003-v013-review-uncertain",
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "scene: Krishna plus 3 Gopikas and serpent hood group. Krishna has one head, two arms, two legs; corrected hands appear thumb plus four fingers and feet five toes. Serpent hood count and individual fingers are difficult to resolve.",
-          "repair": "Independent enlarged visual check of small anatomy and all counts before selection."
+          "observed": "Krishna and Kaliya's 3 Naga wives, who rise from the water with serpent coils: 4 main heads and 8 hands. The sheet total of 8 feet is wrong for this cast: only Krishna's 2 feet are visible, and the wives have serpent coils, not legs. Krishna's edited hands appear to show five digits each and his feet five toes each. 7 lowered serpent heads can be seen. The wives' joined fingers and the tiny distant figures on the bank are uncertain.",
+          "repair": "Independent check of the details marked uncertain before any selection."
         }
       ]
     },
@@ -140156,18 +140284,42 @@
         {
           "path": "art/plans/d056.json",
           "sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d056-kaliya/character.json",
+          "sha256": "39c53d882b334b1bfb76b600b8958fe05e374387dde49fdf83d3fb6abc15c7b2"
+        },
+        {
+          "path": "art/bible/characters/d056-naga-wives/character.json",
+          "sha256": "ec09c81912b6d0914d8d702c49578d89dec2d132a8f1e218400d2fd2360d0666"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d056-s008-landscape-v004-review-v001.md",
-          "sha256": "c3df56f550d5cb4bde0405947c27d5fd0cdae4923d0f3544f006adb1aecf59f9"
+          "sha256": "1b687b6d809f9f78f53c2b68d4f219d337669248c477423bf0c2c2600bb9544d"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "scene: Krishna and 3 sleeping gopas; each visible person has one head and two arms. Edited gopa hand is attached and appears to show four fingers plus thumb; feet are partly covered."
+          "observations": "Krishna and 3 sleeping gopas: 4 heads. The sheet total of 8 hands and 8 feet is the expected number, not a visible count. 5 hands are visible: Krishna 2 and each gopa 1. Feet are visible for Krishna (2, one partly covered) and two gopas (1 each). The edited sleeping gopa hand is attached, but its digits are not fully separated."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140196,8 +140348,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "scene: Krishna and 3 sleeping gopas; each visible person has one head and two arms. Edited gopa hand is attached and appears to show four fingers plus thumb; feet are partly covered.",
-          "repair": "Independent enlarged visual check of small anatomy and all counts before selection."
+          "observed": "Krishna and 3 sleeping gopas: 4 heads. The sheet total of 8 hands and 8 feet is the expected number, not a visible count. 5 hands are visible: Krishna 2 and each gopa 1. Feet are visible for Krishna (2, one partly covered) and two gopas (1 each). The edited sleeping gopa hand is attached, but its digits are not fully separated.",
+          "repair": "Independent check of the details marked uncertain before any selection."
         }
       ]
     },
@@ -140221,18 +140373,42 @@
         {
           "path": "art/plans/d056.json",
           "sha256": "a9019066aea9a7a81836772079b0b1c2d040be377485a24e350d88d40fc2c53b"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d056-kaliya/character.json",
+          "sha256": "39c53d882b334b1bfb76b600b8958fe05e374387dde49fdf83d3fb6abc15c7b2"
+        },
+        {
+          "path": "art/bible/characters/d056-naga-wives/character.json",
+          "sha256": "ec09c81912b6d0914d8d702c49578d89dec2d132a8f1e218400d2fd2360d0666"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d056-s010-landscape-v003-review-v001.md",
-          "sha256": "d591a3b732a945e9b7130b07fa924125b71d702eb6e7d4b3a28da493193497bd"
+          "sha256": "e59f8d7d5c7622d39432123f2389253a1ed1f75f61757d03dfe8c3b27d92d8bb"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "scene: Krishna, Agni and 3 gopas, each one head, two arms and two legs visible. Agni is clearly beside Krishna. Some joined hands overlap and individual fingers are uncertain."
+          "observations": "Krishna, Agni and 3 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The turbaned gopa shows only part of one hand and no feet. Krishna and Agni each show 2 feet; the two front gopas' crossed feet are partly covered. Joined fingers and small toes are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140251,8 +140427,8 @@
           "observations": "No readable text, signature, logo, watermark or border visible."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Scene answers the stanza note and keeps the chapter mural palette; composition is visually distinct."
+          "status": "needs-human-review",
+          "observations": "The owner's picture note asked for Krishna and Agni together. The bound plan's S010 cast is only Krishna and the gopas, and it asks for a small painted ochre flame remnant without glow. The picture adds Agni and a yellow glow around Krishna, and no ochre flame remnant is apparent on the ground. A point sample of Agni's skin reads R-B 202, light orange rather than the warm brown in the celestial witness contract. Gopa samples read 131 to 137, within the bound limit."
         }
       },
       "findings": [
@@ -140261,8 +140437,32 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "scene: Krishna, Agni and 3 gopas, each one head, two arms and two legs visible. Agni is clearly beside Krishna. Some joined hands overlap and individual fingers are uncertain.",
-          "repair": "Independent enlarged visual check of small anatomy and all counts before selection."
+          "observed": "Krishna, Agni and 3 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The turbaned gopa shows only part of one hand and no feet. Krishna and Agni each show 2 feet; the two front gopas' crossed feet are partly covered. Joined fingers and small toes are uncertain.",
+          "repair": "Independent check of the details marked uncertain before any selection."
+        },
+        {
+          "id": "d056-s010-v003-plan-conflict-agni",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The owner's picture note asked for Krishna and Agni together. The bound plan's S010 cast is only Krishna and the gopas, and it asks for a small painted ochre flame remnant without glow. The picture adds Agni and a yellow glow around Krishna, and no ochre flame remnant is apparent on the ground.",
+          "repair": "Owner decision required: accept this departure or commission a new version. The record does not settle the question."
+        },
+        {
+          "id": "d056-s010-v003-skin-tone",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "A point sample of Agni's skin reads R-B 202, light orange rather than the warm brown in the celestial witness contract. Gopa samples read 131 to 137, within the bound limit.",
+          "repair": "Owner decision on whether Agni's skin tone is acceptable."
+        },
+        {
+          "id": "d056-s010-v003-size-mismatch",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Observed size is 1672x941; the replaced original v002 is 1671x941, one pixel narrower.",
+          "repair": "Owner decision required: accept the one-pixel width difference or commission a version at the original size."
         }
       ]
     },
@@ -140277,7 +140477,7 @@
       "inspected_at": "2026-12-24T20:45:26Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
-      "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
+      "anatomy_basis": "Each Krishna form and each Gopika should have two arms and two legs. The commentary describes many Krishna forms; the plan requires one, so the number of forms awaits an owner decision.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -140286,48 +140486,104 @@
         {
           "path": "art/plans/d069.json",
           "sha256": "9c30e63fb34d2ed95235b7a0198399ee4f93e12e88f78538e2cf37b283d26d45"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/apsaras/character.json",
+          "sha256": "7cb70047c6f0788f396556702e428409ca82ff6bd51eb289d423fc9eabf1a6cc"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d069-s002-landscape-v006-review-v001.md",
-          "sha256": "7bb0331a450d2d0516b49ba1d86cb1359ff39c9c9c29f02492a3848b1c9425e8"
+          "sha256": "268ee9c59900ed8b67bfdd3c83699b575843e0a6f1ec712ee433e3cbc69faa0d"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "scene: 8 Krishna forms and 8 Gopikas are visible around the ring, each appears one head and two arms; leg and finger counts are small and uncertain. Multiple Krishna forms match the verse."
+          "observations": "8 Krishna forms and 8 Gopikas: 16 heads and 32 hands. The sheet gives 32 feet, but some rear Gopika feet are small or partly covered. Many fingers and toes cannot be counted individually."
         },
         "attachment_proportions": {
           "status": "uncertain",
           "observations": "Main visible limbs attach at shoulders/hips; small overlapping joints prevent complete confirmation."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Primary faces are distinct and legible; no duplicated face apparent."
+          "status": "uncertain",
+          "observations": "Main faces are legible. The 8 Krishna forms repeat one face and pose, and the Gopikas also look closely alike, so distinct Gopika faces are not confirmed."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "No clear fused body seen; small and overlapping figures limit complete separation count."
+          "status": "needs-human-review",
+          "observations": "8 repeated Krishna forms are present and conflict with the plan. The Gopikas repeat closely similar poses. No clear fused body is seen."
         },
         "text_artifacts": {
           "status": "pass",
           "observations": "No readable text, signature, logo, watermark or border visible."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Scene answers the stanza note and keeps the chapter mural palette; composition is visually distinct."
+          "status": "needs-human-review",
+          "observations": "The stanza commentary says Krishna took many forms, standing between two Gopikas with one Gopika between two of his forms. The picture follows it with 8 Krishna forms. The bound plan and Krishna character contract instead require one physical Krishna and no duplicates. Point samples of Gopika skin read R-B 181 and 185, above the bound amendment limit of about 140."
         }
       },
       "findings": [
         {
-          "id": "d069-s002-v005-review-uncertain",
+          "id": "d069-s002-v006-review-uncertain",
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "scene: 8 Krishna forms and 8 Gopikas are visible around the ring, each appears one head and two arms; leg and finger counts are small and uncertain. Multiple Krishna forms match the verse.",
-          "repair": "Independent enlarged visual check of small anatomy and all counts before selection."
+          "observed": "8 Krishna forms and 8 Gopikas: 16 heads and 32 hands. The sheet gives 32 feet, but some rear Gopika feet are small or partly covered. Many fingers and toes cannot be counted individually.",
+          "repair": "Independent check of the details marked uncertain before any selection."
+        },
+        {
+          "id": "d069-s002-v006-plan-conflict-krishna-forms",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The stanza commentary says Krishna took many forms, standing between two Gopikas with one Gopika between two of his forms. The picture follows it with 8 Krishna forms. The bound plan and Krishna character contract instead require one physical Krishna and no duplicates.",
+          "repair": "Owner decision required: accept this departure or commission a new version. The record does not settle the question."
+        },
+        {
+          "id": "d069-s002-v006-skin-tone",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Point samples of Gopika skin read R-B 181 and 185, above the bound amendment limit of about 140.",
+          "repair": "Take a full skin-only patch measurement and obtain an owner decision; the bound series amendment asks for a redraw above about 140."
+        },
+        {
+          "id": "d069-s002-v006-size-mismatch",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Observed size is 1672x941; the replaced original v004 is 1671x941, one pixel narrower.",
+          "repair": "Owner decision required: accept the one-pixel width difference or commission a version at the original size."
         }
       ]
     },
@@ -140351,18 +140607,50 @@
         {
           "path": "art/plans/d069.json",
           "sha256": "9c30e63fb34d2ed95235b7a0198399ee4f93e12e88f78538e2cf37b283d26d45"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/apsaras/character.json",
+          "sha256": "7cb70047c6f0788f396556702e428409ca82ff6bd51eb289d423fc9eabf1a6cc"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d069-s004-landscape-v007-review-v001.md",
-          "sha256": "c4bc885753d704d6f9a56f06e14eae65c6d74dac0bb9a73743a0a2b6070eb702"
+          "sha256": "41322daf22c4c53968c00052c480beda2b187c49f67aa2b74d93582239c162b2"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "scene: one Krishna and 3 Gopikas, each one head and two arms; corrected flute hand appears attached with thumb plus four fingers. Other small hands are unclear."
+          "observations": "Krishna and 3 Gopikas: 4 heads, 8 hands and 8 feet are visible. The edited flute hand appears attached with a thumb plus four fingers. Small fingers and toes on other figures are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140391,8 +140679,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "scene: one Krishna and 3 Gopikas, each one head and two arms; corrected flute hand appears attached with thumb plus four fingers. Other small hands are unclear.",
-          "repair": "Independent enlarged visual check of small anatomy and all counts before selection."
+          "observed": "Krishna and 3 Gopikas: 4 heads, 8 hands and 8 feet are visible. The edited flute hand appears attached with a thumb plus four fingers. Small fingers and toes on other figures are uncertain.",
+          "repair": "Independent check of the details marked uncertain before any selection."
         }
       ]
     },
@@ -140416,18 +140704,50 @@
         {
           "path": "art/plans/d069.json",
           "sha256": "9c30e63fb34d2ed95235b7a0198399ee4f93e12e88f78538e2cf37b283d26d45"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/apsaras/character.json",
+          "sha256": "7cb70047c6f0788f396556702e428409ca82ff6bd51eb289d423fc9eabf1a6cc"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d069-s007-landscape-v005-review-v001.md",
-          "sha256": "0d50212253247578fca374727f1bae45d4363f09de817e8b7c498e893b9feb0f"
+          "sha256": "76987183a1a975e458040f9c2e5e700e7b91a041ef08b8fd5481de9a8f71a696"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "scene: one Krishna and 4 Gopikas, each one head and two arms; edited shoulder hand appears to have thumb plus four fingers and remains attached. Other details are small."
+          "observations": "Krishna and 4 Gopikas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. 7 hands are visible: Krishna 1, the Gopika beside him 1, the left Gopika 1 and the two right Gopikas 2 each. No feet are in frame. The edited shoulder hand appears to show five digits and is attached; other digits are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140452,12 +140772,12 @@
       },
       "findings": [
         {
-          "id": "d069-s007-v003-review-uncertain",
+          "id": "d069-s007-v005-review-uncertain",
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "scene: one Krishna and 4 Gopikas, each one head and two arms; edited shoulder hand appears to have thumb plus four fingers and remains attached. Other details are small.",
-          "repair": "Independent enlarged visual check of small anatomy and all counts before selection."
+          "observed": "Krishna and 4 Gopikas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. 7 hands are visible: Krishna 1, the Gopika beside him 1, the left Gopika 1 and the two right Gopikas 2 each. No feet are in frame. The edited shoulder hand appears to show five digits and is attached; other digits are uncertain.",
+          "repair": "Independent check of the details marked uncertain before any selection."
         }
       ]
     },
@@ -140481,18 +140801,50 @@
         {
           "path": "art/plans/d069.json",
           "sha256": "9c30e63fb34d2ed95235b7a0198399ee4f93e12e88f78538e2cf37b283d26d45"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/bible/characters/apsaras/character.json",
+          "sha256": "7cb70047c6f0788f396556702e428409ca82ff6bd51eb289d423fc9eabf1a6cc"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d069-s009-landscape-v004-review-v001.md",
-          "sha256": "27d9ab71f16fb7d7fedf4ba844f3f627b1e17ec4d9bb9b134ecb30c94440a8b0"
+          "sha256": "678874ba7d881bf2ae3c1ff2cf6d23b28fd66fa50796cfe6ad590273c13b419e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "scene: one Krishna and 4 Gopikas, each one head and two arms; corrected Krishna feet visibly show five toes each. Joined Gopika hands overlap."
+          "observations": "Krishna and 4 Gopikas: 5 heads and 10 hands. The sheet total of 10 feet is the expected number; 3 feet are visible: Krishna 2 and the right Gopika 1. Krishna's edited feet show five toes each. Overlapping joined fingers are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140521,8 +140873,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "scene: one Krishna and 4 Gopikas, each one head and two arms; corrected Krishna feet visibly show five toes each. Joined Gopika hands overlap.",
-          "repair": "Independent enlarged visual check of small anatomy and all counts before selection."
+          "observed": "Krishna and 4 Gopikas: 5 heads and 10 hands. The sheet total of 10 feet is the expected number; 3 feet are visible: Krishna 2 and the right Gopika 1. Krishna's edited feet show five toes each. Overlapping joined fingers are uncertain.",
+          "repair": "Independent check of the details marked uncertain before any selection."
         }
       ]
     }
