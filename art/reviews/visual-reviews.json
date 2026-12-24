@@ -139747,6 +139747,2813 @@
       ]
     },
     {
+      "chapter": 37,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d037/s001/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "06ccd9f812fcee131c3e32924e73cbda0f91cfbf3bd3e3eb3990f8ea3f5ef0e3",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "Per the plan and character contracts, Brahma has four heads (three visible from the front) and four attached arms; Bhudevi and every deva have two attached arms.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d037.json",
+          "sha256": "824e4c8ccdae6209da165f36559d4c61d9187f6a90bd360b971d059719c31052"
+        },
+        {
+          "path": "content/daskams/d037.json",
+          "sha256": "ad3c93f01db5a0e569e4079bb2ddd1ac3254ce8bf15f3aee47e0e0a3a755f86c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/bhudevi/character.json",
+          "sha256": "8fba662e0bf6f7257c4b09e3efd6d75a78fa242728f66fa5e39a73562dad04bf"
+        },
+        {
+          "path": "art/bible/characters/vasudeva/character.json",
+          "sha256": "b48f743c0d11b884adecf7f61e0d33d26f5f58a5b58dbb21197c1469c54d0ec8"
+        },
+        {
+          "path": "art/bible/characters/devaki/character.json",
+          "sha256": "bec219a76ee6e61b859a8232e6951090c35ac83ecca1471d00b40e607c064dd6"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        },
+        {
+          "path": "art/bible/characters/yogamaya/character.json",
+          "sha256": "759bed23397912cc03a765560ac613ef4e7d5dca8c5b2e7c937b06034bd02122"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/d037/scene-contracts.json",
+          "sha256": "fe11ed8228d1b3c9faafb8b29731ecbbdbad2f28f9a0d3ceae3db6fd19d0cb1e"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d037-s001-landscape-v003-fix-review-v001.md",
+          "sha256": "a9145c27d14d26ddf166ae5e6a3ecef3619d8563b2030ad3ea22a428383f84ab"
+        },
+        {
+          "path": "art/reviews/d037-contract-followup-review-v001.md",
+          "sha256": "48cdd9397374b1cb2d6463223e48725de4e45b3a0e6b51ab346b536b9db8c380"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Enlarged crop: Brahma's corrected foot shows five separate toes. Compared with v002, 3,530 pixels changed within x=1312..1384, y=674..732; 490 of them lie outside the earlier approximate box x=1318..1384, y=680..725, so identity outside that box is not claimed. Firstmate reports the owner reviewer accepted the foot. Brahma has four attached arms and Bhudevi two. The far-left deva shows a third hand behind the shoulder, already present in v002."
+        },
+        "attachment_proportions": {
+          "status": "needs-human-review",
+          "observations": "Brahma's corrected foot joins the ankle, and his four arms and Bhudevi's two are attached. The far-left deva's third hand has no valid place under the two-arm contract."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces are present and readable at full frame; fine expression details are limited by scale."
+        },
+        "duplication_fusion": {
+          "status": "needs-human-review",
+          "observations": "One Bhudevi, one Brahma and four separate devas are visible. The far-left deva's third hand is an extra limb already present in v002."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No readable lettering, signature, logo, watermark or outer border observed."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Only 3,530 pixels within x=1312..1384, y=674..732 differ from v002, so the rest of the scene is unchanged. The petal line beside the foot stops at a faint vertical edge."
+        }
+      },
+      "findings": [
+        {
+          "id": "D037-S001-v003-VISUAL",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-human-review",
+          "observed": "Enlarged crop: Brahma's corrected foot shows five separate toes. Compared with v002, 3,530 pixels changed within x=1312..1384, y=674..732; 490 of them lie outside the earlier approximate box x=1318..1384, y=680..725, so identity outside that box is not claimed. Firstmate reports the owner reviewer accepted the foot. The largest toe is now at the viewer's right, and the petal line beside it stops at a faint vertical edge.",
+          "repair": "No foot repair is recorded as required; the owner should see the measured extent and petal edge before final approval."
+        },
+        {
+          "id": "D037-S001-v003-DEVA-THIRD-HAND",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The far-left deva has two joined hands plus a third hand behind the shoulder, against the two-arm deva contract. It is unchanged from v002 and outside the foot edit.",
+          "repair": "v003 stays the accepted version for now. v004 removes the hand but leaves an elbow ghost and a doubled shoulder line open. Another local repair follows as a new version."
+        }
+      ],
+      "tool": "Codex ImageGen"
+    },
+    {
+      "chapter": 37,
+      "sloka": 2,
+      "role": "matte",
+      "file": "artifacts/d037/s002/landscape/candidate-v003.png",
+      "version": "v003",
+      "sha256": "4d637cadfb72a48e44a7de85ec32227ab092be887dd828fbc5ceecc030d26cd3",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "uncertain",
+      "anatomy_basis": "Per the plan and character contracts, Brahma has four heads (three visible from the front) and four attached arms; Bhudevi and every deva have two attached arms.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d037.json",
+          "sha256": "824e4c8ccdae6209da165f36559d4c61d9187f6a90bd360b971d059719c31052"
+        },
+        {
+          "path": "content/daskams/d037.json",
+          "sha256": "ad3c93f01db5a0e569e4079bb2ddd1ac3254ce8bf15f3aee47e0e0a3a755f86c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/bhudevi/character.json",
+          "sha256": "8fba662e0bf6f7257c4b09e3efd6d75a78fa242728f66fa5e39a73562dad04bf"
+        },
+        {
+          "path": "art/bible/characters/vasudeva/character.json",
+          "sha256": "b48f743c0d11b884adecf7f61e0d33d26f5f58a5b58dbb21197c1469c54d0ec8"
+        },
+        {
+          "path": "art/bible/characters/devaki/character.json",
+          "sha256": "bec219a76ee6e61b859a8232e6951090c35ac83ecca1471d00b40e607c064dd6"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        },
+        {
+          "path": "art/bible/characters/yogamaya/character.json",
+          "sha256": "759bed23397912cc03a765560ac613ef4e7d5dca8c5b2e7c937b06034bd02122"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/d037/scene-contracts.json",
+          "sha256": "fe11ed8228d1b3c9faafb8b29731ecbbdbad2f28f9a0d3ceae3db6fd19d0cb1e"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d037-s002-landscape-v003-fix-review-v001.md",
+          "sha256": "dcf3ed250d74391e0e9fb59a74e7a1c3b6688691e7e369af356e186340fecad2"
+        },
+        {
+          "path": "art/reviews/d037-contract-followup-review-v001.md",
+          "sha256": "48cdd9397374b1cb2d6463223e48725de4e45b3a0e6b51ab346b536b9db8c380"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Enlarged crop: Brahma's corrected foot shows five separate toes. Compared with v001, 6,796 pixels changed within x=1042..1148, y=784..859; 1,925 of them lie outside the earlier approximate box x=1052..1138, y=795..850, so identity outside that box is not claimed. Firstmate reports the owner reviewer accepted the foot. Brahma has four attached arms, Bhudevi two, and the three witnesses two hands each in prayer. Small digits of the other figures are not certified."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Brahma's corrected foot joins the ankle and his four arms are attached. The witnesses' lower bodies are hidden by ground and foliage."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces are present and readable at full frame; fine expression details are limited by scale."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "One Bhudevi, one Brahma and three separate witnesses are visible; foliage hides part of the rear witness."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No readable lettering, signature, logo, watermark or outer border observed."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Only 6,796 pixels within x=1042..1148, y=784..859 differ from v001, so the rest of the scene is unchanged. Full style clearance was not assessed."
+        }
+      },
+      "findings": [
+        {
+          "id": "D037-S002-v003-VISUAL",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Enlarged crop: Brahma's corrected foot shows five separate toes. Compared with v001, 6,796 pixels changed within x=1042..1148, y=784..859; 1,925 of them lie outside the earlier approximate box x=1052..1138, y=795..850, so identity outside that box is not claimed. Firstmate reports the owner reviewer accepted the foot. Small digits of the other figures are not certified.",
+          "repair": "No foot repair is recorded as required; the remaining uncertain checks need a full inspection before clearance."
+        }
+      ],
+      "tool": "Codex ImageGen"
+    },
+    {
+      "chapter": 53,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d053/s006/landscape/candidate-v006.png",
+      "version": "v006",
+      "sha256": "da502f4191c4c6ead31066cbf2fa0c82c0ff05ccf9f46a381b5ce9175d041bda",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s006-landscape-v006-fix-review-v001.md",
+          "sha256": "f36fc1b0bb54cae8f0a1fca81e0398df6e6e5c75fdacb8a264180540d7cb8235"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Follow-up count: Six jackals are visible. Both brothers are shown waist-up with two attached arms each; zero human legs and zero human feet are visible. One jackal appears to show five limb ends and others show three."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The brothers' arms are attached. The upper-centre jackal appears to have five limb ends, one of them against the palm fruit."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces are present and readable at full frame; fine expression details are limited by scale."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "Two brothers and six separate jackals are visible; the upper-centre jackal appears to have five limb ends."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No readable lettering, signature, logo, watermark or outer border observed."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Balarama's skin patches measure R-B 191 and 192, above the amended limit of about 140, and both brothers carry heavy ornaments not used in v008. The repaint departs from the flatter chapter style."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S006-v006-VISUAL",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Two brothers and six airborne jackal forms are visible. Several animal limbs are bent or ambiguously attached; hand and toe details are not reliably countable. Faces read alarmed. The repaint changes scene rendering broadly and visibly departs from the flatter chapter style.",
+          "repair": "Make a new version addressing the stated defect, then inspect native resolution and exact pixel locality."
+        },
+        {
+          "id": "D053-S006-v006-BALARAMA-CONTRACT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Balarama reads orange (R-B 191 and 192) and wears a jewelled headband and heavy ornaments, against his character contract and series amendment v001.",
+          "repair": "Do not use v006; v008 is the retained version."
+        }
+      ],
+      "tool": "Codex ImageGen",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
+    },
+    {
+      "chapter": 53,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d053/s007/landscape/candidate-v013.png",
+      "version": "v013",
+      "sha256": "88746303f87e5538c32406dc7bf84938e5fe8310209c142e50c98f8c12d6cf0d",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Apply the stanza plan and character contract; ordinary figures have two arms, Vishnu and Brahma retain four attached arms where specified.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s007-landscape-v013-fix-review-v001.md",
+          "sha256": "02937adda3730f8659cfd71171c70f1e34ab4d12726d91fed6f4053dc9d56cc6"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Krishna and Varuna each have two attached arms. Krishna's open hand shows a thumb and four fingers. Varuna's legs and feet are covered; his small fingers are not certified."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Krishna's and Varuna's arms trace to their shoulders, and both jackals on the ground are whole. Fine joints are not certified."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces are present and readable at full frame; fine expression details are limited by scale."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "One Krishna, one Varuna and two separate jackals are visible."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No readable lettering, signature, logo, watermark or outer border observed."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Full-frame repaint: 1,569,525 of 1,573,352 pixels differ from v012, although the note allowed only a local edit. The composition stays close to the original, but the rest of the picture is not preserved."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S007-v013-VISUAL",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Krishna and Varuna remain the two figures. Varuna has a complete crown, necklaces, both armlets and bangles, but the whole picture was repainted.",
+          "repair": "Make a new version addressing the stated defect, then inspect native resolution and exact pixel locality."
+        },
+        {
+          "id": "D053-S007-v013-FULL-FRAME-REPAINT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Full-frame repaint: 1,569,525 of 1,573,352 pixels differ from v012, although the note allowed only a local edit.",
+          "repair": "Not retained; v015 is the retained version, with its ornament defects open."
+        }
+      ],
+      "tool": "Codex ImageGen",
+      "generation_disclosure": "Recorded Codex ImageGen results for D053 S007: v013 and v015. v014 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
+    },
+    {
+      "chapter": 28,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d028/s003/landscape/v003/candidate-v004.png",
+      "version": "v004",
+      "sha256": "4849f1238e88f8d361b7efabd553dddd81d1cc8a3e97f116d237fc0b58f3bdcf",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Apply the stanza plan and character contract; ordinary figures have two arms, Vishnu and Brahma retain four attached arms where specified.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s003-landscape-v004-fix-review-v001.md",
+          "sha256": "496c643dd482b1bd3205595147d115eaedc8d17b7a684ec19cdee619ba5a2875"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Lakshmi and the two devas each have two attached arms. Lakshmi's raised palm shows a thumb and four fingers. Her feet are hidden by the lotus; the devas' small fingers are not certified."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Lakshmi's two arms trace to her shoulders, and each deva's joined hands meet attached forearms. Her legs are hidden by the lotus."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces are present and readable at full frame; fine expression details are limited by scale."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "One Lakshmi and two separate devas are visible."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No readable lettering, signature, logo, watermark or outer border observed."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Full-frame repaint: 1,570,217 of 1,573,352 pixels differ from v003, although the note allowed only a local edit. The composition stays close to the original, but the rest of the picture is not preserved."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S003-v004-VISUAL",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Lakshmi has a full crown band, earrings, necklaces, both armlets, bangles and waist ornament, but the whole picture was repainted.",
+          "repair": "Make a new version addressing the stated defect, then inspect native resolution and exact pixel locality."
+        },
+        {
+          "id": "D028-S003-v004-FULL-FRAME-REPAINT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Full-frame repaint: 1,570,217 of 1,573,352 pixels differ from v003, although the note allowed only a local edit.",
+          "repair": "Not retained; v006 is the retained version, with its ornament defects open."
+        }
+      ],
+      "tool": "Codex ImageGen",
+      "generation_disclosure": "Recorded Codex ImageGen results for D028 S003: v004 and v006. v005 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
+    },
+    {
+      "chapter": 28,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d028/s007/landscape/v002/candidate-v003.png",
+      "version": "v003",
+      "sha256": "20d2c1446893b243109ffaefd018a7147e29fb1b5beeba0def544cc6e99fdcdc",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z, 2026-12-24T20:29:00Z and 2026-12-24T20:36:00Z",
+      "inspected_at": "2026-12-24T20:36:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Apply the stanza plan and character contract; ordinary figures have two arms, Vishnu and Brahma retain four attached arms where specified.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s007-landscape-v003-fix-review-v001.md",
+          "sha256": "695493fb6a51e23ad2b992d8992d6f0dd22fbf9787364ed62207acd5989f4007"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Vishnu has four attached arms and Lakshmi two. The malformed lower hand at the viewer's left still shows two thumb-like digits plus four fingers, as in v002. The lower hand at the viewer's right shows a thumb plus four fingers, as in v002. Other small digits are not certified."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Vishnu's four arms and Lakshmi's two trace to their shoulders. The malformed lower hand at the viewer's left still shows two thumb-like digits plus four fingers, as in v002. Lakshmi's hands overlap the garland, so their contact points are not certified."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces are present and readable at full frame; fine expression details are limited by scale."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "One Vishnu and one Lakshmi are visible; their bodies are separate."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No readable lettering, signature, logo, watermark or outer border observed."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Full-frame repaint: 1,570,430 of 1,573,352 pixels differ from v002, although the note allowed only a local edit. The composition stays close to the original, but the rest of the picture is not preserved."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S007-v003-VISUAL",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Vishnu has four attached arms and Lakshmi two. The malformed lower hand at the viewer's left still shows two thumb-like digits plus four fingers, as in v002. The lower hand at the viewer's right shows a thumb plus four fingers, as in v002.",
+          "repair": "Make a new version addressing the stated defect, then inspect native resolution and exact pixel locality."
+        },
+        {
+          "id": "D028-S007-v003-FULL-FRAME-REPAINT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Full-frame repaint: 1,570,430 of 1,573,352 pixels differ from v002, although the note allowed only a local edit.",
+          "repair": "Not retained; v007 is the retained version, with both hand defects open."
+        }
+      ],
+      "tool": "Codex ImageGen",
+      "generation_disclosure": "Recorded Codex ImageGen results for D028 S007: v003 and v007. Image files for v005 and v006 exist in the fix output folder but have no review record, and v004 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
+    },
+    {
+      "chapter": 28,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d028/s008/landscape/v002/candidate-v003.png",
+      "version": "v003",
+      "sha256": "35c015d8da87412b92e035ebeeabb98dae00f2b7ebb9e3a84a27ac3ef0e1b846",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Apply the stanza plan and character contract; ordinary figures have two arms, Vishnu and Brahma retain four attached arms where specified.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s008-landscape-v003-fix-review-v001.md",
+          "sha256": "33308b1ca8c23a1d1b730080c91ce8aba7fa1bab3253649f6703e2530bf79806"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Vishnu has four attached arms and Lakshmi two. The earlier review judged the target forearm still short relative to the other arms. The follow-up found a continuous forearm outline with no smudge. Small fingers and toes are not certified."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Vishnu's four arms and Lakshmi's two are attached, and the target forearm outline is continuous. Its length remains in doubt from the earlier review."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces are present and readable at full frame; fine expression details are limited by scale."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "One Vishnu and one Lakshmi are visible, seated side by side as separate bodies."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No readable lettering, signature, logo, watermark or outer border observed."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Full-frame repaint: 1,571,319 of 1,573,352 pixels differ from v002, although the note allowed only a local edit. The composition stays close to the original, but the rest of the picture is not preserved."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S008-v003-VISUAL",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Vishnu has four attached arms and Lakshmi two. The earlier review judged the target forearm still short relative to the other arms. The follow-up found a continuous forearm outline with no smudge.",
+          "repair": "Make a new version addressing the stated defect, then inspect native resolution and exact pixel locality."
+        },
+        {
+          "id": "D028-S008-v003-FULL-FRAME-REPAINT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Full-frame repaint: 1,571,319 of 1,573,352 pixels differ from v002, although the note allowed only a local edit.",
+          "repair": "Not retained; v007 is the retained version, with its smudge open."
+        }
+      ],
+      "tool": "Codex ImageGen",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D028 S008: four. Two are the earlier generations (v003, a full image; v007, a generated donor blended locally); two are crop-repair calls. v020 and v021 cite the same generated crop and v022 cites the second. Firstmate authorized a separate four-try allowance for small crop repairs, of which two were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v004-v006 and v008-v015 have no generation entries in the retained logs, so the true total may be higher; image files for v005 and v006 exist in the fix output folder but have no review record."
+    },
+    {
+      "chapter": 53,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d053/s006/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "8bf3bcda26a21ea3a0bcca9d4d18a5b9fc4e2e69e8ff4a37d5d8da05f6a92d97",
+      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s006-landscape-v008-fix-review-v002.md",
+          "sha256": "f8ea11c12a8c152d0b0bb39cf722c2e03aab643fe5c07c8fba753b9d4fc760ed"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Enlarged count: Six jackals are visible. Both brothers are shown waist-up with two attached arms each; zero human legs and zero human feet are visible. Each brother's raised open hand shows a thumb and four fingers. Several jackals show only two or three legs; paw toes are too small to count."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The brothers' arms are attached at the shoulders. The lower-left and far-right jackals have no attached tail. The detached tail-like mark remains in the sky."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Both brothers' faces are intact and readable. The lower-left jackal has no readable eye or mouth."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "No duplicated human figures. D053 S006 has six distinct jackal bodies; one tail-like fragment appears detached, recorded as a defect."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, caption, signature, logo, watermark or outer border observed at native size."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Jackal count and fearful tumbling answer the note; brothers retain v005 brown/cream and indigo/orange looks, but detached tail-like fragment remains."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S006-v008-LOCAL-REVIEW",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Two brothers and six airborne jackals are visible. Krishna remains deep indigo with orange cloth and feather; Balarama remains warm brown in plain cream drape, with no added jewelry, matching v005 and Krishna cues in accepted D053 S001/S005. Each brother has two arms; zero human legs or feet are visible. Not every jackal shows four legs; one loose tail-like form between the left jackals appears detached, and some overlapping paws are difficult to assign.",
+          "repair": "Keep the candidate unapproved; owner review or a new corrected version is required."
+        },
+        {
+          "id": "D053-S006-v008-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Several jackals show only two or three legs, the lower-left jackal has no readable eye or mouth, and the lower-left and far-right jackals have no attached tail. The plan requires complete quadrupeds.",
+          "repair": "Owner to decide whether to accept or request a new version with complete jackals."
+        },
+        {
+          "id": "D053-S006-v008-DETACHED-TAIL",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "A detached tail-like mark floats between the left jackals. No crop repair (v016-v023) removed it cleanly, so v008 is retained with this defect open.",
+          "repair": "Owner to decide whether to accept the mark or authorize further repair."
+        }
+      ],
+      "tool": "Codex ImageGen",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "retention": "Firstmate keeps v008 as the retained version of D053 S006. The detached tail-like mark and the incomplete jackals stay open."
+    },
+    {
+      "chapter": 53,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d053/s007/landscape/candidate-v015.png",
+      "version": "v015",
+      "sha256": "7994f446e6c855e21a666b3eb150bde439ded15402061bbfa9388c8674fe05de",
+      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z and 2026-12-24T21:04:30Z",
+      "inspected_at": "2026-12-24T21:04:30Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Scene and character contracts; ordinary figures have two attached arms, while Vishnu/Brahma retain their specified four arms.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s007-landscape-v015-fix-review-v002.md",
+          "sha256": "521e0a8d56658101ebae1b3de15124f55f73d25be9e34747bfdbbbcebbb94619"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Krishna and Varuna are the two figures; each has two attached arms, 4 arms and 4 hands total. The added Varuna crown, necklaces, armlet and bangles are visible but incomplete. Ornament crops are localized; outside-mask changed-pixel count is zero. Feet are cropped/occluded; hand digits are small but no missing or extra hand is visible."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Krishna and Varuna each have two attached arms, and both jackals on the ground are whole. Varuna's crown is incomplete at the top: the upper tiers and finial seen in v013 are missing, the dome's upper edge fades into the blue background, and part of the original brown hair shows at the peak. The armlet at the viewer's left has a clipped edge. The arm at the viewer's right has no armlet, only a small stray gold fragment on its inner edge. The lowest pendant fades into the cloth."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "The principal faces are present and readable at native size; no face is obscured by the local edit."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicated or fused figures observed; recurring deity appearances are intentional per the scene."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, caption, signature, logo, watermark or outer border observed at native size."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Framing and palette match v012 outside the 83,469-pixel edit, but the ornament edges are visibly clipped."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S007-v015-LOCAL-REVIEW",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Krishna and Varuna are the two figures; each has two attached arms, 4 arms and 4 hands total. The added Varuna crown, necklaces, armlet and bangles are visible but incomplete. Ornament crops are localized; outside-mask changed-pixel count is zero. Feet are cropped/occluded; hand digits are small but no missing or extra hand is visible.",
+          "repair": "Keep the candidate unapproved; owner review or a new corrected version is required."
+        },
+        {
+          "id": "D053-S007-v015-INCOMPLETE-ORNAMENTS",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Varuna's crown is incomplete at the top: the upper tiers and finial seen in v013 are missing, the dome's upper edge fades into the blue background, and part of the original brown hair shows at the peak. The armlet at the viewer's left has a clipped edge. The arm at the viewer's right has no armlet, only a small stray gold fragment on its inner edge. The lowest pendant fades into the cloth.",
+          "repair": "Owner to review the open defects; the version is retained, not approved, and does not answer the note."
+        }
+      ],
+      "tool": "Codex ImageGen with PIL local soft-mask composition",
+      "retention": "D053 S007 v015 is retained for this PR; Firstmate's reviewer accepted it. The ornament note is not resolved. The missing armlet, clipped armlet, incomplete crown top and faded pendant stay open as needs-human-review findings, not passes. v013 is a full-frame repaint and is not the retained alternative.",
+      "generation_disclosure": "Recorded Codex ImageGen results for D053 S007: v013 and v015. v014 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
+    },
+    {
+      "chapter": 28,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d028/s003/landscape/v003/candidate-v006.png",
+      "version": "v006",
+      "sha256": "6427d932516209ebc68120e200a17ebfd85ddac6976b324c5697a516104f8136",
+      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z and 2026-12-24T21:04:30Z",
+      "inspected_at": "2026-12-24T21:04:30Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Scene and character contracts; ordinary figures have two attached arms, while Vishnu/Brahma retain their specified four arms.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s003-landscape-v006-fix-review-v002.md",
+          "sha256": "52af422ec1349759a04ea6980b0821c7a157b49a4c3ad9e253e0ee6142b4dd1e"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Mahalakshmi and two attendants: 3 heads, 6 arms and 6 hands total. Lakshmi’s layered added crown band, necklaces and waist ornament are visible but incomplete. Feet are hidden by the lotus; attendant digits are small. Soft ornament masks changed 80,662 pixels; zero pixels outside the soft mask differ from original v003."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Lakshmi and the two devas each have two attached arms; her legs are hidden by the lotus. The crown band stops part-way on the viewer's left, a stray earring fragment sits below the earring at the viewer's right, only a fragment of one armlet is present, the bangles are unchanged, and the necklace and waist ornament fade out on the viewer's left."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "The principal faces are present and readable at native size; no face is obscured by the local edit."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicated or fused figures observed; recurring deity appearances are intentional per the scene."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, caption, signature, logo, watermark or outer border observed at native size."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Framing and palette match v003 outside the 80,662-pixel edit, but the ornament edges are visibly clipped."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S003-v006-LOCAL-REVIEW",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Mahalakshmi and two attendants: 3 heads, 6 arms and 6 hands total. Lakshmi’s layered added crown band, necklaces and waist ornament are visible but incomplete. Feet are hidden by the lotus; attendant digits are small. Soft ornament masks changed 80,662 pixels; zero pixels outside the soft mask differ from original v003.",
+          "repair": "Keep the candidate unapproved; owner review or a new corrected version is required."
+        },
+        {
+          "id": "D028-S003-v006-INCOMPLETE-ORNAMENTS",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The crown band stops part-way on the viewer's left, a stray earring fragment sits below the earring at the viewer's right, only a fragment of one armlet is present, the bangles are unchanged, and the necklace and waist ornament fade out on the viewer's left.",
+          "repair": "Owner to review the open defects; the version is retained, not approved, and does not answer the note."
+        }
+      ],
+      "tool": "Codex ImageGen with PIL local soft-mask composition",
+      "retention": "D028 S003 v006 is retained for this PR; Firstmate's reviewer accepted it. The jewelry note is not resolved. The stray earring fragment, partial armlet, unchanged bangles, broken crown band and faded ornament edges stay open as needs-human-review findings, not passes. v004 is a full-frame repaint and is not the retained alternative.",
+      "generation_disclosure": "Recorded Codex ImageGen results for D028 S003: v004 and v006. v005 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
+    },
+    {
+      "chapter": 28,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d028/s007/landscape/v002/candidate-v007.png",
+      "version": "v007",
+      "sha256": "63240d557e312dd21bb0d374c55f2425795453f72262170a5189fcab2b7de778",
+      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z and 2026-12-24T20:36:00Z",
+      "inspected_at": "2026-12-24T20:36:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Scene and character contracts; ordinary figures have two attached arms, while Vishnu/Brahma retain their specified four arms.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s007-landscape-v007-fix-review-v002.md",
+          "sha256": "5ee26d76a49385b4ce98fc52ba5d341ee1a6a8af165817be683f3c53390a174e"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Vishnu has four attached arms and Lakshmi two, six hands in all. The edited lower hand at the viewer's right shows a thumb plus five fingers, six digits in all. In v002 the same hand had a thumb plus four fingers, so the edit added a finger. The lower hand at the viewer's left shows two thumb-like digits plus four fingers. It is unchanged from v002, because all 12,638 changed pixels lie within x=806..942, y=463..587. Both feet of both figures are visible, but toes are not certified."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Vishnu's four arms and Lakshmi's two each trace to a shoulder, but both of Vishnu's lower hands are malformed. The edited lower hand at the viewer's right shows a thumb plus five fingers, six digits in all. In v002 the same hand had a thumb plus four fingers, so the edit added a finger. The lower hand at the viewer's left shows two thumb-like digits plus four fingers. It is unchanged from v002, because all 12,638 changed pixels lie within x=806..942, y=463..587."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "The principal faces are present and readable at native size; no face is obscured by the local edit."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicated or fused figures observed; recurring deity appearances are intentional per the scene."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, caption, signature, logo, watermark or outer border observed at native size."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Framing, palette and scene match v002 outside the 12,638-pixel edit, but the requested hand correction is not achieved."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S007-v007-LOCAL-REVIEW",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The edited lower hand at the viewer's right shows a thumb plus five fingers, six digits in all. In v002 the same hand had a thumb plus four fingers, so the edit added a finger.",
+          "repair": "Keep open for human review. The authorized local repair based on v011 will be recorded and reviewed in a follow-up."
+        },
+        {
+          "id": "D028-S007-v007-LEFT-HAND",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The lower hand at the viewer's left shows two thumb-like digits plus four fingers. It is unchanged from v002, because all 12,638 changed pixels lie within x=806..942, y=463..587.",
+          "repair": "Keep open for human review. The authorized local repair based on v011 will be recorded and reviewed in a follow-up."
+        }
+      ],
+      "tool": "Codex ImageGen with PIL local soft-mask composition",
+      "retention": "D028 S007 v007 is retained for this PR. Both lower Vishnu hand defects stay open as needs-human-review findings: six digits on the edited hand at the viewer's right, and a doubled thumb on the unchanged hand at the viewer's left. Neither hand shows a natural thumb plus four fingers, so the hand note is not resolved. Firstmate has authorized a local repair of both hands; the repair based on v011, with the ghost tip covered, will be recorded in a follow-up and is not part of these records.",
+      "generation_disclosure": "Recorded Codex ImageGen results for D028 S007: v003 and v007. Image files for v005 and v006 exist in the fix output folder but have no review record, and v004 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture."
+    },
+    {
+      "chapter": 28,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d028/s008/landscape/v002/candidate-v007.png",
+      "version": "v007",
+      "sha256": "63d5e51976877f3f21032f17aa7f1fb779bb6cef8a758d6891144c81e5f65d2f",
+      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; Codex worker fm/nara-fix-e, 2026-12-24T20:10:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Scene and character contracts; ordinary figures have two attached arms, while Vishnu/Brahma retain their specified four arms.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s008-landscape-v007-fix-review-v002.md",
+          "sha256": "82298e5b445b5d0b630e28e08e5b153607d98c88648503340f84990595b468f3"
+        },
+        {
+          "path": "art/reviews/d028-s008-landscape-v007-followup-review-v001.md",
+          "sha256": "f6e2b4027cc7be23374ef8bb970f7c5a80036960ca7fce97a36533de1ef03b7e"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Vishnu and Lakshmi: 2 heads, Vishnu 4 attached arms and Lakshmi 2, 6 hands total. Target palm-up forearm is longer and attached; enlarged target hand shows one thumb and four distinct fingers. Feet are partly occluded by lotus; other hand details remain small. Soft hand/forearm mask changed 22,265 pixels; zero pixels outside mask differ from original v002."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Vishnu's four arms and Lakshmi's two are attached, and the target forearm is longer. A blurred dark and grey smudge with a remnant of the old elbow contour remains below Vishnu's lower forearm, near x=570..610, y=510..540, beside Lakshmi's sleeve and dark hair."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "The principal faces are present and readable at native size; no face is obscured by the local edit."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No duplicated or fused figures observed; recurring deity appearances are intentional per the scene."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, caption, signature, logo, watermark or outer border observed at native size."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Framing and palette match v002 outside the 22,265-pixel edit, but the edit is not clean. A blurred dark and grey smudge with a remnant of the old elbow contour remains below Vishnu's lower forearm, near x=570..610, y=510..540, beside Lakshmi's sleeve and dark hair."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S008-v007-LOCAL-REVIEW",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Vishnu and Lakshmi: 2 heads, Vishnu 4 attached arms and Lakshmi 2, 6 hands total. Target palm-up forearm is longer and attached; enlarged target hand shows one thumb and four distinct fingers. Feet are partly occluded by lotus; other hand details remain small. Soft hand/forearm mask changed 22,265 pixels; zero pixels outside mask differ from original v002.",
+          "repair": "Keep the candidate unapproved; owner review or a new corrected version is required."
+        },
+        {
+          "id": "D028-S008-v007-FOREARM-SMUDGE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "A blurred dark and grey smudge with a remnant of the old elbow contour remains below Vishnu's lower forearm, near x=570..610, y=510..540, beside Lakshmi's sleeve and dark hair. No repair (v016-v022) removed it cleanly, so v007 is retained with this defect open.",
+          "repair": "Owner to decide whether to accept the smudge or authorize further repair."
+        }
+      ],
+      "tool": "Codex ImageGen with PIL local soft-mask composition",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D028 S008: four. Two are the earlier generations (v003, a full image; v007, a generated donor blended locally); two are crop-repair calls. v020 and v021 cite the same generated crop and v022 cites the second. Firstmate authorized a separate four-try allowance for small crop repairs, of which two were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v004-v006 and v008-v015 have no generation entries in the retained logs, so the true total may be higher; image files for v005 and v006 exist in the fix output folder but have no review record.",
+      "retention": "Firstmate keeps v007 as the retained version of D028 S008. The forearm smudge stays open."
+    },
+    {
+      "chapter": 53,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d053/s006/landscape/candidate-v016.png",
+      "version": "v016",
+      "sha256": "3c63ffadb5566c17c10a99f272dc083c3aeac7c99e9ca14d99185fb953d08252",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:35:46Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged edited-area crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s006-landscape-v016-fix-review-v001.md",
+          "sha256": "2bb61c75308f738e52afaa3540697d25efba684976d13a9d2bf5cad1696875cd"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Enlarged count: Six jackals are visible. Both brothers are shown waist-up with two attached arms each; zero human legs and zero human feet are visible. Each brother's raised open hand shows a thumb and four fingers. Several jackals show only two or three legs; paw toes are too small to count."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The brothers' arms are attached at the shoulders. The lower-left and far-right jackals have no attached tail. The repair leaves a patch and ghost contour beside the lower-left jackal."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Both brothers' faces are intact and readable. The lower-left jackal has no readable eye or mouth."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "The scene shows exactly two brothers and six separate jackal forms. No fused or duplicated person is visible; small animal contours overlap visually in places but remain separate bodies."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border is visible anywhere in the frame."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The detached tail-like mark is not cleanly removed: an enlarged upper-left sky crop shows a rectangular texture boundary and a dark curved ghost/contour. The scene remains in the same forest palette and composition, but the repair artifact is conspicuous."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S006-v016-SKY-PATCH",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The upper-left sky repair leaves a hard rectangular boundary and a dark curved ghost/contour where the detached tail-like mark was to be removed.",
+          "repair": "Repair the sky texture and remove the entire detached contour, then inspect the result at native size and in an enlarged crop."
+        },
+        {
+          "id": "D053-S006-v016-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Several jackals show only two or three legs, the lower-left jackal has no readable eye or mouth, and the lower-left and far-right jackals have no attached tail. The plan requires complete quadrupeds.",
+          "repair": "Owner to decide whether to accept or request a new version with complete jackals."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "PIL local soft-mask composition from existing candidate material",
+      "outside_mask_difference_pixels": 0,
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
+    },
+    {
+      "chapter": 28,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d028/s008/landscape/v002/candidate-v016.png",
+      "version": "v016",
+      "sha256": "bc9477c3c3936e84fe3e857db3700779bff9fc510dc33f77b741e5be727821ea",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:35:46Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged edited-area crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; their scene-specific poses are checked against the D028 S008 plan and shared character contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s008-landscape-v016-fix-review-v001.md",
+          "sha256": "77858e79272001f2aca3a5196525c3ca7734469d273bbf45bb33570d808e5a61"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Two people are visible: Vishnu has four attached arms and Lakshmi has two, giving six distinct hands. Fingers are individually readable on the raised gesture hands; overlap and scale limit a reliable count on every resting hand. Seated legs and some feet are concealed by the lotus; toes cannot all be counted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The six arms remain attached and proportionate, but the lower forearm/bangle correction introduces a visible straight tonal seam and doubled contour beneath the forearm."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Vishnu and Lakshmi each have one intact, distinct face with visible eyes and no apparent distortion."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Vishnu and one Lakshmi are visible. Their bodies and six arms are distinct; no extra head, arm or fused figure is apparent."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "The foliage, water, garments and corners contain no lettering, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The seated lotus composition and warm mural palette remain consistent. The target repair is not clean: the enlarged forearm crop shows a straight-edged tonal seam and ghosted contour, so the image still needs repair."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S008-v016-FOREARM-SEAM",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A straight tonal boundary and doubled/ghosted contour remain beneath Vishnu’s lower forearm and bangle after the smudge correction.",
+          "repair": "Blend the clean forearm pixels into the surrounding blue with a soft mask that follows plain cloth/ground and does not cross figure outlines; reinspect enlarged."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "PIL local soft-mask composition using original v002 pixels",
+      "outside_mask_difference_pixels": 0,
+      "generation_disclosure": "Recorded Codex ImageGen generations for D028 S008: four. Two are the earlier generations (v003, a full image; v007, a generated donor blended locally); two are crop-repair calls. v020 and v021 cite the same generated crop and v022 cites the second. Firstmate authorized a separate four-try allowance for small crop repairs, of which two were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v004-v006 and v008-v015 have no generation entries in the retained logs, so the true total may be higher; image files for v005 and v006 exist in the fix output folder but have no review record."
+    },
+    {
+      "chapter": 28,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d028/s008/landscape/v002/candidate-v017.png",
+      "version": "v017",
+      "sha256": "26f60eca71e9de8202fa116857c9dcbd2eb909d6a2629b6d72b195852ea9ee11",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged edited-area crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; inspect the planned seated scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s008-landscape-v017-fix-review-v001.md",
+          "sha256": "8b0092374d3d72e1d300c3868a58f8d0bef2fcc3afc1d72ee0b32e15fbbe91d1"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Two people are visible, with six attached arms and six distinct hands. Fingers can be distinguished on the raised hands; all fingers and toes cannot be counted confidently at full-frame scale, and the lotus hides portions of the feet."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "A broad ochre blot and dark transferred contour remain below Vishnu’s forearm; this attempt does not remove the target smudge cleanly."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "One intact face each for Vishnu and Lakshmi; both eyes and facial contours remain readable."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Vishnu and one Lakshmi remain separate; no extra head or limb is introduced."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The mural scene remains otherwise continuous, but the local patch remains visible and fails to answer the smudge note cleanly."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S008-v017-LOCAL-PATCH",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A broad ochre blot and dark transferred contour remain below Vishnu’s forearm; this attempt does not remove the target smudge cleanly.",
+          "repair": "Leave the original source intact; produce a clean local correction with no tonal seam, ghost, outline damage or unrelated change, then inspect at native size and enlarged."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "PIL local pixel-clone composition",
+      "outside_mask_difference_pixels": 1363,
+      "generation_disclosure": "Recorded Codex ImageGen generations for D028 S008: four. Two are the earlier generations (v003, a full image; v007, a generated donor blended locally); two are crop-repair calls. v020 and v021 cite the same generated crop and v022 cites the second. Firstmate authorized a separate four-try allowance for small crop repairs, of which two were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v004-v006 and v008-v015 have no generation entries in the retained logs, so the true total may be higher; image files for v005 and v006 exist in the fix output folder but have no review record."
+    },
+    {
+      "chapter": 28,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d028/s008/landscape/v002/candidate-v018.png",
+      "version": "v018",
+      "sha256": "9d071ad4193395fa6fc694b85a2bad9ec8407eacedd62873428616f548fcc559",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged edited-area crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; inspect the planned seated scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s008-landscape-v018-fix-review-v001.md",
+          "sha256": "fff422711419eab76c2e7348c073b94c4e16e23ab53413607342057f46de1a79"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Two people are visible, with six attached arms and six distinct hands. Fingers can be distinguished on the raised hands; all fingers and toes cannot be counted confidently at full-frame scale, and the lotus hides portions of the feet."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "A rectangular blue skin patch covers part of the forearm and creates a hard edge; the original smudge and nearby outline are not cleanly repaired."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "One intact face each for Vishnu and Lakshmi; both eyes and facial contours remain readable."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Vishnu and one Lakshmi remain separate; no extra head or limb is introduced."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The mural scene remains otherwise continuous, but the local patch remains visible and fails to answer the smudge note cleanly."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S008-v018-LOCAL-PATCH",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A rectangular blue skin patch covers part of the forearm and creates a hard edge; the original smudge and nearby outline are not cleanly repaired.",
+          "repair": "Leave the original source intact; produce a clean local correction with no tonal seam, ghost, outline damage or unrelated change, then inspect at native size and enlarged."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "PIL local pixel-clone composition",
+      "outside_mask_difference_pixels": 424,
+      "generation_disclosure": "Recorded Codex ImageGen generations for D028 S008: four. Two are the earlier generations (v003, a full image; v007, a generated donor blended locally); two are crop-repair calls. v020 and v021 cite the same generated crop and v022 cites the second. Firstmate authorized a separate four-try allowance for small crop repairs, of which two were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v004-v006 and v008-v015 have no generation entries in the retained logs, so the true total may be higher; image files for v005 and v006 exist in the fix output folder but have no review record."
+    },
+    {
+      "chapter": 28,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d028/s008/landscape/v002/candidate-v019.png",
+      "version": "v019",
+      "sha256": "326d0b1645b464c90bb232155c4e2f6e96f73e5fa8f014bc0f00501a8b637c1f",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged edited-area crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; inspect the planned seated scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s008-landscape-v019-fix-review-v001.md",
+          "sha256": "44333d66e4f7506e8804ce493a827794440a7b5dd62e28325555577f9f8904a6"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Two people are visible, with six attached arms and six distinct hands. Fingers can be distinguished on the raised hands; all fingers and toes cannot be counted confidently at full-frame scale, and the lotus hides portions of the feet."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The narrow ground patch introduces a triangular dark shape beneath the forearm while the original dark smudge remains visible."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "One intact face each for Vishnu and Lakshmi; both eyes and facial contours remain readable."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Vishnu and one Lakshmi remain separate; no extra head or limb is introduced."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The mural scene remains otherwise continuous, but the local patch remains visible and fails to answer the smudge note cleanly."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S008-v019-LOCAL-PATCH",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The narrow ground patch introduces a triangular dark shape beneath the forearm while the original dark smudge remains visible.",
+          "repair": "Leave the original source intact; produce a clean local correction with no tonal seam, ghost, outline damage or unrelated change, then inspect at native size and enlarged."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "PIL local pixel-clone composition",
+      "outside_mask_difference_pixels": 435,
+      "generation_disclosure": "Recorded Codex ImageGen generations for D028 S008: four. Two are the earlier generations (v003, a full image; v007, a generated donor blended locally); two are crop-repair calls. v020 and v021 cite the same generated crop and v022 cites the second. Firstmate authorized a separate four-try allowance for small crop repairs, of which two were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v004-v006 and v008-v015 have no generation entries in the retained logs, so the true total may be higher; image files for v005 and v006 exist in the fix output folder but have no review record."
+    },
+    {
+      "chapter": 53,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d053/s006/landscape/candidate-v017.png",
+      "version": "v017",
+      "sha256": "158e87df4f3a8bc92e07c12c40d5a70faeeb72c0b4477812d61a2110d93c1ff1",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged edited-area crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s006-landscape-v017-fix-review-v001.md",
+          "sha256": "d7452bc6b889002d48096ad3f816fbe11327155e15bba29f850103830c8d7c9e"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Enlarged count: Six jackals are visible. Both brothers are shown waist-up with two attached arms each; zero human legs and zero human feet are visible. Each brother's raised open hand shows a thumb and four fingers. Several jackals show only two or three legs; paw toes are too small to count."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The brothers' arms are attached at the shoulders. The lower-left and far-right jackals have no attached tail. The sky patch also cuts into the lower-left jackal's muzzle."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Both brothers' faces are intact and readable. The lower-left jackal has no readable eye or mouth."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Exactly two brothers and six separate jackal figures remain visible; no new fused or duplicated person is introduced."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The sky clone leaves a tiled grid of hard vertical and horizontal boundaries over the old tail trace."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S006-v017-LOCAL-PATCH",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The sky clone leaves a tiled grid of hard vertical and horizontal boundaries over the old tail trace.",
+          "repair": "Leave the original source intact; produce a clean local correction with no tonal seam, ghost, outline damage or unrelated change, then inspect at native size and enlarged."
+        },
+        {
+          "id": "D053-S006-v017-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Several jackals show only two or three legs, the lower-left jackal has no readable eye or mouth, and the lower-left and far-right jackals have no attached tail. The plan requires complete quadrupeds.",
+          "repair": "Owner to decide whether to accept or request a new version with complete jackals."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "PIL local pixel-clone composition",
+      "outside_mask_difference_pixels": 3918,
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
+    },
+    {
+      "chapter": 53,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d053/s006/landscape/candidate-v018.png",
+      "version": "v018",
+      "sha256": "1f284d281df513102dea7764eb223bd39c1f39fe0860242c2141c4559d9190be",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged edited-area crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s006-landscape-v018-fix-review-v001.md",
+          "sha256": "2115c226453d7a41b3797c297fa13476b95ca0fe171f46d77417c2d09340f9c7"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Enlarged count: Six jackals are visible. Both brothers are shown waist-up with two attached arms each; zero human legs and zero human feet are visible. Each brother's raised open hand shows a thumb and four fingers. Several jackals show only two or three legs; paw toes are too small to count."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The brothers' arms are attached at the shoulders. The lower-left and far-right jackals have no attached tail. The sky patch also cuts into the lower-left jackal's muzzle."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Both brothers' faces are intact and readable. The lower-left jackal has no readable eye or mouth."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Exactly two brothers and six separate jackal figures remain visible; no new fused or duplicated person is introduced."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "A rectangular sky patch remains conspicuous, with a faint jackal-body ghost/contour at its lower edge."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S006-v018-LOCAL-PATCH",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A rectangular sky patch remains conspicuous, with a faint jackal-body ghost/contour at its lower edge.",
+          "repair": "Leave the original source intact; produce a clean local correction with no tonal seam, ghost, outline damage or unrelated change, then inspect at native size and enlarged."
+        },
+        {
+          "id": "D053-S006-v018-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Several jackals show only two or three legs, the lower-left jackal has no readable eye or mouth, and the lower-left and far-right jackals have no attached tail. The plan requires complete quadrupeds.",
+          "repair": "Owner to decide whether to accept or request a new version with complete jackals."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "PIL local pixel-clone composition",
+      "outside_mask_difference_pixels": 3573,
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
+    },
+    {
+      "chapter": 53,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d053/s006/landscape/candidate-v019.png",
+      "version": "v019",
+      "sha256": "f31838179551ac2b7c8db3a77b00148c5ae3601a5c15c809c7c0227d9f3031bf",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged edited-area crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s006-landscape-v019-fix-review-v001.md",
+          "sha256": "8a8d41dad687e528d04f62be6e6a82f8b48c0df599524b51f6e9fa313cd01eb4"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Enlarged count: Six jackals are visible. Both brothers are shown waist-up with two attached arms each; zero human legs and zero human feet are visible. Each brother's raised open hand shows a thumb and four fingers. Several jackals show only two or three legs; paw toes are too small to count."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The brothers' arms are attached at the shoulders. The lower-left and far-right jackals have no attached tail. The sky patch also cuts into the lower-left jackal's muzzle."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Both brothers' faces are intact and readable. The lower-left jackal has no readable eye or mouth."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Exactly two brothers and six separate jackal figures remain visible; no new fused or duplicated person is introduced."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The feathered sky clone still reads as a broad rectangular tonal patch and faint curved tail trace remains visible."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S006-v019-LOCAL-PATCH",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The feathered sky clone still reads as a broad rectangular tonal patch and faint curved tail trace remains visible.",
+          "repair": "Leave the original source intact; produce a clean local correction with no tonal seam, ghost, outline damage or unrelated change, then inspect at native size and enlarged."
+        },
+        {
+          "id": "D053-S006-v019-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Several jackals show only two or three legs, the lower-left jackal has no readable eye or mouth, and the lower-left and far-right jackals have no attached tail. The plan requires complete quadrupeds.",
+          "repair": "Owner to decide whether to accept or request a new version with complete jackals."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "PIL local pixel-clone composition",
+      "outside_mask_difference_pixels": 4458,
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
+    },
+    {
+      "chapter": 53,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d053/s006/landscape/candidate-v020.png",
+      "version": "v020",
+      "sha256": "39462394dc3ca245e56ed28ec428a04107f0c64b42289ffdf130f5f69884d1ad",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged repair crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s006-landscape-v020-imagegen-review-v001.md",
+          "sha256": "ed8a46946ab25f0666d3c1b278ca4281b2b5d82573aaf93960d79a947472fafd"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Enlarged count: Six jackals are visible. Both brothers are shown waist-up with two attached arms each; zero human legs and zero human feet are visible. Each brother's raised open hand shows a thumb and four fingers. Several jackals show only two or three legs; paw toes are too small to count."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The brothers' arms are attached at the shoulders. The lower-left and far-right jackals have no attached tail. Part of the detached tail-like mark remains in the sky."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Both brothers' faces are intact and readable. The lower-left jackal has no readable eye or mouth."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Two boys and six distinct jackals remain; no extra person or fused animal is introduced."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border appears."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The blend still leaves a separate dark curved tuft in the sky, and the crop edit adds a soft uneven halo. The tail note is unanswered."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S006-v020-TAIL-REMAINS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The blend still leaves a separate dark curved tuft in the sky, and the crop edit adds a soft uneven halo. The tail note is unanswered.",
+          "repair": "Retain the recommended base image and disclose the remaining defect; a later repair needs a clean, locally blended crop with no damage to adjacent outlines."
+        },
+        {
+          "id": "D053-S006-v020-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Several jackals show only two or three legs, the lower-left jackal has no readable eye or mouth, and the lower-left and far-right jackals have no attached tail. The plan requires complete quadrupeds.",
+          "repair": "Owner to decide whether to accept or request a new version with complete jackals."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "Codex native ImageGen crop edit with local PIL soft-mask composition",
+      "outside_mask_difference_pixels": 0,
+      "generated_crop_path": "/home/gehariharan/.codex/generated_images/01a2a94e-d066-7fb1-a2d1-eb36fa4a5a7f/exec-9c693cf2-2dc8-4a86-af62-fb8200d5600d.png",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
+    },
+    {
+      "chapter": 53,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d053/s006/landscape/candidate-v021.png",
+      "version": "v021",
+      "sha256": "3540802658dcc5fa75782953eae95ba36a9b7095bceb4cfc76b2d803a199add8",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged repair crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s006-landscape-v021-imagegen-review-v001.md",
+          "sha256": "ab400c3304321209a1f5568b4022a6b2f5bfe9fc985d09e4811999e1f884e09f"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Enlarged count: Six jackals are visible. Both brothers are shown waist-up with two attached arms each; zero human legs and zero human feet are visible. Each brother's raised open hand shows a thumb and four fingers. Several jackals show only two or three legs; paw toes are too small to count."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The brothers' arms are attached at the shoulders. The lower-left and far-right jackals have no attached tail. Part of the detached tail-like mark remains in the sky."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Both brothers' faces are intact and readable. The lower-left jackal has no readable eye or mouth."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Two boys and six distinct jackals remain; no extra person or fused animal is introduced."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border appears."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The larger mask reduces the mark but leaves a pronounced detached dark arc in the open sky. The tail note is unanswered."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S006-v021-TAIL-REMAINS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The larger mask reduces the mark but leaves a pronounced detached dark arc in the open sky. The tail note is unanswered.",
+          "repair": "Retain the recommended base image and disclose the remaining defect; a later repair needs a clean, locally blended crop with no damage to adjacent outlines."
+        },
+        {
+          "id": "D053-S006-v021-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Several jackals show only two or three legs, the lower-left jackal has no readable eye or mouth, and the lower-left and far-right jackals have no attached tail. The plan requires complete quadrupeds.",
+          "repair": "Owner to decide whether to accept or request a new version with complete jackals."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "Codex native ImageGen crop edit with local PIL soft-mask composition",
+      "outside_mask_difference_pixels": 0,
+      "generated_crop_path": "/home/gehariharan/.codex/generated_images/01a2a94e-d066-7fb1-a2d1-eb36fa4a5a7f/exec-7f2fa1e2-60c6-41fc-9509-8e46f94c979e.png",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
+    },
+    {
+      "chapter": 53,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d053/s006/landscape/candidate-v022.png",
+      "version": "v022",
+      "sha256": "4b134a7bdfa5e962dcf0cf7517f69cc6b08296e5cb2ec433e0b305fd36e4676b",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged repair crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s006-landscape-v022-imagegen-review-v001.md",
+          "sha256": "bcde6b455fcf458a21dbf7f9d92407f65b556be4f00fa70b44cdf3984a9620cb"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Enlarged count: Six jackals are visible. Both brothers are shown waist-up with two attached arms each; zero human legs and zero human feet are visible. Each brother's raised open hand shows a thumb and four fingers. Several jackals show only two or three legs; paw toes are too small to count."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The brothers' arms are attached at the shoulders. The lower-left and far-right jackals have no attached tail. Part of the detached tail-like mark remains in the sky."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Both brothers' faces are intact and readable. The lower-left jackal has no readable eye or mouth."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Two boys and six distinct jackals remain; no extra person or fused animal is introduced."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border appears."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "A dark curved tail-like mark remains above the lower jackal; the broader mask does not remove it cleanly."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S006-v022-TAIL-REMAINS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A dark curved tail-like mark remains above the lower jackal; the broader mask does not remove it cleanly.",
+          "repair": "Retain the recommended base image and disclose the remaining defect; a later repair needs a clean, locally blended crop with no damage to adjacent outlines."
+        },
+        {
+          "id": "D053-S006-v022-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Several jackals show only two or three legs, the lower-left jackal has no readable eye or mouth, and the lower-left and far-right jackals have no attached tail. The plan requires complete quadrupeds.",
+          "repair": "Owner to decide whether to accept or request a new version with complete jackals."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "Codex native ImageGen crop edit with local PIL soft-mask composition",
+      "outside_mask_difference_pixels": 0,
+      "generated_crop_path": "/home/gehariharan/.codex/generated_images/01a2a94e-d066-7fb1-a2d1-eb36fa4a5a7f/exec-c96be4e1-662d-4def-a167-6bbd666ccf9f.png",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
+    },
+    {
+      "chapter": 53,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d053/s006/landscape/candidate-v023.png",
+      "version": "v023",
+      "sha256": "3c960c292399fced254a1c3853e24e09bdeb91f50427df3ed70dca3788de5dec",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged repair crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
+          "path": "content/daskams/d053.json",
+          "sha256": "ddfb86b710b0ef59a167649505704607b70477a94ccd9f4f157b5dea22186195"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d053-dhenuka-donkey/character.json",
+          "sha256": "21eb7925151668262e2aac970ad0c4bc2d5e1161127f7d88b50ff6267bb15dcd"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d064-varuna/character.json",
+          "sha256": "86d8c71fa5d46c86863d527f756c53fa998512ce1ec15ef82ee73b5e720f7e3e"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d053-s006-landscape-v023-imagegen-review-v001.md",
+          "sha256": "6996c49ade0ebc7d92eddc32c213b1c6aa0dc5a27f46320ef5339ca969d64498"
+        },
+        {
+          "path": "art/reviews/d053-contract-followup-review-v001.md",
+          "sha256": "1d79901d97c1a31c8f3908b30abea41ffa397e056429c0c9bfc9e5b21bbe1e4e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Enlarged count: Six jackals are visible. Both brothers are shown waist-up with two attached arms each; zero human legs and zero human feet are visible. Each brother's raised open hand shows a thumb and four fingers. Several jackals show only two or three legs; paw toes are too small to count."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The brothers' arms are attached at the shoulders. The lower-left and far-right jackals have no attached tail. Part of the detached tail-like mark remains in the sky."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Both brothers' faces are intact and readable. The lower-left jackal has no readable eye or mouth."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Two boys and six distinct jackals remain; no extra person or fused animal is introduced."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border appears."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The dark tail-like curve remains visible after the fourth Codex crop attempt; no clean removal was achieved within the four crop-repair tries (six recorded generations in total)."
+        }
+      },
+      "findings": [
+        {
+          "id": "D053-S006-v023-TAIL-REMAINS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The dark tail-like curve remains visible after the fourth Codex crop attempt; no clean removal was achieved within the four crop-repair tries (six recorded generations in total).",
+          "repair": "Retain the recommended base image and disclose the remaining defect; a later repair needs a clean, locally blended crop with no damage to adjacent outlines."
+        },
+        {
+          "id": "D053-S006-v023-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Several jackals show only two or three legs, the lower-left jackal has no readable eye or mouth, and the lower-left and far-right jackals have no attached tail. The plan requires complete quadrupeds.",
+          "repair": "Owner to decide whether to accept or request a new version with complete jackals."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "Codex native ImageGen crop edit with local PIL soft-mask composition",
+      "outside_mask_difference_pixels": 0,
+      "generated_crop_path": "/home/gehariharan/.codex/generated_images/01a2a94e-d066-7fb1-a2d1-eb36fa4a5a7f/exec-e6ef81d3-b7a4-4dcd-9400-474f885e4fe5.png",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
+    },
+    {
+      "chapter": 28,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d028/s008/landscape/v002/candidate-v020.png",
+      "version": "v020",
+      "sha256": "70deb37114b1234e083ed892f3dee07d05b206f26de4daf2fd12b679053eb24e",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged repair crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; review follows the seated D028 S008 scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s008-landscape-v020-imagegen-review-v001.md",
+          "sha256": "4505a2fe317a54f89665924c6cf05122be1fb8c90d5c25c0a98d2e9cbb6e6676"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Vishnu has four attached arms and Lakshmi two. Six hands remain; the raised hand and fingers are visible, while some fingers and toes are too small or occluded for confident counts."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "A square blue patch remains on the forearm and a seam is visible; the smudge below the arm is not cleanly repaired."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "One face each for Vishnu and Lakshmi; both remain intact and readable."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Vishnu and one Lakshmi remain distinct, with no extra head or arm."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border appears."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The seated composition remains, but the local correction leaves a visible defect and does not cleanly answer the note."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S008-v020-SMUDGE-REMAINS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A square blue patch remains on the forearm and a seam is visible; the smudge below the arm is not cleanly repaired.",
+          "repair": "Retain the recommended base image and disclose the remaining defect; a later repair needs a clean, locally blended crop with no damage to adjacent outlines."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "Codex native ImageGen crop edit with local PIL soft-mask composition",
+      "outside_mask_difference_pixels": 0,
+      "generated_crop_path": "/home/gehariharan/.codex/generated_images/01a2a94e-d066-7fb1-a2d1-eb36fa4a5a7f/exec-c0f2f29c-9afe-4626-8f20-9ce401466570.png",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D028 S008: four. Two are the earlier generations (v003, a full image; v007, a generated donor blended locally); two are crop-repair calls. v020 and v021 cite the same generated crop and v022 cites the second. Firstmate authorized a separate four-try allowance for small crop repairs, of which two were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v004-v006 and v008-v015 have no generation entries in the retained logs, so the true total may be higher; image files for v005 and v006 exist in the fix output folder but have no review record."
+    },
+    {
+      "chapter": 28,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d028/s008/landscape/v002/candidate-v021.png",
+      "version": "v021",
+      "sha256": "7a25f6c10291912eef032632bcbfb3f7fd8ad3fa27cc55798cf19569089c5de1",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged repair crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; review follows the seated D028 S008 scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s008-landscape-v021-imagegen-review-v001.md",
+          "sha256": "442d34017d640834a2f31800c171acf3573f7aae423d9f54680bf416bc1d6ad5"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Vishnu has four attached arms and Lakshmi two. Six hands remain; the raised hand and fingers are visible, while some fingers and toes are too small or occluded for confident counts."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The lower forearm edge remains blurred and the dark smudge is still visible beneath it. The localized edit does not clean the junction."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "One face each for Vishnu and Lakshmi; both remain intact and readable."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Vishnu and one Lakshmi remain distinct, with no extra head or arm."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border appears."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The seated composition remains, but the local correction leaves a visible defect and does not cleanly answer the note."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S008-v021-SMUDGE-REMAINS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The lower forearm edge remains blurred and the dark smudge is still visible beneath it. The localized edit does not clean the junction.",
+          "repair": "Retain the recommended base image and disclose the remaining defect; a later repair needs a clean, locally blended crop with no damage to adjacent outlines."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "Codex native ImageGen crop edit with local PIL soft-mask composition",
+      "outside_mask_difference_pixels": 0,
+      "generated_crop_path": "/home/gehariharan/.codex/generated_images/01a2a94e-d066-7fb1-a2d1-eb36fa4a5a7f/exec-c0f2f29c-9afe-4626-8f20-9ce401466570.png",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D028 S008: four. Two are the earlier generations (v003, a full image; v007, a generated donor blended locally); two are crop-repair calls. v020 and v021 cite the same generated crop and v022 cites the second. Firstmate authorized a separate four-try allowance for small crop repairs, of which two were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v004-v006 and v008-v015 have no generation entries in the retained logs, so the true total may be higher; image files for v005 and v006 exist in the fix output folder but have no review record."
+    },
+    {
+      "chapter": 28,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d028/s008/landscape/v002/candidate-v022.png",
+      "version": "v022",
+      "sha256": "5e4d3d79ca638cc0f666476444ca74614b5050a8c23fd5a5de36ee8c387e9aea",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
+      "method": "individual-native-resolution plus enlarged repair crop",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; review follows the seated D028 S008 scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d028.json",
+          "sha256": "c09738a636a8efddb9928568813171de47ae8dfb1ad2298ef7b524b9becbac13"
+        },
+        {
+          "path": "content/daskams/d028.json",
+          "sha256": "694be98cf4020e6d6578ce11d82fdf7f33c1e1969b877533aa6e83559a224504"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d028-s008-landscape-v022-imagegen-review-v001.md",
+          "sha256": "045a04b781a4a3f0877150e327ba2e8ee1027affc50edd286f12fe0c41eeffe8"
+        },
+        {
+          "path": "art/reviews/d028-contract-followup-review-v001.md",
+          "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Vishnu has four attached arms and Lakshmi two. Six hands remain; the raised hand and fingers are visible, while some fingers and toes are too small or occluded for confident counts."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "A dark extra stroke is visible in the yellow area below the forearm, while the smudge remains unresolved."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "One face each for Vishnu and Lakshmi; both remain intact and readable."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Vishnu and one Lakshmi remain distinct, with no extra head or arm."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border appears."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The seated composition remains, but the local correction leaves a visible defect and does not cleanly answer the note."
+        }
+      },
+      "findings": [
+        {
+          "id": "D028-S008-v022-SMUDGE-REMAINS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A dark extra stroke is visible in the yellow area below the forearm, while the smudge remains unresolved.",
+          "repair": "Retain the recommended base image and disclose the remaining defect; a later repair needs a clean, locally blended crop with no damage to adjacent outlines."
+        }
+      ],
+      "native_dimensions": "1672x941",
+      "tool": "Codex native ImageGen crop edit with local PIL soft-mask composition",
+      "outside_mask_difference_pixels": 0,
+      "generated_crop_path": "/home/gehariharan/.codex/generated_images/01a2a94e-d066-7fb1-a2d1-eb36fa4a5a7f/exec-dc58a302-7564-4106-9893-9e26262c56b4.png",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D028 S008: four. Two are the earlier generations (v003, a full image; v007, a generated donor blended locally); two are crop-repair calls. v020 and v021 cite the same generated crop and v022 cites the second. Firstmate authorized a separate four-try allowance for small crop repairs, of which two were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v004-v006 and v008-v015 have no generation entries in the retained logs, so the true total may be higher; image files for v005 and v006 exist in the fix output folder but have no review record."
+    },
+    {
       "chapter": 52,
       "sloka": 2,
       "role": "matte",
@@ -141896,6 +144703,152 @@
           "repair": "Independent check of this hand before any selection."
         }
       ]
+    },
+    {
+      "chapter": 37,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d037/s001/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "fa11e49d8dd4598da90151efbca84aec18e0039612afb28f850608649e6ddc58",
+      "reviewer": "Codex (visual inspection), 2026-12-24T22:08:10Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T22:20:59Z",
+      "inspected_at": "2026-12-24T22:20:59Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Brahma has four attached arms under the D037 scene and Brahma contract; Bhudevi and each deva have two. The edit was meant to remove the extra wind-holding arm on Vayu, the far-left deva, and keep his joined hands.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d037.json",
+          "sha256": "824e4c8ccdae6209da165f36559d4c61d9187f6a90bd360b971d059719c31052"
+        },
+        {
+          "path": "content/daskams/d037.json",
+          "sha256": "ad3c93f01db5a0e569e4079bb2ddd1ac3254ce8bf15f3aee47e0e0a3a755f86c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/bhudevi/character.json",
+          "sha256": "8fba662e0bf6f7257c4b09e3efd6d75a78fa242728f66fa5e39a73562dad04bf"
+        },
+        {
+          "path": "art/bible/characters/vasudeva/character.json",
+          "sha256": "b48f743c0d11b884adecf7f61e0d33d26f5f58a5b58dbb21197c1469c54d0ec8"
+        },
+        {
+          "path": "art/bible/characters/devaki/character.json",
+          "sha256": "bec219a76ee6e61b859a8232e6951090c35ac83ecca1471d00b40e607c064dd6"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        },
+        {
+          "path": "art/bible/characters/yogamaya/character.json",
+          "sha256": "759bed23397912cc03a765560ac613ef4e7d5dca8c5b2e7c937b06034bd02122"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/d037/scene-contracts.json",
+          "sha256": "fe11ed8228d1b3c9faafb8b29731ecbbdbad2f28f9a0d3ceae3db6fd19d0cb1e"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d037-s001-landscape-v004-fix-review-v001.md",
+          "sha256": "368f0fa904c5ba5cc671afc0831b32eb5edcc59e35d591425fccf24f12369491"
+        },
+        {
+          "path": "art/reviews/d037-s001-landscape-v004-followup-review-v001.md",
+          "sha256": "f131f4a5c0197ef8d81ccb137a41c4e4192a64b7f943cf4413c3345dbe405ec3"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Six figures are visible: Brahma with four attached arms and hands, Bhudevi with two, and four devas with two each. Vayu's third hand, wrist and bangle are gone and his joined hands remain, but the removed arm's pointed elbow is still a faint contour near x=437..450, y=394..404. Brahma's foot shows five separate toes at 8x. Other small fingers and toes were not counted."
+        },
+        "attachment_proportions": {
+          "status": "needs-human-review",
+          "observations": "Vayu's joined arms are attached, but his shoulder outline is doubled and broken: a blurred stub of the old line fades out near x=437..450, y=304..321 beside the new line. The elbow remnant of the removed arm sits in the open background."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Brahma has four heads total with three front-visible; Bhudevi and each of four devas have one head. No face was added, removed or changed by the local mask."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Six distinct figures remain. No duplicated person or fused body was introduced by the edit."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, caption, signature, logo, watermark or outer border is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The scene and warm matte mural palette are preserved, and nothing outside x=360..475, y=287..430 differs from v003. Inside the edit, the elbow remnant and doubled shoulder line are visible when enlarged, and the lower scarf fold fades out without a drawn edge. The cut petal line beside Brahma's foot is inherited from v003."
+        }
+      },
+      "findings": [
+        {
+          "id": "D037-S001-v004-ELBOW-REMNANT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The removed arm's pointed elbow remains as a faint V-shaped contour in the background near x=437..450, y=394..404.",
+          "repair": "v003 stays the accepted version for now. v004 is repair try 1 of 4: the third hand is removed, but an elbow ghost and a doubled shoulder line remain at 3x (both open, needs-human-review). Another local repair follows as a new version."
+        },
+        {
+          "id": "D037-S001-v004-DOUBLED-SHOULDER-LINE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Vayu's shoulder outline is doubled and broken: a blurred stub of the old line fades out near x=437..450, y=304..321 beside the new line.",
+          "repair": "v003 stays the accepted version for now. v004 is repair try 1 of 4: the third hand is removed, but an elbow ghost and a doubled shoulder line remain at 3x (both open, needs-human-review). Another local repair follows as a new version."
+        },
+        {
+          "id": "D037-S001-v004-SCARF-FOLD-FADE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The lower scarf fold that passed behind the removed hand fades into the background without a drawn edge near x=390..445, y=300..325.",
+          "repair": "Review the fold with the next local repair."
+        },
+        {
+          "id": "D037-S001-v004-PETAL-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The petal line beside Brahma's foot stops at a cut vertical edge near x=1384, y=690. It is inherited from v003.",
+          "repair": "The owner should see the petal edge before final approval."
+        },
+        {
+          "id": "D037-S001-v004-SMALL-DIGITS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Brahma's foot shows five toes at 8x. The other small fingers and toes were not counted.",
+          "repair": "Inspect the small hand and foot details in a print-scale proof if conclusive digit counts are required."
+        }
+      ],
+      "tool": "Codex ImageGen"
     }
   ]
 }
