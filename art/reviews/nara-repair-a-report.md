@@ -10,7 +10,7 @@ This report covers 25-6, 25-7, 25-8, 25-9, 27-7 and 30-7. The other ordered pict
 
 ## Comparison sheet
 
-`/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/nara-repair-a-now-repaired.jpg` (SHA-256 `1e7fcc0750d9da5c8d32a3e651e4cb7958aa9cca10d965eb157990ee3b7b87c4`) shows each base beside the latest try. Each crop contains the whole changed area:
+`/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/nara-repair-a-now-repaired.jpg` (SHA-256 `958c5ea19306cad4811fa61a9e9f27e8928e20a63c70df4dc3b44b8e3257bc3a`) shows each base beside the latest try. Each crop contains the whole changed area:
 
 | Picture | Shown | Crop on both sides (x, y) |
 |---|---|---|
@@ -21,7 +21,7 @@ This report covers 25-6, 25-7, 25-8, 25-9, 27-7 and 30-7. The other ordered pict
 | 27-7 | v005 / v007 | (662,258)-(781,380) |
 | 30-7 | v014 / v017 | (707,810)-(880,916) |
 
-The sheet labels 25-6 v014, 25-7 v008, 25-9 v008 and 30-7 v017 as rejected, 25-8 v012 as the best try with faults open, and 27-7 v007 as an interim repair.
+The sheet labels 25-6 v014, 25-7 v008, 25-9 v008 and 30-7 v017 as rejected, 25-8 v012 as over the four-try limit and not eligible, with faults open, and 27-7 v007 as an interim repair.
 
 ## Measured changes
 
@@ -48,19 +48,22 @@ Dimensions are 1672x941, except 25-7 v006, v007 and v008, which are 1671x941. Ea
 
 ## Attempts and outcomes
 
+Firstmate's decision: the limit is per picture, counting all tools together. It is four tries each for 25-6, 25-7, 25-8, 27-7 and 30-7, and two for 25-9.
+
 ImageGen output paths are relative to `/home/gehariharan/.codex/generated_images/`.
 
 | Picture | Tries by tool | Result |
 |---|---|---|
-| 25-6 | ImageGen 3: v012, v013, v014 | All rejected; v011 stays. v011's right claw hand shows only three clawed digits and no thumb. v014 remains rejected for soft/doubled outlines. |
-| 25-7 | ImageGen 2: v007, v008. Plain pixel: 1 reported, no output file kept | All rejected; v006 stays. v007 misplaced hand pieces and v008 left soft doubled outlines at the thumb and wrist. In v006 the two lowest claws are still crowded onto one digit, and a misplaced nub sits beside the bangles. |
-| 25-8 | ImageGen 3: v009, v010, v012. Plain pixel 2: the registration try and v011 | v012 is the best try, with its lotus-hand and scroll-arm faults open. It also changed parts of the picture outside the ordered repair, listed below. In v008 the lotus fingers are not separate, and the scroll is a shapeless form merged with the hand. v008 stays the accepted candidate. No more cleanup is made in this change; one plain-pixel cleanup from v008, then the independent check, follows after it. Firstmate accepted this order, so 25-8 is not repaired by this change. |
+| 25-6 | ImageGen 3: v012, v013, v014 | All rejected; v011 stays. v011's right claw hand shows only three clawed digits and no thumb. v014 remains rejected for soft/doubled outlines. Three of four tries are used. |
+| 25-7 | ImageGen 2: v007, v008. Plain pixel: 1 reported, no output file kept | All rejected; v006 stays. v007 misplaced hand pieces and v008 left soft doubled outlines at the thumb and wrist. In v006 the two lowest claws are still crowded onto one digit, and a misplaced nub sits beside the bangles. Two tries are confirmed by files; the reported third is not. |
+| 25-8 | ImageGen 3: v009, v010, v012. Plain pixel 2: the registration try and v011 | Five tries, which is over the four-try limit. Work on 25-8 has stopped. v008 stays the accepted candidate and 25-8 is not repaired. v012 is outside the limit and not eligible; its faults are listed below for the record. In v008 the lotus fingers are not separate, and the scroll is a shapeless form merged with the hand. |
 | 25-9 | ImageGen 2: v007, v008 | v006 shows the original's three fingertips with the little finger hidden; v008 shows four fingertips plus thumb, but has doubled fingertips on the two left fingers and a brown smudge below the third. Keep v006; v008 is not clearly better overall. This is Firstmate's decision, and both allowed tries are used. |
-| 27-7 | ImageGen 3: two earlier outputs that were not kept as candidates, then v007. Plain pixel 1: v006, rejected | v007 is the interim repair candidate. |
-| 30-7 | ImageGen 2: v015, rejected, and v017, rejected. Plain pixel 1: v016, rejected | v017 is also rejected: it gives the figure two right feet. v014 stands, and its front toes still cannot all be counted. |
+| 27-7 | ImageGen 3: two earlier outputs that were not kept as candidates, then v007. Plain pixel 1: v006, rejected | v007 is the interim repair candidate. All four tries are used. |
+| 30-7 | ImageGen 2: v015, rejected, and v017, rejected. Plain pixel 1: v016, rejected | v017 is also rejected: it gives the figure two right feet. v014 stands, and its front toes still cannot all be counted. Three of four tries are used. |
 
 - **25-7 base:** v006 (SHA-256 `f3742b6143e527a6e011fbc0c153fb0a89f3e1c743dc891debd3f84f039ea57b`) is an ImageGen edit of v004, written at 18:04:32Z before this repair round. It is the base, not a rejected try from this round. The earlier report named a "PIL v006 retouch"; no such separate file was found, so that try cannot be checked.
-- **25-8 counts:** Firstmate confirmed that the four-try limit applies per tool and that no tool passed it. ImageGen has three tries (v009, v010 and v012) and plain pixel has two (the registration try and v011). That is five tries across both tools. The planned cleanup is plain-pixel try 3 of 4. No separate file was kept for the registration try.
+- **25-8 counts:** ImageGen v009, v010 and v012 are three tries; the plain-pixel registration try and v011 are two. That is five for this picture against a limit of four, so the limit was passed. No separate file was kept for the registration try. The cleanup planned earlier is dropped, and no further try will be made.
+- **25-6 and 25-7, tries left:** 25-6 has one try left. 25-7 has two left by the files, or one if the reported plain-pixel try, which has no file, was really made. That count must be settled before a second new 25-7 try. The remaining tries come after the Codex window resets at 00:14Z; none is made before then.
 - **25-8 raw outputs:** three were found: `01a2a9f5-6b7b-7af3-9ce2-2dd10ade1783/exec-923ed49b-223a-4561-9108-6a1128d632cc.png`, `01a2a9f5-6b7b-7af3-9ce2-2dd10ade1783/exec-4e568247-5ade-4f06-b74b-2a13fc768397.png` and `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-f33154bd-65f3-4682-ab89-303a19ac06b8.png`. The last is the source of v012.
 - **27-7 raw outputs:** `01a2a9ff-3098-76e2-83bf-675501608005/exec-4747cdb4-4d87-4ec0-a65f-53ba7baf1eab.png`, `01a2a9ff-3098-76e2-83bf-675501608005/exec-01eab767-c599-4249-b977-6e40e2c8084b.png` and, for v007, `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-28287100-b623-442e-8ad0-b2f579adbb0d.png`.
 - **30-7 raw outputs:** v015 `01a2a9ff-3098-76e2-83bf-675501608005/exec-7e51d8b0-1f8a-44c1-b594-eb959508cf80.png`; v017 `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-3bf5a19e-6d5a-477e-a0e1-ee747ec32ee8.png`.
@@ -72,14 +75,14 @@ Reviewer: Claude (no-mistakes review-fix session). This is not the independent c
 
 | File | SHA-256 | File written (UTC) | Inspected (UTC) |
 |---|---|---|---|
-| `artifacts/d025/s008/landscape/candidate-v012.png` | `f4d51fc330ba921c1c812bf478a2a27376373ada5139d5686cb9bcb7f977b2eb` | 2026-12-24T22:11:53Z | 2026-12-24T22:45:46Z |
-| `artifacts/d025/s009/landscape/candidate-v008.png` | `3756bedb0a7ec678addd5cf67af2856ca82fcb5718332b1c8ad7c049cc2bc0dd` | 2026-12-24T22:16:17Z | 2026-12-24T22:45:50Z |
-| `artifacts/d027/s007/landscape/candidate-v007.png` | `01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9` | 2026-12-24T22:14:49Z | 2026-12-24T22:45:54Z |
-| `artifacts/d030/s007/landscape/candidate-v017.png` | `96f3876aada21f1a91f49ff62429e93dc05912ff00c877cfa8f71aeb43fe3b1b` | 2026-12-24T22:10:43Z | 2026-12-24T22:45:57Z |
+| `artifacts/d025/s008/landscape/candidate-v012.png` | `f4d51fc330ba921c1c812bf478a2a27376373ada5139d5686cb9bcb7f977b2eb` | 2026-12-24T22:11:53Z | 2026-12-24T22:50:35Z |
+| `artifacts/d025/s009/landscape/candidate-v008.png` | `3756bedb0a7ec678addd5cf67af2856ca82fcb5718332b1c8ad7c049cc2bc0dd` | 2026-12-24T22:16:17Z | 2026-12-24T22:50:39Z |
+| `artifacts/d027/s007/landscape/candidate-v007.png` | `01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9` | 2026-12-24T22:14:49Z | 2026-12-24T22:50:42Z |
+| `artifacts/d030/s007/landscape/candidate-v017.png` | `96f3876aada21f1a91f49ff62429e93dc05912ff00c877cfa8f71aeb43fe3b1b` | 2026-12-24T22:10:43Z | 2026-12-24T22:51:04Z |
 
-- **25-8 v012:** the scroll and the hand around it read clearly. Semi-transparent second finger outlines remain left of the lotus hand, and there is a smear to its right. The lotus stem does not match: it is pale cream above the fist and bright green below it. The scroll forearm's lower outline fades out in mid-air near (1450,405) and does not reach the body, so the arm is open there. That line is the arm's own edge and must be completed, not removed. A separate short, faint stray stroke lies beside it near (1447,402). The edit also adds a gold bangle to each of these two wrists.
+- **25-8 v012:** the scroll and the hand around it read clearly. Semi-transparent second finger outlines remain left of the lotus hand, and there is a smear to its right. The lotus stem does not match: it is pale cream above the fist and bright green below it. The scroll forearm's lower outline fades out in mid-air near (1450,405) and does not reach the body, so the arm is open there. That line is the arm's own edge, not a stray mark. A separate short, faint stray stroke lies beside it near (1447,402). The edit also adds a gold bangle to each of these two wrists.
 - **25-8 v012, changes outside the ordered repair:** Brahma's right-hand face was altered, and the pale spot at its lips is gone and the lip line is softer. The stepped ledge on the pillar behind the scroll is erased, as is the small ledge beside the lotus wrist. The lower petals of the green flower are faded. Low-level changes also reach the praying attendant's arm.
-- **25-8 cleanup, after this change:** start from v008 and copy only v012's two hands and scroll through a tight mask, so the face, pillar, flower and attendant stay as they are in v008. The hand and arm faults above must be fixed in the same try.
+- **25-8 v012, standing:** these faults stay open on the record, but v012 is over the try limit and will not be cleaned up. v008 stays accepted, with its face, pillar, flower and attendant unchanged.
 - **25-9 v008, rejected:** four fingertips and a thumb can be counted; v006 shows three fingertips and a thumb, with the little finger hidden as in the original. The two left fingertips are doubled, and there is a brown smudge below the third.
 - **27-7 v007:** the faded pink-to-blue wrist seam is gone, with no ghost or detached stroke seen. A firm dark line now closes the base of the palm. The palm creases were redrawn slightly, and low-level changes reach the bangles and the nearby background.
 - **30-7 v017, rejected:** five toes with five nails can be counted, and no ghost or seam was seen at the edge of the area. However, both feet point right, and both now have the little toe nearest the viewer and the big toe farthest, so the figure has two right feet. The rear foot is unchanged from v014. In v014 the front foot had its big toe nearest, which is correct for the left foot. The nails also do not match: all five on the new foot are cream, while the rear foot's four smaller nails are bluish.
@@ -99,8 +102,9 @@ The `artifacts/` paths are the project's canonical candidate paths and are ignor
 INTERIM: independent checker pass pending; not final
 
 - Interim repair candidate: 27-7 v007.
-- Best try with faults open: 25-8 v012. The accepted candidate remains v008.
-- Unrepaired and kept as they are, with the faults listed above: 25-6 v011, 25-7 v006, 25-9 v006 (little finger hidden, as in the original) and 30-7 v014 (front toes not all countable).
-- Later follow-up for 30-7: only after this change has passed its checks, one more ImageGen try may be made, the third of four for that tool. It should give a left front foot with five toes, the big toe nearest the viewer, and bluish nails like the rear foot.
+- Over the try limit and stopped: 25-8. The accepted candidate remains v008, unrepaired; v012 is not eligible.
+- Also unrepaired and kept as they are, with the faults listed above: 25-6 v011, 25-7 v006, 25-9 v006 (little finger hidden, as in the original) and 30-7 v014 (front toes not all countable).
+- Later follow-up for 30-7: v014 stays the standing picture and one try, the last of four, remains. It is made only after this change's pull request. Use a pixel copy if the original or an earlier version has a clean front foot in the same place, with a soft edge and matched skin colour; otherwise use one Codex crop edit. The result must be a left foot with the big toe nearest the viewer, five toes, and bluish nails like the rear foot.
+- Later follow-up for 25-6 and 25-7: their remaining tries, counted above, after the Codex window resets at 00:14Z.
 
 All tries remain beside their bases under their own version numbers. No art approval manifest, master, source content, published preview or book image was replaced.

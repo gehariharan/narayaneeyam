@@ -141905,9 +141905,9 @@
       "version": "v012",
       "sha256": "f4d51fc330ba921c1c812bf478a2a27376373ada5139d5686cb9bcb7f977b2eb",
       "reviewer": "Claude (no-mistakes review-fix session)",
-      "inspected_at": "2026-12-24T22:45:46Z",
+      "inspected_at": "2026-12-24T22:50:35Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
+      "outcome": "needs-fix",
       "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v008.",
       "contracts": [
         {
@@ -141954,24 +141954,24 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "66eac99e6ca0dbcdb07fb88b560476a77cadfce44cb2b9d36c2b96c314f68295"
+          "sha256": "18d360ac17bcc212f1ede932515613e426926df2405231d45444938554bcba48"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "needs-human-review",
+          "status": "needs-fix",
           "observations": "Scroll hand visibly wraps the scroll. Lotus hand holds the stem but has semi-transparent second finger outlines on its left, so its fingers cannot be counted cleanly. The lotus stem is pale cream above the fist and bright green below it. Other hands and feet were not rechecked. Inherited from the base: Narasimha has eight arms against two in the character contract and plan."
         },
         "attachment_proportions": {
-          "status": "needs-human-review",
+          "status": "needs-fix",
           "observations": "The lotus forearm meets the body. The scroll forearm's lower outline fades out in mid-air near (1450,405) and does not reach the body, so the arm is open there. Both wrists have a new gold bangle."
         },
         "faces": {
-          "status": "needs-human-review",
+          "status": "needs-fix",
           "observations": "Brahma's right-hand face lies inside the changed area and was altered: the pale spot at the lips is gone and the lip line is softer than in v008. Other faces were not rechecked."
         },
         "duplication_fusion": {
-          "status": "needs-human-review",
+          "status": "needs-fix",
           "observations": "Ghosted second finger outlines left of the lotus hand and a smear to its right; the rest of the picture was not rechecked."
         },
         "text_artifacts": {
@@ -141979,7 +141979,7 @@
           "observations": "Not rechecked in this target-only pass."
         },
         "scene_style_continuity": {
-          "status": "needs-human-review",
+          "status": "needs-fix",
           "observations": "Outside the ordered repair, the pillar's stepped ledge behind the scroll and the small ledge beside the lotus wrist are erased, the lower petals of the green flower are faded, and low-level changes reach the praying attendant's arm. Full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
         }
       },
@@ -141988,25 +141988,25 @@
           "id": "D025-S008-v012-LOTUS-HAND-GHOST",
           "severity": "medium",
           "confidence": "high",
-          "status": "needs-human-review",
+          "status": "open",
           "observed": "Semi-transparent second finger outlines remain left of the lotus hand, with a smear to its right. The lotus stem does not match: pale cream above the fist, bright green below it.",
-          "repair": "In the one plain-pixel cleanup planned after this change (plain-pixel try 3 of 4), start from v008 and copy only v012's two hands and scroll through a tight mask, and clear the ghosts and stem mismatch. Then independent check. v012 is the best try; v008 remains the accepted candidate."
+          "repair": "No further try: 25-8 had five tries against a limit of four per picture, so v012 is not eligible and no cleanup will be made. v008 remains the accepted candidate."
         },
         {
           "id": "D025-S008-v012-SCROLL-ARM-OUTLINE",
           "severity": "medium",
           "confidence": "high",
-          "status": "needs-human-review",
+          "status": "open",
           "observed": "The scroll forearm's lower outline fades out in mid-air near (1450,405) and does not reach the body, leaving the forearm open. A separate short, faint stray stroke lies beside it near (1447,402).",
-          "repair": "In the same cleanup, complete the arm's outline to the body rather than removing it, and clear the separate stray stroke. Then independent check."
+          "repair": "No further try: 25-8 had five tries against a limit of four per picture, so v012 is not eligible and no cleanup will be made. v008 remains the accepted candidate."
         },
         {
           "id": "D025-S008-v012-COLLATERAL-CHANGES",
           "severity": "medium",
           "confidence": "high",
-          "status": "needs-human-review",
+          "status": "open",
           "observed": "The edit changed areas outside the ordered repair. Brahma's right-hand face and mouth are altered, the pillar's stepped ledge behind the scroll and the small ledge beside the lotus wrist are erased, the lower petals of the green flower are faded, and low-level changes reach the praying attendant's arm.",
-          "repair": "In the one plain-pixel cleanup planned after this change (plain-pixel try 3 of 4), start from v008 and copy only v012's two hands and scroll through a tight mask, keeping the face, pillar, flower and attendant from v008. Then independent check."
+          "repair": "No further try: 25-8 had five tries against a limit of four per picture, so v012 is not eligible and no cleanup will be made. v008 remains the accepted candidate."
         },
         {
           "id": "D025-S008-v012-ARM-COUNT",
@@ -142042,7 +142042,7 @@
       "version": "v008",
       "sha256": "3756bedb0a7ec678addd5cf67af2856ca82fcb5718332b1c8ad7c049cc2bc0dd",
       "reviewer": "Claude (no-mistakes review-fix session)",
-      "inspected_at": "2026-12-24T22:45:50Z",
+      "inspected_at": "2026-12-24T22:50:39Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v006.",
@@ -142091,7 +142091,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "66eac99e6ca0dbcdb07fb88b560476a77cadfce44cb2b9d36c2b96c314f68295"
+          "sha256": "18d360ac17bcc212f1ede932515613e426926df2405231d45444938554bcba48"
         }
       ],
       "checks": {
@@ -142171,7 +142171,7 @@
       "version": "v007",
       "sha256": "01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9",
       "reviewer": "Claude (no-mistakes review-fix session)",
-      "inspected_at": "2026-12-24T22:45:54Z",
+      "inspected_at": "2026-12-24T22:50:42Z",
       "method": "individual-native-resolution",
       "outcome": "needs-human-review",
       "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v005.",
@@ -142200,7 +142200,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "66eac99e6ca0dbcdb07fb88b560476a77cadfce44cb2b9d36c2b96c314f68295"
+          "sha256": "18d360ac17bcc212f1ede932515613e426926df2405231d45444938554bcba48"
         }
       ],
       "checks": {
@@ -142264,7 +142264,7 @@
       "version": "v017",
       "sha256": "96f3876aada21f1a91f49ff62429e93dc05912ff00c877cfa8f71aeb43fe3b1b",
       "reviewer": "Claude (no-mistakes review-fix session)",
-      "inspected_at": "2026-12-24T22:45:57Z",
+      "inspected_at": "2026-12-24T22:51:04Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover the edited front foot, compared with v014 and with the unchanged rear foot.",
@@ -142321,7 +142321,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "66eac99e6ca0dbcdb07fb88b560476a77cadfce44cb2b9d36c2b96c314f68295"
+          "sha256": "18d360ac17bcc212f1ede932515613e426926df2405231d45444938554bcba48"
         }
       ],
       "checks": {
@@ -142357,7 +142357,7 @@
           "confidence": "high",
           "status": "open",
           "observed": "The new front foot and the unchanged rear foot both point right with the little toe nearest the viewer and the big toe farthest, so both are right feet. v014 had the correct left-foot order, with the big toe nearest. The new foot has five cream nails, while the four smaller rear nails are bluish.",
-          "repair": "v017 is rejected and v014 stands. Only after this change has passed its checks, one more ImageGen try may be made (the third of four for that tool): a left front foot with five toes, the big toe nearest the viewer and bluish nails like the rear foot."
+          "repair": "v017 is rejected and v014 stands. One try, the last of four for this picture, may be made after this change's pull request: a pixel copy if the original or an earlier version has a clean front foot in the same place, with a soft edge and matched skin colour, otherwise one Codex crop edit. It must give a left foot with the big toe nearest the viewer, five toes and bluish nails like the rear foot."
         },
         {
           "id": "D030-S007-v017-INDEPENDENT-CHECK",
