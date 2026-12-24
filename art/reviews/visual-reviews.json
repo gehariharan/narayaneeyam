@@ -140386,6 +140386,140 @@
       "notes": "Counts and skin readings corrected on 2026-12-24 by the review-fix agent from enlarged crops of this exact file; not an independent review."
     },
     {
+      "chapter": 52,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d052/s008/landscape/candidate-v009.png",
+      "version": "v009",
+      "sha256": "d454b550369d91eeddd66f4da7e0faebfedf57ac47f607ee89eb23b37aa9a07c",
+      "reviewer": "Claude (test-fix agent)",
+      "inspected_at": "2026-12-24T20:57:38Z",
+      "method": "individual-native-resolution",
+      "outcome": "uncertain",
+      "anatomy_basis": "Narayana has four arms; Brahma has four arms and four heads, three of them visible from the front; Lakshmi and the sages have two arms. The serpent has seven heads on one body.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d052.json",
+          "sha256": "0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/vraja-boys/character.json",
+          "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/vraja-cattle/character.json",
+          "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d052-s008-landscape-v009-review-v001.md",
+          "sha256": "aebd5df156ec0136fefbd26220101a6a966e8249009295c8f5a2ef8fcf4a924e"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "The discus hand shows one raised index, three curled fingers and a thumb. 16 arms and hands in total (Narayana four, Brahma four, Lakshmi two, three sages two each). Narayana's upper foot shows five toes and his lower foot five toe forms, one mostly covered by Lakshmi's hand. Lakshmi's, Brahma's and two sages' feet are hidden. Exact digits on the other object grips and joined palms are uncertain. No tusks."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The discus hand joins the wrist and bracelet naturally, and the doubled wrist outline of v008 is gone. Other visible limbs attach naturally."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Six people have distinct faces: Narayana, Lakshmi, Brahma with three of four heads visible, and three sages."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Six people are distinct. One serpent has seven visible heads on a shared body; no detached heads or fused people."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No signature, logo, watermark or border, and no readable words. Bracelet and anklet ornament has letter-like shapes when enlarged. A pale speck sits on the raised index finger, also in v006, and a very faint shadow lies right of the wrist."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "The Narayana vision and devotional attendants remain the same scene and palette; the only changes from v008 are around the discus hand."
+        }
+      },
+      "findings": [
+        {
+          "id": "D052-S008-V009-FOOT-OCCLUSION",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "One toe of Narayana's lower foot is mostly covered by Lakshmi's hand, so its shape is not fully visible.",
+          "repair": "Owner to judge at full size; the covered digits cannot be counted."
+        },
+        {
+          "id": "D052-S008-V009-GRIP-DIGITS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Digits overlap on the other object grips and the sages' joined palms, so exact finger counts on those hands are uncertain.",
+          "repair": "Owner to judge at full size; the covered digits cannot be counted."
+        },
+        {
+          "id": "D052-S008-V009-SPECK",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "A pale speck of about two pixels on the raised index finger, also in v006, and a very faint shadow on the sky right of the wrist.",
+          "repair": "Owner to decide whether to retouch them in a new version."
+        },
+        {
+          "id": "D052-S008-V009-ORNAMENT",
+          "severity": "low",
+          "confidence": "low",
+          "status": "uncertain",
+          "observed": "Bracelet and anklet ornament has letter-like shapes when enlarged, but no readable words.",
+          "repair": "Owner to decide whether the ornament needs repainting."
+        }
+      ],
+      "notes": "Tool and number of tries were not recorded with the file. Inspected by the test-fix agent; not art approval."
+    },
+    {
       "chapter": 71,
       "sloka": 2,
       "role": "matte",
