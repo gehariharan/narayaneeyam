@@ -1,7 +1,13 @@
-# D052 S002 candidate v003 inspection
+# D052 S002 v003 inspection
 
-Reviewer: Codex. Viewed individually at native 1672 × 941 using the generated image display. Source: `artifacts/d052/s002/landscape/candidate-v003.png` (SHA-256 `f04b3183e678e8df87ed4362048fac39d3742de7a699013e3f5e44c03590f970`). Repaint generated with Codex native ImageGen using original D052 S002 v002 as scene/edit reference and D052 S001 v017 as accepted style and Krishna identity reference.
+Reviewer: Codex. Viewed individually at native resolution, 1672 × 941. Candidate `artifacts/d052/s002/landscape/candidate-v003.png` SHA-256 `f04b3183e678e8df87ed4362048fac39d3742de7a699013e3f5e44c03590f970`. Native size is short of 600 dpi at A5 page size; no upscaling.
 
-The calves are absent; forest floor, rocks, path and plants fill the former animal areas. Krishna holds a half-eaten rice ball and searches with two cowherd boys. The picture has three people total. Krishna has two arms and two legs; each boy appears to have two arms and two legs. Hands and feet are drawn, but exact individual finger/toe counts are too small to verify confidently at this display scale. No horse, tusk or serpent is present. No readable text, signature, logo, watermark or border is visible. The scene is recognizably a matte mural and keeps Krishna’s deep blue skin, yellow dhoti, orange shawl and peacock feather. The repaint changes other forest and figure placements as expected for a full repaint.
+Tool: Codex native ImageGen, full repaint from base v002, with accepted D052 S001 v017 as the style and Krishna identity anchor. The number of tries was not recorded.
 
-Outcome: uncertain. Need a separate enlarged close-view inspection to confirm every finger and toe; the calf-removal request and scene fidelity are visibly satisfied.
+Close views: after the native view, the same candidate file was inspected enlarged, with separate 3x crops for small anatomy. The time of that follow-up was not recorded.
+
+Count: three people (Krishna and two cowherd boys), each with one head, two arms and hands, and two legs and feet. No calves, tusks or serpents. Krishna's two feet show five toe forms each. His open hand shows a thumb and four fingers. The rice-holding hand has visible digits around the rice, but overlap makes the exact count uncertain. The boys' visible hands each have five finger forms where separated; some folds overlap.
+
+The note is answered: there are no calves, and forest floor, rocks, path and plants fill the former animal areas. Krishna searches with a half-eaten rice ball and keeps his deep blue skin, yellow dhoti, orange shawl and peacock feather. The plan allows cowherd boys as distant, hidden context; this repaint instead places two boys with Krishna. No lettering, signature or border was seen.
+
+Outcome: uncertain, only for the digits overlapped by the rice and the boys' folded fingers.

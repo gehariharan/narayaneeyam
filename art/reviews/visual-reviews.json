@@ -139757,11 +139757,15 @@
       "inspected_at": "2026-12-24T19:33:19Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
-      "anatomy_basis": "Krishna and two cowherd boys are ordinary two-armed figures; no calves are present. Exact finger and toe counts need enlarged close views.",
+      "anatomy_basis": "Krishna and two cowherd boys are ordinary two-armed figures; no calves are present.",
       "contracts": [
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
         },
         {
           "path": "art/plans/d052.json",
@@ -139770,18 +139774,54 @@
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
           "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/vraja-boys/character.json",
+          "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/vraja-cattle/character.json",
+          "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d052-s002-landscape-v003-review-v001.md",
-          "sha256": "1d2fe184c9682e700e28c5c839461a832065e6709ccbc4cd27d5f074d2e27d2b"
+          "sha256": "da964f4050475d63e1fe3b2efe7e6f5ad4a9179b0a7b0b083145b5298773a303"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Three people: Krishna and two cowherd boys; each appears to have two arms and two legs. Hands and feet are visible, but individual digit counts are too small to verify at display scale. No animal limbs, tusks or serpents are present."
+          "observations": "Enlarged: three people, each with one head, two arms and hands, and two legs and feet. Krishna's feet show five toe forms each and his open hand a thumb and four fingers. Digits on the rice-holding hand and the boys' folded fingers overlap, so those exact counts are uncertain. No calves, tusks or serpents."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -139810,9 +139850,12 @@
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Exact finger and toe counts are not legible enough to verify at the rendered native-size view.",
-          "repair": "Inspect enlarged hand and foot crops before clearing the candidate."
+          "observed": "In enlarged crops, overlap hides the exact finger count on Krishna's rice-holding hand and some folded fingers of the boys.",
+          "repair": "Owner to judge the overlapped fingers from the before and after pictures, or request a new version."
         }
+      ],
+      "disclosed_deviations": [
+        "The plan allows cowherd boys as distant, hidden context; the candidate places two boys with Krishna during the search."
       ]
     },
     {
@@ -139825,12 +139868,16 @@
       "reviewer": "Codex",
       "inspected_at": "2026-12-24T19:42:04Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Krishna, devas and gopas are ordinary two-armed figures; Keshi is one horse with one head and four legs.",
       "contracts": [
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
         },
         {
           "path": "art/plans/d071.json",
@@ -139841,20 +139888,44 @@
           "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
         },
         {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        },
+        {
+          "path": "art/bible/characters/kamsa/character.json",
+          "sha256": "350e683816ad1e7a3edc8ecb6dac2b3a1c4a8dd910a34a3af9d2cf41983b0ab6"
+        },
+        {
           "path": "art/bible/characters/d071-keshi-horse/character-v001.json",
           "sha256": "e39856c41ec499d16586bff4b6a8a5308d4fb11b21a58e812b152a2a38490197"
+        },
+        {
+          "path": "art/bible/characters/d071-vyomasura/character-v001.json",
+          "sha256": "2e8455d9be6b3ff5928454b373a674a7bdfe6d8b1cc898b39202217709766b88"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d071-s006-landscape-v006-review-v001.md",
-          "sha256": "8786d67531195bf9a516d2134c78525ed2a5e18f2fcc0d4b4eeb7f1fe751e6bb"
+          "sha256": "206ee6fcc71d740699ea43dcc9c79429ab63c55be373d95349b75d6ad4abed23"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Krishna has two arms and two legs. The five devas and three gopas have attached arms and legs; small hands prevent confident digit counts. The distant horse’s legs are too small to count. No tusks or serpents."
+          "observations": "Enlarged: nine people, each with one head, two arms and hands, and two legs and feet. Krishna's open hand shows a thumb and four fingers; his other hand is partly obscured. Digits on joined palms are uncertain where they merge. The fallen horse has one head and at least two visible legs; its total cannot be counted confidently. No tusks or serpents."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -139866,26 +139937,37 @@
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Five separate devas, three gopas, Krishna and one distant horse are visible; no fused figures."
+          "observations": "Five separate devas, three cowherds, Krishna and one fallen horse are visible; no fused figures."
         },
         "text_artifacts": {
           "status": "pass",
           "observations": "No lettering, signature, logo, watermark or border."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Richly adorned devas appear in the sky above Krishna and fallen Keshi. The scene reads as daytime and is distinct from the S003 horse attack."
+          "status": "needs-fix",
+          "observations": "Five adorned devas in the sky praise Krishna after Keshi's fall. Their skin no longer reads pale beige as in v005, but reads warm gold/peach: cheek patch (490,110) RGB (250,160,70), R-B 180, above the bound limit of about 140 and not the clearly brown skin the plan requires."
         }
       },
       "findings": [
+        {
+          "id": "D071-S006-V006-DEVA-SKIN",
+          "severity": "major",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "Deva skin reads warm gold/peach; cheek patch (490,110) is RGB (250,160,70), R-B 180, above the bound limit of about 140.",
+          "repair": "Repaint or recolour deva skin to a clear warm brown in a new version, or obtain an owner decision on the tone."
+        },
         {
           "id": "D071-S006-V006-DIGITS",
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Small figures and the distant horse prevent confident counts of all digits and horse legs.",
-          "repair": "Inspect enlarged details before clearing."
+          "observed": "In enlarged crops, joined palms, Krishna's obscured hand and the horse's merged legs prevent complete finger and leg counts.",
+          "repair": "Owner to judge these areas from the before and after pictures."
         }
+      ],
+      "disclosed_deviations": [
+        "The plan describes three devas with open hands; the candidate shows five devas with joined palms and adds three cowherds."
       ]
     },
     {
@@ -139898,12 +139980,16 @@
       "reviewer": "Codex",
       "inspected_at": "2026-12-24T19:42:04Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Krishna and Vyomasura are ordinary two-armed figures; cowherd boys are ordinary children and cows have four legs.",
       "contracts": [
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
         },
         {
           "path": "art/plans/d071.json",
@@ -139914,6 +140000,30 @@
           "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
         },
         {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        },
+        {
+          "path": "art/bible/characters/kamsa/character.json",
+          "sha256": "350e683816ad1e7a3edc8ecb6dac2b3a1c4a8dd910a34a3af9d2cf41983b0ab6"
+        },
+        {
+          "path": "art/bible/characters/d071-keshi-horse/character-v001.json",
+          "sha256": "e39856c41ec499d16586bff4b6a8a5308d4fb11b21a58e812b152a2a38490197"
+        },
+        {
           "path": "art/bible/characters/d071-vyomasura/character-v001.json",
           "sha256": "2e8455d9be6b3ff5928454b373a674a7bdfe6d8b1cc898b39202217709766b88"
         }
@@ -139921,13 +140031,13 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s009-landscape-v005-review-v001.md",
-          "sha256": "b8455f1f3d5ad09359c69895f748af9fa176fb38e33baee9e124e8e68d9fc066"
+          "sha256": "c0b146a384993481f4ac788c3c1fb67ac53e1a72f6898e008a39ec69c9e46378"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Four people are visible: Krishna, Vyomasura and two boys; each appears to have two arms and two legs. Overlapping hands and small feet prevent individual digit counts."
+          "observations": "Enlarged: Krishna, Vyomasura and three cowherd boys each have one head, two arms and hands, and two legs and feet; two cows each have one head, two horns and four legs. Exact digits on small or overlapped hands and toes are uncertain. No tusks or serpents."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -139935,30 +140045,41 @@
         },
         "faces": {
           "status": "pass",
-          "observations": "Vyomasura’s moustache is clearly visible; the four faces remain distinct."
+          "observations": "Vyomasura’s prominent curled moustache is clearly visible; the five faces remain distinct."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Four people and two separate cows are visible. No fused people or animals."
+          "observations": "Five people and two separate cows are visible. No fused people or animals."
         },
         "text_artifacts": {
           "status": "pass",
           "observations": "No lettering, signature, logo, watermark or border."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "The moustached Vyomasura, Krishna’s blue skin, yellow dhoti and orange shawl match D071 continuity; the cave and hidden captives fit the stanza."
+          "status": "needs-fix",
+          "observations": "Vyomasura's skin still reads copper-orange/brown: face patch (1430,435) RGB (212,117,56), R-B 156, above the bound limit of about 140. A large boulder blocks part of the lower-right cave mouth and the captives are visible inside. Krishna’s blue skin, yellow dhoti and orange shawl match D071 continuity."
         }
       },
       "findings": [
+        {
+          "id": "D071-S009-V005-VYOMASURA-SKIN",
+          "severity": "major",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Vyomasura's skin still reads copper-orange/brown; face patch (1430,435) is RGB (212,117,56), R-B 156, so the v004 defect is not corrected.",
+          "repair": "Recolour his skin to a clear warm brown in a new version, or obtain an owner decision on the tone."
+        },
         {
           "id": "D071-S009-V005-DIGITS",
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Hands overlap and the smaller boys’ toes are too small to verify individually.",
-          "repair": "Inspect enlarged hand and foot details before clearing."
+          "observed": "In enlarged views, small and overlapped hands and toes cannot all be counted.",
+          "repair": "Owner to judge these areas from the before and after pictures."
         }
+      ],
+      "disclosed_deviations": [
+        "The plan asks for a stone that closes the cave entrance; the boulder blocks only part of the cave mouth."
       ]
     },
     {
@@ -139979,18 +140100,58 @@
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
         },
         {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
           "path": "art/plans/d052.json",
           "sha256": "0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
           "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/vraja-boys/character.json",
+          "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/vraja-cattle/character.json",
+          "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d052-s008-landscape-v007-review-v001.md",
-          "sha256": "74db22fa352b7db7324c4f53616cef2f6c455e06b8f66cba1dcba54861fd5a6e"
+          "sha256": "2823a8c90b93943b3e6a24383dd224f77277f83c7284a18828276ba89bf3df4d"
         }
       ],
       "checks": {
@@ -140026,7 +140187,7 @@
           "confidence": "medium",
           "status": "uncertain",
           "observed": "Toe outlines are small at native display size and cannot all be verified confidently.",
-          "repair": "Inspect enlarged foot crops before clearing."
+          "repair": "Superseded for comparison by v008; inspect enlarged foot crops if v007 is ever reconsidered."
         }
       ]
     },
@@ -140041,15 +140202,43 @@
       "inspected_at": "2026-12-24T19:55:44Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
-      "anatomy_basis": "Narayana and Brahma each have four arms; Lakshmi and sages have two arms. The serpent has seven heads on one body.",
+      "anatomy_basis": "Narayana has four arms; Brahma has four arms and four heads; Lakshmi and the sages have two arms. The serpent has seven heads on one body.",
       "contracts": [
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
         },
         {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
           "path": "art/plans/d052.json",
           "sha256": "0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/vraja-boys/character.json",
+          "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/vraja-cattle/character.json",
+          "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
         },
         {
           "path": "art/bible/characters/d027-vishnu/character.json",
@@ -140064,10 +140253,6 @@
           "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
         },
         {
-          "path": "art/bible/characters/brahma/character.json",
-          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
-        },
-        {
           "path": "art/bible/characters/sages/character.json",
           "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
         }
@@ -140075,13 +140260,13 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s008-landscape-v008-review-v001.md",
-          "sha256": "6eaef441906077f00fb3e9ff2672163cd9e27840bb75a39646369eb42b607976"
+          "sha256": "9cb5161064f95270e5eb643fc8b9398402529bd60873fdef2cfc9c4cd73a2af3"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Narayana and Brahma each have four attached arms, Lakshmi two and three sages two each. The discus hand clearly shows thumb plus four fingers; both visible feet have five toe forms, though Lakshmi partly overlaps one foot."
+          "observations": "Enlarged: 16 arms and hands (Narayana four, Brahma four, Lakshmi two, three sages two each). The discus hand shows a thumb and four fingers; Narayana's two feet show five toe forms each, one partly overlapped by Lakshmi's hand. Exact digits on other object grips and joined palms are uncertain. No tusks or additional legs."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -140089,7 +140274,7 @@
         },
         "faces": {
           "status": "pass",
-          "observations": "Six distinct faces remain: Narayana, Lakshmi, Brahma and three sages."
+          "observations": "Six people have distinct faces: Narayana, Lakshmi, Brahma with four heads, and three sages."
         },
         "duplication_fusion": {
           "status": "pass",
@@ -140110,8 +140295,16 @@
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "One foot is partly overlapped by Lakshmi’s hand, so toe separation at the overlap is not fully visible.",
-          "repair": "Retain uncertainty until an enlarged unobscured view confirms the toes."
+          "observed": "In enlarged crops, one foot edge is partly overlapped by Lakshmi’s hand, so toe separation at the overlap is not fully visible.",
+          "repair": "Owner to judge the overlapped foot edge from the before and after pictures."
+        },
+        {
+          "id": "D052-S008-V008-GRIP-DIGITS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Digits overlap on the other object grips and the sages' joined palms, so exact finger counts on those hands are uncertain.",
+          "repair": "Owner to judge these hands from the before and after pictures."
         }
       ]
     },
@@ -140133,6 +140326,10 @@
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
         },
         {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
           "path": "art/plans/d071.json",
           "sha256": "e119780bebe09a17b3bc0ba9c47a39b50b913dca2845382448867d948f0ebad1"
         },
@@ -140141,28 +140338,44 @@
           "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
         },
         {
-          "path": "art/bible/characters/d071-keshi-horse/character-v001.json",
-          "sha256": "e39856c41ec499d16586bff4b6a8a5308d4fb11b21a58e812b152a2a38490197"
-        },
-        {
           "path": "art/bible/characters/gopas/character.json",
           "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         },
         {
           "path": "art/bible/characters/d046-cowherd-boys/character.json",
           "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
+        },
+        {
+          "path": "art/bible/characters/kamsa/character.json",
+          "sha256": "350e683816ad1e7a3edc8ecb6dac2b3a1c4a8dd910a34a3af9d2cf41983b0ab6"
+        },
+        {
+          "path": "art/bible/characters/d071-keshi-horse/character-v001.json",
+          "sha256": "e39856c41ec499d16586bff4b6a8a5308d4fb11b21a58e812b152a2a38490197"
+        },
+        {
+          "path": "art/bible/characters/d071-vyomasura/character-v001.json",
+          "sha256": "2e8455d9be6b3ff5928454b373a674a7bdfe6d8b1cc898b39202217709766b88"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d071-s002-landscape-v003-review-v001.md",
-          "sha256": "4ac0f5e38a87527768c886342b255cc98571352a233304cdb5cbb68df8daffc4"
+          "sha256": "18178c61f1963a8f1e5c4dd510d27761b1a71d24541edd43394c92318cd3ac04"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Krishna has two attached arms and two legs; all three gopas have two arms and legs. Krishna’s two feet each show five toe forms. Visible cowherd hands show separated digits, though some hand pairs overlap."
+          "observations": "Enlarged: four people, each with one head, two arms and hands, and two legs and feet; one horse with one head and four legs. Krishna's feet show five toe forms each. Distinct finger forms are present on Krishna's and the boys' hands, but exact counts on closed or overlapping hands are uncertain. No tusks or serpents."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140191,8 +140404,8 @@
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Some cowherd hands overlap each other, which limits independent counting of every finger at native size.",
-          "repair": "Enlarged inspection confirms visible contours, but overlapping digits remain uncertain."
+          "observed": "In separate 3x crops, some of Krishna's and the cowherd boys' hands are closed or overlapping, so not every finger can be counted.",
+          "repair": "Owner to judge the closed and overlapping hands from the before and after pictures."
         }
       ]
     }
