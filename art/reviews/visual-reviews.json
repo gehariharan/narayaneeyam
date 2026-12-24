@@ -34433,6 +34433,151 @@
       "chapter": 30,
       "sloka": 6,
       "role": "matte",
+      "file": "artifacts/d030/s006/landscape/candidate-v017.png",
+      "version": "v017",
+      "sha256": "8d08c99a3b206d772c3c84d08a89cb811b6b69caf6a9bbac2dcce0d8489968dd",
+      "reviewer": "Independent reviewer d030-review-o",
+      "inspected_at": "2026-11-27T20:01:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D030 scene-specific anatomy: Brahma has exactly four attached arms and hands; ordinary humans must remain distinct without mirrored duplicates; Vamana has two arms and two legs; connected natural anatomy is required.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d030.json",
+          "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d030-independent-review-o-v001.md",
+          "sha256": "b9be2263bdc2ef2aa225a942957a0465c34a9e9158f07acc474ed75427f4d429"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Reviewer counted five hands on Brahma: two on viewer-left and three on viewer-right. The lotus arm and outstretched thread arm converge without a distinct shoulder/upper arm; two hands hold the same thread. Vamana has two arms and five toes on each foot. Other visible hands/feet are generally coherent."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Brahma has an extra right-side hand/arm structure. The two seated elders are mirrored clones rather than distinct people; the plan expects distinct elders and a recognizable mature Kashyapa."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Brahma’s three visible faces and Vamana’s face are well formed. The duplicated-elder issue is recorded under duplication_fusion."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "The left and right kneeling elders share mirrored faces, black wavy hair, bead-wrapped topknots, beards, earrings, cream cloth and kneeling pose. Kashyapa is not identifiable as the mature officiating father."
+        },
+        "text_artifacts": {
+          "status": "needs-fix",
+          "observations": "A band of irregular pseudo-script glyphs appears on the rug front border around x=350–850, y=703–722. The altar wave-and-dot bands are regular ornament, not text."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The central crown plaque is removed, but Brahma and Vamana have undisclosed forehead marks; the plan is frozen and Firstmate instructed not to change it. Elder skin-only R−B medians are 104–108, above the strict below-100 must_show target. Vamana samples RGB (47,105,181) and (45,104,180) read as bright cobalt/royal blue rather than deep indigo. The initiation scene, fire, implements and Ashvamedha setting are present."
+        }
+      },
+      "findings": [
+        {
+          "id": "d030-s006-extra-brahma-hand-v017",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Brahma has five hands: two on viewer-left and three on viewer-right. The lotus and outstretched thread forearms converge above the lower thread hand without a separate upper arm/shoulder; two right-side hands hold the same thread.",
+          "repair": "Revise the image to show exactly four attached arms and hands, preserving the book, kamandalu, lotus and thread attributes without duplicate thread-holding hands."
+        },
+        {
+          "id": "d030-s006-mirrored-elders-v017",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The two kneeling elders are near-identical mirrored figures with the same face, hair/topknot, beard, earring, clothing and pose. Neither reads as distinct mature Kashyapa.",
+          "repair": "Make the elders visually distinct and make Kashyapa read as the mature father/officiant, consistent with the character contract."
+        },
+        {
+          "id": "d030-s006-rug-pseudotext-v017",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Irregular letter-like glyphs form a band on the rug front border at about x=350–850, y=703–722; they are not a regular repeating ornament.",
+          "repair": "Replace the glyph-like band with a plain border or non-letter decorative motif."
+        },
+        {
+          "id": "d030-s006-undisclosed-forehead-marks-v017",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "All three Brahma faces and Vamana show Vaishnava forehead marks not mentioned in the frozen plan or their contracts.",
+          "repair": "Remove the marks because the final plan and all ten reviews must stay unchanged."
+        },
+        {
+          "id": "d030-s006-elder-skin-over-limit-v017",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Skin-only elder patch median R−B is 104–108, exceeding the stanza plan’s strict below-100 target, though the skin reads natural warm brown and remains below the avoid cap.",
+          "repair": "Keep ordinary-human skin-only patch medians below 100 under neutral light."
+        },
+        {
+          "id": "d030-s006-vamana-blue-too-bright-v017",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Vamana patch medians are RGB (47,105,181) on chest and (45,104,180) on shin, a vivid royal/cobalt blue rather than the specified deep indigo-blue.",
+          "repair": "Use a darker, more muted deep indigo-blue while preserving the scene’s matte treatment."
+        }
+      ]
+    },
+    {
+      "chapter": 30,
+      "sloka": 6,
+      "role": "matte",
       "file": "artifacts/d030/s006/landscape/candidate-v019.png",
       "version": "v019",
       "sha256": "48e11f8dc0fa68fd4a4d1991a615ae80581e42c0e23c3e38f28d7c771c9ac044",
@@ -137121,7 +137266,7 @@
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "Firstmate accepted the four equal-sized sages and corrected hand on v007."
+          "observations": "The four foreground sages have comparable head and body scale; their visible arms and the raised hand connect coherently."
         },
         "faces": {
           "status": "pass",
@@ -137137,7 +137282,7 @@
         },
         "scene_style_continuity": {
           "status": "pass",
-          "observations": "Firstmate accepted v007 as the correction."
+          "observations": "Parashurama kneels at left pouring water, with the four sages in a close arc and elder sages behind, in a warm ochre mural palette."
         }
       },
       "findings": []
@@ -137162,43 +137307,96 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "art/reviews/d030-fix-review-v001.md",
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
+        }
+      ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-human-review",
-          "observations": "Four attached arms visible on Vishnu; no lettering. Repaint shifts scene composition, so requires independent review."
+          "observations": "Vishnu has four attached arms holding discus, conch and mace, with one open palm of five digits, and two feet. Aditi's joined hands are visible; her feet are covered."
         },
         "attachment_proportions": {
           "status": "needs-human-review",
-          "observations": "Four attached arms visible on Vishnu; no lettering. Repaint shifts scene composition, so requires independent review."
+          "observations": "All four shoulder and elbow connections are traceable; proportions are coherent."
         },
         "faces": {
           "status": "needs-human-review",
-          "observations": "Four attached arms visible on Vishnu; no lettering. Repaint shifts scene composition, so requires independent review."
+          "observations": "Two clear, distinct faces."
         },
         "duplication_fusion": {
           "status": "needs-human-review",
-          "observations": "Four attached arms visible on Vishnu; no lettering. Repaint shifts scene composition, so requires independent review."
+          "observations": "Two separate figures; no duplication or fusion observed."
         },
         "text_artifacts": {
           "status": "needs-human-review",
-          "observations": "Four attached arms visible on Vishnu; no lettering. Repaint shifts scene composition, so requires independent review."
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "needs-human-review",
-          "observations": "Four attached arms visible on Vishnu; no lettering. Repaint shifts scene composition, so requires independent review."
+          "status": "needs-fix",
+          "observations": "Hermitage setting reads clearly. Native size is 1671x941, not the 1672x941 of the source. Superseded by v014."
         }
       },
       "findings": [
+        {
+          "id": "D030-S003-v011-SIZE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Native size is 1671x941; the source is 1672x941.",
+          "repair": "Use a later candidate at the source size."
+        },
         {
           "id": "D030-S003-v011-INDEPENDENT-REVIEW",
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Four attached arms visible on Vishnu; no lettering. Repaint shifts scene composition, so requires independent review.",
-          "repair": "Independent native-resolution review required before selection or approval."
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
         }
       ]
     },
@@ -137222,33 +137420,78 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "art/reviews/d030-fix-review-v001.md",
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
+        }
+      ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-human-review",
-          "observations": "Infant deity, Aditi bindi and Kashyapa visible toes rendered; no lettering. Needs independent review."
+          "observations": "Infant Vishnu has four arms with discus, mace, conch and lotus, and two legs; five toes are countable on each foot. Aditi's hands and Kashyapa's joined hands and two feet are visible."
         },
         "attachment_proportions": {
           "status": "needs-human-review",
-          "observations": "Infant deity, Aditi bindi and Kashyapa visible toes rendered; no lettering. Needs independent review."
+          "observations": "The infant's four arms and the parents' limbs connect coherently."
         },
         "faces": {
           "status": "needs-human-review",
-          "observations": "Infant deity, Aditi bindi and Kashyapa visible toes rendered; no lettering. Needs independent review."
+          "observations": "Three separate, legible faces; Aditi has a bindi."
         },
         "duplication_fusion": {
           "status": "needs-human-review",
-          "observations": "Infant deity, Aditi bindi and Kashyapa visible toes rendered; no lettering. Needs independent review."
+          "observations": "Three figures; no duplicated or fused bodies observed."
         },
         "text_artifacts": {
           "status": "needs-human-review",
-          "observations": "Infant deity, Aditi bindi and Kashyapa visible toes rendered; no lettering. Needs independent review."
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "Infant deity, Aditi bindi and Kashyapa visible toes rendered; no lettering. Needs independent review."
+          "observations": "The interior worship scene is coherent. The infant's skin is muted slate-blue; superseded by the deeper-blue v012."
         }
       },
       "findings": [
@@ -137257,8 +137500,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Infant deity, Aditi bindi and Kashyapa visible toes rendered; no lettering. Needs independent review.",
-          "repair": "Independent native-resolution review required before selection or approval."
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
         }
       ]
     },
@@ -137266,8 +137509,8 @@
       "chapter": 30,
       "sloka": 6,
       "role": "matte",
-      "file": "artifacts/d030/s006/landscape/candidate-v016.png",
-      "version": "v016",
+      "file": "artifacts/d030/s006/landscape/candidate-v020.png",
+      "version": "v020",
       "sha256": "b70df827d3de86d2781e745c7aaf82e2b41ad41526bf1a48f0763e36cd56ec5a",
       "reviewer": "Codex producer",
       "inspected_at": "2026-12-24T17:07:47+00:00",
@@ -137282,43 +137525,120 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "art/reviews/d030-fix-review-v001.md",
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
+        }
+      ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "needs-human-review",
-          "observations": "Sacred-thread ceremony and figures visible; no lettering. Broad repaint needs independent review."
+          "status": "needs-fix",
+          "observations": "Brahma has five separate visible hands: book and kamandalu on viewer-left, lotus and two thread-holding hands on viewer-right. The plan requires exactly four. Vamana has two arms, two legs and five toes on each foot. Each elder has two visible hands."
         },
         "attachment_proportions": {
-          "status": "needs-human-review",
-          "observations": "Sacred-thread ceremony and figures visible; no lettering. Broad repaint needs independent review."
+          "status": "needs-fix",
+          "observations": "The lotus arm and both thread-holding hands all arise on Brahma's viewer-right side, leaving an extra hand and forearm. The other figures' limbs connect coherently."
         },
         "faces": {
           "status": "needs-human-review",
-          "observations": "Sacred-thread ceremony and figures visible; no lettering. Broad repaint needs independent review."
+          "observations": "Six faces: three on Brahma, one on Vamana and one on each elder. All are legible."
         },
         "duplication_fusion": {
           "status": "needs-human-review",
-          "observations": "Sacred-thread ceremony and figures visible; no lettering. Broad repaint needs independent review."
+          "observations": "Four separate bodies, none fused. The elders hold different items (rope girdle and deer skin) but have near-mirrored faces, topknots, beards and poses."
         },
         "text_artifacts": {
           "status": "needs-human-review",
-          "observations": "Sacred-thread ceremony and figures visible; no lettering. Broad repaint needs independent review."
+          "observations": "The rug front border has a row of small irregular glyph-like marks, not readable as words. No signature or outer border observed."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "Sacred-thread ceremony and figures visible; no lettering. Broad repaint needs independent review."
+          "observations": "Fire altar and ritual objects read clearly in a warm ochre palette; Vamana is muted blue. White forehead marks remain on Brahma's faces and on Vamana, and their basis in the frozen plan is unresolved."
         }
       },
       "findings": [
         {
-          "id": "D030-S006-v016-INDEPENDENT-REVIEW",
+          "id": "D030-S006-v020-EXTRA-HAND",
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Sacred-thread ceremony and figures visible; no lettering. Broad repaint needs independent review.",
-          "repair": "Independent native-resolution review required before selection or approval."
+          "observed": "Brahma has five visible hands: book, kamandalu, lotus and two thread-holding hands.",
+          "repair": "Repaint in a new candidate with exactly four attached arms and hands."
+        },
+        {
+          "id": "D030-S006-v020-RUG-GLYPHS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "A row of small glyph-like marks remains on the rug front border.",
+          "repair": "Resolve whether the marks breach the no-text rule, or replace them with a plain border."
+        },
+        {
+          "id": "D030-S006-v020-FOREHEAD-MARKS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Forehead marks remain visible on Brahma and Vamana.",
+          "repair": "Resolve against the frozen plan and character contracts."
+        },
+        {
+          "id": "D030-S006-v020-SIMILAR-ELDERS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The two elders share near-mirrored faces, hair and poses.",
+          "repair": "Confirm whether they are distinct enough, or differentiate them in a new candidate."
+        },
+        {
+          "id": "D030-S006-v020-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
         }
       ]
     },
@@ -137342,33 +137662,78 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "art/reviews/d030-fix-review-v001.md",
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
+        }
+      ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-human-review",
-          "observations": "Vamana carries umbrella and staff; feet are moderate in scale, no lettering. Needs independent review."
+          "observations": "One figure with two arms holding staff and umbrella, and two legs. The rear foot shows five toes; the front foot is in profile, so its outer toes are not individually countable."
         },
         "attachment_proportions": {
           "status": "needs-human-review",
-          "observations": "Vamana carries umbrella and staff; feet are moderate in scale, no lettering. Needs independent review."
+          "observations": "Two arms and two legs form a connected walking stride; the feet are in proportion."
         },
         "faces": {
           "status": "needs-human-review",
-          "observations": "Vamana carries umbrella and staff; feet are moderate in scale, no lettering. Needs independent review."
+          "observations": "One coherent face in three-quarter view."
         },
         "duplication_fusion": {
           "status": "needs-human-review",
-          "observations": "Vamana carries umbrella and staff; feet are moderate in scale, no lettering. Needs independent review."
+          "observations": "A single person; no extra or fused forms observed."
         },
         "text_artifacts": {
           "status": "needs-human-review",
-          "observations": "Vamana carries umbrella and staff; feet are moderate in scale, no lettering. Needs independent review."
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "Vamana carries umbrella and staff; feet are moderate in scale, no lettering. Needs independent review."
+          "observations": "Umbrella, staff, path and distant fort read clearly under a grey-blue sky; superseded by the warm-ochre v014."
         }
       },
       "findings": [
@@ -137377,8 +137742,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Vamana carries umbrella and staff; feet are moderate in scale, no lettering. Needs independent review.",
-          "repair": "Independent native-resolution review required before selection or approval."
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
         }
       ]
     },
@@ -137402,43 +137767,96 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "art/reviews/d030-fix-review-v001.md",
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
+        }
+      ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-human-review",
-          "observations": "Vamana approaches yajna sages; visible figure anatomy appears connected, no lettering. Needs independent review."
+          "observations": "Five human figures. Vamana, at left, has two arms and two legs. The standing elder has two arms and two feet; the visible hands of the three seated sages are attached."
         },
         "attachment_proportions": {
           "status": "needs-human-review",
-          "observations": "Vamana approaches yajna sages; visible figure anatomy appears connected, no lettering. Needs independent review."
+          "observations": "Visible arms and hands connect; Vamana is small but proportionate."
         },
         "faces": {
           "status": "needs-human-review",
-          "observations": "Vamana approaches yajna sages; visible figure anatomy appears connected, no lettering. Needs independent review."
+          "observations": "Five separate, distinct faces."
         },
         "duplication_fusion": {
           "status": "needs-human-review",
-          "observations": "Vamana approaches yajna sages; visible figure anatomy appears connected, no lettering. Needs independent review."
+          "observations": "Vamana, one standing elder and three seated sages; no duplicated or fused figure is apparent."
         },
         "text_artifacts": {
           "status": "needs-human-review",
-          "observations": "Vamana approaches yajna sages; visible figure anatomy appears connected, no lettering. Needs independent review."
+          "observations": "The shaven sage has a small mark beside his tilak that resembles a numeral 3 at 5x. No signature or outer border observed."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "Vamana approaches yajna sages; visible figure anatomy appears connected, no lettering. Needs independent review."
+          "observations": "Riverside yajna, fire altar and horse read clearly. Vamana is pale blue with a hard-rayed halo; superseded by v009."
         }
       },
       "findings": [
+        {
+          "id": "D030-S008-v008-FOREHEAD-GLYPH",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "A small mark beside the shaven sage's tilak resembles a numeral 3.",
+          "repair": "Inspect independently; remove it in a new candidate if it breaches the no-text rule."
+        },
         {
           "id": "D030-S008-v008-INDEPENDENT-REVIEW",
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Vamana approaches yajna sages; visible figure anatomy appears connected, no lettering. Needs independent review.",
-          "repair": "Independent native-resolution review required before selection or approval."
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
         }
       ]
     },
@@ -137452,7 +137870,7 @@
       "reviewer": "Codex producer",
       "inspected_at": "2026-12-24T17:14:29+00:00",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "D034 sloka-specific human, sage and avian anatomy from the visual plan.",
       "contracts": [
         {
@@ -137464,54 +137882,56 @@
           "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
         },
         {
-          "path": "art/bible/characters/rama/character.json",
-          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+          "path": "art/bible/characters/dasharatha/character.json",
+          "sha256": "bf6cef81086eb6a39f144e0b1b28ab9fec92c4d014407f9269e0ceee5f89b813"
         },
         {
-          "path": "art/bible/characters/lakshmana/character.json",
-          "sha256": "51f7a4f47deb0affa85d261ab4e60fcd39d733f80dd6724a739f033a6f20ae54"
-        },
-        {
-          "path": "art/bible/characters/sita/character.json",
-          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
-        },
-        {
-          "path": "art/bible/characters/agastya/character.json",
-          "sha256": "cddbcf389e760f25358eb8183b8ffbadb1709c8e6095b83b311b0ab15b6eaef7"
-        },
-        {
-          "path": "art/bible/characters/jatayu/character.json",
-          "sha256": "fb057c458e76bce59fba78af8255a69342b4f87fe19fbf7da314582546fdef19"
+          "path": "art/bible/characters/kaikeyi/character.json",
+          "sha256": "97d3667a7156c2999b66ed3adfea17f29af550fc674c02d6c0eb9bf24d475313"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-fix-review-v001.md",
+          "sha256": "469b72399d1287f0b428597751328c58cfc1b8bdc6ff811b04b6d69433b948b3"
+        }
+      ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Localized foot repair shows five distinct toes; 31,081 pixels differ within the feathered correction region and zero changed pixels lie outside the mask. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Two people and four hands. Kaikeyi's one visible foot has five toes; Dasharatha's two feet are visible."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Localized foot repair shows five distinct toes; 31,081 pixels differ within the feathered correction region and zero changed pixels lie outside the mask. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Kaikeyi's kneeling pose and Dasharatha's seated pose have connected limbs."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Localized foot repair shows five distinct toes; 31,081 pixels differ within the feathered correction region and zero changed pixels lie outside the mask. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Two coherent, distinct faces."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Localized foot repair shows five distinct toes; 31,081 pixels differ within the feathered correction region and zero changed pixels lie outside the mask. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Two separate figures; no duplication or fusion observed."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "Localized foot repair shows five distinct toes; 31,081 pixels differ within the feathered correction region and zero changed pixels lie outside the mask. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Localized foot repair shows five distinct toes; 31,081 pixels differ within the feathered correction region and zero changed pixels lie outside the mask. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "The palace scene is coherent. Faint residue of the earlier toes shows beneath Kaikeyi's corrected toes at 6x."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D034-S004-v002-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
+        }
+      ]
     },
     {
       "chapter": 34,
@@ -137523,7 +137943,7 @@
       "reviewer": "Codex producer",
       "inspected_at": "2026-12-24T17:14:29+00:00",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "D034 sloka-specific human, sage and avian anatomy from the visual plan.",
       "contracts": [
         {
@@ -137539,50 +137959,60 @@
           "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
         },
         {
-          "path": "art/bible/characters/lakshmana/character.json",
-          "sha256": "51f7a4f47deb0affa85d261ab4e60fcd39d733f80dd6724a739f033a6f20ae54"
-        },
-        {
           "path": "art/bible/characters/sita/character.json",
           "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
         },
         {
-          "path": "art/bible/characters/agastya/character.json",
-          "sha256": "cddbcf389e760f25358eb8183b8ffbadb1709c8e6095b83b311b0ab15b6eaef7"
+          "path": "art/bible/characters/lakshmana/character.json",
+          "sha256": "51f7a4f47deb0affa85d261ab4e60fcd39d733f80dd6724a739f033a6f20ae54"
         },
         {
-          "path": "art/bible/characters/jatayu/character.json",
-          "sha256": "fb057c458e76bce59fba78af8255a69342b4f87fe19fbf7da314582546fdef19"
+          "path": "art/bible/characters/guha/character.json",
+          "sha256": "ee8d237a31b8dea1515c62d83fcb2480f78975fe548b9a9d8cbaad5d6df4ef49"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-fix-review-v001.md",
+          "sha256": "469b72399d1287f0b428597751328c58cfc1b8bdc6ff811b04b6d69433b948b3"
+        }
+      ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Small maroon bindi added to Sita; only the forehead area is changed. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Four people and eight hands. Lower legs and feet are mostly hidden by clothing and the boat."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Small maroon bindi added to Sita; only the forehead area is changed. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Seated poses and rowing arms connect coherently."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Small maroon bindi added to Sita; only the forehead area is changed. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Four distinct faces; Sita has a centred maroon bindi."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Small maroon bindi added to Sita; only the forehead area is changed. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Guha, Rama, Sita and Lakshmana are separate; no duplication or fusion observed."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "Small maroon bindi added to Sita; only the forehead area is changed. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Small maroon bindi added to Sita; only the forehead area is changed. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Boat, river and forest landing are coherent."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D034-S005-v002-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
+        }
+      ]
     },
     {
       "chapter": 34,
@@ -137594,7 +138024,7 @@
       "reviewer": "Codex producer",
       "inspected_at": "2026-12-24T17:14:29+00:00",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "D034 sloka-specific human, sage and avian anatomy from the visual plan.",
       "contracts": [
         {
@@ -137610,50 +138040,60 @@
           "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
         },
         {
-          "path": "art/bible/characters/lakshmana/character.json",
-          "sha256": "51f7a4f47deb0affa85d261ab4e60fcd39d733f80dd6724a739f033a6f20ae54"
-        },
-        {
           "path": "art/bible/characters/sita/character.json",
           "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
         },
         {
-          "path": "art/bible/characters/agastya/character.json",
-          "sha256": "cddbcf389e760f25358eb8183b8ffbadb1709c8e6095b83b311b0ab15b6eaef7"
+          "path": "art/bible/characters/lakshmana/character.json",
+          "sha256": "51f7a4f47deb0affa85d261ab4e60fcd39d733f80dd6724a739f033a6f20ae54"
         },
         {
-          "path": "art/bible/characters/jatayu/character.json",
-          "sha256": "fb057c458e76bce59fba78af8255a69342b4f87fe19fbf7da314582546fdef19"
+          "path": "art/bible/characters/agastya/character.json",
+          "sha256": "cddbcf389e760f25358eb8183b8ffbadb1709c8e6095b83b311b0ab15b6eaef7"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-fix-review-v001.md",
+          "sha256": "469b72399d1287f0b428597751328c58cfc1b8bdc6ff811b04b6d69433b948b3"
+        }
+      ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Agastya is now near Rama height in a four-person presentation scene; four people and eight hands visible. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Four people and eight hands. Visible feet are attached; far feet are partly in profile."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Agastya is now near Rama height in a four-person presentation scene; four people and eight hands visible. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Agastya stands close to Rama's height; arms and hands connect at the bow and quiver."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Agastya is now near Rama height in a four-person presentation scene; four people and eight hands visible. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Four distinct faces; Agastya reads as a dignified elder."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Agastya is now near Rama height in a four-person presentation scene; four people and eight hands visible. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Agastya, Rama, Sita and Lakshmana are separate; no duplication or fusion observed."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "Agastya is now near Rama height in a four-person presentation scene; four people and eight hands visible. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Agastya is now near Rama height in a four-person presentation scene; four people and eight hands visible. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "The gift of bow and quiver at the riverside hermitage reads clearly."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D034-S007-v003-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
+        }
+      ]
     },
     {
       "chapter": 34,
@@ -137677,61 +138117,159 @@
           "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
         },
         {
+          "path": "art/bible/characters/sita/character.json",
+          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
+        },
+        {
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
+        },
+        {
           "path": "art/bible/characters/rama/character.json",
           "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
         },
         {
-          "path": "art/bible/characters/lakshmana/character.json",
-          "sha256": "51f7a4f47deb0affa85d261ab4e60fcd39d733f80dd6724a739f033a6f20ae54"
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-fix-review-v001.md",
+          "sha256": "469b72399d1287f0b428597751328c58cfc1b8bdc6ff811b04b6d69433b948b3"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Rama, disguised Ravana and Sita have six hands in total; Rama's two running legs are attached."
+        },
+        "attachment_proportions": {
+          "status": "needs-human-review",
+          "observations": "Visible limbs connect coherently."
+        },
+        "faces": {
+          "status": "needs-human-review",
+          "observations": "Three human faces and one deer face are legible."
+        },
+        "duplication_fusion": {
+          "status": "needs-human-review",
+          "observations": "Three separate people and one deer; no duplication or fusion observed."
+        },
+        "text_artifacts": {
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Rama's front lower leg is ochre instead of blue-grey, and the rear calf fades from blue-grey into ochre."
+        }
+      },
+      "findings": [
+        {
+          "id": "D034-S009-v003-CALF-COLOUR",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Both exposed calves on distant running Rama retain yellow/ochre skin.",
+          "repair": "Superseded by v004."
+        },
+        {
+          "id": "D034-S009-v003-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d034/s009/landscape/candidate-v004.png",
+      "version": "v004",
+      "sha256": "88b44e5680ed69fec019567a2474626c32ee86091117d641db8268e50514c5c3",
+      "reviewer": "Codex producer",
+      "inspected_at": "2026-12-24T18:19:16+00:00",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "D034 sloka-specific human, sage and avian anatomy from the visual plan.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
         },
         {
           "path": "art/bible/characters/sita/character.json",
           "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
         },
         {
-          "path": "art/bible/characters/agastya/character.json",
-          "sha256": "cddbcf389e760f25358eb8183b8ffbadb1709c8e6095b83b311b0ab15b6eaef7"
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
         },
         {
-          "path": "art/bible/characters/jatayu/character.json",
-          "sha256": "fb057c458e76bce59fba78af8255a69342b4f87fe19fbf7da314582546fdef19"
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-fix-review-v001.md",
+          "sha256": "469b72399d1287f0b428597751328c58cfc1b8bdc6ff811b04b6d69433b948b3"
+        }
+      ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-human-review",
-          "observations": "Two exposed calves now match Rama blue-grey skin; local blend only. Still needs independent review."
+          "observations": "Rama, disguised Ravana and Sita have six hands in total; Rama's two running legs are attached."
         },
         "attachment_proportions": {
           "status": "needs-human-review",
-          "observations": "Two exposed calves now match Rama blue-grey skin; local blend only. Still needs independent review."
+          "observations": "Visible limbs connect coherently."
         },
         "faces": {
           "status": "needs-human-review",
-          "observations": "Two exposed calves now match Rama blue-grey skin; local blend only. Still needs independent review."
+          "observations": "Three human faces and one deer face are legible."
         },
         "duplication_fusion": {
           "status": "needs-human-review",
-          "observations": "Two exposed calves now match Rama blue-grey skin; local blend only. Still needs independent review."
+          "observations": "Three separate people and one deer; no duplication or fusion observed."
         },
         "text_artifacts": {
           "status": "needs-human-review",
-          "observations": "Two exposed calves now match Rama blue-grey skin; local blend only. Still needs independent review."
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "needs-human-review",
-          "observations": "Two exposed calves now match Rama blue-grey skin; local blend only. Still needs independent review."
+          "status": "needs-fix",
+          "observations": "Most of both exposed calves is now blue-grey. An ochre strip remains along the rear edge of the front calf above the anklet, and the rear calf blurs into the dhoti edge."
         }
       },
       "findings": [
         {
-          "id": "D034-S009-v003-INDEPENDENT-REVIEW",
+          "id": "D034-S009-v004-CALF-RESIDUE",
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Two exposed calves now match Rama blue-grey skin; local blend only. Still needs independent review.",
-          "repair": "Independent exact-checksum review required before selection or approval."
+          "observed": "An ochre strip remains on the front calf at about x=268-279, y=488-520; the rear dhoti edge is blurred.",
+          "repair": "Complete the colour correction and clean both edges in a new candidate."
+        },
+        {
+          "id": "D034-S009-v004-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
         }
       ]
     },
@@ -137745,7 +138283,7 @@
       "reviewer": "Codex producer",
       "inspected_at": "2026-12-24T17:14:29+00:00",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "D034 sloka-specific human, sage and avian anatomy from the visual plan.",
       "contracts": [
         {
@@ -137765,46 +138303,60 @@
           "sha256": "51f7a4f47deb0affa85d261ab4e60fcd39d733f80dd6724a739f033a6f20ae54"
         },
         {
-          "path": "art/bible/characters/sita/character.json",
-          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
-        },
-        {
-          "path": "art/bible/characters/agastya/character.json",
-          "sha256": "cddbcf389e760f25358eb8183b8ffbadb1709c8e6095b83b311b0ab15b6eaef7"
-        },
-        {
           "path": "art/bible/characters/jatayu/character.json",
           "sha256": "fb057c458e76bce59fba78af8255a69342b4f87fe19fbf7da314582546fdef19"
         }
       ],
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-fix-review-v001.md",
+          "sha256": "469b72399d1287f0b428597751328c58cfc1b8bdc6ff811b04b6d69433b948b3"
+        }
+      ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Rama tends wounded Jatayu; Lakshmana nearby, no bowl or offering. Wounds are restrained but visible. Still needs independent review."
+          "status": "needs-fix",
+          "observations": "Four human hands, two wings and two avian feet. Rama's one visible foot shows only four toes at 5x."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Rama tends wounded Jatayu; Lakshmana nearby, no bowl or offering. Wounds are restrained but visible. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Rama's kneeling pose, Lakshmana's standing pose and Jatayu's folded body are coherent."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Rama tends wounded Jatayu; Lakshmana nearby, no bowl or offering. Wounds are restrained but visible. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Two human faces and one avian face are legible."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Rama tends wounded Jatayu; Lakshmana nearby, no bowl or offering. Wounds are restrained but visible. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Rama, Lakshmana and Jatayu are separate; no duplication or fusion observed."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "Rama tends wounded Jatayu; Lakshmana nearby, no bowl or offering. Wounds are restrained but visible. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Rama tends wounded Jatayu; Lakshmana nearby, no bowl or offering. Wounds are restrained but visible. Still needs independent review."
+          "status": "needs-human-review",
+          "observations": "Rama tends the visibly wounded bird while Lakshmana stands nearby; there is no bowl or flower offering."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D034-S010-v003-RAMA-TOES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Rama's one visible foot shows four toes, not five.",
+          "repair": "Correct the toe count in a new candidate."
+        },
+        {
+          "id": "D034-S010-v003-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
+        }
+      ]
     },
     {
       "chapter": 30,
@@ -137826,38 +138378,78 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "needs-fix",
-          "observations": "Correct majestic Vishnu and Aditi scene, but native output is 1670x941; required/source is 1672x941."
+          "status": "needs-human-review",
+          "observations": "Vishnu has four attached arms holding discus, conch and mace, with one open blessing palm of five digits, and two feet. Only four toenails are countable on the viewer-left foot. Aditi's joined hands are visible."
         },
         "attachment_proportions": {
-          "status": "needs-fix",
-          "observations": "Correct majestic Vishnu and Aditi scene, but native output is 1670x941; required/source is 1672x941."
+          "status": "needs-human-review",
+          "observations": "All four arms connect to the torso; proportions are coherent."
         },
         "faces": {
-          "status": "needs-fix",
-          "observations": "Correct majestic Vishnu and Aditi scene, but native output is 1670x941; required/source is 1672x941."
+          "status": "needs-human-review",
+          "observations": "Vishnu and an adult Aditi with a bindi have clear, distinct faces."
         },
         "duplication_fusion": {
-          "status": "needs-fix",
-          "observations": "Correct majestic Vishnu and Aditi scene, but native output is 1670x941; required/source is 1672x941."
+          "status": "needs-human-review",
+          "observations": "Two separate figures; no duplication or fusion observed."
         },
         "text_artifacts": {
-          "status": "needs-fix",
-          "observations": "Correct majestic Vishnu and Aditi scene, but native output is 1670x941; required/source is 1672x941."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Correct majestic Vishnu and Aditi scene, but native output is 1670x941; required/source is 1672x941."
+          "observations": "River and yajna tents behind the figures do not fit the ashram scene. Native size is 1670x941, not the 1672x941 of the source."
         }
       },
       "findings": [
@@ -137866,8 +138458,16 @@
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Correct majestic Vishnu and Aditi scene, but native output is 1670x941; required/source is 1672x941.",
-          "repair": "Independent exact-checksum review or a new candidate where noted."
+          "observed": "River and yajna tents behind the figures do not fit the ashram scene.",
+          "repair": "Replace the background with a hermitage setting in a new candidate."
+        },
+        {
+          "id": "D030-S003-v014-SIZE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Native size is 1670x941; the source is 1672x941.",
+          "repair": "Produce a new candidate at the source size."
         }
       ]
     },
@@ -137881,7 +138481,7 @@
       "reviewer": "Codex producer",
       "inspected_at": "2026-12-24T17:35:16+00:00",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "D030 scene-specific anatomy in bound plan.",
       "contracts": [
         {
@@ -137891,53 +138491,102 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Four-armed blue infant Vishnu, Aditi bindi and five visible infant toes. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Infant Vishnu has four arms with discus, mace, conch and lotus, and two legs; five toes are countable on each foot. Aditi's hands and Kashyapa's joined hands and two feet are visible."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Four-armed blue infant Vishnu, Aditi bindi and five visible infant toes. 1672x941."
+          "status": "needs-human-review",
+          "observations": "The infant's four arms and the parents' limbs connect coherently."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Four-armed blue infant Vishnu, Aditi bindi and five visible infant toes. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Three separate, legible faces; Aditi has a bindi."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Four-armed blue infant Vishnu, Aditi bindi and five visible infant toes. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Three figures; no duplicated or fused bodies observed."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "Four-armed blue infant Vishnu, Aditi bindi and five visible infant toes. 1672x941."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Four-armed blue infant Vishnu, Aditi bindi and five visible infant toes. 1672x941."
+          "status": "needs-human-review",
+          "observations": "The interior worship scene is coherent. The infant's skin is deep blue."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D030-S004-v012-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
+        }
+      ]
     },
     {
       "chapter": 30,
       "sloka": 6,
       "role": "matte",
-      "file": "artifacts/d030/s006/landscape/candidate-v017.png",
-      "version": "v017",
+      "file": "artifacts/d030/s006/landscape/candidate-v021.png",
+      "version": "v021",
       "sha256": "b7a806d56588586007bd0619b20d1afdcd49f6c729fcaa0666d90d0e1b0d1103",
       "reviewer": "Codex producer",
       "inspected_at": "2026-12-24T17:35:16+00:00",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "D030 scene-specific anatomy in bound plan.",
       "contracts": [
         {
@@ -137947,41 +138596,122 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Sacred-thread scene and saturated blue Vamana; warm matte palette. 1672x941."
+          "status": "needs-fix",
+          "observations": "Brahma has five separate visible hands: book and kamandalu on viewer-left, lotus and two thread-holding hands on viewer-right. The plan requires exactly four. Vamana has two arms, two legs and five toes on each foot. Each elder has two visible hands."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Sacred-thread scene and saturated blue Vamana; warm matte palette. 1672x941."
+          "status": "needs-fix",
+          "observations": "The lotus arm and both thread-holding hands all arise on Brahma's viewer-right side, leaving an extra hand and forearm. The other figures' limbs connect coherently."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Sacred-thread scene and saturated blue Vamana; warm matte palette. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Six faces: three on Brahma, one on Vamana and one on each elder. All are legible."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Sacred-thread scene and saturated blue Vamana; warm matte palette. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Four separate bodies, none fused. The elders hold different items (rope girdle and deer skin) but have near-mirrored faces, topknots, beards and poses."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "Sacred-thread scene and saturated blue Vamana; warm matte palette. 1672x941."
+          "status": "needs-human-review",
+          "observations": "The rug front border has a row of small irregular glyph-like marks, not readable as words. No signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Sacred-thread scene and saturated blue Vamana; warm matte palette. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Fire altar and ritual objects read clearly in a warm ochre palette; Vamana is saturated deep blue. White forehead marks remain on Brahma's faces and on Vamana, and their basis in the frozen plan is unresolved."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D030-S006-v021-EXTRA-HAND",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Brahma has five visible hands: book, kamandalu, lotus and two thread-holding hands.",
+          "repair": "Repaint in a new candidate with exactly four attached arms and hands."
+        },
+        {
+          "id": "D030-S006-v021-RUG-GLYPHS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "A row of small glyph-like marks remains on the rug front border.",
+          "repair": "Resolve whether the marks breach the no-text rule, or replace them with a plain border."
+        },
+        {
+          "id": "D030-S006-v021-FOREHEAD-MARKS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Forehead marks remain visible on Brahma and Vamana.",
+          "repair": "Resolve against the frozen plan and character contracts."
+        },
+        {
+          "id": "D030-S006-v021-SIMILAR-ELDERS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The two elders share near-mirrored faces, hair and poses.",
+          "repair": "Confirm whether they are distinct enough, or differentiate them in a new candidate."
+        },
+        {
+          "id": "D030-S006-v021-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
+        }
+      ]
     },
     {
       "chapter": 30,
@@ -137993,7 +138723,7 @@
       "reviewer": "Codex producer",
       "inspected_at": "2026-12-24T17:35:16+00:00",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "D030 scene-specific anatomy in bound plan.",
       "contracts": [
         {
@@ -138003,41 +138733,90 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Warm ochre sky/ground, blue Vamana, umbrella/staff, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "One figure with two arms holding staff and umbrella, and two legs. The rear foot shows five toes; the front foot is in profile, so its outer toes are not individually countable."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Warm ochre sky/ground, blue Vamana, umbrella/staff, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Two arms and two legs form a connected walking stride; the feet are in proportion."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Warm ochre sky/ground, blue Vamana, umbrella/staff, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "One coherent face in three-quarter view."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Warm ochre sky/ground, blue Vamana, umbrella/staff, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "A single person; no extra or fused forms observed."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "Warm ochre sky/ground, blue Vamana, umbrella/staff, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Warm ochre sky/ground, blue Vamana, umbrella/staff, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Umbrella, staff, path and distant fort read clearly in a warm ochre mural palette."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D030-S007-v014-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
+        }
+      ]
     },
     {
       "chapter": 30,
@@ -138049,7 +138828,7 @@
       "reviewer": "Codex producer",
       "inspected_at": "2026-12-24T17:35:16+00:00",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "D030 scene-specific anatomy in bound plan.",
       "contracts": [
         {
@@ -138059,41 +138838,98 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Blue Vamana, softer halo, Narmada yajna scene, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Five human figures. Vamana, at left, has two arms and two legs. The standing elder has two arms and two feet; the visible hands of the three seated sages are attached."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Blue Vamana, softer halo, Narmada yajna scene, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Visible arms and hands connect; Vamana is small but proportionate."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Blue Vamana, softer halo, Narmada yajna scene, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Five separate, distinct faces."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Blue Vamana, softer halo, Narmada yajna scene, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Vamana, one standing elder and three seated sages; no duplicated or fused figure is apparent."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "Blue Vamana, softer halo, Narmada yajna scene, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "The shaven sage has a small mark beside his tilak that resembles a numeral 3 at 5x. No signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Blue Vamana, softer halo, Narmada yajna scene, proportionate feet. 1672x941."
+          "status": "needs-human-review",
+          "observations": "Riverside yajna, fire altar and horse read clearly. Vamana is deep blue with a softer halo."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D030-S008-v009-FOREHEAD-GLYPH",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "A small mark beside the shaven sage's tilak resembles a numeral 3.",
+          "repair": "Inspect independently; remove it in a new candidate if it breaches the no-text rule."
+        },
+        {
+          "id": "D030-S008-v009-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
+        }
+      ]
     },
     {
       "chapter": 30,
@@ -138115,38 +138951,78 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Lifted foot now has five toes; Bali foot remains partly occluded and unresolved. 1672x941."
+          "observations": "Vishnu, Bali and Shiva each have two arms. Vishnu has two legs, and the lifted foot shows five toes. Bali's visible foot has coherent heel, instep and toe contours; his dhoti naturally covers part of it."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "Lifted foot now has five toes; Bali foot remains partly occluded and unresolved. 1672x941."
+          "observations": "The lifted leg connects at the hip; Bali's kneeling pose and Shiva's seated pose are coherent."
         },
         "faces": {
           "status": "pass",
-          "observations": "Lifted foot now has five toes; Bali foot remains partly occluded and unresolved. 1672x941."
+          "observations": "Three separate, legible faces."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Lifted foot now has five toes; Bali foot remains partly occluded and unresolved. 1672x941."
+          "observations": "Three separate figures, one head each; no duplication or fusion observed."
         },
         "text_artifacts": {
           "status": "pass",
-          "observations": "Lifted foot now has five toes; Bali foot remains partly occluded and unresolved. 1672x941."
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
           "status": "pass",
-          "observations": "Lifted foot now has five toes; Bali foot remains partly occluded and unresolved. 1672x941."
+          "observations": "Water falls from the lifted foot to Bali's bowed head and continues to Shiva, who sits apart."
         }
       },
       "findings": []
@@ -138161,7 +139037,7 @@
       "reviewer": "Codex producer",
       "inspected_at": "2026-12-24T17:35:16+00:00",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "D034 scene-specific anatomy in bound plan.",
       "contracts": [
         {
@@ -138171,41 +139047,74 @@
         {
           "path": "art/plans/d034.json",
           "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/lakshmana/character.json",
+          "sha256": "51f7a4f47deb0affa85d261ab4e60fcd39d733f80dd6724a739f033a6f20ae54"
+        },
+        {
+          "path": "art/bible/characters/vishvamitra/character.json",
+          "sha256": "9328c762a55bc9a70a4b47b21d8888ff98f8af9649587f7aa69398b90900f21f"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d034-fix-review-v001.md",
-          "sha256": "53d1fe92d803b6d5cbd5d849424b71568e0353a02c0acb0de275bc76e511b9fc"
+          "sha256": "469b72399d1287f0b428597751328c58cfc1b8bdc6ff811b04b6d69433b948b3"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Rakshasa, arrow flight and five-toe feet visible; 1672x941."
+          "status": "needs-fix",
+          "observations": "Seven people and fourteen hands. Maricha has two arms and two legs. Rama and Lakshmana each have two arms and two legs. Rama's viewer-left foot shows only four toes at 4x; his other foot is in profile."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Rakshasa, arrow flight and five-toe feet visible; 1672x941."
+          "status": "needs-human-review",
+          "observations": "Limbs attach coherently on all seven figures, including airborne Maricha."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Rakshasa, arrow flight and five-toe feet visible; 1672x941."
+          "status": "needs-human-review",
+          "observations": "Seven separate faces; Maricha has fangs and wild hair."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Rakshasa, arrow flight and five-toe feet visible; 1672x941."
+          "status": "needs-human-review",
+          "observations": "Lakshmana, Rama, Vishvamitra, three seated sages and Maricha are separate; no fusion observed."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "Rakshasa, arrow flight and five-toe feet visible; 1672x941."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Rakshasa, arrow flight and five-toe feet visible; 1672x941."
+          "status": "needs-human-review",
+          "observations": "Bow, arrow path and yajna read clearly; Maricha is thrown along the arrow path."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D034-S003-v005-RAMA-TOES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Rama's viewer-left foot shows four toes, not five.",
+          "repair": "Correct the toe count in a new candidate."
+        },
+        {
+          "id": "D034-S003-v005-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
+        }
+      ]
     },
     {
       "chapter": 30,
@@ -138227,38 +139136,78 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "needs-fix",
-          "observations": "Shukracharya left hand now shows five fingers; one Deva still lacks a matching ankle ornament, so the note is only partially resolved."
+          "status": "needs-human-review",
+          "observations": "Shukracharya's raised hand shows five fingers. Bali's and the Devas' visible hands and feet read as attached."
         },
         "attachment_proportions": {
-          "status": "needs-fix",
-          "observations": "Shukracharya left hand now shows five fingers; one Deva still lacks a matching ankle ornament, so the note is only partially resolved."
+          "status": "needs-human-review",
+          "observations": "Seated and walking figures have connected limbs and coherent proportions."
         },
         "faces": {
-          "status": "needs-fix",
-          "observations": "Shukracharya left hand now shows five fingers; one Deva still lacks a matching ankle ornament, so the note is only partially resolved."
+          "status": "needs-human-review",
+          "observations": "Bali, Shukracharya and the three Devas have separate, legible faces."
         },
         "duplication_fusion": {
-          "status": "needs-fix",
-          "observations": "Shukracharya left hand now shows five fingers; one Deva still lacks a matching ankle ornament, so the note is only partially resolved."
+          "status": "needs-human-review",
+          "observations": "Five separate figures; no fused bodies observed."
         },
         "text_artifacts": {
-          "status": "needs-fix",
-          "observations": "Shukracharya left hand now shows five fingers; one Deva still lacks a matching ankle ornament, so the note is only partially resolved."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Shukracharya left hand now shows five fingers; one Deva still lacks a matching ankle ornament, so the note is only partially resolved."
+          "observations": "The leading Deva has a gold band on the rear ankle only; the front ankle is bare."
         }
       },
       "findings": [
@@ -138267,8 +139216,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Shukracharya left hand now shows five fingers; one Deva still lacks a matching ankle ornament, so the note is only partially resolved.",
-          "repair": "Address remaining reviewer note or owner review."
+          "observed": "The leading Deva wears a gold band on one ankle only.",
+          "repair": "Superseded by v007, which adds the matching band."
         }
       ]
     },
@@ -138292,38 +139241,78 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "needs-fix",
-          "observations": "Majestic Vishnu and Aditi are correct, but river and yajna tents behind them conflict with the ashram scene."
+          "status": "needs-human-review",
+          "observations": "Vishnu has four attached arms holding discus, conch and mace, with one open blessing palm of five digits, and two feet. Only four toenails are countable on the viewer-left foot. Aditi's joined hands are visible."
         },
         "attachment_proportions": {
-          "status": "needs-fix",
-          "observations": "Majestic Vishnu and Aditi are correct, but river and yajna tents behind them conflict with the ashram scene."
+          "status": "needs-human-review",
+          "observations": "All four arms connect to the torso; proportions are coherent."
         },
         "faces": {
-          "status": "needs-fix",
-          "observations": "Majestic Vishnu and Aditi are correct, but river and yajna tents behind them conflict with the ashram scene."
+          "status": "needs-human-review",
+          "observations": "Vishnu and an adult Aditi with a bindi have clear, distinct faces."
         },
         "duplication_fusion": {
-          "status": "needs-fix",
-          "observations": "Majestic Vishnu and Aditi are correct, but river and yajna tents behind them conflict with the ashram scene."
+          "status": "needs-human-review",
+          "observations": "Two separate figures; no duplication or fusion observed."
         },
         "text_artifacts": {
-          "status": "needs-fix",
-          "observations": "Majestic Vishnu and Aditi are correct, but river and yajna tents behind them conflict with the ashram scene."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Majestic Vishnu and Aditi are correct, but river and yajna tents behind them conflict with the ashram scene."
+          "observations": "River and yajna tents behind the figures do not fit the ashram scene. Native size is 1672x941."
         }
       },
       "findings": [
@@ -138332,8 +139321,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Majestic Vishnu and Aditi are correct, but river and yajna tents behind them conflict with the ashram scene.",
-          "repair": "Address remaining reviewer note or owner review."
+          "observed": "River and yajna tents behind the figures do not fit the ashram scene.",
+          "repair": "Replace the background with a hermitage setting in a new candidate."
         }
       ]
     },
@@ -138357,38 +139346,78 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "needs-fix",
-          "observations": "Forehead bindi remains a crooked squiggle at native enlargement; Firstmate rejected it after tool limit."
+          "status": "needs-human-review",
+          "observations": "The five standing figures' visible hands and feet are attached; the correction touches only the forehead."
         },
         "attachment_proportions": {
-          "status": "needs-fix",
-          "observations": "Forehead bindi remains a crooked squiggle at native enlargement; Firstmate rejected it after tool limit."
+          "status": "needs-human-review",
+          "observations": "Standing figures have connected limbs and coherent proportions."
         },
         "faces": {
           "status": "needs-fix",
-          "observations": "Forehead bindi remains a crooked squiggle at native enlargement; Firstmate rejected it after tool limit."
+          "observations": "Aditi's forehead carries a dark crooked squiggle instead of a round bindi. The other faces are legible."
         },
         "duplication_fusion": {
-          "status": "needs-fix",
-          "observations": "Forehead bindi remains a crooked squiggle at native enlargement; Firstmate rejected it after tool limit."
+          "status": "needs-human-review",
+          "observations": "Five separate figures; no fused bodies observed."
         },
         "text_artifacts": {
-          "status": "needs-fix",
-          "observations": "Forehead bindi remains a crooked squiggle at native enlargement; Firstmate rejected it after tool limit."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "needs-fix",
-          "observations": "Forehead bindi remains a crooked squiggle at native enlargement; Firstmate rejected it after tool limit."
+          "status": "needs-human-review",
+          "observations": "Vamana, parents, flower-offering Devas and birth gifts read clearly."
         }
       },
       "findings": [
@@ -138397,8 +139426,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Forehead bindi remains a crooked squiggle at native enlargement; Firstmate rejected it after tool limit.",
-          "repair": "Address remaining reviewer note or owner review."
+          "observed": "The forehead bindi is a crooked squiggle when enlarged.",
+          "repair": "Superseded by v022."
         }
       ]
     },
@@ -138422,48 +139451,88 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-human-review",
-          "observations": "Five fingers on Shukracharya left hand and matching gold ankle bands on the Deva pair; localized edits observed at native size."
+          "observations": "Shukracharya's raised hand shows five fingers at 5x. The leading Deva's two feet are attached and unchanged apart from the added band."
         },
         "attachment_proportions": {
           "status": "needs-human-review",
-          "observations": "Five fingers on Shukracharya left hand and matching gold ankle bands on the Deva pair; localized edits observed at native size."
+          "observations": "Seated and walking figures have connected limbs and coherent proportions."
         },
         "faces": {
           "status": "needs-human-review",
-          "observations": "Five fingers on Shukracharya left hand and matching gold ankle bands on the Deva pair; localized edits observed at native size."
+          "observations": "Bali, Shukracharya and the three Devas have separate, legible faces."
         },
         "duplication_fusion": {
           "status": "needs-human-review",
-          "observations": "Five fingers on Shukracharya left hand and matching gold ankle bands on the Deva pair; localized edits observed at native size."
+          "observations": "Five separate figures; no fused bodies observed."
         },
         "text_artifacts": {
           "status": "needs-human-review",
-          "observations": "Five fingers on Shukracharya left hand and matching gold ankle bands on the Deva pair; localized edits observed at native size."
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "Five fingers on Shukracharya left hand and matching gold ankle bands on the Deva pair; localized edits observed at native size."
+          "observations": "The leading Deva now has a gold band on both ankles; the other two Devas have bare ankles. The court and landscape are unchanged from v006."
         }
       },
       "findings": [
         {
-          "id": "D030-S001-v007-OPEN",
+          "id": "D030-S001-v007-INDEPENDENT-REVIEW",
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Five fingers on Shukracharya left hand and matching gold ankle bands on the Deva pair; localized edits observed at native size.",
-          "repair": "Owner/independent review required."
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
         }
       ]
     },
@@ -138487,48 +139556,88 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-human-review",
-          "observations": "One small clean round maroon bindi; RGB sampled from accepted D034 S005 v002. Difference limited to forehead patch, enlarged check clear."
+          "observations": "The five standing figures' visible hands and feet are attached; the correction touches only the forehead."
         },
         "attachment_proportions": {
           "status": "needs-human-review",
-          "observations": "One small clean round maroon bindi; RGB sampled from accepted D034 S005 v002. Difference limited to forehead patch, enlarged check clear."
+          "observations": "Standing figures have connected limbs and coherent proportions."
         },
         "faces": {
           "status": "needs-human-review",
-          "observations": "One small clean round maroon bindi; RGB sampled from accepted D034 S005 v002. Difference limited to forehead patch, enlarged check clear."
+          "observations": "Aditi has one small round maroon bindi. A faint patch edge is visible around it at 6x."
         },
         "duplication_fusion": {
           "status": "needs-human-review",
-          "observations": "One small clean round maroon bindi; RGB sampled from accepted D034 S005 v002. Difference limited to forehead patch, enlarged check clear."
+          "observations": "Five separate figures; no fused bodies observed."
         },
         "text_artifacts": {
           "status": "needs-human-review",
-          "observations": "One small clean round maroon bindi; RGB sampled from accepted D034 S005 v002. Difference limited to forehead patch, enlarged check clear."
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "One small clean round maroon bindi; RGB sampled from accepted D034 S005 v002. Difference limited to forehead patch, enlarged check clear."
+          "observations": "Vamana, parents, flower-offering Devas and birth gifts are unchanged from v021."
         }
       },
       "findings": [
         {
-          "id": "D030-S005-v022-OPEN",
+          "id": "D030-S005-v022-INDEPENDENT-REVIEW",
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "One small clean round maroon bindi; RGB sampled from accepted D034 S005 v002. Difference limited to forehead patch, enlarged check clear.",
-          "repair": "Owner/independent review required."
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
         }
       ]
     },
@@ -138542,7 +139651,7 @@
       "reviewer": "Codex producer",
       "inspected_at": "2026-12-24T17:55:15+00:00",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "D030 scene-specific anatomy per bound plan.",
       "contracts": [
         {
@@ -138552,41 +139661,90 @@
         {
           "path": "art/plans/d030.json",
           "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d030-fix-review-v001.md",
-          "sha256": "99de216967a9798aeaf1bba1e7c7be22c39ce99a76a1f74411837d998f71b39f"
+          "sha256": "21cf4c811ddf44942c123916cebda6d18bee4961ed2a67ac1a5e403df144d13e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Both Bhagwan feet inspected at native size and enlarged: five toes on each, no toe correction required; foot proportions read coherently in the basin."
+          "status": "needs-human-review",
+          "observations": "Bhagwan's two feet were inspected enlarged; each has five toes."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Both Bhagwan feet inspected at native size and enlarged: five toes on each, no toe correction required; foot proportions read coherently in the basin."
+          "status": "needs-human-review",
+          "observations": "Foot proportions are coherent in the basin; the washing gesture reads clearly."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Both Bhagwan feet inspected at native size and enlarged: five toes on each, no toe correction required; foot proportions read coherently in the basin."
+          "status": "needs-human-review",
+          "observations": "The faces of the four people are distinct."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Both Bhagwan feet inspected at native size and enlarged: five toes on each, no toe correction required; foot proportions read coherently in the basin."
+          "status": "needs-human-review",
+          "observations": "Four people (two standing sages, Bhagwan and Bali); no fused figures observed."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "Both Bhagwan feet inspected at native size and enlarged: five toes on each, no toe correction required; foot proportions read coherently in the basin."
+          "status": "needs-human-review",
+          "observations": "No readable text, signature or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Both Bhagwan feet inspected at native size and enlarged: five toes on each, no toe correction required; foot proportions read coherently in the basin."
+          "status": "needs-human-review",
+          "observations": "The foot-washing gesture and basin are clear."
         }
       },
-      "findings": []
+      "findings": [
+        {
+          "id": "D030-S009-v012-INDEPENDENT-REVIEW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only producer inspection is recorded for this checksum.",
+          "repair": "Independent exact-checksum native-resolution review required before selection or approval."
+        }
+      ]
     }
   ]
 }
