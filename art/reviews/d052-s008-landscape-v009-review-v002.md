@@ -32,4 +32,6 @@ No signature, logo, watermark or border is visible.
 
 Outcome remains uncertain for the overlapped digits, partially covered toe and tiny speck.
 
+Before/after sheet, rebuilt on 2026-12-24 by the test-fix agent (Claude): `/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/d052-before-after.jpg`, SHA-256 `781db0619b2da9f2e87847a02afb915a1b111e39705938075d4e434b62a6f1a1`. It shows 52-2 v002 and v007, and 52-8 v006 and v009.
+
 Status: interim. Independent checker pass pending; not final.

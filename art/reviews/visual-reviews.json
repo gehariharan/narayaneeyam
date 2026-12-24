@@ -140458,7 +140458,7 @@
         },
         {
           "path": "art/reviews/d052-s008-landscape-v009-review-v002.md",
-          "sha256": "fcfea768da9e7df6673ec77bbe9be1103e4426fe1323209d07017462ec15afa5"
+          "sha256": "51f141e6d32bdae39807efefddd12736ec73687de6955f974194c9f0f58f3355"
         }
       ],
       "checks": {
@@ -145326,7 +145326,7 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s002-landscape-v007-review-v001.md",
-          "sha256": "b491dfbf73b1b2c81530edee57886ef73579d7be364bddbafd5e9486d0a37b0c"
+          "sha256": "4600855ac3cc67b0520d2e5caeba62074ed2d55e1d01efe27bf7733d18304002"
         }
       ],
       "checks": {
@@ -145378,7 +145378,7 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks came in with v003 and those pixels are identical in v007.",
-          "repair": "Owner to decide whether to clean these marks in a new version. The leaves sit a few pixels lower from v003 on, so a plain copy from v002 may not line up."
+          "repair": "Use v008, which removes these marks; confirmed on 2026-12-24 in enlarged crops of v002, v007 and v008. v008 still needs the independent check."
         }
       ],
       "notes": "Based on v005. Restored the right cowherd raised hand and the cut leaf from v003 through two separate shaped soft masks that are zero over the middle cowherd's hand. By RGB comparison with v005, 213 pixels changed, all within the 214-pixel mask support, with zero changed pixels outside. The D071 S002 v005 copy-damage finding is resolved in this version. Replaces v006 (sha256 49824383c4a4c59968514789805eb8734e6c86d9bb963aec732295ea1b5de4e5), a rejected try that clipped the middle cowherd's fingertips and is kept unchanged. The reviewer also made the corrected pixels, so this is not an independent review. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final. Leaf and hoof ghost lines recorded on 2026-12-24 by the test-fix agent (Claude) from enlarged crops; not an independent review.",
@@ -145445,7 +145445,7 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s002-landscape-v008-review-v001.md",
-          "sha256": "23604069d384a3500a52d5986d9ee1582614b394760d485cbc7970c08ef6a960"
+          "sha256": "dff7fc9fdef2e7c0fa32d5f40ae8a037ee926e3cd8514b4c086fdc4b0909258a"
         }
       ],
       "checks": {
@@ -145492,7 +145492,7 @@
           "repair": "Owner to decide whether the inherited shape needs a separate scene correction."
         }
       ],
-      "notes": "Based on v007. By RGB comparison 978 pixels changed: leaf and hoof ghosts replaced with v002 pixels, and three short outline strokes drawn on the middle cowherd's rear forearm and the right cowherd's lowered wrist. The D071 S002 v007 leaf-ghost finding is resolved in this version. When recorded, the file existed only at the git-ignored worktree path and had not been copied to the output folder; the report holds the exact rebuild recipe. The reviewer also made the pixels, so this is not an independent review. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final.",
+      "notes": "Based on v007. By RGB comparison 978 pixels changed: leaf and hoof ghosts replaced with v002 pixels, and three short outline strokes drawn on the middle cowherd's rear forearm and the right cowherd's lowered wrist. The D071 S002 v007 leaf-ghost finding is resolved in this version. Delivered on 2026-12-24 to /home/gehariharan/firstmate-nara/data/nara-fixes/out/d071/s002/candidate-v008.png with the same sha256; the report holds the exact rebuild recipe and the before/after sheet hash. The reviewer also made the pixels, so this is not an independent review. This is inspection evidence, not art approval. Interim record: v008 still needs the independent check before it is final.",
       "tool": "PIL pixel copy from v002 and three drawn outline strokes; 0 image-model outputs for v008"
     }
   ]

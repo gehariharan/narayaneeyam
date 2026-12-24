@@ -6,7 +6,11 @@ Candidate `artifacts/d071/s002/landscape/candidate-v008.png` SHA-256: `0341439f4
 Base v007 SHA-256: `1dc0c3ed89c0831a0de549c1e540c7381766b3fe5dbc8491b3fa000f2035fe4a`.
 Copy-back source and site-shown v002 SHA-256: `70a2eec1758134140b7feb50da4d987116d20760e14c705cf9ed89d6301380aa`.
 
-Delivery: when this was written, v008 existed only at the git-ignored worktree path above. It had not been copied to the output folder `out/d071/s002/`, and no before/after sheet shows it. The recipe below rebuilds it from the two files named above. v007 and all earlier versions are unchanged.
+Delivery: on 2026-12-24 v008 was copied to `/home/gehariharan/firstmate-nara/data/nara-fixes/out/d071/s002/candidate-v008.png`, a number not used there before. The copy's SHA-256 matches the one above. The recipe below also rebuilds it from the two files named above.
+
+Before/after sheet: `/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/d071-before-after.jpg`, SHA-256 `e9894eed85d2cc06209506fdba7f1c71d92cf60e6e78069695545ccb02e9dfda`. It shows 71-2 v002 and v008, 71-6 v005 and v006, and 71-9 v004 and v005.
+
+v007 and all earlier versions are unchanged.
 
 Tool: PIL pixel copy from v002 and three short drawn outline strokes. No image-model output was used for v008.
 
@@ -74,4 +78,4 @@ The ear-like form and two horn-like tips behind one cow remain, as in v002. The 
 
 Outcome: uncertain, for the small cowherd hand and toe counts and the inherited unclear shape behind one cow. The v007 leaf and hoof ghost finding is resolved in v008.
 
-Status: interim. Independent checker pass pending; not final.
+Status: interim. v008 still needs the independent check before it is final.
