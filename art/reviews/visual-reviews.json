@@ -140674,8 +140674,8 @@
       "file": "artifacts/d069/s004/landscape/candidate-v007.png",
       "version": "v007",
       "sha256": "a726f7526cbfc695e2a01f46da63fd8d903403996911e992fb9a9792a28f3cf3",
-      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
-      "inspected_at": "2026-12-24T21:06:42Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:19:25Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:19:25Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -140724,13 +140724,13 @@
       "evidence": [
         {
           "path": "art/reviews/d069-s004-landscape-v007-review-v001.md",
-          "sha256": "2dfe4d1251b514f5b2033e8ed92213b8b5a91c742df2bc2753fd6406b6280609"
+          "sha256": "9e53268f30640d7460c51b44aee31892fd4cc6529e98667fc5e5330f621fe818"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Krishna and 3 Gopikas: 4 heads, 8 hands and 8 feet are visible. The edited flute hand appears attached with a thumb plus four fingers. Small fingers and toes on other figures are uncertain."
+          "observations": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. The edited flute hand appears attached with a thumb plus four fingers. Small fingers and toes on other figures are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140759,8 +140759,16 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Krishna and 3 Gopikas: 4 heads, 8 hands and 8 feet are visible. The edited flute hand appears attached with a thumb plus four fingers. Small fingers and toes on other figures are uncertain.",
+          "observed": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. The edited flute hand appears attached with a thumb plus four fingers. Small fingers and toes on other figures are uncertain.",
           "repair": "Independent check of the details marked uncertain before any selection."
+        },
+        {
+          "id": "d069-s004-v007-rear-foot-toes",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The green-dressed Gopika's rear foot (about x 350-385, y 830-860) shows four clear toes; a fifth is hidden or missing, so its status remains uncertain.",
+          "repair": "Independent check of this foot before any selection."
         }
       ]
     },
