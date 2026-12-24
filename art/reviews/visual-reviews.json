@@ -144472,6 +144472,10 @@
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
           "sha256": "06bbcaf37c010610f3fb6b9692b87ab224af8a524d8348bc69700f7227ee6ece"
+        },
+        {
+          "path": "art/reviews/d028-s008-v002-followup-v002.md",
+          "sha256": "2f8770f2e3f7cb00917d7e76e1abab05e8b3dba442818996bb3bf9bda3643d68"
         }
       ],
       "checks": {
@@ -146428,7 +146432,7 @@
       "inspected_at": "2026-12-24T23:02:00Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
-      "anatomy_basis": "Krishna and Balarama are two-armed youths; exactly two jackals appear as quadrupeds.",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths; five jackals are quadrupeds with one tail each (art/plans/d053-v002.json). d053.json still says exactly two jackals; d053-v002.json (more jackals, five in the kept picture) is not yet read by the tools; how it takes effect is pending firstmate.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -146467,6 +146471,10 @@
           "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         },
         {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
           "path": "art/plans/d053-v002.json",
           "sha256": "b730cf2d9682ce8ce98b59fd3f5960c8f1a9e02c7d7cb15f8a14975f50bd20cb"
         }
@@ -146474,17 +146482,17 @@
       "evidence": [
         {
           "path": "art/reviews/d053-s006-v005-followup-limit-review-v001.md",
-          "sha256": "91cc2aac3d151729223e75ddb840a86d6f130e28e2725b98af62fbc4a285ced8"
+          "sha256": "cec6ab6db119430bb8ae2660a18f1253c8e9ec30c123ee737a19dfa8d66840e0"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Two boys each show one head and two attached arms; feet are out of frame. Five jackals are present, with fine paw digits too small to count."
+          "status": "needs-fix",
+          "observations": "Krishna and Balarama each have one head and two attached arms; feet are out of frame. Five jackals are present. Carried from firstmate's 3x recount of v041, made from the same v008 base; v039 was not recounted separately: Top-left and top-right jackals are complete with four legs and a tail. The middle-left upside-down jackal shows two or three legs; the lower-left jackal shows only two forelegs clearly, with hind legs not readable; the far-right lower jackal shows three paws and no visible tail. Paw digits are too small to count. No tusks or serpents."
         },
         "attachment_proportions": {
           "status": "needs-fix",
-          "observations": "The removal left dark fragments from the sixth jackal/tail in the open sky."
+          "observations": "The removal left dark fragments from the sixth jackal/tail in the open sky. The far-right lower jackal has no visible tail, and not every jackal's legs can be traced."
         },
         "faces": {
           "status": "pass",
@@ -146492,7 +146500,7 @@
         },
         "duplication_fusion": {
           "status": "needs-fix",
-          "observations": "Residual dark fragments remain separate from the five intact jackals and read as leftover animal marks."
+          "observations": "Residual dark fragments remain separate from the five remaining jackals and read as leftover animal marks."
         },
         "text_artifacts": {
           "status": "pass",
@@ -146510,10 +146518,18 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "Dark fragments from the removed jackal or tail remain in the sky.",
-          "repair": "Use the later local v040 result; no image model was used."
+          "repair": "Superseded by later local repairs; v040 and v041 are also needs-fix."
+        },
+        {
+          "id": "D053-S006-v039-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "D053-S006-v008-JACKAL-ANATOMY carried forward. Carried from firstmate's 3x recount of v041, made from the same v008 base; v039 was not recounted separately: Top-left and top-right jackals are complete with four legs and a tail. The middle-left upside-down jackal shows two or three legs; the lower-left jackal shows only two forelegs clearly, with hind legs not readable; the far-right lower jackal shows three paws and no visible tail. Both plan versions require complete quadrupeds.",
+          "repair": "Unresolved and listed for firstmate: accept the incomplete jackals or authorize a further repair. No repaint now."
         }
       ],
-      "notes": "Pixel-only edit from v008; 35,667-pixel mask work was refined in v040. Six distinct image-model outputs are v006, v008 and v020-v023; v039 does not count."
+      "notes": "Pixel-only edit from v008; 35,667-pixel mask work was changed again in v040. v039 does not count as an image-model output. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in `d053-contract-followup-review-v001.md`, and v020-v023 used it. Earlier versions without generation entries mean the true total may be higher."
     },
     {
       "chapter": 53,
@@ -146525,8 +146541,8 @@
       "reviewer": "Codex (visual inspection)",
       "inspected_at": "2026-12-24T23:02:00Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
-      "anatomy_basis": "Krishna and Balarama are two-armed youths; exactly two jackals appear as quadrupeds.",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths; five jackals are quadrupeds with one tail each (art/plans/d053-v002.json). d053.json still says exactly two jackals; d053-v002.json (more jackals, five in the kept picture) is not yet read by the tools; how it takes effect is pending firstmate.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -146565,6 +146581,10 @@
           "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         },
         {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
           "path": "art/plans/d053-v002.json",
           "sha256": "b730cf2d9682ce8ce98b59fd3f5960c8f1a9e02c7d7cb15f8a14975f50bd20cb"
         }
@@ -146572,37 +146592,58 @@
       "evidence": [
         {
           "path": "art/reviews/d053-s006-v005-followup-limit-review-v001.md",
-          "sha256": "91cc2aac3d151729223e75ddb840a86d6f130e28e2725b98af62fbc4a285ced8"
+          "sha256": "cec6ab6db119430bb8ae2660a18f1253c8e9ec30c123ee737a19dfa8d66840e0"
+        },
+        {
+          "path": "art/reviews/d053-s006-v041-pixel-repair-review-v001.md",
+          "sha256": "93eb65616b718a5d28b986193fcdb722537189526806cd8f204eb668d6150bcf"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Two boys each have one head and two attached arms; lower legs and feet are beyond the frame. Five jackals each show one head, four legs and one tail; paw digits are too small to verify."
+          "status": "needs-fix",
+          "observations": "Krishna and Balarama each have one head and two attached arms; feet are out of frame. Five jackals are present. Carried from firstmate's 3x recount of v041, made from the same v008 base; v040 was not recounted separately: Top-left and top-right jackals are complete with four legs and a tail. The middle-left upside-down jackal shows two or three legs; the lower-left jackal shows only two forelegs clearly, with hind legs not readable; the far-right lower jackal shows three paws and no visible tail. Paw digits are too small to count. No tusks or serpents."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Both boys’ visible arms attach naturally; each jackal has a connected body and four legs."
+          "status": "needs-fix",
+          "observations": "Both boys' visible arms attach naturally. The top-left jackal's belly and tail edge is smeared, the far-right lower jackal has no visible tail, and three jackals' legs cannot all be traced."
         },
         "faces": {
           "status": "pass",
           "observations": "Krishna and Balarama have distinct faces; five jackal heads are distinct."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Five separate jackals are visible without fused or duplicated bodies."
+          "status": "uncertain",
+          "observations": "Five separate jackals are visible without duplicated bodies, but unreadable legs on three of them mean overlap or fusion cannot be ruled out."
         },
         "text_artifacts": {
           "status": "pass",
           "observations": "No readable text, signature, logo, watermark or outer border."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "The five airborne jackals show fear in the same daytime palm grove and established character palette; local removal only."
+          "status": "needs-fix",
+          "observations": "The airborne jackals show fear in the same daytime palm grove and character palette. Smeared cut edges: the top-left jackal's belly and tail edge, about x 385-470, y 232-248; the bush top, about x 340-510, y 375-392; a blunt palm leaf stub near (275,310); and a flat sky patch."
         }
       },
-      "findings": [],
-      "notes": "Owner note asks for more jackals and pain/fear, with no number; team working range was five to six. v040 shows five. Pixel-only local repair. Six distinct image-model outputs for this picture: v006, v008, v020-v023."
+      "findings": [
+        {
+          "id": "D053-S006-v040-SMEARED-CUT-EDGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Smeared cut edges: the top-left jackal's belly and tail edge, about x 385-470, y 232-248; the bush top, about x 340-510, y 375-392; a blunt palm leaf stub near (275,310); and a flat sky patch.",
+          "repair": "v041 restores these edges from v008; v041 is itself needs-fix for incomplete jackals."
+        },
+        {
+          "id": "D053-S006-v040-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "D053-S006-v008-JACKAL-ANATOMY carried forward. Carried from firstmate's 3x recount of v041, made from the same v008 base; v040 was not recounted separately: Top-left and top-right jackals are complete with four legs and a tail. The middle-left upside-down jackal shows two or three legs; the lower-left jackal shows only two forelegs clearly, with hind legs not readable; the far-right lower jackal shows three paws and no visible tail. Both plan versions require complete quadrupeds.",
+          "repair": "Unresolved and listed for firstmate: accept the incomplete jackals or authorize a further repair. No repaint now."
+        }
+      ],
+      "notes": "Owner note asks for more jackals and pain/fear, with no number; team working range was five to six. v040 shows five. Pixel-only local repair. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in `d053-contract-followup-review-v001.md`, and v020-v023 used it. Earlier versions without generation entries mean the true total may be higher."
     },
     {
       "chapter": 28,
@@ -146637,7 +146678,7 @@
       "evidence": [
         {
           "path": "art/reviews/d028-s007-v002-followup-limit-review-v001.md",
-          "sha256": "aff9638d2e08375db5e871fa07a3347902ddaa71f1b45acf9ececbb28607008d"
+          "sha256": "18458c71e524ccd87af0d64014157462033d5b306b52558a52102c790736885f"
         }
       ],
       "checks": {
@@ -146673,10 +146714,10 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "A conspicuous dark or square blend artifact is visible around the small palm repair.",
-          "repair": "Use the later v018 local repair."
+          "repair": "Superseded. v018 and v019 are also needs-fix; the planned next step is v020 = v018 with hand B copied from original v002 through a soft mask, a later pixel job that is not part of this change."
         }
       ],
-      "notes": "Pixel-only intermediate; the picture has two distinct ImageGen outputs (v003 and v007). Pixel edits do not count."
+      "notes": "Pixel-only intermediate; pixel edits do not count. Recorded image-model outputs for this picture: v003 and v007. v004 is missing, and v005, v006 and v008-v013 have no review record, so the true total cannot be established and the four-try limit cannot be checked."
     },
     {
       "chapter": 28,
@@ -146711,7 +146752,7 @@
       "evidence": [
         {
           "path": "art/reviews/d028-s007-v002-followup-limit-review-v001.md",
-          "sha256": "aff9638d2e08375db5e871fa07a3347902ddaa71f1b45acf9ececbb28607008d"
+          "sha256": "18458c71e524ccd87af0d64014157462033d5b306b52558a52102c790736885f"
         }
       ],
       "checks": {
@@ -146747,10 +146788,10 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "A conspicuous dark or square blend artifact is visible around the small palm repair.",
-          "repair": "Use the later v018 local repair."
+          "repair": "Superseded. v018 and v019 are also needs-fix; the planned next step is v020 = v018 with hand B copied from original v002 through a soft mask, a later pixel job that is not part of this change."
         }
       ],
-      "notes": "Pixel-only intermediate; the picture has two distinct ImageGen outputs (v003 and v007). Pixel edits do not count."
+      "notes": "Pixel-only intermediate; pixel edits do not count. Recorded image-model outputs for this picture: v003 and v007. v004 is missing, and v005, v006 and v008-v013 have no review record, so the true total cannot be established and the four-try limit cannot be checked."
     },
     {
       "chapter": 28,
@@ -146785,7 +146826,7 @@
       "evidence": [
         {
           "path": "art/reviews/d028-s007-v002-followup-limit-review-v001.md",
-          "sha256": "aff9638d2e08375db5e871fa07a3347902ddaa71f1b45acf9ececbb28607008d"
+          "sha256": "18458c71e524ccd87af0d64014157462033d5b306b52558a52102c790736885f"
         }
       ],
       "checks": {
@@ -146821,10 +146862,10 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "A conspicuous dark or square blend artifact is visible around the small palm repair.",
-          "repair": "Use the later v018 local repair."
+          "repair": "Superseded. v018 and v019 are also needs-fix; the planned next step is v020 = v018 with hand B copied from original v002 through a soft mask, a later pixel job that is not part of this change."
         }
       ],
-      "notes": "Pixel-only intermediate; the picture has two distinct ImageGen outputs (v003 and v007). Pixel edits do not count."
+      "notes": "Pixel-only intermediate; pixel edits do not count. Recorded image-model outputs for this picture: v003 and v007. v004 is missing, and v005, v006 and v008-v013 have no review record, so the true total cannot be established and the four-try limit cannot be checked."
     },
     {
       "chapter": 28,
@@ -146859,7 +146900,7 @@
       "evidence": [
         {
           "path": "art/reviews/d028-s007-v002-followup-limit-review-v001.md",
-          "sha256": "aff9638d2e08375db5e871fa07a3347902ddaa71f1b45acf9ececbb28607008d"
+          "sha256": "18458c71e524ccd87af0d64014157462033d5b306b52558a52102c790736885f"
         }
       ],
       "checks": {
@@ -146895,10 +146936,10 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "A conspicuous dark or square blend artifact is visible around the small palm repair.",
-          "repair": "Use the later v018 local repair."
+          "repair": "Superseded. v018 and v019 are also needs-fix; the planned next step is v020 = v018 with hand B copied from original v002 through a soft mask, a later pixel job that is not part of this change."
         }
       ],
-      "notes": "Pixel-only intermediate; the picture has two distinct ImageGen outputs (v003 and v007). Pixel edits do not count."
+      "notes": "Pixel-only intermediate; pixel edits do not count. Recorded image-model outputs for this picture: v003 and v007. v004 is missing, and v005, v006 and v008-v013 have no review record, so the true total cannot be established and the four-try limit cannot be checked."
     },
     {
       "chapter": 28,
@@ -146910,7 +146951,7 @@
       "reviewer": "Codex (visual inspection)",
       "inspected_at": "2026-12-24T23:02:00Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
+      "outcome": "needs-fix",
       "anatomy_basis": "Lakshmi has two attached arms and Vishnu four; his upper hands hold discus and conch while his two lower hands remain below the garland.",
       "contracts": [
         {
@@ -146933,37 +146974,50 @@
       "evidence": [
         {
           "path": "art/reviews/d028-s007-v002-followup-limit-review-v001.md",
-          "sha256": "aff9638d2e08375db5e871fa07a3347902ddaa71f1b45acf9ececbb28607008d"
+          "sha256": "18458c71e524ccd87af0d64014157462033d5b306b52558a52102c790736885f"
+        },
+        {
+          "path": "art/reviews/d028-s007-v019-pixel-repair-review-v001.md",
+          "sha256": "f552d21ca34f030908c19f085c5666982d89be393d9e7b77dbcee4f1501f0676"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Vishnu has one head, four arms and four hands; Lakshmi has one head, two arms and two hands. Toe and fine finger counts are not fully conclusive."
+          "status": "needs-fix",
+          "observations": "Vishnu has one head, four arms and four hands; Lakshmi has one head, two arms and two hands. Hand B, Vishnu's lower hand at the viewer's right (about x 802-925, y 481-610), has a ghost fifth fingertip, a doubled outline and a smudge. Toe counts are not conclusive."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "The tiny pale ghost fingertip is covered; the surrounding hand contour remains connected."
+          "status": "needs-fix",
+          "observations": "Hand B, Vishnu's lower hand at the viewer's right (about x 802-925, y 481-610), has a ghost fifth fingertip, a doubled outline and a smudge. The hand contour is not clean."
         },
         "faces": {
           "status": "pass",
           "observations": "Vishnu and Lakshmi each have one distinct face."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Two separate figures remain; no extra hand or fused arm was introduced."
+          "status": "needs-fix",
+          "observations": "Two separate figures remain. Hand B carries a duplicated ghost fingertip and a doubled outline."
         },
         "text_artifacts": {
           "status": "pass",
           "observations": "No readable text, signature, logo, watermark or outer border."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Only the small sea-color target patch changes; scene, dress and framing remain."
+          "status": "needs-fix",
+          "observations": "Scene, dress and framing remain, but the local patch leaves a visible smudge on hand B."
         }
       },
-      "findings": [],
-      "notes": "Pixel-only local patch v018 answers the ghost-tip note. Two distinct ImageGen outputs for this picture: v003 and v007. This candidate remains unapproved."
+      "findings": [
+        {
+          "id": "D028-S007-v018-HAND-B-GHOST-FINGERTIP",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Hand B, Vishnu's lower hand at the viewer's right (about x 802-925, y 481-610), has a ghost fifth fingertip, a doubled outline and a smudge.",
+          "repair": "Copy hand B from original v002 through a soft mask in a new version."
+        }
+      ],
+      "notes": "Pixel-only local patch v018 does not answer the ghost-tip note; see the v019 report. Recorded image-model outputs for this picture: v003 and v007. v004 is missing, and v005, v006 and v008-v013 have no review record, so the true total cannot be established and the four-try limit cannot be checked. This candidate remains unapproved."
     },
     {
       "chapter": 37,
@@ -146973,9 +147027,9 @@
       "version": "v006",
       "sha256": "460e466172a5dbb33977185c9230dfd35c622f5202585f7926f1ef5ec8006c53",
       "reviewer": "Claude (visual inspection)",
-      "inspected_at": "2026-12-25T00:10:00Z",
+      "inspected_at": "2026-12-24T23:30:00Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
+      "outcome": "needs-fix",
       "anatomy_basis": "Brahma has four attached arms under the D037 scene and Brahma contract; Bhudevi and each deva have two arms.",
       "contracts": [
         {
@@ -147034,7 +147088,11 @@
       "evidence": [
         {
           "path": "art/reviews/d037-s001-v006-pixel-repair-review-v001.md",
-          "sha256": "bf31d4c583d8f101c3fb664f2d5f7ebe0d69f001fbf951eef48ae168bcc9b723"
+          "sha256": "38181a6dc622e619655387eb8e54c51dd43cb48638b31de26c1a5f355c5667da"
+        },
+        {
+          "path": "art/reviews/d037-s001-v006-followup-v001.md",
+          "sha256": "4130fd68fba628ce075d7df67d59f836cc5301f374b57548d53c90fa86d84cf5"
         }
       ],
       "checks": {
@@ -147059,11 +147117,27 @@
           "observations": "No readable lettering, caption, signature, logo, watermark or border."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "420 pixels differ from v005, all inside x 433-454, y 304-408; zero outside the box (430,300)-(462,412). Palette, dress, wall pattern and framing are unchanged. The inherited cut petal edge near (1384,690) is outside this repair and was not examined again."
+          "status": "needs-fix",
+          "observations": "420 pixels differ from v005, all inside x 433-454, y 304-408; zero outside the box (430,300)-(462,412). Palette, dress, wall pattern and framing are unchanged. The inherited cut petal edge near (1384,690) was not examined in v006, and the scarf-fold fade near x 390-445, y 300-325 was not repaired; both stay open from v005."
         }
       },
       "findings": [
+        {
+          "id": "D037-S001-v005-SCARF-FOLD-FADE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from v005: the lower pale-scarf fold fades into the background without a complete drawn edge, near x 390-445, y 300-325. Not repaired in v006.",
+          "repair": "Repair or explicitly inspect the scarf edge in a new version."
+        },
+        {
+          "id": "D037-S001-v005-PETAL-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from v005: the petal line beside Brahma's foot ends at an inherited cut vertical edge near (1384,690). Not examined in v006.",
+          "repair": "Inspect or repair the petal edge in a new version."
+        },
         {
           "id": "D037-S001-v006-SMALL-DIGITS",
           "severity": "low",
@@ -147073,7 +147147,7 @@
           "repair": "Use a print-scale proof if a conclusive count is needed."
         }
       ],
-      "tool": "Plain pixel edit (no image model); redrawn outline plus neighbouring wall and torso pixels, compared against v005. Image-model outputs for this picture: v002, v003, v004."
+      "tool": "Plain pixel edit (no image model); redrawn outline plus neighbouring wall and torso pixels, compared against v005. Recorded image-model outputs for this picture: v002, v003, v004."
     },
     {
       "chapter": 53,
@@ -147083,10 +147157,10 @@
       "version": "v041",
       "sha256": "985b72bd59f09e82f39bb666c70d0d6a7486d170ab62d0aab1886d7b87db21cc",
       "reviewer": "Claude (visual inspection)",
-      "inspected_at": "2026-12-25T00:10:00Z",
+      "inspected_at": "2026-12-24T23:30:00Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
-      "anatomy_basis": "Krishna and Balarama are two-armed youths; five jackals are quadrupeds with one tail each (art/plans/d053-v002.json).",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and Balarama are two-armed youths; five jackals are quadrupeds with one tail each (art/plans/d053-v002.json). d053.json still says exactly two jackals; d053-v002.json (more jackals, five in the kept picture) is not yet read by the tools; how it takes effect is pending firstmate.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -147125,6 +147199,10 @@
           "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
         },
         {
+          "path": "art/plans/d053.json",
+          "sha256": "1876e55287312db942041d77948ce3f470f1267f7e1a4b10e512739f7a9f5a7f"
+        },
+        {
           "path": "art/plans/d053-v002.json",
           "sha256": "b730cf2d9682ce8ce98b59fd3f5960c8f1a9e02c7d7cb15f8a14975f50bd20cb"
         }
@@ -147132,25 +147210,25 @@
       "evidence": [
         {
           "path": "art/reviews/d053-s006-v041-pixel-repair-review-v001.md",
-          "sha256": "67e4cc8654cef531db21970f4f387e7c4d1165650aa6e97ab8d57e3a97cb51a6"
+          "sha256": "93eb65616b718a5d28b986193fcdb722537189526806cd8f204eb668d6150bcf"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Two people: Balarama and Krishna each have two attached arms; each raised hand shows a thumb and four fingers at 4x. Five jackals, each with four legs and one tail, one head. Their lower bodies leave the frame, so feet and toes cannot be inspected. No tusks, no serpents."
+          "status": "needs-fix",
+          "observations": "Krishna and Balarama each have one head and two attached arms; feet are out of frame. Each raised hand shows a thumb and four fingers at 4x. Five jackals are present. Firstmate's 3x recount of v041: Top-left and top-right jackals are complete with four legs and a tail. The middle-left upside-down jackal shows two or three legs; the lower-left jackal shows only two forelegs clearly, with hind legs not readable; the far-right lower jackal shows three paws and no visible tail. Paw digits are too small to count. No tusks or serpents."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Jackal legs join their bodies; top-left jackal's belly and tail outline are complete at 8x, no cut edge. Arms of both boys run from shoulder to hand without breaks."
+          "status": "needs-fix",
+          "observations": "The top-left jackal's belly and tail outline are complete at 8x, with no cut edge. The far-right lower jackal has no visible tail, and the legs of the middle-left, lower-left and far-right jackals cannot all be traced to their bodies. Arms of both boys run from shoulder to hand without breaks."
         },
         "faces": {
           "status": "pass",
-          "observations": "Balarama and Krishna each have one head with open eyes; the five jackals each have one head with open frightened mouths. No face was changed."
+          "observations": "Balarama and Krishna each have one head with open eyes; the five jackals each have one head with open frightened mouths. No face was changed. The lower-left jackal's eye and mouth, not readable in the v008 record, are readable in this recount."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Five distinct jackals and two people. The extra middle jackal and the detached floating tail from v008 are gone with no leftover paw or fur fragment (a small leftover near (395,257) was removed)."
+          "status": "uncertain",
+          "observations": "Five distinct jackals and two people. The extra middle jackal and the detached floating tail from v008 are gone with no leftover paw or fur fragment (a small leftover near (395,257) was removed). Unreadable legs on three jackals mean overlap or fusion cannot be ruled out."
         },
         "text_artifacts": {
           "status": "pass",
@@ -147163,6 +147241,14 @@
       },
       "findings": [
         {
+          "id": "D053-S006-v041-JACKAL-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "D053-S006-v008-JACKAL-ANATOMY carried forward. Firstmate's 3x recount of v041: Top-left and top-right jackals are complete with four legs and a tail. The middle-left upside-down jackal shows two or three legs; the lower-left jackal shows only two forelegs clearly, with hind legs not readable; the far-right lower jackal shows three paws and no visible tail. Both plan versions require complete quadrupeds.",
+          "repair": "Unresolved and listed for firstmate: accept the incomplete jackals or authorize a further repair. No repaint now."
+        },
+        {
           "id": "D053-S006-v041-FEET-NOT-VISIBLE",
           "severity": "low",
           "confidence": "high",
@@ -147171,7 +147257,7 @@
           "repair": "None possible in this framing."
         }
       ],
-      "tool": "Plain pixel edit (no image model); sky texture from the same picture, original edges copied from v008. Image-model outputs for this picture: v006, v008, v020, v021, v022, v023."
+      "tool": "Plain pixel edit (no image model); sky texture from the same picture, original edges copied from v008. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in `d053-contract-followup-review-v001.md`, and v020-v023 used it. Earlier versions without generation entries mean the true total may be higher."
     },
     {
       "chapter": 28,
@@ -147181,9 +147267,9 @@
       "version": "v019",
       "sha256": "139df8ee0338315c31dff7dc6b4436c7b4bff57f094ed24ac6e0082939c6f6e0",
       "reviewer": "Claude (visual inspection)",
-      "inspected_at": "2026-12-25T00:10:00Z",
+      "inspected_at": "2026-12-24T23:30:00Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
+      "outcome": "needs-fix",
       "anatomy_basis": "Vishnu has four attached arms in this scene; Lakshmi has two.",
       "contracts": [
         {
@@ -147206,25 +147292,25 @@
       "evidence": [
         {
           "path": "art/reviews/d028-s007-v019-pixel-repair-review-v001.md",
-          "sha256": "3d6ebde6d5d2d54f9ee683e4960272f9d22441d977b70619776d6d0c8d8d7df7"
+          "sha256": "f552d21ca34f030908c19f085c5666982d89be393d9e7b77dbcee4f1501f0676"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Vishnu has four attached arms and four hands; both lower hands show a thumb and four fingers at 5x. Lakshmi has two arms and two hands. Vishnu shows two feet and Lakshmi two feet; the toes are too small to count conclusively. No tusks or serpents."
+          "status": "needs-fix",
+          "observations": "Vishnu has four attached arms and four hands. Hand A, the lower hand at the viewer's left, shows a thumb and four fingers. Hand B, the lower hand at the viewer's right, shows a thumb plus five fingers, six digits in all. Lakshmi has two arms and two hands. Vishnu shows two feet and Lakshmi two feet; the toes are too small to count conclusively. No tusks or serpents."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Both lower arms join Vishnu's shoulders and wrists with bangles; hand A and hand B outlines are single and closed. Lakshmi's arms reach to the garland."
+          "status": "needs-fix",
+          "observations": "Both lower arms join Vishnu's shoulders and wrists with bangles, and both hand outlines are single and closed. Hand B carries an extra finger, so its form is wrong. Lakshmi's arms reach to the garland."
         },
         "faces": {
           "status": "pass",
           "observations": "Vishnu and Lakshmi each have one head with a calm face; no face changed."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "Hand B no longer has the ghost fifth fingertip or doubled outline that v018 added; no duplicated or fused body parts are visible."
+          "status": "needs-fix",
+          "observations": "The ghost fingertip and doubled outline of v018 are gone, but hand B copied from v007 has a duplicated finger, five fingers besides the thumb. No duplicated or fused figures are visible."
         },
         "text_artifacts": {
           "status": "pass",
@@ -147237,15 +147323,15 @@
       },
       "findings": [
         {
-          "id": "D028-S007-v019-TOE-COUNT",
-          "severity": "low",
-          "confidence": "medium",
-          "status": "uncertain",
-          "observed": "Toes on both pairs of feet are small at this scale.",
-          "repair": "Use a print-scale proof if a conclusive count is needed."
+          "id": "D028-S007-v019-HAND-B-SIX-DIGITS",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Hand B, Vishnu's lower hand at the viewer's right (about x 802-925, y 481-610), has six digits: a thumb plus five fingers, as in v007. The original v002 has a thumb and four fingers there. v019 is a rejected try.",
+          "repair": "Copy hand B from original v002 through a soft mask in a new version."
         }
       ],
-      "tool": "Plain pixel edit (no image model); hand B copied back from v007 into v018. Image-model outputs for this picture: v003 and v007."
+      "tool": "Plain pixel edit (no image model); hand B copied back from v007 into v018. Recorded image-model outputs for this picture: v003 and v007. v004 is missing, and v005, v006 and v008-v013 have no review record, so the true total cannot be established and the four-try limit cannot be checked."
     }
   ]
 }
