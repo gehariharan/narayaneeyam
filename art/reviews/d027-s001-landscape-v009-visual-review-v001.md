@@ -6,14 +6,23 @@
 - Method: opened individually at native resolution in the local image viewer
 - Inspected: 2026-12-24T17:47:40Z
 - Tool: Codex ImageGen (native generation; edge extension only where recorded in the plan)
-- Outcome: **pass**
+- Outcome: **uncertain**
 
 ## Inspection
 
-The garland is one continuous visible strand across the elephant, sage and Indra grouping and across the ground. Three main heads are visible; four human hands are apparent. Attachment is clear in the native view.
+Contract basis: Durvasa and Indra each have one head and two hands; Airavata has one head, one trunk and four legs. Three main heads and four human hands are recorded, which matches; Airavata's legs and trunk were not counted.
 
-No lettering, signature, logo or watermark is visible. The image keeps the target landscape shape and the intended D027 scene. This visual review does not approve or replace the candidate in the book.
+- Limbs, hands and feet (**uncertain**): Four human hands are apparent, matching two each for Durvasa and Indra. Airavata's legs, trunk and tusks, and human fingers and toes, were not counted.
+- Attachment and proportions (**uncertain**): Attachment is clear in the native view. Proportions were not recorded.
+- Faces (**uncertain**): Three main heads are visible: elephant, sage and Indra. Facial features and eyes were not recorded.
+- Duplication and fusion (**uncertain**): Three main heads match one each of Durvasa, Indra and Airavata. No separate check for fused bodies was recorded.
+- Text and artifacts (**pass**): No lettering, signature, logo or watermark is visible.
+- Scene and style continuity (**uncertain**): The garland is one continuous visible strand across the three figures and the ground, as scene contract 1 links them. Whether it reads as crushed under a forefoot, and style continuity, were not recorded.
 
 ## Findings
 
-No remaining visible issue found in this inspection.
+- `D027-S001-v009-LIMITS` (uncertain): Airavata's legs, trunk and tusks, fingers, toes, facial detail, proportions and the crushed garland were not recorded. Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance.
+
+## Limits
+
+This record was corrected as text only from the original inspection; the image was not reopened for the correction. Checks without specific recorded evidence are uncertain. This review does not approve or replace the candidate in the book.
