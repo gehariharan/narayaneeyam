@@ -27,7 +27,7 @@
 
 ## Checks
 
-- **limbs_hands_feet** (`pass`): By eye at full size and close crop: 9 people, 9 heads, 18 hands (2 per figure), 0 extra limbs; Krishna visible hands have 5 fingers and visible feet have 5 toes.
+- **limbs_hands_feet** (`pass`): By eye at full size and close crop: 9 people, 9 heads, 0 extra limbs. Hands: 16 clearly visible, plus 2 rear palms in anjali partly visible behind the front palms (far-left and far-right kneeling bystanders); 18 accounted for, none out of frame. Feet: 12 visible and 6 occluded or cropped (far-left standing boy's 2 behind the kneeling boy; far-left kneeling boy's 2 at bottom-left; left piggyback rider Balarama's left foot behind his carrier's dhoti; far-right kneeling boy's 1 at bottom-right). Krishna visible hands have 5 fingers; his hanging right foot shows 5 toes, and his left foot toes are partly angled/overlapped at the far tip. Limits: the far-left and far-right bystanders are slightly cropped at the mural edges, and small-figure digits are below full individual counting resolution.
 - **attachment_proportions** (`pass`): Both of Krishna exposed knees between his yellow dhoti and the carrier boy hands now match his deep matte indigo-blue skin while the carrier boy arms and gripping hands remain warm brown.
 - **faces** (`pass`): All 9 faces bit-for-bit unchanged from v004.
 - **duplication_fusion** (`pass`): No duplicated or fused figures; 99.46% of image is bit-for-bit identical to v004.
