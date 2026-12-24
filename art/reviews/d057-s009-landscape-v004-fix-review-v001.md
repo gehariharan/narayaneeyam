@@ -8,6 +8,7 @@
 - Supersedes for comparison only: `candidate-v003.png` (preserved intact)
 - Tool: Nano Banana (Antigravity image-generator, localized crop edit blended into untouched v003)
 - Blend / fidelity: Mask covers 5.27% of frame over Pralamba removed extra third arm; 0/1,490,476 pixels outside mask differ from v003.
+- Reviewer: Firstmate fix worker (fm/nara-fix-d, visual inspection)
 - Inspected at: `2026-12-24T16:59:50Z`
 - Method: `individual-native-resolution` (full frame and close crops inspected by eye)
 
@@ -26,9 +27,9 @@
 
 ## Checks
 
-- **limbs_hands_feet** (`pass`): By eye at full size and close crop: 7 people, 7 heads, 12 visible hands (Pralamba now has strictly 2 attached arms braced on the ground; extraneous third arm/hand hanging right from his back is completely removed).
+- **limbs_hands_feet** (`pass`): By eye at full size and close crop: 8 people, 8 heads, 16 arms/hands accounted for: 13 visible hands and 3 occluded (cheering left boy's left arm behind his body; Pralamba's left hand behind the foreground rock; far-right boy's left arm behind the kneeling boy). Pralamba has strictly 2 attached arms; the extraneous third arm/hand hanging right from his back is completely removed.
 - **attachment_proportions** (`pass`): Pralamba red shoulder drape, cream waist wrap, and vertical left arm connect cleanly; removed arm space is seamlessly filled with matte bushes and grass.
-- **faces** (`pass`): All 7 faces bit-for-bit unchanged from v003.
+- **faces** (`pass`): All 8 faces bit-for-bit unchanged from v003.
 - **duplication_fusion** (`pass`): No extra limbs, duplicates, or fused figures; cow and distant Krishna above the mask remain completely untouched.
 - **text_artifacts** (`pass`): No text, captions, signatures, logos, watermarks, or outer border.
 - **scene_style_continuity** (`pass`): Answers extra-hand defect cleanly in D057 matte temple-mural style; 0 pixels outside mask changed.

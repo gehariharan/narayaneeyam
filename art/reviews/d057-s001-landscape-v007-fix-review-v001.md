@@ -8,6 +8,7 @@
 - Supersedes for comparison only: `candidate-v006.png` (preserved intact)
 - Tool: Nano Banana (Antigravity image-generator, localized crop edit blended into untouched v006)
 - Blend / fidelity: Mask covers 9.08% of frame around Krishna ornaments/attire; 0/1,430,321 pixels outside mask differ from v006.
+- Reviewer: Firstmate fix worker (fm/nara-fix-d, visual inspection)
 - Inspected at: `2026-12-24T16:59:50Z`
 - Method: `individual-native-resolution` (full frame and close crops inspected by eye)
 
@@ -26,7 +27,7 @@
 
 ## Checks
 
-- **limbs_hands_feet** (`pass`): By eye at full size and close crop: 6 people, 6 heads, 9 visible hands (2 occluded behind figures), 0 extra limbs; Krishna open palm has 5 fingers and both bare feet have 5 toes.
+- **limbs_hands_feet** (`pass`): By eye at full size and close crop: 6 people, 6 heads, 12 arms/hands accounted for: 9 visible hands and 3 occluded (far-left boy's left arm behind his torso; the third, turbaned boy's two arms behind the foreground boys); 0 extra limbs. Krishna open palm has 5 fingers and both bare feet have 5 toes.
 - **attachment_proportions** (`pass`): All limbs and newly added ornaments (earring, necklaces, vanamala garland, armlets, wrist bangles, waist belt, anklets) sit naturally on Krishna with zero misalignment or doubled outlines.
 - **faces** (`pass`): All 6 faces unchanged from v006; Krishna forehead remains bare with plain low gold band and single upright peacock feather.
 - **duplication_fusion** (`pass`): No duplicated or fused figures; Balarama, boys, and cattle are bit-for-bit identical to v006.

@@ -1,6 +1,6 @@
 # Visual review — D057 S007 landscape v004
 
-**Outcome:** pass, unapproved (Firstmate accepted 57-7 v004 on 2026-12-24). Review of revision prepared for owner before/after inspection (not an art approval; selection/batch files unchanged).
+**Outcome:** needs-human-review, unapproved. Review of revision prepared for owner before/after inspection (not an art approval; selection/batch files unchanged).
 
 - Candidate: `artifacts/d057/s007/landscape/candidate-v004.png`
 - SHA-256: `ef5f843be569c8e03687b3eba1705dce2b4969d25f95396c1241a9f711263118`
@@ -8,6 +8,7 @@
 - Supersedes for comparison only: `candidate-v003.png` (preserved intact)
 - Tool: Nano Banana (Antigravity image-generator, localized 4:3 crop edit blended into untouched v003; best of 4 tries)
 - Blend / fidelity: Mask covers 1.46% of frame around Krishna bare feet; 0/1,550,344 pixels outside mask differ from v003.
+- Reviewer: Firstmate fix worker (fm/nara-fix-d, visual inspection)
 - Inspected at: `2026-12-24T16:59:50Z`
 - Method: `individual-native-resolution` (full frame and close crops inspected by eye)
 
@@ -26,9 +27,13 @@
 
 ## Checks
 
-- **limbs_hands_feet** (`pass`): By eye at full size and close crop: 5 people, 5 heads, 10 hands (2 per figure), 0 extra limbs. Krishna trailing back foot is shortened and cleanly drawn with 5 distinct toes and front foot has 5 clean toes in proper order; downward trailing angle reviewed and accepted by Firstmate (inbox 003.msg, 2026-12-24).
+- **limbs_hands_feet** (`needs-human-review`): By eye at full size and close crop: 5 people, 5 heads, 10 hands (2 per figure), 0 extra limbs. Krishna trailing back foot is shortened and cleanly drawn with 5 distinct toes and front foot has 5 clean toes in proper order. The trailing foot still angles downward; see open finding D057-S007-V004-TRAILING-FOOT-ANGLE.
 - **attachment_proportions** (`pass`): Ankles join shins seamlessly with 0 pixels outside mask modified.
 - **faces** (`pass`): All 5 faces bit-for-bit unchanged from v003.
 - **duplication_fusion** (`pass`): No duplicated or fused figures.
 - **text_artifacts** (`pass`): No text, captions, signatures, logos, watermarks, or outer border.
 - **scene_style_continuity** (`pass`): Matches D057 flat matte mural style and palette; 0 pixels outside mask changed.
+
+## Findings
+
+- **D057-S007-V004-TRAILING-FOOT-ANGLE** (`needs-human-review`, low): Krishna's trailing back foot still angles downward after the foot repair. Best of 4 tries; judged good enough on review; owner to confirm. Owner to confirm the foot angle from the before/after pictures, or request a new version.

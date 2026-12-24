@@ -1,6 +1,6 @@
 # Visual review — D057 S011 landscape v005
 
-**Outcome:** pass, unapproved. Review of revision prepared for owner before/after inspection (not an art approval; selection/batch files unchanged).
+**Outcome:** needs-fix, unapproved. Review of revision prepared for owner before/after inspection (not an art approval; selection/batch files unchanged).
 
 - Candidate: `artifacts/d057/s011/landscape/candidate-v005.png`
 - SHA-256: `5ee68c8eca063b2bf42bd85d5905f7845661b0f1b787ab012169eb47e3dcd1ce`
@@ -8,6 +8,7 @@
 - Supersedes for comparison only: `candidate-v004.png` (preserved intact)
 - Tool: Nano Banana (Antigravity image-generator, full 16:9 repaint using D057 accepted S005 v008, S006 v011 and S009 v003 references)
 - Blend / fidelity: Full native 16:9 repaint saved losslessly at native 1344x756 (highest native output of generate_image; not upscaled).
+- Reviewer: Firstmate fix worker (fm/nara-fix-d, visual inspection)
 - Inspected at: `2026-12-24T16:59:50Z`
 - Method: `individual-native-resolution` (full frame and close crops inspected by eye)
 
@@ -28,7 +29,13 @@
 
 - **limbs_hands_feet** (`pass`): By eye at full size and three zoom crops: 6 people, 6 heads, 12 hands total (2 per figure, 0 extra limbs). Krishna raised right abhaya palm and hanging left hand show 5 fingers each, both feet show 5 toes; fallen Pralamba has strictly 2 attached arms with natural hands and 5 toes on visible foot; Balarama and 3 boys have 2 attached arms and 2 legs each.
 - **attachment_proportions** (`pass`): All shoulders, hips, arms, legs, and Balarama staff grip connect naturally; Pralamba lies collapsed in coherent side-prone posture.
-- **faces** (`pass`): Krishna serene youthful face with small U-shaped namam, low gold band and single upright peacock feather; Pralamba eyes shut peacefully; Balarama and 3 boys have distinct readable faces.
+- **faces** (`needs-human-review`): Krishna serene youthful face with small U-shaped namam, low gold band and single upright peacock feather; Pralamba eyes shut peacefully; Balarama and 3 boys have distinct readable faces. The namam differs from the bare forehead recorded for other D057 pictures; see open finding D057-S011-V005-FOREHEAD-MARK.
 - **duplication_fusion** (`pass`): Single Krishna, single Pralamba, single Balarama, three distinct boys, two cows; no fused or duplicated figures.
 - **text_artifacts** (`pass`): No text, captions, signatures, logos, watermarks, beams, or outer border.
-- **scene_style_continuity** (`pass`): Matches D057 accepted S005/S006 palette, matte mural contours, Vrindavan grove, Yamuna river, and S009 Pralamba identity; answers 57-11 death-of-asura note non-gorily. Note: native size 1344x756 is below ~1672x941 print target and is recorded without upscaling.
+- **scene_style_continuity** (`needs-fix`): Matches D057 accepted S005/S006 palette, matte mural contours, Vrindavan grove, Yamuna river, and S009 Pralamba identity; answers 57-11 death-of-asura note non-gorily. Native size 1344x756 is below the 1672x941 of v004 and the print target; see open finding D057-S011-V005-RESOLUTION. The cast departs from the art/plans/d057.json S011 brief; see open finding D057-S011-V005-PLAN-CAST.
+
+## Findings
+
+- **D057-S011-V005-RESOLUTION** (`needs-fix`, high): Native dimensions are 1344x756, below the 1672x941 dimensions of v004 and the print target. Do not upscale. A full-size Codex ImageGen repaint of this scene follows on another branch.
+- **D057-S011-V005-PLAN-CAST** (`needs-human-review`, medium): v005 departs from art/plans/d057.json S011, which casts only Krishna in a quiet devotional close. It adds the lifeless Pralamba, Balarama, three cowherd boys and two cows, answering the reviewer's note and stanza 57-11's explicit mention of Pralamba's death (prālambaṃ nidhanam evam āracayan). Owner to confirm the added cast before the plan or a replacement picture adopts it.
+- **D057-S011-V005-FOREHEAD-MARK** (`needs-human-review`, low): Krishna has a small U-shaped namam/tilak on his forehead, where other D057 pictures (S001, S002, S004 and the replaced S011 v004) are recorded with a bare forehead. Owner to confirm the mark, or keep the forehead bare in the full-size repaint.

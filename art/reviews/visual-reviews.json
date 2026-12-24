@@ -135544,13 +135544,13 @@
       "evidence": [
         {
           "path": "art/reviews/d057-s001-landscape-v007-fix-review-v001.md",
-          "sha256": "513b8596a83dcbbfab776ed55982b9fdae0f1d206ad9858789ad0a132409d237"
+          "sha256": "c0f4148a175738c0a2b4bac265a9228b64201a37b3dd4945bd4085996a977737"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "By eye at full size and close crop: 6 people, 6 heads, 9 visible hands (2 occluded behind figures), 0 extra limbs; Krishna open palm has 5 fingers and both bare feet have 5 toes."
+          "observations": "By eye at full size and close crop: 6 people, 6 heads, 12 arms/hands accounted for: 9 visible hands and 3 occluded (far-left boy's left arm behind his torso; the third, turbaned boy's two arms behind the foreground boys); 0 extra limbs. Krishna open palm has 5 fingers and both bare feet have 5 toes."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -135633,7 +135633,7 @@
       "evidence": [
         {
           "path": "art/reviews/d057-s002-landscape-v004-fix-review-v001.md",
-          "sha256": "41df84cdf415e697f838fb6c49d54b07cde1b4c7654a00c9a2a9ba33a3cd4f96"
+          "sha256": "250d7389d6c4f7db0649e9892efd391048c82f305c2d11f87f4f6779093defe6"
         }
       ],
       "checks": {
@@ -135722,7 +135722,7 @@
       "evidence": [
         {
           "path": "art/reviews/d057-s004-landscape-v005-fix-review-v001.md",
-          "sha256": "da5e37ac38c5354ed6675c1fdadfb198237158cf0ce7684f83645af2ec9a78ce"
+          "sha256": "39eed340c99bc5623ea754cd4ec01a542990f5b8c48a4d97cbba4407d6853175"
         }
       ],
       "checks": {
@@ -135764,7 +135764,7 @@
       "reviewer": "Firstmate fix worker (fm/nara-fix-d, visual inspection)",
       "inspected_at": "2026-12-24T16:59:50Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-human-review",
       "anatomy_basis": "Five human/deity figures (two running boys, running Krishna, giant Pralamba carrying Balarama); ordinary two-arm anatomy for all.",
       "contracts": [
         {
@@ -135811,13 +135811,13 @@
       "evidence": [
         {
           "path": "art/reviews/d057-s007-landscape-v004-fix-review-v001.md",
-          "sha256": "4f7f30952ccfd20ad76bdffef5971e0628040b9cc2c2f4ad5e2524fd948f0acf"
+          "sha256": "1cbc48218f4939b3f5440858f619efc35704e8a6d1d81615ce97fc4525ef9a90"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "By eye at full size and close crop: 5 people, 5 heads, 10 hands (2 per figure), 0 extra limbs. Krishna trailing back foot is shortened and cleanly drawn with 5 distinct toes and front foot has 5 clean toes in proper order; downward trailing angle reviewed and accepted by Firstmate (inbox 003.msg, 2026-12-24)."
+          "status": "needs-human-review",
+          "observations": "By eye at full size and close crop: 5 people, 5 heads, 10 hands (2 per figure), 0 extra limbs. Krishna trailing back foot is shortened and cleanly drawn with 5 distinct toes and front foot has 5 clean toes in proper order. The trailing foot still angles downward; see open finding D057-S007-V004-TRAILING-FOOT-ANGLE."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -135840,7 +135840,16 @@
           "observations": "Matches D057 flat matte mural style and palette; 0 pixels outside mask changed."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "id": "D057-S007-V004-TRAILING-FOOT-ANGLE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Krishna's trailing back foot still angles downward after the foot repair. Best of 4 tries; judged good enough on review; owner to confirm.",
+          "repair": "Owner to confirm the foot angle from the before/after pictures, or request a new version."
+        }
+      ],
       "tool": "Nano Banana (Antigravity image-generator, localized 4:3 crop edit blended into untouched v003; best of 4 tries)"
     },
     {
@@ -135854,7 +135863,7 @@
       "inspected_at": "2026-12-24T16:59:50Z",
       "method": "individual-native-resolution",
       "outcome": "pass",
-      "anatomy_basis": "Seven human/deity/asura figures (three boys left, Balarama, giant Pralamba, distant Krishna, two boys right); strictly two attached arms per figure including Pralamba.",
+      "anatomy_basis": "Eight human/deity/asura figures (three boys left, Balarama, giant Pralamba, distant Krishna, two boys right); strictly two attached arms per figure including Pralamba.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -135900,13 +135909,13 @@
       "evidence": [
         {
           "path": "art/reviews/d057-s009-landscape-v004-fix-review-v001.md",
-          "sha256": "19312f2d5b7888c1248d2bc94fed8e5cc07816408c47d3ecf63e01cdcf3831a9"
+          "sha256": "e6bc651c7f00483cd4fdb4787c6a0bddf659595f50f597f3f2305c97e56d7c5e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "By eye at full size and close crop: 7 people, 7 heads, 12 visible hands (Pralamba now has strictly 2 attached arms braced on the ground; extraneous third arm/hand hanging right from his back is completely removed)."
+          "observations": "By eye at full size and close crop: 8 people, 8 heads, 16 arms/hands accounted for: 13 visible hands and 3 occluded (cheering left boy's left arm behind his body; Pralamba's left hand behind the foreground rock; far-right boy's left arm behind the kneeling boy). Pralamba has strictly 2 attached arms; the extraneous third arm/hand hanging right from his back is completely removed."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -135914,7 +135923,7 @@
         },
         "faces": {
           "status": "pass",
-          "observations": "All 7 faces bit-for-bit unchanged from v003."
+          "observations": "All 8 faces bit-for-bit unchanged from v003."
         },
         "duplication_fusion": {
           "status": "pass",
@@ -135942,7 +135951,7 @@
       "reviewer": "Firstmate fix worker (fm/nara-fix-d, visual inspection)",
       "inspected_at": "2026-12-24T16:59:50Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "Six figures total: Krishna foreground (2 arms, 2 legs), fallen lifeless giant Pralamba midground (strictly 2 arms, collapsed non-gory), Balarama and three cowherd boys background (2 arms, 2 legs each), plus two calm white cows; no unmentioned narrator portrait.",
       "contracts": [
         {
@@ -135989,7 +135998,7 @@
       "evidence": [
         {
           "path": "art/reviews/d057-s011-landscape-v005-fix-review-v001.md",
-          "sha256": "2ce065f4d00660c85e8235d914ec516aea2ebaa466fdbdbd091f4bffffd8c323"
+          "sha256": "304d1962d62ea07f1a18af0eceea83871f5d3a41fb99dc692aad1a162613fb6e"
         }
       ],
       "checks": {
@@ -136002,8 +136011,8 @@
           "observations": "All shoulders, hips, arms, legs, and Balarama staff grip connect naturally; Pralamba lies collapsed in coherent side-prone posture."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Krishna serene youthful face with small U-shaped namam, low gold band and single upright peacock feather; Pralamba eyes shut peacefully; Balarama and 3 boys have distinct readable faces."
+          "status": "needs-human-review",
+          "observations": "Krishna serene youthful face with small U-shaped namam, low gold band and single upright peacock feather; Pralamba eyes shut peacefully; Balarama and 3 boys have distinct readable faces. The namam differs from the bare forehead recorded for other D057 pictures; see open finding D057-S011-V005-FOREHEAD-MARK."
         },
         "duplication_fusion": {
           "status": "pass",
@@ -136014,11 +136023,36 @@
           "observations": "No text, captions, signatures, logos, watermarks, beams, or outer border."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Matches D057 accepted S005/S006 palette, matte mural contours, Vrindavan grove, Yamuna river, and S009 Pralamba identity; answers 57-11 death-of-asura note non-gorily. Note: native size 1344x756 is below ~1672x941 print target and is recorded without upscaling."
+          "status": "needs-fix",
+          "observations": "Matches D057 accepted S005/S006 palette, matte mural contours, Vrindavan grove, Yamuna river, and S009 Pralamba identity; answers 57-11 death-of-asura note non-gorily. Native size 1344x756 is below the 1672x941 of v004 and the print target; see open finding D057-S011-V005-RESOLUTION. The cast departs from the art/plans/d057.json S011 brief; see open finding D057-S011-V005-PLAN-CAST."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "id": "D057-S011-V005-RESOLUTION",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Native dimensions are 1344x756, below the 1672x941 dimensions of v004 and the print target.",
+          "repair": "Do not upscale. A full-size Codex ImageGen repaint of this scene follows on another branch."
+        },
+        {
+          "id": "D057-S011-V005-PLAN-CAST",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "v005 departs from art/plans/d057.json S011, which casts only Krishna in a quiet devotional close. It adds the lifeless Pralamba, Balarama, three cowherd boys and two cows, answering the reviewer's note and stanza 57-11's explicit mention of Pralamba's death (prālambaṃ nidhanam evam āracayan).",
+          "repair": "Owner to confirm the added cast before the plan or a replacement picture adopts it."
+        },
+        {
+          "id": "D057-S011-V005-FOREHEAD-MARK",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Krishna has a small U-shaped namam/tilak on his forehead, where other D057 pictures (S001, S002, S004 and the replaced S011 v004) are recorded with a bare forehead.",
+          "repair": "Owner to confirm the mark, or keep the forehead bare in the full-size repaint."
+        }
+      ],
       "tool": "Nano Banana (Antigravity image-generator, full 16:9 repaint using D057 accepted S005 v008, S006 v011 and S009 v003 references)"
     },
     {
@@ -136070,13 +136104,13 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s003-landscape-v004-fix-review-v001.md",
-          "sha256": "bf721814449ebdb88056e090b54e003108d158244d4c568e1692a34887d7d74d"
+          "sha256": "f4e02cf6f342ada1ceb0066e557080ee7c79e9406011a8481b57c4b908c3c642"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "By eye at full size and close crops: 7 people, 7 heads, 14 hands (2 per figure, 0 extra limbs). Maricha shows 5 fingers on both hands and 5 toes on both feet. Lakshmana far-left foot and Rama foreground-left foot show 5 distinct toes; Lakshmana right foot and Rama right lunge foot replace the previous 2-toe mittens with cleanly articulated tapering toes."
+          "observations": "By eye at full size and close crops: 7 people, 7 heads, 14 hands (2 per figure, 0 extra limbs). Maricha shows 5 fingers on both hands and 5 toes on both feet. Lakshmana far-left foot shows 5 visible toes; Lakshmana right foot (three-quarter/side profile) shows 4 visible tapering toes with the 5th tucked behind the profile edge, replacing the 2-toe stub. Rama foreground-left foot shows 5 visible toes; Rama foreground-right foot (lunge side profile) shows 4 visible tapering toes with the 5th occluded on the far/inner side, replacing the 2-toe mitten."
         },
         "attachment_proportions": {
           "status": "pass",

@@ -8,6 +8,7 @@
 - Supersedes for comparison only: `candidate-v003.png` (preserved intact)
 - Tool: Nano Banana (Antigravity image-generator, localized crop edit blended into untouched v003)
 - Blend / fidelity: Mask covers 1.83% of frame around Krishna bare feet; 0/1,543,665 pixels outside mask differ from v003.
+- Reviewer: Firstmate fix worker (fm/nara-fix-d, visual inspection)
 - Inspected at: `2026-12-24T16:59:50Z`
 - Method: `individual-native-resolution` (full frame and close crops inspected by eye)
 

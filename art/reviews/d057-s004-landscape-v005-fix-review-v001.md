@@ -8,6 +8,7 @@
 - Supersedes for comparison only: `candidate-v004.png` (preserved intact)
 - Tool: Nano Banana (Antigravity image-generator, localized 4:3 crop edit blended into untouched v004)
 - Blend / fidelity: Mask covers 0.54% of frame on Krishna two exposed knees; 0/1,562,920 pixels outside mask differ from v004.
+- Reviewer: Firstmate fix worker (fm/nara-fix-d, visual inspection)
 - Inspected at: `2026-12-24T16:59:50Z`
 - Method: `individual-native-resolution` (full frame and close crops inspected by eye)
 
