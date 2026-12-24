@@ -141955,7 +141955,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -142052,7 +142052,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -142149,7 +142149,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -142246,7 +142246,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -142339,11 +142339,11 @@
       "evidence": [
         {
           "path": "art/reviews/d032-s010-landscape-v016-repair-interim-v001.md",
-          "sha256": "8fc07c8907e097bbe92a9242ec65bd29a1cfcca8c1373d8ac7c6805f1bf40f25"
+          "sha256": "68754d11fd579e31827e500d899e12cef74fd50682d660906c279f43c2fcd548"
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -142379,7 +142379,7 @@
           "confidence": "medium",
           "status": "needs-fix",
           "observed": "INTERIM. Rejected try. Tool: Built-in ImageGen, then local soft-mask blend. Base: v010. Try: ImageGen generation 1 of 2, blend 1 of 2. Reason: The blend mask cut off part of the new hand, leaving a thumb, two clear fingers and a smudge.",
-          "repair": "Superseded by the second blend, v017."
+          "repair": "Superseded by the second blend, v017, which failed the independent check. Keep v010."
         }
       ]
     },
@@ -142390,10 +142390,10 @@
       "file": "artifacts/d032/s010/landscape/candidate-v017.png",
       "version": "v017",
       "sha256": "f85536e0d37fc56a0d67caf5301fd929352c7fc02ce58419ec0cfe2d89fd530b",
-      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check by nara-recheck-book recorded)",
       "inspected_at": "2026-12-24T22:37:46Z",
       "method": "focused-target-crop-only",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "D032 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
       "contracts": [
         {
@@ -142436,37 +142436,37 @@
       "evidence": [
         {
           "path": "art/reviews/d032-s010-landscape-v017-repair-interim-v001.md",
-          "sha256": "2c048e4417e8134fd56f3687af9474b9b7b5522f81b9f962714cd1361bb41e4a"
+          "sha256": "5db5a669aa949ed9b5fa9b3460f35e554fcb4c0f9542830b81f1f1d0e4de6c61"
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Brahma's book-support hand shows a thumb and four separate finger contours in the crop. All other hands and feet were not recounted."
+          "status": "needs-fix",
+          "observations": "The independent check counts four digits on Brahma's book-support hand: a thumb and three long fingers. The producer had read a thumb and four finger contours. All other hands and feet were not recounted."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "Unresolved: the hand outline fades at the wrist. Whole-image attachments were not checked."
+          "status": "needs-fix",
+          "observations": "The thumb looks detached, and the hand outline fades at the wrist. Whole-image attachments were not checked."
         },
         "faces": {
           "status": "uncertain",
           "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "A translucent smudge sits where the fingertips cross the yellow cloth. The rest of the image was not checked."
+          "status": "needs-fix",
+          "observations": "Ghost streaks sit across the yellow cloth at the left of the hand and on the wrist at the right."
         },
         "text_artifacts": {
           "status": "uncertain",
           "observations": "Text and artifacts were not checked across the whole image."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "Unresolved: the faded wrist outline and the smudge over the yellow cloth are visible blend faults. The full scene was not checked."
+          "status": "needs-fix",
+          "observations": "The faded wrist outline, the ghost streaks and a blurred smear below the wrist are visible blend faults. The full scene was not checked."
         }
       },
       "findings": [
@@ -142474,9 +142474,9 @@
           "id": "NARA-REPAIR-B-D032-S010-v017-INTERIM",
           "severity": "medium",
           "confidence": "medium",
-          "status": "uncertain",
-          "observed": "INTERIM. The finger contours are clearer than in v010, but the wrist outline fades and a translucent smudge remains where the fingertips cross the cloth.",
-          "repair": "Independent checkers to decide whether the wrist and cloth faults are acceptable and to inspect the whole image."
+          "status": "needs-fix",
+          "observed": "INTERIM. Independent check: FAIL: the hand has a thumb and three long fingers (four digits), and the thumb looks detached; ghost streaks sit across the yellow cloth and on the wrist, and a blurred smear sits below the wrist. Source: checker nara-recheck-book, 24 December 2026, data/nara-recheck-book/report.md in the external task folder, SHA-256 8bf2cfbacf4df1809af7e572c1d5d6c57e01ab4162f0abcabdbd751ef0ef33ac.",
+          "repair": "Keep v010; its merged-finger hand stays open."
         }
       ]
     },
@@ -142537,7 +142537,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -142622,7 +142622,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -142695,11 +142695,11 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s004-landscape-v003-repair-interim-v001.md",
-          "sha256": "5997f74efd1c8cd4eef2297ee5611833fbf874daa2df4206d7d9585bd2637fc7"
+          "sha256": "ab1612f6a8fc40b3bcc463c5d9810c36a08198e4c6517de9691274bcdba56388"
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -142735,7 +142735,7 @@
           "confidence": "medium",
           "status": "needs-fix",
           "observed": "INTERIM. Rejected try. Tool: PIL restoration from original-v001 inside a soft mask. Base: v002. Try: PIL restoration 1 of 4. Reason: The original foot is restored cleanly, but the ankle join has a visible seam with dark blotches at the top and bottom, and the restored texture is coarser and yellower than the leg. The foot has four toe shapes, as in the original v001 drawing; the v002 record of five toes conflicts with that.",
-          "repair": "Superseded by the second pixel try, interim v004, which is pending independent review."
+          "repair": "Superseded by the second pixel try, v004, which failed the independent check. Keep v002."
         }
       ]
     },
@@ -142784,7 +142784,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -142869,7 +142869,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -142954,7 +142954,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -143039,7 +143039,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -143124,11 +143124,11 @@
         },
         {
           "path": "art/reviews/nara-repair-b-pixel-pass-v001.md",
-          "sha256": "92ef0b40ed2b859c65d430c3a103e261cfe85808f90a5a952b973ad7fa1e2923"
+          "sha256": "46a743baaf41788d4cd2b15d49d4957d46bd3a745f1f5e2e1bba1f3bae3eaa7a"
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -143175,7 +143175,7 @@
       "file": "artifacts/d034/s009/landscape/candidate-v010.png",
       "version": "v010",
       "sha256": "fda8ba9ea7397becfb539840429f7cfba09051612209783d13cb253ee42ec96c",
-      "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check pending)",
+      "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check by nara-recheck-book recorded)",
       "inspected_at": "2026-12-24T23:28:00Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
@@ -143209,15 +143209,15 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s009-landscape-v010-repair-interim-v001.md",
-          "sha256": "36f10a5d3dbc457b2ebba66fe0b75ade594eeaefe09017897a3272f19b72cadc"
+          "sha256": "a8651fab9c3aced2612392255ffcd815b0dd08dabe7620acaec11bf209ad75ce"
         },
         {
           "path": "art/reviews/nara-repair-b-pixel-pass-v001.md",
-          "sha256": "92ef0b40ed2b859c65d430c3a103e261cfe85808f90a5a952b973ad7fa1e2923"
+          "sha256": "46a743baaf41788d4cd2b15d49d4957d46bd3a745f1f5e2e1bba1f3bae3eaa7a"
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -143227,7 +143227,7 @@
         },
         "attachment_proportions": {
           "status": "needs-fix",
-          "observations": "The dark outline under the rear calf is thinner and broken compared with v004. At the rear knee the grey ends in a soft rounded edge with no ink line, directly against orange. Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78), matching the feet and the rest of this small background figure, as the original drew him. Whether grey is acceptable is firstmate's call; pending. Whole-image attachments were not checked."
+          "observations": "The dark outline under the rear calf is thinner and broken compared with v004. At the rear knee the grey ends in a soft rounded edge with no ink line, directly against orange. Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78). Grey matches his feet and the rest of his skin, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending. Whole-image attachments were not checked. The independent check failed the rear-knee seam."
         },
         "faces": {
           "status": "uncertain",
@@ -143235,7 +143235,7 @@
         },
         "duplication_fusion": {
           "status": "needs-fix",
-          "observations": "Thin orange-red fringes run along both sides of the standing calf, along the hem and top of the front knee, and along the upper and lower edges of the rear calf. v004's broad orange streak on the standing shin is no longer there."
+          "observations": "Thin orange-red fringes run along both sides of the standing calf, along the hem and top of the front knee, and along the upper and lower edges of the rear calf. v004's broad orange streak on the standing shin is no longer there. The independent check failed the dotted orange outlines."
         },
         "text_artifacts": {
           "status": "uncertain",
@@ -143243,7 +143243,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78), matching the feet and the rest of this small background figure, as the original drew him. Whether grey is acceptable is firstmate's call; pending. In original-v002 the feet, arms and body are grey, but the lower legs themselves are yellow-orange. The orange-red fringes and the rear-knee edge break the line style. The full scene was not checked."
+          "observations": "Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78). Grey matches his feet and the rest of his skin, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending. The orange-red fringes and the rear-knee edge break the line style. The full scene was not checked."
         }
       },
       "findings": [
@@ -143252,8 +143252,8 @@
           "severity": "medium",
           "confidence": "medium",
           "status": "needs-fix",
-          "observed": "INTERIM. Tool: PIL pixel copy from original-v002 recoloured to the feet's grey; no image model. Base: v004. Firstmate's final written rule (`data/nara-fixes/review-13-plan-and-limit.md`, 24 December 2026, external task folder): the limit counts image-model outputs; plain pixel copying from the original or an earlier version does not count, and D034 S009 is explicitly allowed that copy. Image-model outputs: 4, at the limit; no more are allowed. Pixel tries, listed but not counted: v006-v010. Firstmate's count of 4 is three rejected ImageGen crops plus v005. The v005 report and the producer's final report call v005 a PIL recolour, which would make it 3; the difference is not resolved here. Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78), matching the feet and the rest of this small background figure, as the original drew him. Whether grey is acceptable is firstmate's call; pending. Thin orange-red fringes run along both sides of the standing calf, along the hem and top of the front knee, and along the upper and lower edges of the rear calf. The dark outline under the rear calf is thinner and broken compared with v004. At the rear knee the grey ends in a soft rounded edge with no ink line, directly against orange.",
-          "repair": "Keep v004 as the retained base. Correct the outlines and the rear-knee edge by pixel work only, in a new version; firstmate to decide whether grey is acceptable."
+          "observed": "INTERIM. Tool: PIL pixel copy from original-v002 recoloured to the feet's grey; no image model. Base: v004. Firstmate's final written rule (`data/nara-fixes/review-13-plan-and-limit.md`, 24 December 2026, external task folder): the limit counts image-model outputs; plain pixel copying from the original or an earlier version does not count, and D034 S009 is explicitly allowed that copy. Image-model outputs: 4, at the limit; no more are allowed. Pixel tries, listed but not counted: v006-v010. Firstmate's count of 4 is three rejected ImageGen crops plus v005. The v005 report and the producer's final report call v005 a PIL recolour, which would make it 3; the difference is not resolved here. Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78). Grey matches his feet and the rest of his skin, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending. Thin orange-red fringes run along both sides of the standing calf, along the hem and top of the front knee, and along the upper and lower edges of the rear calf. The dark outline under the rear calf is thinner and broken compared with v004. At the rear knee the grey ends in a soft rounded edge with no ink line, directly against orange. Independent check: FAIL: the rear knee still shows a seam, a rounded grey patch with a visible edge cut into the yellow dhoti; the outlines of both legs are orange and dotted; a small orange fragment sits at the standing knee. Source: checker nara-recheck-book, 24 December 2026, data/nara-recheck-book/report.md in the external task folder, SHA-256 8bf2cfbacf4df1809af7e572c1d5d6c57e01ab4162f0abcabdbd751ef0ef33ac.",
+          "repair": "Keep v004. A pixel clean-up of the outlines and the rear-knee edge follows as a new version; firstmate to decide whether grey is acceptable."
         }
       ]
     },
@@ -143264,7 +143264,7 @@
       "file": "artifacts/d034/s010/landscape/candidate-v004.png",
       "version": "v004",
       "sha256": "cf8658dbc2bc5602197394b08937c9a2df725da9210f6aa524239b70a04028f1",
-      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check by nara-recheck-book recorded)",
       "inspected_at": "2026-12-24T22:37:46Z",
       "method": "focused-target-crop-only",
       "outcome": "uncertain",
@@ -143294,29 +143294,29 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s010-landscape-v004-repair-interim-v001.md",
-          "sha256": "e8b0ebff9b626d12bc1b5781da7be7f068fedd4aef2cf22d943f7996bc78f7ba"
+          "sha256": "fefb3ca8f1ebaffe2cd91cf78a54b8fa22d3ac42dfffff4afa550f0a4908ffa0"
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Rama's front foot shows five toes in the crop. Rama's hands and Lakshmana's hands and feet were not recounted here."
+          "status": "pass",
+          "observations": "Rama's front foot has five toes. The independent check found his two hands on Jatayu and Lakshmana's joined hands and feet unchanged from the base."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "The foot outline is continuous at the ankle in the crop. Whole-image attachments were not checked."
+          "status": "pass",
+          "observations": "No seam at the ankle. The independent check counted two arms each for Rama and Lakshmana."
         },
         "faces": {
           "status": "uncertain",
           "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "No leftover toe was seen in the crop. The rest of the image was not checked."
+          "status": "pass",
+          "observations": "The independent check found no ghost or leftover toe at the repaired foot, and everything outside the repair area is identical to the base."
         },
         "text_artifacts": {
           "status": "uncertain",
@@ -143324,7 +143324,7 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "The redrawn foot is slightly smoother than the leg above it. The full scene was not checked."
+          "observations": "The redrawn foot is slightly lighter and smoother than the leg above it, with no visible join at normal size. The full scene was not checked."
         }
       },
       "findings": [
@@ -143333,8 +143333,8 @@
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "INTERIM. The front foot reads as five toes in the crop; the rest of the image is unchecked.",
-          "repair": "Independent checkers to inspect the exact candidate, all hands and feet, and the blend edge."
+          "observed": "Independent hand and foot check: PASS: Rama's front foot has five toes, with no seam at the ankle and no ghost; his two hands on Jatayu and Lakshmana's hands and feet are unchanged from the base. The independent check covered hands, feet, arms and the repair edges; it did not report on faces, text or the wider scene, so the full rubric is not complete. Source: checker nara-recheck-book, 24 December 2026, data/nara-recheck-book/report.md in the external task folder, SHA-256 8bf2cfbacf4df1809af7e572c1d5d6c57e01ab4162f0abcabdbd751ef0ef33ac.",
+          "repair": "Use v004 as the final version for this hand and foot repair. The full visual rubric and the owner's approval are still needed before it is selected."
         }
       ]
     },
@@ -143399,7 +143399,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
@@ -146399,10 +146399,10 @@
       "file": "artifacts/d034/s004/landscape/candidate-v004.png",
       "version": "v004",
       "sha256": "c8b8b3bf96e833e74389e709d798a591e8f75a82bdd6967df4dca1ed0df6b42b",
-      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check pending)",
+      "reviewer": "Codex (Firstmate repair task; INTERIM, independent check by nara-recheck-book recorded)",
       "inspected_at": "2026-12-24T23:10:00Z",
       "method": "focused-target-crop-only",
-      "outcome": "needs-human-review",
+      "outcome": "needs-fix",
       "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
       "contracts": [
         {
@@ -146425,47 +146425,47 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s004-landscape-v004-repair-interim-v001.md",
-          "sha256": "1095fc108bf236761344282f4163a699a8a7e229dedaa22a3e54add04e6e9149"
+          "sha256": "6cb7454a4b237ce383f0c19da5b159d69f0b446bcfd5e3309bab0d156d6efe64"
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+          "sha256": "49d9c0adbd353ba33721fdb6567c38664f0221f924c154026e7d24c05edd4061"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Kaikeyi's left foot shows four main toe shapes in the crop. The v003 record notes a small split shape between the third and last toes in original-v001; v004 copies that same foot, so the split shape is expected to remain, but this crop check did not confirm it. The v002 record says this foot has five toes, which conflicts with the original drawing. Other hands and feet were not recounted."
+          "observations": "Kaikeyi's left foot shows four main toe shapes in the crop, and the independent check reads it as the original's four-toe shape. The small split shape that the v003 record notes in original-v001 is expected to remain but was not confirmed. The v002 record says this foot has five toes, which conflicts with the original drawing. Other hands and feet were not recounted."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "No visible seam at the ankle in the crop; the contour runs up to the sari and bracelet edge. Whole-image attachments were not checked."
+          "observations": "The contour runs up to the sari and bracelet edge. Whole-image attachments were not checked."
         },
         "faces": {
           "status": "uncertain",
           "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "No ghost toe or doubled outline was seen in the foot crop. The small split toe shape recorded in original-v001 is expected to remain and was not confirmed. The rest of the image was not checked."
+          "status": "needs-fix",
+          "observations": "The independent check found a faint brown ghost outside the toe outline at the left. The small split toe shape recorded in original-v001 is expected to remain and was not confirmed."
         },
         "text_artifacts": {
           "status": "uncertain",
           "observations": "Text and artifacts were not checked across the whole image."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "No visible colour patch at the soft-mask boundary in the crop. Pixels outside the mask are identical to v002. The full scene was not checked."
+          "status": "needs-fix",
+          "observations": "The independent check found a greenish-yellow haze under the arch and at the heel, which the original does not have. Pixels outside the mask are identical to v002."
         }
       },
       "findings": [
         {
           "id": "NARA-REPAIR-B-D034-S004-v004-INTERIM",
-          "severity": "low",
+          "severity": "medium",
           "confidence": "medium",
-          "status": "needs-human-review",
-          "observed": "INTERIM. Tool: PIL restoration from original-v001 inside a feathered polygon mask. Base: v002. Try: PIL restoration 2 of 4. The crop shows four main toe shapes and no visible smear, ghost, seam or colour patch. The small split shape recorded in original-v001 is expected to remain because the same foot was copied, but it was not confirmed in this check. The v002 record of five toes conflicts with the original drawing. Whole-image checks are pending.",
-          "repair": "Independent checkers to settle the toe count and the split shape, and to inspect the whole image. No approval manifest change."
+          "status": "needs-fix",
+          "observed": "INTERIM. Tool: PIL restoration from original-v001 inside a feathered polygon mask. Base: v002. Try: PIL restoration 2 of 4. Independent check: FAIL: a greenish-yellow haze remains under the arch and at the heel, and a faint brown ghost sits outside the toe outline at the left. It confirms that the toe smear is gone and that the foot is the original's four-toe shape. Source: checker nara-recheck-book, 24 December 2026, data/nara-recheck-book/report.md in the external task folder, SHA-256 8bf2cfbacf4df1809af7e572c1d5d6c57e01ab4162f0abcabdbd751ef0ef33ac.",
+          "repair": "Keep v002. A pixel clean-up of the haze and the ghost follows as a new version. No approval manifest change."
         }
       ]
     }

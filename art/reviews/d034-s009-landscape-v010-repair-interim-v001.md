@@ -1,6 +1,7 @@
 # D034 S009 v010 hand and foot repair inspection (INTERIM)
 
-- Status: INTERIM, needs-fix. Latest interim candidate; not cleared. v004 stays the retained base.
+- Status: INTERIM, needs-fix. Failed the independent check; not cleared. v004 stays the retained base. A pixel clean-up follows as a new version.
+- Independent check: FAIL: the rear knee still shows a seam, a rounded grey patch with a visible edge cut into the yellow dhoti; the outlines of both legs are orange and dotted; a small orange fragment sits at the standing knee. It confirms that the orange streak is gone, both lower legs are one even grey, and the feet and toes are unchanged and fine. Source: checker nara-recheck-book, 24 December 2026, `data/nara-recheck-book/report.md` in the external task folder, SHA-256 `8bf2cfbacf4df1809af7e572c1d5d6c57e01ab4162f0abcabdbd751ef0ef33ac`.
 - Reviewer: Claude Code, Firstmate repair task (producer). This is not an independent check.
 - Exact source: `artifacts/d034/s009/landscape/candidate-v010.png` (canonical path; the file is in the external repair task folder, not in the repository)
 - SHA-256: `fda8ba9ea7397becfb539840429f7cfba09051612209783d13cb253ee42ec96c`
@@ -14,9 +15,7 @@
 
 ## Colour departs from the request
 
-Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78), matching the feet and the rest of this small background figure, as the original drew him. Whether grey is acceptable is firstmate's call; pending.
-
-In original-v002 the feet, arms and body are grey, but the lower legs themselves are yellow-orange.
+Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78). Grey matches his feet and the rest of his skin, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending.
 
 ## Provisional checks
 
@@ -25,7 +24,7 @@ In original-v002 the feet, arms and body are grey, but the lower legs themselves
 - Faces: uncertain. Faces were not reviewed in this focused crop.
 - Duplication and fusion: needs-fix. Thin orange-red fringes run along both sides of the standing calf, along the hem and top of the front knee, and along the upper and lower edges of the rear calf. The broad orange streak v004 had on the standing shin is no longer there.
 - Text artifacts: uncertain. Text and artifacts were not checked across the whole image.
-- Scene and style continuity: needs-fix. Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78), matching the feet and the rest of this small background figure, as the original drew him. Whether grey is acceptable is firstmate's call; pending. The fringes and the rear-knee edge also break the line style. The full scene was not checked.
+- Scene and style continuity: needs-fix. Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78). Grey matches his feet and the rest of his skin, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending. The fringes and the rear-knee edge also break the line style. The full scene was not checked.
 
 ## Unresolved observations
 
@@ -33,4 +32,4 @@ In original-v002 the feet, arms and body are grey, but the lower legs themselves
 - The dark outline under the rear calf is thinner and broken compared with v004.
 - At the rear knee the grey ends in a soft rounded edge with no ink line, directly against orange.
 - v009 (first pixel copy) is superseded; see `d034-s009-landscape-v009-repair-interim-v001.md`.
-- Next step: correct the outlines and the rear-knee edge by pixel work only, in a new version, and get firstmate's answer on grey.
+- Next step: Keep v004. A pixel clean-up of the outlines and the rear-knee edge follows as a new version; firstmate's answer on grey is pending.
