@@ -143265,9 +143265,9 @@
       "version": "v011",
       "sha256": "d38b02ec12d0da23b5a0778f18b073e5cfc61b3e2a3acfa7f6512241535be447",
       "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check pending)",
-      "inspected_at": "2026-12-25T00:10:00Z",
+      "inspected_at": "2026-12-24T23:50:45Z",
       "method": "focused-target-crop-only",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
       "contracts": [
         {
@@ -143298,42 +143298,42 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s009-landscape-v011-repair-interim-v001.md",
-          "sha256": "dade514a23daa8c9c2d9317cc379364bf42ff8c59a0f95b3ae3c97d39548d4c2"
+          "sha256": "8b8d367b13f96b74150bc1d65bbdf53ded58fb059865357820c03309ede29f1b"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "No hand or foot was edited or recounted. Both lower legs are one even grey from knee to anklet; anklets unchanged."
+          "observations": "No hand or foot was edited or recounted. Both gold anklets are unchanged."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "Both legs have a dark brown outline on both sides; the rear knee has a dark ink line at the join with the dhoti. Whole-image attachments were not checked."
+          "status": "needs-fix",
+          "observations": "The underside of the rear calf has no distinct dark line for most of its length; the grey runs softly into the dark background. The rear knee has a dark ink line at the join with the dhoti. Whole-image attachments were not checked."
         },
         "faces": {
           "status": "uncertain",
           "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "No orange fringe, dotted orange outline or orange fragment was seen at 8x."
+          "status": "needs-fix",
+          "observations": "A thin orange-brown edge remains down the lower left side of the standing calf (for example x 267–268, y 505: (90,52,10) and (128,98,55)) and just above its anklet. An orange band remains between the hem line and the grey at the top of the front knee."
         },
         "text_artifacts": {
           "status": "uncertain",
           "observations": "Text and artifacts were not checked across the whole image."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "Firstmate asked for both legs one even blue; v011 keeps both legs one even warm grey (127,110,78), matching the feet and the rest of his skin, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending. The skin grain is slightly coarser than the feet; the rear-knee line is drawn, not the original's."
+          "status": "needs-fix",
+          "observations": "Firstmate asked for both legs one even blue; v011 keeps them warm grey, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending. The two legs are not one even grey: the standing calf measures about (122,103,70) and the rear calf about (110,92,62), visibly darker than the target (127,110,78). The rear calf was about (119,102,71) in v010, so v011 moved it further from the target. The upper edge of the rear calf shows light diagonal striping. The skin grain is slightly coarser than the feet; the rear-knee line is drawn, not the original's."
         }
       },
       "findings": [
         {
           "id": "NARA-REPAIR-B-D034-S009-v011-INTERIM",
-          "severity": "low",
+          "severity": "medium",
           "confidence": "medium",
-          "status": "uncertain",
-          "observed": "INTERIM. Tool: PIL pixel copy from original-v002 with outline and edge pixels recoloured to the dark brown outline colour; no image model (not counted, per firstmate's rule). Base: v010. Orange-edged outlines replaced; rear-knee ink line added. Grey instead of the requested blue is firstmate's call; pending.",
+          "status": "needs-fix",
+          "observed": "INTERIM. Tool: PIL pixel copy from original-v002 with outline and edge pixels recoloured towards the dark brown outline colour; no image model. Base: v010. Firstmate's written rule (`data/nara-fixes/review-13-plan-and-limit.md`, 24 December 2026, external task folder) says: \"Plain pixel copying from the original or an earlier version does not count.\" It does not mention clean-up. This clean-up is authorised by `data/nara-fixes/review-14-cleanups.md`, item 3, in the same folder: \"Your list of plain clean-ups is agreed\", which names \"34-9 outlines in dark brown and the knee seam\". Pixel try 6 (v006–v011), not counted. Rear-knee ink line added. A thin orange-brown edge remains down the lower left side of the standing calf (for example x 267–268, y 505: (90,52,10) and (128,98,55)) and just above its anklet. An orange band remains between the hem line and the grey at the top of the front knee. The two legs are not one even grey: the standing calf measures about (122,103,70) and the rear calf about (110,92,62), visibly darker than the target (127,110,78). The rear calf was about (119,102,71) in v010, so v011 moved it further from the target. The underside of the rear calf has no distinct dark line for most of its length; the grey runs softly into the dark background. The upper edge of the rear calf shows light diagonal striping. Firstmate asked for both legs one even blue; v011 keeps them warm grey, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending.",
           "repair": "Independent checkers to inspect the exact candidate, both legs and the knee edges. Book base stays v004 until then."
         }
       ]
@@ -146558,7 +146558,7 @@
       "version": "v005",
       "sha256": "2f8366b9ebd6a4e0e9a41568b0d5d2a29120c493c5b88c820d2e5e754fdfc7c7",
       "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check pending)",
-      "inspected_at": "2026-12-25T00:10:00Z",
+      "inspected_at": "2026-12-24T23:49:45Z",
       "method": "focused-target-crop-only",
       "outcome": "uncertain",
       "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
@@ -146583,13 +146583,13 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s004-landscape-v005-repair-interim-v001.md",
-          "sha256": "fe7fafe8e8b4ebf199cdb930c95583593da779ca76987daddaf32e5b6b22d81d"
+          "sha256": "fcccaf404798fe36e2ad95592a795c0169193ed991ca75f70326e9dfa591665b"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Foot unchanged: four main toe shapes, the original's drawing. Other hands and feet were not recounted."
+          "observations": "Foot unchanged: four main toe shapes, the original's drawing. A small split shape near the third toe is clearly visible at 10×, as it is in original-v001. The v002 record counts five toes on this foot, which conflicts with the original drawing. Other hands and feet were not recounted."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -146601,7 +146601,7 @@
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "The brown ghost left of the toes is gone at 12x; no new ghost seen."
+          "observations": "The brown ghost left of the toes is gone at 12x; no new ghost seen. The small split shape near the third toe remains."
         },
         "text_artifacts": {
           "status": "uncertain",
@@ -146618,7 +146618,7 @@
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "INTERIM. Tool: PIL pixel clean-up, no image model (pixel work is not counted by firstmate's rule). Base: v004. Ghost left of the toes removed; haze under the arch reduced, faint olive trace remains. 430 pixels changed, all inside x 35-137, y 889-910.",
+          "observed": "INTERIM. Tool: PIL pixel clean-up, no image model. Base: v004. Firstmate's written rule (`data/nara-fixes/review-13-plan-and-limit.md`, 24 December 2026, external task folder) says: \"Plain pixel copying from the original or an earlier version does not count.\" It does not mention clean-up. This clean-up is authorised by `data/nara-fixes/review-14-cleanups.md`, item 3, in the same folder: \"Your list of plain clean-ups is agreed\", which names \"34-4 haze\". Pixel try 3 (v003–v005), not counted. Ghost left of the toes removed; haze under the arch reduced, faint olive trace remains. A small split shape near the third toe is clearly visible at 10×, as it is in original-v001. The v002 record counts five toes on this foot, which conflicts with the original drawing. 430 pixels changed, all inside x 35-137, y 889-910.",
           "repair": "Independent checkers to inspect the exact candidate, the underside of the foot and the toe edge. Book base stays v002 until then."
         }
       ]
