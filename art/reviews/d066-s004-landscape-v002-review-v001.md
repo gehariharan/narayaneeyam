@@ -4,7 +4,7 @@
 - SHA-256: `1af569f2f099e1a0220758ff885d437c3cef20a55d5689cf0143f96d3e9def27`
 - Dimensions: 1672 × 941
 - Original reviewer: Codex, 2026-12-24T20:45:26Z.
-- Rechecked by: Claude Opus 5.6, 2026-12-24T21:06:42Z. The counts, scene conflicts and findings below come from the recheck.
+- Rechecked by: Claude Opus 5.6, 2026-12-24T21:17:02Z. The counts, scene conflicts and findings below come from the recheck.
 - Method: individual native-resolution inspection in session, including enlarged target region.
 - Generation/edit: Codex native ImageGen; 2 Codex ImageGen attempt(s) for this picture; best result retained.
 - Outcome: uncertain where stated below.
@@ -26,3 +26,4 @@ Attempt note: first draft had suspect extra hand anatomy; second draft retained.
 ## For the owner
 
 - `d066-s004-v002-skin-tone`: Point samples of Gopika skin read R-B about 199 to 206. The D066 plan does not bind the numeric amendment, but the Gopika contract asks for warm brown and the skin reads light orange.
+- `d066-s004-v002-hidden-thumb` (uncertain): Krishna's resting hand (about x 460-520, y 610-680) shows four fingers and no visible thumb. The thumb is hidden or missing, so its status remains uncertain.

@@ -4,7 +4,7 @@
 - SHA-256: `a6ca0de98a8a2cfb619d2c67033c04cfd35538deb63805530ce8c566b067b477`
 - Dimensions: 1671 × 941
 - Original reviewer: Codex, 2026-12-24T20:45:26Z.
-- Rechecked by: Claude Opus 5.6, 2026-12-24T21:13:30Z. The counts, scene conflicts and findings below come from the recheck.
+- Rechecked by: Claude Opus 5.6, 2026-12-24T21:17:02Z. The counts, scene conflicts and findings below come from the recheck.
 - Method: individual native-resolution inspection in session, including enlarged target region.
 - Generation/edit: Codex native ImageGen; 1 Codex ImageGen attempt(s) for this picture; best result retained.
 - Outcome: needs-fix.
@@ -28,4 +28,5 @@ Blend boundary verification: every pixel outside the crop blend area is identica
 
 - `d069-s007-v005-blend-ghost` (needs-fix): The old wrist outline remains as a smeared second edge above the bangle on the edited shoulder hand (about x 800-830, y 755-800).
 - `d069-s007-v005-missing-digits` (needs-fix): The raised hands of the left Gopika (about x 230-350, y 85-155) and the purple-dressed Gopika (about x 1225-1345, y 40-105) show only three digits each. Both are outside the edited area and unchanged from the source picture.
+- `d069-s007-v005-hidden-thumbs` (uncertain): The yellow-dressed Gopika's two hands (about x 1380-1500, y 235-290 and x 1550-1670, y 575-680) each show four fingers and no visible thumb. The thumbs are hidden or missing, so their status remains uncertain.
 - Repair in progress as a new version; tries used so far: 1 Codex, 0 Nano Banana. The needs-fix faults above remain in this version.

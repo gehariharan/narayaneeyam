@@ -139753,8 +139753,8 @@
       "file": "artifacts/d058/s003/landscape/candidate-v005.png",
       "version": "v005",
       "sha256": "517a25658f0fe0f29e140763a92da179b77d07c3394119e6b84061463da88b0b",
-      "reviewer": "Codex (original review, 2026-12-24T20:29:36Z); Claude Opus 5.6 (recheck, 2026-12-24T21:13:30Z; source of the revised counts, scene conflicts and findings)",
-      "inspected_at": "2026-12-24T21:13:30Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:29:36Z); Claude Opus 5.6 (recheck, 2026-12-24T21:17:02Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:17:02Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna is a youthful two-armed deity; gopas are ordinary humans with two arms and two legs.",
@@ -139783,7 +139783,7 @@
       "evidence": [
         {
           "path": "art/reviews/d058-s003-landscape-v005-review-v001.md",
-          "sha256": "fe38c4cd3e4547e8d569cf06b08510ebf549651ade7405d929eb1415f2ed33c6"
+          "sha256": "160f44fa9f8beedbdcfb8a2cd74cde832c50f6192278e58cdb80abadafcf4deb"
         }
       ],
       "checks": {
@@ -139844,6 +139844,14 @@
           "status": "needs-fix",
           "observed": "The lowered hand of the olive-shawled gopa (about x 435-525, y 470-530) shows four separate digits, not five.",
           "repair": "Repair in progress as a new version; tries used so far: 1 Codex, 0 Nano Banana. This version is not repaired."
+        },
+        {
+          "id": "d058-s003-v005-hidden-thumb",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The olive-shawled gopa's hand at his brow (about x 450-540, y 295-350) shows at most four fingers and no visible thumb. The thumb is hidden or missing, so its status remains uncertain.",
+          "repair": "Independent check of this hand before any selection."
         }
       ]
     },
@@ -139947,8 +139955,8 @@
       "file": "artifacts/d066/s004/landscape/candidate-v002.png",
       "version": "v002",
       "sha256": "1af569f2f099e1a0220758ff885d437c3cef20a55d5689cf0143f96d3e9def27",
-      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
-      "inspected_at": "2026-12-24T21:06:42Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:17:02Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:17:02Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -139973,7 +139981,7 @@
       "evidence": [
         {
           "path": "art/reviews/d066-s004-landscape-v002-review-v001.md",
-          "sha256": "53fde62c6d5aa8afa31173f19ee5707b06795b077c90b5e9e757bcad81236856"
+          "sha256": "fe8beae43de8908efbc592bd45769babd4ca49ff7fc4e71deeb6d5cfdb4725e3"
         }
       ],
       "checks": {
@@ -140018,6 +140026,14 @@
           "status": "open",
           "observed": "Point samples of Gopika skin read R-B about 199 to 206. The D066 plan does not bind the numeric amendment, but the Gopika contract asks for warm brown and the skin reads light orange.",
           "repair": "Owner decision on whether the Gopika skin tone is acceptable for D066."
+        },
+        {
+          "id": "d066-s004-v002-hidden-thumb",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Krishna's resting hand (about x 460-520, y 610-680) shows four fingers and no visible thumb. The thumb is hidden or missing, so its status remains uncertain.",
+          "repair": "Independent check of this hand before any selection."
         }
       ]
     },
@@ -140028,8 +140044,8 @@
       "file": "artifacts/d066/s007/landscape/candidate-v002.png",
       "version": "v002",
       "sha256": "90484c3c6cd296feb6dbf17bf103831be3f6b56bf0351db661a0b9bae3c00537",
-      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:13:30Z; source of the revised counts, scene conflicts and findings)",
-      "inspected_at": "2026-12-24T21:13:30Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:17:02Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:17:02Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -140054,13 +140070,13 @@
       "evidence": [
         {
           "path": "art/reviews/d066-s007-landscape-v002-review-v001.md",
-          "sha256": "55b77f81da48deb7e4df2103d3cd8110c41225090dd213ba7ce0fa959da51827"
+          "sha256": "60945465ef45d04cb04f49604f74c6ba6fe61ac2bf1ffad2b56b24bb8551e9fa"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. The lowered green-, cream- and yellow-dressed Gopika hands each show a thumb plus three fingers (four digits total). The raised green- and cream-dressed Gopika hands each show four digits. The yellow-dressed Gopika's raised hand shows three clear digits. The red-dressed Gopika's raised hand shows three full digits plus a cut-off stub. These seven hands are needs-fix. The red-dressed Gopika's lowered hand and some toes are uncertain."
+          "observations": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. The lowered green-, cream- and yellow-dressed Gopika hands each show a thumb plus three fingers (four digits total). The raised green- and cream-dressed Gopika hands each show four digits. The yellow-dressed Gopika's raised hand shows three clear digits. The red-dressed Gopika's raised hand shows three full digits plus a cut-off stub. These seven hands are needs-fix. The red-dressed Gopika's lowered hand: thumb and three clear fingers, with at most a thin sliver between two digits, at x 1020-1075, y 515-565; thumb plus four fingers is not confirmed, so status remains uncertain. Some toes are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140089,7 +140105,7 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. The lowered green-, cream- and yellow-dressed Gopika hands each show a thumb plus three fingers (four digits total). The raised green- and cream-dressed Gopika hands each show four digits. The yellow-dressed Gopika's raised hand shows three clear digits. The red-dressed Gopika's raised hand shows three full digits plus a cut-off stub. These seven hands are needs-fix. The red-dressed Gopika's lowered hand and some toes are uncertain.",
+          "observed": "Krishna and 4 Gopikas: 5 heads, 10 hands and 10 feet are visible. The lowered green-, cream- and yellow-dressed Gopika hands each show a thumb plus three fingers (four digits total). The raised green- and cream-dressed Gopika hands each show four digits. The yellow-dressed Gopika's raised hand shows three clear digits. The red-dressed Gopika's raised hand shows three full digits plus a cut-off stub. These seven hands are needs-fix. The red-dressed Gopika's lowered hand: thumb and three clear fingers, with at most a thin sliver between two digits, at x 1020-1075, y 515-565; thumb plus four fingers is not confirmed, so status remains uncertain. Some toes are uncertain.",
           "repair": "Independent check of the details marked uncertain before any selection."
         },
         {
@@ -140115,6 +140131,14 @@
           "status": "needs-fix",
           "observed": "Hands with fewer than five digits: green-dressed Gopika lowered (about x 335-405, y 475-525) and raised (about x 165-240, y 205-260), four each; cream-dressed Gopika lowered (about x 635-700, y 465-520) and raised (about x 465-545, y 210-265), four each; yellow-dressed Gopika lowered (about x 1280-1350, y 500-550), four, and raised (about x 1495-1580, y 280-330), three clear digits; red-dressed Gopika raised (about x 1170-1235, y 225-265), three full digits plus a cut-off stub.",
           "repair": "Repair in progress as a new version; tries used so far: 2 Codex, 0 Nano Banana. This version is not repaired."
+        },
+        {
+          "id": "d066-s007-v002-red-lowered-hand",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Red-dressed Gopika's lowered hand: thumb and three clear fingers, with at most a thin sliver between two digits, at x 1020-1075, y 515-565; thumb plus four fingers is not confirmed, so status remains uncertain.",
+          "repair": "Independent check of this hand before any selection."
         }
       ]
     },
@@ -140303,8 +140327,8 @@
       "file": "artifacts/d056/s008/landscape/candidate-v004.png",
       "version": "v004",
       "sha256": "d4aa21022fb23d9eb44e8678f53c7dcf33737fa2588a1d1f09d4ffddaa8c1d9e",
-      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
-      "inspected_at": "2026-12-24T21:06:42Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:17:02Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:17:02Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -140345,13 +140369,13 @@
       "evidence": [
         {
           "path": "art/reviews/d056-s008-landscape-v004-review-v001.md",
-          "sha256": "d698c8fb38f941b6d7497162bf186934e4ed495277aa37fa1858b2f4246de59f"
+          "sha256": "09faea0298cc9ddde6f4a1bf4e990495807bf979adb30985a07f98fd774466fd"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Krishna and 3 sleeping gopas: 4 heads. The sheet total of 8 hands and 8 feet is the expected number, not a visible count. 5 hands are visible: Krishna 2 and each gopa 1. Feet are visible for Krishna (2, one partly covered) and two gopas (1 each). The edited sleeping gopa hand is attached, but its digits are not fully separated."
+          "observations": "Krishna and 3 sleeping gopas: 4 heads. The sheet total of 8 hands and 8 feet is the expected number, not a visible count. 5 hands are visible: Krishna 2 and each gopa 1. Feet are visible for Krishna (2, one partly covered) and two gopas (1 each). The edited sleeping gopa hand is attached. Four clear fingers with nails; the thumb is hidden or missing at about x 805-880, y 545-600. Thumb status remains uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140380,8 +140404,24 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Krishna and 3 sleeping gopas: 4 heads. The sheet total of 8 hands and 8 feet is the expected number, not a visible count. 5 hands are visible: Krishna 2 and each gopa 1. Feet are visible for Krishna (2, one partly covered) and two gopas (1 each). The edited sleeping gopa hand is attached, but its digits are not fully separated.",
+          "observed": "Krishna and 3 sleeping gopas: 4 heads. The sheet total of 8 hands and 8 feet is the expected number, not a visible count. 5 hands are visible: Krishna 2 and each gopa 1. Feet are visible for Krishna (2, one partly covered) and two gopas (1 each). The edited sleeping gopa hand is attached. Four clear fingers with nails; the thumb is hidden or missing at about x 805-880, y 545-600. Thumb status remains uncertain.",
           "repair": "Independent check of the details marked uncertain before any selection."
+        },
+        {
+          "id": "d056-s008-v004-edited-hand-digits",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Edited sleeping gopa hand: Four clear fingers with nails; the thumb is hidden or missing at about x 805-880, y 545-600. Thumb status remains uncertain.",
+          "repair": "Independent check of this hand before any selection."
+        },
+        {
+          "id": "d056-s008-v004-hidden-thumbs",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Two other hands show four fingers and no visible thumb: the maroon-dressed gopa's hand on Krishna's foot (about x 785-895, y 755-825) and Krishna's hand on the ground (about x 265-410, y 725-820). The thumbs are hidden or missing, so their status remains uncertain.",
+          "repair": "Independent check of this hand before any selection."
         }
       ]
     },
@@ -140392,8 +140432,8 @@
       "file": "artifacts/d056/s010/landscape/candidate-v003.png",
       "version": "v003",
       "sha256": "e0656c73b8c9816cbbd60d7b1520e9d332f0b60caea60041bc12bc9a3fcf82cb",
-      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
-      "inspected_at": "2026-12-24T21:06:42Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:17:02Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:17:02Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -140434,7 +140474,7 @@
       "evidence": [
         {
           "path": "art/reviews/d056-s010-landscape-v003-review-v001.md",
-          "sha256": "fd04b8c4d50cbe3a5118c812bf2b13961f935a942f813c76037f5e0abacbd65c"
+          "sha256": "f5f59cb939e43ccf7c5cc1945a3b4fc89fc0d571b80b3afd69e38cf1f690158a"
         }
       ],
       "checks": {
@@ -140495,6 +140535,14 @@
           "status": "open",
           "observed": "Observed size is 1672x941; the replaced original v002 is 1671x941, one pixel narrower.",
           "repair": "Owner decision required: accept the one-pixel width difference or commission a version at the original size."
+        },
+        {
+          "id": "d056-s010-v003-hidden-thumb",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Krishna's hand at his waist (about x 630-730, y 385-440) shows four fingers and no visible thumb. The thumb is hidden or missing, so its status remains uncertain.",
+          "repair": "Independent check of this hand before any selection."
         }
       ]
     },
@@ -140723,8 +140771,8 @@
       "file": "artifacts/d069/s007/landscape/candidate-v005.png",
       "version": "v005",
       "sha256": "a6ca0de98a8a2cfb619d2c67033c04cfd35538deb63805530ce8c566b067b477",
-      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:13:30Z; source of the revised counts, scene conflicts and findings)",
-      "inspected_at": "2026-12-24T21:13:30Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:17:02Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:17:02Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -140773,7 +140821,7 @@
       "evidence": [
         {
           "path": "art/reviews/d069-s007-landscape-v005-review-v001.md",
-          "sha256": "f4fb55f08d447dab00401c5734e469f5ad215a1e954ae0385442fe88a0618401"
+          "sha256": "bdd567fdced9e4eb6dab78575850ed1f50cea68c97e14f87966b7927c36d0fde"
         }
       ],
       "checks": {
@@ -140826,6 +140874,14 @@
           "status": "needs-fix",
           "observed": "The raised hands of the left Gopika (about x 230-350, y 85-155) and the purple-dressed Gopika (about x 1225-1345, y 40-105) show only three digits each. Both are outside the edited area and unchanged from the source picture.",
           "repair": "Repair in progress as a new version; tries used so far: 1 Codex, 0 Nano Banana. This version is not repaired."
+        },
+        {
+          "id": "d069-s007-v005-hidden-thumbs",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The yellow-dressed Gopika's two hands (about x 1380-1500, y 235-290 and x 1550-1670, y 575-680) each show four fingers and no visible thumb. The thumbs are hidden or missing, so their status remains uncertain.",
+          "repair": "Independent check of this hand before any selection."
         }
       ]
     },
@@ -140836,8 +140892,8 @@
       "file": "artifacts/d069/s009/landscape/candidate-v004.png",
       "version": "v004",
       "sha256": "0b07fbbf5fe00ad18671aed9b23067e728d40acf2682e7292292687c5a8392d1",
-      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:13:30Z; source of the revised counts, scene conflicts and findings)",
-      "inspected_at": "2026-12-24T21:13:30Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:45:26Z); Claude Opus 5.6 (recheck, 2026-12-24T21:17:02Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:17:02Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Ordinary human figures have two arms and two legs; Krishna is depicted in youthful form with two arms and two legs.",
@@ -140886,13 +140942,13 @@
       "evidence": [
         {
           "path": "art/reviews/d069-s009-landscape-v004-review-v001.md",
-          "sha256": "6f4e45ae27148d7da4d94462b0738f4e68bc6e5eb486195e1cefdfcd6338e9d5"
+          "sha256": "4b3255bad06d4e65940cd55fee0377f56685aa319fc04bcbff7f9f97f020e149"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Krishna and 4 Gopikas: 5 heads and 10 hands. The sheet total of 10 feet is the expected number; 3 feet are visible: Krishna 2 and the right Gopika 1. Krishna's edited front foot shows five toes. His edited rear foot shows four clear toes; the fifth is partly covered and uncertain. Overlapping joined fingers are uncertain."
+          "observations": "Krishna and 4 Gopikas: 5 heads and 10 hands. Two of Krishna's hands do not show a confirmed full digit count. The sheet total of 10 feet is the expected number; 3 feet are visible: Krishna 2 and the right Gopika 1. Krishna's edited front foot shows five toes. His edited rear foot shows four clear toes; the fifth is partly covered and uncertain. Overlapping joined fingers are uncertain."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140921,8 +140977,16 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Krishna and 4 Gopikas: 5 heads and 10 hands. The sheet total of 10 feet is the expected number; 3 feet are visible: Krishna 2 and the right Gopika 1. Krishna's edited front foot shows five toes. His edited rear foot shows four clear toes; the fifth is partly covered and uncertain. Overlapping joined fingers are uncertain.",
+          "observed": "Krishna and 4 Gopikas: 5 heads and 10 hands. Two of Krishna's hands do not show a confirmed full digit count. The sheet total of 10 feet is the expected number; 3 feet are visible: Krishna 2 and the right Gopika 1. Krishna's edited front foot shows five toes. His edited rear foot shows four clear toes; the fifth is partly covered and uncertain. Overlapping joined fingers are uncertain.",
           "repair": "Independent check of the details marked uncertain before any selection."
+        },
+        {
+          "id": "d069-s009-v004-krishna-hand-digits",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Krishna's hand over his knee (about x 580-650, y 540-615) shows four fingers and no visible thumb. His hand on the ground (about x 260-400, y 755-810) shows a thumb and three clear nailed fingers; a fourth finger is not confirmed. Both counts remain uncertain.",
+          "repair": "Independent check of this hand before any selection."
         }
       ]
     }
