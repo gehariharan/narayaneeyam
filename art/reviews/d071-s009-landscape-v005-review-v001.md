@@ -10,8 +10,10 @@ Count: five people: Krishna, Vyomasura and three cowherd boys in the cave, each 
 
 Krishna's front foot shows five toes; the toes of his rear foot are hidden behind Vyomasura's leg. Vyomasura's raised hand and his hand on the ground each show a thumb and four fingers, and each foot shows five toe forms. Krishna's gripping hands and the front boy's hands have folded or hidden digits, so their exact counts are uncertain.
 
-Vyomasura skin: v004 was marked needs-fix because his skin read copper-orange (R-B 153 cheek, 155 arm). It still reads copper-orange/brown here. The face pixel at (1430,435) is RGB (212,117,56), R-B 156; patch medians on his face, chest, arm, leg and palm give R-B 155 to 158, above the limit of about 140 in `art/bible/series-amendment-v001.json`. This defect is not corrected. The boys read brown, R-B 116 to 139.
+Vyomasura skin: v004 was marked needs-fix because his skin read copper-orange (R-B 153 cheek, 155 arm). It still reads copper-orange/brown here. The face pixel at (1430,435) is RGB (212,117,56), R-B 156; patch medians on his face, chest, arm, leg and palm give R-B 155 to 158, above the limit of about 140 in `art/bible/series-amendment-v001.json`. The measured excess recorded against v004 therefore remains. The boys read brown, R-B 116 to 139.
 
 Vyomasura has a prominent curled moustache. A large boulder lies across the lower-right cave mouth and blocks part of it; the entrance remains visible. The plan asks for a stone that closes the entrance with the captives still visible inside. No lettering, signature or border was seen.
 
-Outcome: needs-fix for Vyomasura's skin tone; folded digits remain uncertain and hidden limbs cannot be counted.
+Reviewer decision: Firstmate's reviewer accepted v005 by eye on 2026-12-24, called Vyomasura's skin fine by eye and asked that it not be repainted for the number. This is not owner approval, and it does not change the measured readings.
+
+Outcome: needs-fix because Vyomasura's measured skin tone is above the bound limit, pending the owner's decision; folded digits remain uncertain and hidden limbs cannot be counted.

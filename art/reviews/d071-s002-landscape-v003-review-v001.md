@@ -14,4 +14,6 @@ Krishna's feet show five toes each. His hanging hand shows a thumb and four fing
 
 An ear-like shape and two horn-like tips sit behind one cow at about (905,432) without a visible head or body. They are also in v002, so this edit did not add them. Cowherd skin reads warm brown; five patch medians give R-B 126 to 132. No lettering, signature or border was seen.
 
+Reviewer decision: Firstmate's reviewer accepted v003 on 2026-12-24. This is not owner approval, and it does not settle the uncertain counts.
+
 Outcome: uncertain for closed or overlapping hands, the cowherds' small toes and the unclear shape behind one cow.
