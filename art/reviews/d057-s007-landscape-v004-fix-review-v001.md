@@ -27,7 +27,7 @@
 
 ## Checks
 
-- **limbs_hands_feet** (`needs-human-review`): By eye at full size and close crop: 5 people, 5 heads, all fully inside the frame, 0 extra limbs. Hands: 10 visible, 0 occluded; Krishna open left palm resolves 5 fingers. Feet: 10 visible, 0 occluded; Krishna, Balarama and Pralamba show 5 distinct toes per foot. Krishna trailing back foot is shortened and cleanly drawn, with toes on both feet in proper order. Limits: the background running boys' clenched fists and small-scale feet are below individual finger and toe counting resolution. The trailing foot still angles downward; see open finding D057-S007-V004-TRAILING-FOOT-ANGLE.
+- **limbs_hands_feet** (`needs-human-review`): By eye at full size and close crop: 5 people, 5 heads, all fully inside the frame, 0 extra limbs, 0 tusks. Hands: 10 visible, 0 occluded; Krishna open left palm resolves 5 fingers. Feet: 10 visible, 0 occluded; Krishna, Balarama and Pralamba show 5 distinct toes per foot. Legs were tallied through their feet (10 visible, 0 occluded); no separate leg total was recorded. Krishna trailing back foot is shortened and cleanly drawn, with toes on both feet in proper order. Limits: the background running boys' clenched fists and small-scale feet (about 25 px span or less) are below individual finger and toe counting resolution. The trailing foot still angles downward; see open finding D057-S007-V004-TRAILING-FOOT-ANGLE.
 - **attachment_proportions** (`pass`): Ankles join shins seamlessly with 0 pixels outside mask modified.
 - **faces** (`pass`): All 5 faces bit-for-bit unchanged from v003.
 - **duplication_fusion** (`pass`): No duplicated or fused figures.

@@ -27,7 +27,7 @@
 
 ## Checks
 
-- **limbs_hands_feet** (`pass`): By eye at full size and close crop: 5 people, 5 heads, 7 visible hands (far arms of left boys occluded), 0 extra limbs. Both of Krishna bare blue feet now clearly resolve 5 distinct toes in correct anatomical order with natural lifted-heel trailing stride.
+- **limbs_hands_feet** (`pass`): By eye at full size and enlarged crops: 5 people, 5 heads, 0 extra limbs, 0 tusks; the far-left boy is partly cropped at the left frame edge. Hands: 8 visible (far-left boy 2 fists; second boy's right fist; third boy's right fist; Balarama 2 open hanging hands; Krishna 2 open hands) and 2 occluded (second boy's left arm behind the third boy; third boy's left hand behind Balarama's right wrist). Fingers: Krishna raised gesturing left palm and hanging right hand show 5 each; Balarama's two hanging hands show 5 each. Legs: 10 visible. Feet: 9 visible and 1 cropped (far-left boy's trailing back foot, off the left frame edge). Toes: 5 on each of the 9 visible feet (Krishna 2, Balarama 2, boys 5); Krishna's two repaired feet show them in correct anatomical order with a natural lifted-heel trailing stride. Limits: the three boys' closed fists (under 28 px hand height) have curled fingers below individual counting resolution.
 - **attachment_proportions** (`pass`): Krishna ankles attach cleanly into the yellow dhoti hems with invisible feathering through flat blue skin and dirt path.
 - **faces** (`pass`): All 5 faces bit-for-bit unchanged from v003.
 - **duplication_fusion** (`pass`): No duplicated or fused figures; everything outside Krishna feet is identical to v003.
