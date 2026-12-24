@@ -12,3 +12,5 @@
 scene: one Krishna and 3 Gopikas, each one head and two arms; corrected flute hand appears attached with thumb plus four fingers. Other small hands are unclear.
 
 No lettering, signature, logo or border was visible.
+
+Blend boundary verification: every pixel outside the crop blend area is identical to the source (changed pixels: 0; maximum channel difference: 0).

@@ -12,3 +12,5 @@
 scene: Krishna and 3 sleeping gopas; each visible person has one head and two arms. Edited gopa hand is attached and appears to show four fingers plus thumb; feet are partly covered.
 
 No lettering, signature, logo or border was visible.
+
+Blend boundary verification: every pixel outside the crop blend area is identical to the source (changed pixels: 0; maximum channel difference: 0).

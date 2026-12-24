@@ -12,3 +12,5 @@
 scene: Krishna plus 3 Gopikas and serpent hood group. Krishna has one head, two arms, two legs; corrected hands appear thumb plus four fingers and feet five toes. Serpent hood count and individual fingers are difficult to resolve.
 
 No lettering, signature, logo or border was visible.
+
+Blend boundary verification: every pixel outside the crop blend area is identical to the source (changed pixels: 0; maximum channel difference: 0).

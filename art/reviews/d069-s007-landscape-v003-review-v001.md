@@ -12,3 +12,5 @@
 scene: one Krishna and 4 Gopikas, each one head and two arms; edited shoulder hand appears to have thumb plus four fingers and remains attached. Other details are small.
 
 No lettering, signature, logo or border was visible.
+
+Blend boundary verification: every pixel outside the crop blend area is identical to the source (changed pixels: 0; maximum channel difference: 0).

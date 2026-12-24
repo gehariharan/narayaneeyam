@@ -12,3 +12,5 @@
 scene: 1 Krishna and 1 devotee, each one head and two arms; Krishna has two legs and visible edited foot has five toes. Edited resting hand shows thumb plus four fingers; devotee joined hands overlap.
 
 No lettering, signature, logo or border was visible.
+
+Blend boundary verification: every pixel outside the crop blend area is identical to the source (changed pixels: 0; maximum channel difference: 0).
