@@ -143259,6 +143259,87 @@
     },
     {
       "chapter": 34,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d034/s009/landscape/candidate-v011.png",
+      "version": "v011",
+      "sha256": "d38b02ec12d0da23b5a0778f18b073e5cfc61b3e2a3acfa7f6512241535be447",
+      "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-25T00:10:00Z",
+      "method": "focused-target-crop-only",
+      "outcome": "uncertain",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/sita/character.json",
+          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
+        },
+        {
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s009-landscape-v011-repair-interim-v001.md",
+          "sha256": "dade514a23daa8c9c2d9317cc379364bf42ff8c59a0f95b3ae3c97d39548d4c2"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "No hand or foot was edited or recounted. Both lower legs are one even grey from knee to anklet; anklets unchanged."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Both legs have a dark brown outline on both sides; the rear knee has a dark ink line at the join with the dhoti. Whole-image attachments were not checked."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No orange fringe, dotted orange outline or orange fragment was seen at 8x."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Firstmate asked for both legs one even blue; v011 keeps both legs one even warm grey (127,110,78), matching the feet and the rest of his skin, while the original's lower legs are yellow-orange. Whether grey is acceptable is firstmate's call; pending. The skin grain is slightly coarser than the feet; the rear-knee line is drawn, not the original's."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S009-v011-INTERIM",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "INTERIM. Tool: PIL pixel copy from original-v002 with outline and edge pixels recoloured to the dark brown outline colour; no image model (not counted, per firstmate's rule). Base: v010. Orange-edged outlines replaced; rear-knee ink line added. Grey instead of the requested blue is firstmate's call; pending.",
+          "repair": "Independent checkers to inspect the exact candidate, both legs and the knee edges. Book base stays v004 until then."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
       "sloka": 10,
       "role": "matte",
       "file": "artifacts/d034/s010/landscape/candidate-v004.png",
@@ -146466,6 +146547,79 @@
           "status": "needs-fix",
           "observed": "INTERIM. Tool: PIL restoration from original-v001 inside a feathered polygon mask. Base: v002. Try: PIL restoration 2 of 4. Independent check: FAIL: a greenish-yellow haze remains under the arch and at the heel, and a faint brown ghost sits outside the toe outline at the left. It confirms that the toe smear is gone and that the foot is the original's four-toe shape. Source: checker nara-recheck-book, 24 December 2026, data/nara-recheck-book/report.md in the external task folder, SHA-256 8bf2cfbacf4df1809af7e572c1d5d6c57e01ab4162f0abcabdbd751ef0ef33ac.",
           "repair": "Keep v002. A pixel clean-up of the haze and the ghost follows as a new version. No approval manifest change."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d034/s004/landscape/candidate-v005.png",
+      "version": "v005",
+      "sha256": "2f8366b9ebd6a4e0e9a41568b0d5d2a29120c493c5b88c820d2e5e754fdfc7c7",
+      "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-25T00:10:00Z",
+      "method": "focused-target-crop-only",
+      "outcome": "uncertain",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/dasharatha/character.json",
+          "sha256": "bf6cef81086eb6a39f144e0b1b28ab9fec92c4d014407f9269e0ceee5f89b813"
+        },
+        {
+          "path": "art/bible/characters/kaikeyi/character.json",
+          "sha256": "97d3667a7156c2999b66ed3adfea17f29af550fc674c02d6c0eb9bf24d475313"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s004-landscape-v005-repair-interim-v001.md",
+          "sha256": "fe7fafe8e8b4ebf199cdb930c95583593da779ca76987daddaf32e5b6b22d81d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Foot unchanged: four main toe shapes, the original's drawing. Other hands and feet were not recounted."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Contour unchanged except a darker underside line. Whole-image attachments were not checked."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "The brown ghost left of the toes is gone at 12x; no new ghost seen."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Olive streak under the arch is much weaker but a faint olive trace remains at 10x near x 112, y 899. Reduced, not fully removed."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S004-v005-INTERIM",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "INTERIM. Tool: PIL pixel clean-up, no image model (pixel work is not counted by firstmate's rule). Base: v004. Ghost left of the toes removed; haze under the arch reduced, faint olive trace remains. 430 pixels changed, all inside x 35-137, y 889-910.",
+          "repair": "Independent checkers to inspect the exact candidate, the underside of the foot and the toe edge. Book base stays v002 until then."
         }
       ]
     }
