@@ -140395,7 +140395,7 @@
       "reviewer": "Codex",
       "inspected_at": "2026-12-24T19:55:44Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Krishna and three cowherd figures, one a moustached adult, are ordinary two-armed figures; the horse has one head and four legs; four background cattle are ordinary bovines.",
       "contracts": [
         {
@@ -140446,13 +140446,13 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s002-landscape-v003-review-v001.md",
-          "sha256": "ed095ed93baff9c56225b7876733aa24e03ac2810c410b0b55d9324a7b56be5e"
+          "sha256": "e1e3b6ef4a4403bd593ff2233977725bbeb9d1f207cb5ebbd19bedb228504e20"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Four people, each with one head, two arms and hands, and two legs and feet; one horse with one head and four legs; four white cattle with partly hidden legs. Krishna's feet show five toes each. The adult's hands, Krishna's hanging hand and the right cowherd's lowered hand each show a thumb and four fingers. Krishna's fist, the other cowherd hands and the cowherds' small toes are uncertain. No tusks or serpents."
+          "status": "needs-fix",
+          "observations": "Four people, each with one head, two arms and hands, and two legs and feet; one horse with one head and four legs; four white cattle with partly hidden legs. Krishna's feet show five toes each. The adult's hands, Krishna's hanging hand and the right cowherd's lowered hand each show a thumb and four fingers. The middle cowherd's open forward hand at about (775,495) shows a thumb and only three finger forms. Krishna's fist, the other cowherd hands and the cowherds' small toes are uncertain. No tusks or serpents."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -140477,11 +140477,19 @@
       },
       "findings": [
         {
+          "id": "D071-S002-V003-MIDDLE-COWHERD-HAND",
+          "severity": "major",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The middle cowherd's open forward hand at about (775,495) shows a thumb and only three finger forms, two of them partly merged. The same hand in v002 shows a thumb and four fingers.",
+          "repair": "Make a new version from v003, restoring only this hand from v002 with a thumb and four fingers; keep v003's other corrections. Firstmate's reviewer accepted v003, so owner to confirm."
+        },
+        {
           "id": "D071-S002-V003-HAND-OVERLAP",
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Krishna's fist, the middle cowherd's hands and the right cowherd's raised hand are closed or overlapping, and the cowherds' small toes overlap, so not every digit can be counted.",
+          "observed": "Krishna's fist, the middle cowherd's other hand and the right cowherd's raised hand are closed or overlapping, and the cowherds' small toes overlap, so not every digit can be counted.",
           "repair": "Owner to judge these areas from the before and after pictures."
         },
         {
