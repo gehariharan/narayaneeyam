@@ -22,3 +22,10 @@ All candidates remain unapproved. Independent exact-checksum review is required 
 - S005 v021 is not accepted: enlarged bindi is crooked; after four Codex attempts this remains wrong.
 - S010 v009 is accepted by Firstmate; lifted Bhagwan foot has five toes.
 - S001 v006 fixes Shukracharya's left-hand finger count to five; the one-sided Deva ankle ornament remains unresolved.
+
+## Final corrections from Firstmate
+
+- S001 v007: the left prayer hand has five fingers; the missing opposite gold ankle band was added to match the other ankle. Blended candidate v007 differs only within the ankle mask from v006 for that second correction (2,857 pixels; zero changes outside mask). Both corrections are visible at native size.
+- S003: original is v010. v014 has correct Vishnu/Aditi but wrong river/tent background. Attempts v016-v018 to composite the old background left conspicuous seams or background fragments at mask edges, so they are rejected. S003 remains wrong; do not select the composite attempts.
+- S005 v022: replaced the crooked mark with one clean round bindi sampled from D034 S005 v002, RGB (70,12,13). The correction is confined to the forehead region (difference bbox x401–420, y161–179); viewed enlarged, the mark is round and clean.
+- S009 v012 native-resolution toe check: both Bhagwan feet show exactly five toes each; proportions are coherent in the basin. No fix needed.
