@@ -146526,7 +146526,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "875fa94dddc5efb4a8af65e679f42a2c3f082356e27fe6fd785a391dffab2bf0"
+          "sha256": "0eebea8584e7f53f4b97ad7d887d3719342e4d8f95f4b7fd45191f68f2c45e5a"
         }
       ],
       "checks": {
@@ -146663,7 +146663,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "875fa94dddc5efb4a8af65e679f42a2c3f082356e27fe6fd785a391dffab2bf0"
+          "sha256": "0eebea8584e7f53f4b97ad7d887d3719342e4d8f95f4b7fd45191f68f2c45e5a"
         }
       ],
       "checks": {
@@ -146772,7 +146772,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "875fa94dddc5efb4a8af65e679f42a2c3f082356e27fe6fd785a391dffab2bf0"
+          "sha256": "0eebea8584e7f53f4b97ad7d887d3719342e4d8f95f4b7fd45191f68f2c45e5a"
         }
       ],
       "checks": {
@@ -146893,7 +146893,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "875fa94dddc5efb4a8af65e679f42a2c3f082356e27fe6fd785a391dffab2bf0"
+          "sha256": "0eebea8584e7f53f4b97ad7d887d3719342e4d8f95f4b7fd45191f68f2c45e5a"
         }
       ],
       "checks": {
@@ -146998,7 +146998,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "875fa94dddc5efb4a8af65e679f42a2c3f082356e27fe6fd785a391dffab2bf0"
+          "sha256": "0eebea8584e7f53f4b97ad7d887d3719342e4d8f95f4b7fd45191f68f2c45e5a"
         }
       ],
       "checks": {
@@ -147143,7 +147143,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "875fa94dddc5efb4a8af65e679f42a2c3f082356e27fe6fd785a391dffab2bf0"
+          "sha256": "0eebea8584e7f53f4b97ad7d887d3719342e4d8f95f4b7fd45191f68f2c45e5a"
         }
       ],
       "checks": {
@@ -147256,7 +147256,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "875fa94dddc5efb4a8af65e679f42a2c3f082356e27fe6fd785a391dffab2bf0"
+          "sha256": "0eebea8584e7f53f4b97ad7d887d3719342e4d8f95f4b7fd45191f68f2c45e5a"
         }
       ],
       "checks": {
@@ -147282,7 +147282,7 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Only the edit box was compared. Changed pixels lie within x 1338-1480, y 330-429; nothing outside differs from v008 (measured). Inherited from the base: the eight-arm Narasimha departs from the plan and contract."
+          "observations": "Only the edit box was compared. Changed pixels lie within x 1338-1480, y 330-429; nothing outside differs from v008 (measured). Inherited from the base: the eight-arm Narasimha departs from the plan and contract. Changed outside the ordered repair: the cloth-corner outline, wall stones, a small stone piece and two new gold bangles; see the collateral-changes finding."
         }
       },
       "findings": [
@@ -147293,6 +147293,14 @@
           "status": "needs-fix",
           "observed": "The praying arm's dark outline is broken at about x 1441-1444, y 401-404. A stray crease from v009's pot arm lies near x 1431-1437, y 402-403. The gold cloth outline is damaged at about x 1435-1449, y 399-409.",
           "repair": "v014 is rejected. v015 restores v008's pixels there by plain pixel work and is the interim candidate; v008 stays accepted until the independent check passes v015."
+        },
+        {
+          "id": "D025-S008-v014-COLLATERAL-CHANGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Compared with v008, the copy from v009 changed areas outside the ordered repair. The dark upper outline of the orange cloth corner at Brahma's knee, about x 1351-1362, y 422-428, is thinned and fades out; the wall stones at about x 1345-1363, y 409-424 are redrawn; a small stone piece behind the scroll arm near (1441,385) is gone; and both repaired wrists have a gold bangle where v008 shows no clear one.",
+          "repair": "v014 is rejected. v015 still carries these changes, so they are judged there."
         },
         {
           "id": "D025-S008-v014-FINGER-COUNT",
@@ -147339,7 +147347,7 @@
       "inspected_at": "2026-12-24T23:52:00Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
-      "anatomy_basis": "INTERIM: independent checker pass pending; not final. Tool: plain pixel work (PIL) on v014, restoring v008's pixels through a soft mask in x 1428-1458, y 403-422 and x 1435-1444, y 397-410; no image model, so no image-model try is used. Judgments cover the edited box only, compared with v008 and v014 at 4x to 14x.",
+      "anatomy_basis": "INTERIM: independent checker pass pending; not final. Tool: plain pixel work (PIL) on v014, restoring v008's pixels through a soft mask in x 1428-1458, y 403-422 and x 1435-1444, y 397-410; no image model, so no image-model try is used. Judgments cover the edited box only, compared with v008 and v014 at 4x to 14x. The changes outside the ordered repair were found in a later look by the review-fix session.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -147385,7 +147393,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "875fa94dddc5efb4a8af65e679f42a2c3f082356e27fe6fd785a391dffab2bf0"
+          "sha256": "0eebea8584e7f53f4b97ad7d887d3719342e4d8f95f4b7fd45191f68f2c45e5a"
         }
       ],
       "checks": {
@@ -147402,8 +147410,8 @@
           "observations": "Brahma's three faces look unchanged when enlarged, but the soft mask edge changed 131 pixels (largest difference 58 over three channels) in x 1376-1381, y 337-369, which touches the left face. Not strictly pixel-identical; judged visually unchanged."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "In the edited area no ghost outline, second arm or seam was seen at 4x to 14x. The stray crease in v014 is gone and the gold cloth outline is restored. The rest of the picture was not rechecked."
+          "status": "uncertain",
+          "observations": "No second arm was seen at 4x to 14x, the stray crease in v014 is gone and the gold cloth outline on the scroll side is restored. But at the mask edges the cloth-corner outline at about x 1351-1362, y 422-428 is thinned and fades out, and a small grey smudge remains near (1444,401). The rest of the picture was not rechecked."
         },
         "text_artifacts": {
           "status": "uncertain",
@@ -147411,7 +147419,7 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Only the edit box was compared. Pixels changed from v008 lie within x 1338-1480, y 330-429 (7,356 pixels); those changed from v014 lie within x 1426-1459, y 394-409 (358 pixels). Nothing outside differs (measured). Inherited from the base: the eight-arm Narasimha departs from the plan and contract."
+          "observations": "Only the edit box was compared. Pixels changed from v008 lie within x 1338-1480, y 330-429 (7,356 pixels); those changed from v014 lie within x 1426-1459, y 394-409 (358 pixels). Nothing outside differs (measured). Inherited from the base: the eight-arm Narasimha departs from the plan and contract. Changed outside the ordered repair: the cloth-corner outline, wall stones, a small stone piece and two new gold bangles; see the collateral-changes finding."
         }
       },
       "findings": [
@@ -147422,6 +147430,14 @@
           "status": "open",
           "observed": "INTERIM: independent checker pass pending; not final.",
           "repair": "Independent exact-checksum check of this picture by the two checkers. v008 stays the accepted picture until that check passes; the owner then decides on before and after."
+        },
+        {
+          "id": "D025-S008-v015-COLLATERAL-CHANGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Compared with v008, the copy from v009 changed areas outside the ordered repair. The dark upper outline of the orange cloth corner at Brahma's knee, about x 1351-1362, y 422-428, is thinned and fades out; the wall stones at about x 1345-1363, y 409-424 are redrawn; a small stone piece behind the scroll arm near (1441,385) is gone; and both repaired wrists have a gold bangle where v008 shows no clear one. A small grey smudge also remains at the scroll forearm tip near (1444,401).",
+          "repair": "The checker and the owner should judge these. A v016 that restores the cloth-corner outline and removes the smudge, using v008's pixels and no image model, is possible but has not been made. That is Firstmate's decision."
         },
         {
           "id": "D025-S008-v015-FINGER-COUNT",
