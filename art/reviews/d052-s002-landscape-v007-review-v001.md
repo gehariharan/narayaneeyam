@@ -5,7 +5,7 @@ Candidate `artifacts/d052/s002/landscape/candidate-v007.png` SHA-256 `1c102b74d0
 Base `candidate-v006.png` SHA-256 `332c646cfae3a919a7222cd679150e499149275a4fd9cdd9743e63bfe5715800`.
 The candidate keeps the base dimensions; the native pixel dimensions remain short of 600 dpi at A5 size and were not upscaled.
 
-Record-correction inspection, 2026-12-24: the review-fix agent (Claude) opened the file matching this checksum, whole and in enlarged crops of the boys' hands, feet and the upper-left boy's two arms, beside v003. The hand, foot and skin findings below include that inspection and replace earlier statements that were wrong. This is not an independent review.
+Record-correction inspection, 2026-12-24: the review-fix agent (Claude) opened the file matching this checksum, whole and in enlarged crops of the boys' faces, hands, feet and the upper-left boy's two arms, beside v003. The face, hand, foot and skin findings below include that inspection and replace earlier statements that were wrong. This is not an independent review.
 
 Tool record: Codex ImageGen outputs for 52-2: 1 full repaint (exec-5dc17a91, v003), 5 earlier crop edits of the boys (exec-518b46ed, -d29285f9, -f7bb7419, -f2270e98, -d5bdf9b6), and 4 in the v006-v007 round, 10 in all. Firstmate authorized the v006-v007 round as a new whole-boys edit with up to 4 tries; the total is over the 4-per-tool limit, and this is disclosed to firstmate.
 Nano Banana was not used.
@@ -42,9 +42,11 @@ Skin, median R-B of 12x12 patches on this exact file, at the seven v003 points: 
 The unrepaired arm areas are not: staff arm (190,385) 173 and (195,375) 168; second arm (345,400) 176 and (350,415) 176.
 The orange headband remnant under the foreground boy's hand is gone, but a small gold bracelet remnant remains on his raised wrist, near (361,438).
 Pale flecks remain on the right boy's lowered hand, feet and lower legs, on the foreground boy's raised hand, forearm and rear heel, and at the upper-left boy's staff-arm elbow.
-Krishna, the forest, ground, clothing shapes, faces and poses are unchanged outside the defined edit masks.
+The recolour also marked the upper-left boy's face: pale yellow flecks above the lip near (327,256) and on the chin near (325,273) and (326,277), and a hard-edged bright orange block cutting into the lower lip near (326,268).
+The foreground boy's upper lip near (321,471) and the right boy's near (934,361) each have a small greyish mark. v003 has none of these face marks.
+Krishna, the forest, ground, clothing shapes and poses are unchanged outside the defined edit masks.
 No lettering, signature, logo, watermark or border is visible.
 
-Outcome: needs-fix for the two four-toed feet and the pale skin and seams left on both of the upper-left boy's arms; the pale flecks, bracelet remnant, peach sliver, overlapping finger counts and Krishna's smaller foot remain uncertain.
+Outcome: needs-fix for the two four-toed feet and the pale skin and seams left on both of the upper-left boy's arms, and the recolour marks on the faces, hands, arms, feet and legs, including the bracelet remnant; the peach sliver, overlapping finger counts and Krishna's smaller foot remain uncertain.
 
 Status: interim. Independent checker pass pending; not final.

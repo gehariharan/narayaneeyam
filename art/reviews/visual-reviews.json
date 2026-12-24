@@ -141970,7 +141970,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s002-landscape-v007-review-v001.md",
-          "sha256": "d36de5f288ef96becc2f7256b5a6039a2bfc8e1bb4c8e426724efdffcc9e9e0f"
+          "sha256": "43ed4c83663c79bd12a4a828210882b095cbaca820085181b4e1517143789409"
         }
       ],
       "checks": {
@@ -141983,8 +141983,8 @@
           "observations": "The visible arms and six visible legs attach to their shoulders and hips; the upper-left boy’s other hand and legs are hidden by the overlapping figures."
         },
         "faces": {
-          "status": "pass",
-          "observations": "Four distinct faces are visible: Krishna and three cowherd boys. No face is visibly duplicated or malformed."
+          "status": "needs-fix",
+          "observations": "Four distinct faces are visible: Krishna and three cowherd boys, with none duplicated. The recolour marked the upper-left boy’s face: pale yellow flecks above the lip near (327,256) and on the chin near (325,273) and (326,277), and a hard-edged bright orange block cutting into the lower lip near (326,268). The foreground and right boys’ upper lips each have a small greyish mark."
         },
         "duplication_fusion": {
           "status": "pass",
@@ -141996,7 +141996,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "The calves are absent and Krishna searches with half-eaten rice. Most of the boys’ exposed skin reads warm brown, median R-B 125 to 134 at the seven v003 points, within the limit of about 140 to 145. Both of the upper-left boy’s arms are only partly recoloured: the staff arm’s elbow and the second arm’s shoulder edge, elbow and forearm are still pale peach, R-B 168 to 176, with a hard seam on the staff arm at about x 205 and greyish patches. The orange strip under the foreground boy’s hand is gone; a small gold bracelet remnant remains on his raised wrist, and pale flecks remain on the boys’ hands, arms, feet and lower legs. Krishna, clothing, forest and ground are unchanged outside the edit masks."
+          "observations": "The calves are absent and Krishna searches with half-eaten rice. Most of the boys’ exposed skin reads warm brown, median R-B 125 to 134 at the seven v003 points, within the limit of about 140 to 145. Both of the upper-left boy’s arms are only partly recoloured: the staff arm’s elbow and the second arm’s shoulder edge, elbow and forearm are still pale peach, R-B 168 to 176, with a hard seam on the staff arm at about x 205 and greyish patches. The orange strip under the foreground boy’s hand is gone; a small gold bracelet remnant remains on his raised wrist, and pale flecks remain on the upper-left boy’s face and on the boys’ hands, arms, feet and lower legs. Krishna, clothing, forest and ground are unchanged outside the edit masks."
         }
       },
       "findings": [
@@ -142035,13 +142035,13 @@
         {
           "id": "D052-S002-V007-SKIN-FLECKS",
           "severity": "low",
-          "confidence": "medium",
-          "status": "uncertain",
-          "observed": "Pale flecks remain on the right boy’s lowered hand, feet and lower legs, on the foreground boy’s raised hand, forearm and rear heel, and at the upper-left boy’s staff-arm elbow. A small gold bracelet remnant remains on the foreground boy’s raised wrist, near (361,438). A small peach sliver below the upper-left boy’s cloth, about x 185-200, y 486-501, may be cloth or skin.",
-          "repair": "Clean these marks when a new version is made."
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Pale flecks remain on the right boy’s lowered hand, feet and lower legs, on the foreground boy’s raised hand, forearm and rear heel, and at the upper-left boy’s staff-arm elbow. The upper-left boy’s face has pale yellow flecks above the lip near (327,256) and on the chin near (325,273) and (326,277), and a hard-edged bright orange block cutting into the lower lip near (326,268). The foreground boy’s upper lip near (321,471) and the right boy’s near (934,361) each have a small greyish mark. A small gold bracelet remnant remains on the foreground boy’s raised wrist, near (361,438). A small peach sliver below the upper-left boy’s cloth, about x 185-200, y 486-501, may be cloth or skin.",
+          "repair": "Clean these marks and restore the upper-left boy’s lower lip in a new version."
         }
       ],
-      "notes": "Codex ImageGen outputs for 52-2: 1 full repaint (exec-5dc17a91, v003), 5 earlier crop edits of the boys (exec-518b46ed, -d29285f9, -f7bb7419, -f2270e98, -d5bdf9b6), and 4 in the v006-v007 round, 10 in all. Firstmate authorized the v006-v007 round as a new whole-boys edit with up to 4 tries; the total is over the 4-per-tool limit, and this is disclosed to firstmate. Nano Banana was not used. PIL applied the all-boy skin mask and the final small hairline blend. In the v006-v007 round, attempt 1 supplied the first local hairline patch; attempts 2 and 3 were rejected for composition drift; attempt 4 supplied the last 173-pixel hairline patch. Measured changes total 71,497 pixels, with zero changed pixels outside the combined skin and hairline masks. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final. Hand, foot and skin findings corrected on 2026-12-24 by the review-fix agent (Claude) from enlarged crops of this exact file; not an independent review."
+      "notes": "Codex ImageGen outputs for 52-2: 1 full repaint (exec-5dc17a91, v003), 5 earlier crop edits of the boys (exec-518b46ed, -d29285f9, -f7bb7419, -f2270e98, -d5bdf9b6), and 4 in the v006-v007 round, 10 in all. Firstmate authorized the v006-v007 round as a new whole-boys edit with up to 4 tries; the total is over the 4-per-tool limit, and this is disclosed to firstmate. Nano Banana was not used. PIL applied the all-boy skin mask and the final small hairline blend. In the v006-v007 round, attempt 1 supplied the first local hairline patch; attempts 2 and 3 were rejected for composition drift; attempt 4 supplied the last 173-pixel hairline patch. Measured changes total 71,497 pixels, with zero changed pixels outside the combined skin and hairline masks. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final. Face, hand, foot and skin findings corrected on 2026-12-24 by the review-fix agent (Claude) from enlarged crops of this exact file; not an independent review."
     },
     {
       "chapter": 71,
