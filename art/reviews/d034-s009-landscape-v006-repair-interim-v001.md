@@ -7,7 +7,7 @@
 - Base: `v004`
 - Dimensions: 1672×941
 - Tool: PIL recolour inside a soft mask
-- Try number: PIL recolour 2 of 4 for this picture (limit 4). Three separate ImageGen crops for this picture were also rejected and never became candidates
+- Try number: PIL recolour 2 of 4 made; the limit counts image-model outputs only. Three separate ImageGen crops for this picture were also rejected and never became candidates
 - Viewing: Focused enlarged target crop only, compared with the same crop of the base. Native whole-image inspection and independent checking are pending.
 - Changed area against the base: x 132–297, y 470–533; every pixel outside that box is identical.
 
@@ -23,4 +23,4 @@
 ## Reason rejected
 
 - Blue spills onto the hem and anklet, the outline is speckled, and the legs do not match the grey feet.
-- Next step: Keep v004. The PIL limit is used up; list as unresolved.
+- Next step: v004 stays the retained base; v010 is the latest interim candidate and still needs fixes. No more image-model tries; pixel copying does not count towards the limit (firstmate's final rule, 24 December 2026).

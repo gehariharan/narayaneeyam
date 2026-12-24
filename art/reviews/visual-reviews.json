@@ -141955,7 +141955,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142052,7 +142052,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142149,7 +142149,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142246,7 +142246,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142343,7 +142343,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142440,7 +142440,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142537,7 +142537,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142622,7 +142622,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142699,7 +142699,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142780,11 +142780,11 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s009-landscape-v005-repair-interim-v001.md",
-          "sha256": "db5dde5858257eb79754fae17fb07ef2b61e96a2358401b8cdb6a226b96e2608"
+          "sha256": "bf031cb56187e79972b27c5829c13f6b3b36f0fcb08cd3ac730ef67bc452d966"
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142819,8 +142819,8 @@
           "severity": "medium",
           "confidence": "medium",
           "status": "needs-fix",
-          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 1 of 4 for this picture (limit 4). Three separate ImageGen crops for this picture were also rejected and never became candidates. Reason: The blue mask spills beyond both legs, an orange strip remains, and the feet stay grey.",
-          "repair": "Keep v004. The PIL limit is used up; list as unresolved."
+          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 1 of 4 made; the limit counts image-model outputs only. Three separate ImageGen crops for this picture were also rejected and never became candidates. Firstmate's count of image-model outputs for this picture is 4 and includes this version; the producer's report calls it a PIL recolour, and the difference is not resolved here. Reason: The blue mask spills beyond both legs, an orange strip remains, and the feet stay grey.",
+          "repair": "v004 stays the retained base; v010 is the latest interim candidate and still needs fixes. No more image-model tries; pixel copying does not count towards the limit (firstmate's final rule, 24 December 2026)."
         }
       ]
     },
@@ -142865,11 +142865,11 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s009-landscape-v006-repair-interim-v001.md",
-          "sha256": "5d261e507fbedb34fea9d27cc5c30059eddf5cc6f1a12bf3d95bdebea97acd14"
+          "sha256": "4bab0651847e32306a9d929458bf9a06bfdcd675e8db9492925c830db78f005d"
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142904,8 +142904,8 @@
           "severity": "medium",
           "confidence": "medium",
           "status": "needs-fix",
-          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 2 of 4 for this picture (limit 4). Three separate ImageGen crops for this picture were also rejected and never became candidates. Reason: Blue spills onto the hem and anklet, the outline is speckled, and the legs do not match the grey feet.",
-          "repair": "Keep v004. The PIL limit is used up; list as unresolved."
+          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 2 of 4 made; the limit counts image-model outputs only. Three separate ImageGen crops for this picture were also rejected and never became candidates. Reason: Blue spills onto the hem and anklet, the outline is speckled, and the legs do not match the grey feet.",
+          "repair": "v004 stays the retained base; v010 is the latest interim candidate and still needs fixes. No more image-model tries; pixel copying does not count towards the limit (firstmate's final rule, 24 December 2026)."
         }
       ]
     },
@@ -142950,11 +142950,11 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s009-landscape-v007-repair-interim-v001.md",
-          "sha256": "78717c0bd8cc1b8de8124ae6e649775b97a01df9b33a7b19227e65670a3c1c57"
+          "sha256": "6acc4d1ff9ed488e1d162e27866616e1463bf917b083bcb1a6454f19cf573aa8"
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -142989,8 +142989,8 @@
           "severity": "medium",
           "confidence": "medium",
           "status": "needs-fix",
-          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 3 of 4 for this picture (limit 4). Three separate ImageGen crops for this picture were also rejected and never became candidates. Reason: Only patches of each leg turn blue; the grey areas and the orange patch remain.",
-          "repair": "Keep v004. The PIL limit is used up; list as unresolved."
+          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 3 of 4 made; the limit counts image-model outputs only. Three separate ImageGen crops for this picture were also rejected and never became candidates. Reason: Only patches of each leg turn blue; the grey areas and the orange patch remain.",
+          "repair": "v004 stays the retained base; v010 is the latest interim candidate and still needs fixes. No more image-model tries; pixel copying does not count towards the limit (firstmate's final rule, 24 December 2026)."
         }
       ]
     },
@@ -143035,11 +143035,11 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s009-landscape-v008-repair-interim-v001.md",
-          "sha256": "ac9478a32d14bad17d793362baf506decc61c400e3297c8d71ab0bc067e14bd6"
+          "sha256": "b02e93d884aa861fe4f99abf4485a0b49bbf963304b0ba094a22a6b00985a81c"
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -143074,8 +143074,97 @@
           "severity": "medium",
           "confidence": "medium",
           "status": "needs-fix",
-          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 4 of 4 for this picture (limit 4). Three separate ImageGen crops for this picture were also rejected and never became candidates. Reason: Blue spills onto the hem, an orange strip remains on the shin, and the legs do not match the grey feet.",
-          "repair": "Keep v004. The PIL limit is used up; list as unresolved."
+          "observed": "INTERIM. Rejected try. Tool: PIL recolour inside a soft mask. Base: v004. Try: PIL recolour 4 of 4 made; the limit counts image-model outputs only. Three separate ImageGen crops for this picture were also rejected and never became candidates. Reason: Blue spills onto the hem, an orange strip remains on the shin, and the legs do not match the grey feet.",
+          "repair": "v004 stays the retained base; v010 is the latest interim candidate and still needs fixes. No more image-model tries; pixel copying does not count towards the limit (firstmate's final rule, 24 December 2026)."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d034/s009/landscape/candidate-v009.png",
+      "version": "v009",
+      "sha256": "26582466f1fb21e5124b8e25a02ac93e0105285bd80a29e87f439fbe191b866c",
+      "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-24T23:34:13Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/sita/character.json",
+          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
+        },
+        {
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s009-landscape-v009-repair-interim-v001.md",
+          "sha256": "8b76e2e6a73574bfd21624fb2e3badb029f45ebcc51b19c803ecde69349c401a"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-pixel-pass-v001.md",
+          "sha256": "92ef0b40ed2b859c65d430c3a103e261cfe85808f90a5a952b973ad7fa1e2923"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "No hand or foot was edited and none was recounted."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The grey ends in a nearly straight vertical cut at the rear knee, through the original's knee shading, with no ink line against the orange."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Thin orange-red fringes run along the edges of both calves and the top of the front knee."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The legs are warm grey, not the blue firstmate asked for, and the cut at the rear knee breaks the drawing."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S009-v009-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "INTERIM. Rejected try. Tool: PIL pixel copy from original-v002, recoloured to grey; no image model. Base: v004. Pixel try, not counted. Image-model outputs: 4, at the limit; no more are allowed. Reason: its knee edge is a straight vertical cut; superseded by v010. Thin orange-red fringes run along the edges of both calves and the top of the front knee.",
+          "repair": "None for this version; see v010. v004 stays the retained base."
         }
       ]
     },
@@ -143087,9 +143176,9 @@
       "version": "v010",
       "sha256": "fda8ba9ea7397becfb539840429f7cfba09051612209783d13cb253ee42ec96c",
       "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check pending)",
-      "inspected_at": "2026-12-24T23:50:00Z",
+      "inspected_at": "2026-12-24T23:28:00Z",
       "method": "focused-target-crop-only",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
       "contracts": [
         {
@@ -143120,47 +143209,51 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s009-landscape-v010-repair-interim-v001.md",
-          "sha256": "f3ce1fa7ac0586e6dd46e9567b25ae3e256917f408d66d466cd8b5b1b4848fb1"
+          "sha256": "36f10a5d3dbc457b2ebba66fe0b75ade594eeaefe09017897a3272f19b72cadc"
         },
         {
           "path": "art/reviews/nara-repair-b-pixel-pass-v001.md",
-          "sha256": "4fb85bcd857a62160bfe26584a648a9ae2ea7f9a326808d1055c91ff1c4a91f3"
+          "sha256": "92ef0b40ed2b859c65d430c3a103e261cfe85808f90a5a952b973ad7fa1e2923"
+        },
+        {
+          "path": "art/reviews/nara-repair-b-interim-v001.md",
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "No hand or foot was edited and none was recounted. Both lower legs run in one even grey from knee to anklet, with both gold anklets intact."
+          "observations": "No hand or foot was edited and none was recounted."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "Leg outlines are the original's; the grey ends on the original knee curve at the rear knee. Whole-image attachments were not checked."
+          "status": "needs-fix",
+          "observations": "The dark outline under the rear calf is thinner and broken compared with v004. At the rear knee the grey ends in a soft rounded edge with no ink line, directly against orange. Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78), matching the feet and the rest of this small background figure, as the original drew him. Whether grey is acceptable is firstmate's call; pending. Whole-image attachments were not checked."
         },
         "faces": {
           "status": "uncertain",
           "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "No ghost, doubled outline or orange patch seen on either shin at 6x; v004's orange streak and rear-knee seam are gone."
+          "status": "needs-fix",
+          "observations": "Thin orange-red fringes run along both sides of the standing calf, along the hem and top of the front knee, and along the upper and lower edges of the rear calf. v004's broad orange streak on the standing shin is no longer there."
         },
         "text_artifacts": {
           "status": "uncertain",
           "observations": "Text and artifacts were not checked across the whole image."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "Leg grey matches the feet's sampled colour; a thin orange fringe remains along the hem line at the rear knee at 10x. The full scene was not checked."
+          "status": "needs-fix",
+          "observations": "Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78), matching the feet and the rest of this small background figure, as the original drew him. Whether grey is acceptable is firstmate's call; pending. In original-v002 the feet, arms and body are grey, but the lower legs themselves are yellow-orange. The orange-red fringes and the rear-knee edge break the line style. The full scene was not checked."
         }
       },
       "findings": [
         {
           "id": "NARA-REPAIR-B-D034-S009-v010-INTERIM",
-          "severity": "low",
+          "severity": "medium",
           "confidence": "medium",
-          "status": "uncertain",
-          "observed": "INTERIM. Tool: PIL pixel copy from original-v002 recoloured to the feet's grey; no image model (ImageGen count unchanged at 3 rejected crops). Base: v004. v009 was a superseded earlier pixel copy. Both legs read as one even grey with outlines intact; a thin orange fringe remains at the rear-knee hem line.",
-          "repair": "Independent checkers to inspect the exact candidate, both legs, the knee edges and all hands and feet."
+          "status": "needs-fix",
+          "observed": "INTERIM. Tool: PIL pixel copy from original-v002 recoloured to the feet's grey; no image model. Base: v004. Firstmate's final written rule (`data/nara-fixes/review-13-plan-and-limit.md`, 24 December 2026, external task folder): the limit counts image-model outputs; plain pixel copying from the original or an earlier version does not count, and D034 S009 is explicitly allowed that copy. Image-model outputs: 4, at the limit; no more are allowed. Pixel tries, listed but not counted: v006-v010. Firstmate's count of 4 is three rejected ImageGen crops plus v005. The v005 report and the producer's final report call v005 a PIL recolour, which would make it 3; the difference is not resolved here. Firstmate asked for both legs one even blue; v010 makes them one even warm grey (127,110,78), matching the feet and the rest of this small background figure, as the original drew him. Whether grey is acceptable is firstmate's call; pending. Thin orange-red fringes run along both sides of the standing calf, along the hem and top of the front knee, and along the upper and lower edges of the rear calf. The dark outline under the rear calf is thinner and broken compared with v004. At the rear knee the grey ends in a soft rounded edge with no ink line, directly against orange.",
+          "repair": "Keep v004 as the retained base. Correct the outlines and the rear-knee edge by pixel work only, in a new version; firstmate to decide whether grey is acceptable."
         }
       ]
     },
@@ -143205,7 +143298,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -143306,7 +143399,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
@@ -146336,7 +146429,7 @@
         },
         {
           "path": "art/reviews/nara-repair-b-interim-v001.md",
-          "sha256": "2a7057f6bea867eedefeb8f36f629b7003751da6cc7ea4e8ee9598fc7b230d1b"
+          "sha256": "7246b0c90fea418abb4623f5601d9fbd0f729309bf0604a08902433be5af1c90"
         }
       ],
       "checks": {
