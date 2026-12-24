@@ -1,6 +1,6 @@
 # D032 S010 v016 hand and foot repair inspection (INTERIM)
 
-- Status: INTERIM. Rejected try; v010 base kept for comparison, v017 carried forward. The independent checker pass is pending; this is not final clearance.
+- Status: INTERIM. Rejected try; v010 is retained. The second blend, v017, failed the independent check. This is not final clearance.
 - Reviewer: Codex, Firstmate repair task (producer); crop re-read in the review fix round. Neither is an independent check.
 - Exact source: `artifacts/d032/s010/landscape/candidate-v016.png` (canonical path; the file is still in the external repair task folder)
 - SHA-256: `5aaaa341157d1da20c5d352c60a258e6f2db74dae463b80add83218570d40288`
@@ -8,7 +8,7 @@
 - Dimensions: 1671×941
 - Tool: Built-in ImageGen, then local soft-mask blend
 - Try number: ImageGen generation 1 of 2, blend 1 of 2
-- Viewing: Focused enlarged target crop only, compared with the same crop of the base. Native whole-image inspection and independent checking are pending.
+- Viewing: Focused enlarged target crop only, compared with the same crop of the base. Native whole-image inspection is pending.
 - Changed area against the base: x 1145–1306, y 491–591; every pixel outside that box is identical.
 
 ## Provisional checks
@@ -23,4 +23,4 @@
 ## Reason rejected
 
 - The blend mask cut off part of the new hand, leaving a thumb, two clear fingers and a smudge.
-- Next step: Superseded by the second blend, v017.
+- Next step: Superseded by the second blend, v017, which failed the independent check. Keep v010.
