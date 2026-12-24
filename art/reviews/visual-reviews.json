@@ -141905,7 +141905,7 @@
       "version": "v012",
       "sha256": "f4d51fc330ba921c1c812bf478a2a27376373ada5139d5686cb9bcb7f977b2eb",
       "reviewer": "Claude (no-mistakes review-fix session)",
-      "inspected_at": "2026-12-24T22:34:40Z",
+      "inspected_at": "2026-12-24T22:42:22Z",
       "method": "individual-native-resolution",
       "outcome": "needs-human-review",
       "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v008.",
@@ -141954,7 +141954,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0f714013b3749240de9476b88f51d4c8f4fec37492559dbcbd6b54c2316fd522"
+          "sha256": "91cc0e49b9948d040e16cf063198241fded25b79e50d2ec40896730f4ed06a0a"
         }
       ],
       "checks": {
@@ -141967,8 +141967,8 @@
           "observations": "The lotus forearm meets the body. The scroll forearm's lower outline fades out in mid-air near (1450,405) and does not reach the body, so the arm is open there. Both wrists have a new gold bangle."
         },
         "faces": {
-          "status": "uncertain",
-          "observations": "Not rechecked in this target-only pass."
+          "status": "needs-human-review",
+          "observations": "Brahma's right-hand face lies inside the changed area and was altered: the pale spot at the lips is gone and the lip line is softer than in v008. Other faces were not rechecked."
         },
         "duplication_fusion": {
           "status": "needs-human-review",
@@ -141980,7 +141980,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "The edited area was compared with its base; full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
+          "observations": "Outside the ordered repair, the pillar's stepped ledge behind the scroll and the small ledge beside the lotus wrist are erased, the lower petals of the green flower are faded, and low-level changes reach the praying attendant's arm. Full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
         }
       },
       "findings": [
@@ -141990,7 +141990,7 @@
           "confidence": "high",
           "status": "needs-human-review",
           "observed": "Semi-transparent second finger outlines remain left of the lotus hand, with a smear to its right. The lotus stem does not match: pale cream above the fist, bright green below it.",
-          "repair": "One plain-pixel cleanup planned after this change, then independent check. v012 is the best try; v008 remains the accepted candidate."
+          "repair": "In the one plain-pixel cleanup planned after this change (plain-pixel try 3 of 4), start from v008 and copy only v012's two hands and scroll through a tight mask, and clear the ghosts and stem mismatch. Then independent check. v012 is the best try; v008 remains the accepted candidate."
         },
         {
           "id": "D025-S008-v012-SCROLL-ARM-OUTLINE",
@@ -141998,7 +141998,15 @@
           "confidence": "high",
           "status": "needs-human-review",
           "observed": "The scroll forearm's lower outline fades out in mid-air near (1450,405) and does not reach the body, leaving the forearm open. A separate short, faint stray stroke lies beside it near (1447,402).",
-          "repair": "In the one plain-pixel cleanup planned after this change, complete the arm's outline to the body rather than removing it, and clear the separate stray stroke. Then independent check."
+          "repair": "In the same cleanup, complete the arm's outline to the body rather than removing it, and clear the separate stray stroke. Then independent check."
+        },
+        {
+          "id": "D025-S008-v012-COLLATERAL-CHANGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The edit changed areas outside the ordered repair. Brahma's right-hand face and mouth are altered, the pillar's stepped ledge behind the scroll and the small ledge beside the lotus wrist are erased, the lower petals of the green flower are faded, and low-level changes reach the praying attendant's arm.",
+          "repair": "In the one plain-pixel cleanup planned after this change (plain-pixel try 3 of 4), start from v008 and copy only v012's two hands and scroll through a tight mask, keeping the face, pillar, flower and attendant from v008. Then independent check."
         },
         {
           "id": "D025-S008-v012-ARM-COUNT",
@@ -142013,7 +142021,7 @@
           "severity": "low",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Inherited from D025-S008-v008-LIMITS, outside the edited area: The distant devas are not individually countable; Shiva, Brahma and Indra were not individually identified, and faces, attachments, fingers and toes were not recorded.",
+          "observed": "Inherited from D025-S008-v008-LIMITS for the parts not covered by the findings above: The distant devas are not individually countable; Shiva, Brahma and Indra were not individually identified, and faces, attachments, fingers and toes were not recorded.",
           "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
         },
         {
@@ -142034,7 +142042,7 @@
       "version": "v008",
       "sha256": "3756bedb0a7ec678addd5cf67af2856ca82fcb5718332b1c8ad7c049cc2bc0dd",
       "reviewer": "Claude (no-mistakes review-fix session)",
-      "inspected_at": "2026-12-24T22:34:44Z",
+      "inspected_at": "2026-12-24T22:42:22Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v006.",
@@ -142083,13 +142091,13 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0f714013b3749240de9476b88f51d4c8f4fec37492559dbcbd6b54c2316fd522"
+          "sha256": "91cc0e49b9948d040e16cf063198241fded25b79e50d2ec40896730f4ed06a0a"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Four fingers and a thumb are countable over the hair, against three fingers and a thumb in v006, but the two left fingertips are doubled and a brown smudge sits below the third. Other hands and feet were not rechecked. Inherited from the base: Narasimha has eight arms against two in the character contract and plan."
+          "observations": "Four fingertips and a thumb are countable over the hair; v006 shows three fingertips and a thumb, with the little finger hidden as in the original. In v008 the two left fingertips are doubled and a brown smudge sits below the third. Other hands and feet were not rechecked. Inherited from the base: Narasimha has eight arms against two in the character contract and plan."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -142119,7 +142127,7 @@
           "confidence": "high",
           "status": "open",
           "observed": "The two left fingers have ghosted, doubled fingertips.",
-          "repair": "Firstmate's decision: v008 is rejected and v006 is kept. v006 shows only three fingers and a thumb, but v008's doubled fingertips and smudge make it not clearly better, and both allowed tries are used."
+          "repair": "Firstmate's decision: v008 is rejected and v006 is kept. v006 shows the original's three fingertips with the little finger hidden; v008's doubled fingertips and smudge make it not clearly better overall, and both allowed tries are used."
         },
         {
           "id": "D025-S009-v008-FINGERTIP-SMUDGE",
@@ -142127,7 +142135,7 @@
           "confidence": "high",
           "status": "open",
           "observed": "A brown smudge sits below the third fingertip.",
-          "repair": "v008 is rejected and v006 is kept, although v006 shows only three fingers and a thumb."
+          "repair": "v008 is rejected; keep v006."
         },
         {
           "id": "D025-S009-v008-ARM-COUNT",
@@ -142163,7 +142171,7 @@
       "version": "v007",
       "sha256": "01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9",
       "reviewer": "Claude (no-mistakes review-fix session)",
-      "inspected_at": "2026-12-24T22:34:45Z",
+      "inspected_at": "2026-12-24T22:42:22Z",
       "method": "individual-native-resolution",
       "outcome": "needs-human-review",
       "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v005.",
@@ -142192,7 +142200,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0f714013b3749240de9476b88f51d4c8f4fec37492559dbcbd6b54c2316fd522"
+          "sha256": "91cc0e49b9948d040e16cf063198241fded25b79e50d2ec40896730f4ed06a0a"
         }
       ],
       "checks": {
@@ -142218,7 +142226,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "The edited area was compared with its base; full-picture continuity was not judged. Inherited from the base: Vishnu is outside the Kurma-only cast of the plan and scene contract."
+          "observations": "The edited area was compared with its base: the palm creases were redrawn slightly, and low-level changes reach the bangles and nearby background; full-picture continuity was not judged. Inherited from the base: Vishnu is outside the Kurma-only cast of the plan and scene contract."
         }
       },
       "findings": [
@@ -142256,7 +142264,7 @@
       "version": "v017",
       "sha256": "96f3876aada21f1a91f49ff62429e93dc05912ff00c877cfa8f71aeb43fe3b1b",
       "reviewer": "Claude (no-mistakes review-fix session)",
-      "inspected_at": "2026-12-24T22:34:48Z",
+      "inspected_at": "2026-12-24T22:42:23Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "INTERIM: independent checker pass pending; not final. The bound plan and character contracts were consulted; judgments cover the edited front foot, compared with v014 and with the unchanged rear foot.",
@@ -142313,7 +142321,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0f714013b3749240de9476b88f51d4c8f4fec37492559dbcbd6b54c2316fd522"
+          "sha256": "91cc0e49b9948d040e16cf063198241fded25b79e50d2ec40896730f4ed06a0a"
         }
       ],
       "checks": {
