@@ -36,6 +36,6 @@ No lettering, signature, logo, watermark or border is visible.
 Ghost lines, added 2026-12-24 by the test-fix agent (Claude) from enlarged crops of the exact v002, v003, v005, v006 and v007 files; not an independent review: Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks came in with v003 and those pixels are identical in v005.
 
 Outcome: needs-fix for the stepped fingertips on the right cowherd's raised hand and the clipped leaf, both caused by the copy, and for the ghosted leaf tops and hoof inherited from v003; several distant hands and toes and the unclear shape behind one cow remain uncertain.
-Suggested repair: make a new version from v003 that copies only the middle cowherd's forward hand from v002 with a shaped mask, leaving the neighbouring hand and the leaf as in v003. That picture has not been made.
+Suggested repair: make a new version from v003 that copies only the middle cowherd's forward hand from v002 with a shaped mask, leaving the neighbouring hand and the leaf as in v003. Later versions followed a different route; for the current one see `art/reviews/d071-s002-landscape-v008-review-v001.md`.
 
 Status: interim. Independent checker pass pending; not final.
