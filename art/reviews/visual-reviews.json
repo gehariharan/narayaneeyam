@@ -146290,6 +146290,736 @@
           "repair": "Independent checkers to settle the toe count and the split shape, and to inspect the whole image. No approval manifest change."
         }
       ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d025/s008/landscape/candidate-v012.png",
+      "version": "v012",
+      "sha256": "f4d51fc330ba921c1c812bf478a2a27376373ada5139d5686cb9bcb7f977b2eb",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:50:35Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "INTERIM: rejected try, given no independent verdict; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v008.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Scroll hand visibly wraps the scroll. Lotus hand holds the stem but has semi-transparent second finger outlines on its left, so its fingers cannot be counted cleanly. The lotus stem is pale cream above the fist and bright green below it. Other hands and feet were not rechecked. Inherited from the base: Narasimha has eight arms against two in the character contract and plan."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The lotus forearm meets the body. The scroll forearm's lower outline fades out in mid-air near (1450,405) and does not reach the body, so the arm is open there. Both wrists have a new gold bangle."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Brahma's right-hand face lies inside the changed area and was altered: the pale spot at the lips is gone and the lip line is softer than in v008. Other faces were not rechecked."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Ghosted second finger outlines left of the lotus hand and a smear to its right; the rest of the picture was not rechecked."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Outside the ordered repair, the pillar's stepped ledge behind the scroll and the small ledge beside the lotus wrist are erased, the lower petals of the green flower are faded, and low-level changes reach the praying attendant's arm. Full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S008-v012-LOTUS-HAND-GHOST",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Semi-transparent second finger outlines remain left of the lotus hand, with a smear to its right. The lotus stem does not match: pale cream above the fist, bright green below it.",
+          "repair": "v012 is rejected for its faults and v008 remains the accepted candidate. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands."
+        },
+        {
+          "id": "D025-S008-v012-SCROLL-ARM-OUTLINE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The scroll forearm's lower outline fades out in mid-air near (1450,405) and does not reach the body, leaving the forearm open. A separate short, faint stray stroke lies beside it near (1447,402).",
+          "repair": "v012 is rejected for its faults and v008 remains the accepted candidate. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands."
+        },
+        {
+          "id": "D025-S008-v012-COLLATERAL-CHANGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The edit changed areas outside the ordered repair. Brahma's right-hand face and mouth are altered, the pillar's stepped ledge behind the scroll and the small ledge beside the lotus wrist are erased, the lower petals of the green flower are faded, and low-level changes reach the praying attendant's arm.",
+          "repair": "v012 is rejected for its faults and v008 remains the accepted candidate. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands."
+        },
+        {
+          "id": "D025-S008-v012-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S008-v008-ARM-COUNT, outside the edited area: Narasimha has eight arms. The reviewer asked for the accepted D025 S4 form in S6-S10, but narasimha character-v001 limits this stanza to two arms, as does the plan.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D025-S008-v012-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S008-v008-LIMITS for the parts not covered by the findings above: The distant devas are not individually countable; Shiva, Brahma and Indra were not individually identified, and faces, attachments, fingers and toes were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
+        },
+        {
+          "id": "D025-S008-v012-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker gave no verdict on this rejected try (data/nara-recheck-book/report.md, 24 Dec 2026).",
+          "repair": "None while it stays rejected; an independent check is needed if it is ever put forward again."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d025/s009/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "3756bedb0a7ec678addd5cf67af2856ca82fcb5718332b1c8ad7c049cc2bc0dd",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:50:39Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "INTERIM: rejected try, given no independent verdict; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v006.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Four fingertips and a thumb are countable over the hair; v006 shows three fingertips and a thumb, with the little finger hidden as in the original. In v008 the two left fingertips are doubled and a brown smudge sits below the third. Other hands and feet were not rechecked. Inherited from the base: Narasimha has eight arms against two in the character contract and plan."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Edited hand joins the wrist at the bangles; no detached piece seen there."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Doubled fingertips on the two left fingers; the rest of the picture was not rechecked."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The edited area was compared with its base; full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S009-v008-DOUBLED-FINGERTIPS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The two left fingers have ghosted, doubled fingertips.",
+          "repair": "Firstmate's decision: v008 is rejected and v006 is kept. v006 shows the original's three fingertips with the little finger hidden; v008's doubled fingertips and smudge make it not clearly better overall, and both allowed tries are used."
+        },
+        {
+          "id": "D025-S009-v008-FINGERTIP-SMUDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A brown smudge sits below the third fingertip.",
+          "repair": "v008 is rejected; keep v006."
+        },
+        {
+          "id": "D025-S009-v008-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S009-v006-ARM-COUNT, outside the edited area: Narasimha has eight arms. The reviewer asked for the accepted D025 S4 form in S6-S10, but narasimha character-v001 limits this stanza to two arms, and the plan asks for two arms per figure.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D025-S009-v008-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S009-v006-LIMITS, outside the edited area: Legs, fingers, toes, faces and proportions were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
+        },
+        {
+          "id": "D025-S009-v008-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker gave no verdict on this rejected try (data/nara-recheck-book/report.md, 24 Dec 2026).",
+          "repair": "None while it stays rejected; an independent check is needed if it is ever put forward again."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d027/s007/landscape/candidate-v007.png",
+      "version": "v007",
+      "sha256": "01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:50:42Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "INTERIM: passed one independent check; owner decision pending; not final. The bound plan and character contracts were consulted; judgments cover only the edited area compared with v005.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d027.json",
+          "sha256": "460a75c84f61d3c66a94ad9303ebe2c14787c508ff5702b49177061ba1711002"
+        },
+        {
+          "path": "art/bible/characters/d027/scene-contracts.json",
+          "sha256": "d2783b2dac71cd777a732cfca5d9ea1e1f06729b9468ee90345c0d98efc52fa4"
+        },
+        {
+          "path": "art/bible/characters/d027-kurma/character.json",
+          "sha256": "0e88aac21ec005cc069c7f0e7a467bfbf64d8e795978c20ea47ae0ea14a525b6"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Raised palm shows four fingers and a thumb; the faded pink-to-blue wrist seam is gone and a firm dark line closes the base of the palm. Other hands and feet were not rechecked. Inherited from the base: Vishnu has four arms, which his contract does not list for this stanza."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Edited palm meets the blue wrist above the bangles; no detached stroke seen."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No ghost or doubled outline seen in the edited area; the rest of the picture was not rechecked."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The edited area was compared with its base: the palm creases were redrawn slightly, and low-level changes reach the bangles and nearby background; full-picture continuity was not judged. Inherited from the base: Vishnu is outside the Kurma-only cast of the plan and scene contract."
+        }
+      },
+      "findings": [
+        {
+          "id": "D027-S007-v007-VISHNU-PRESENCE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D027-S007-v005-VISHNU-PRESENCE, outside the edited area: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but the plan cast is Kurma only, scene contract 7 names only Kurma, and d027-vishnu lists four arms only for S2-S4 and S9.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D027-S007-v007-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D027-S007-v005-LIMITS, outside the edited area: Faces, fingers, toes and proportions were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
+        },
+        {
+          "id": "D027-S007-v007-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker passed v007 (data/nara-recheck-book/report.md, 24 Dec 2026). That is one checker's report; the order asks for two.",
+          "repair": "Second independent look, then the owner's decision on this exact picture."
+        }
+      ]
+    },
+    {
+      "chapter": 30,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d030/s007/landscape/candidate-v017.png",
+      "version": "v017",
+      "sha256": "96f3876aada21f1a91f49ff62429e93dc05912ff00c877cfa8f71aeb43fe3b1b",
+      "reviewer": "Claude (no-mistakes review-fix session)",
+      "inspected_at": "2026-12-24T22:51:04Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "INTERIM: rejected try, given no independent verdict; not final. The bound plan and character contracts were consulted; judgments cover the edited front foot, compared with v014 and with the unchanged rear foot.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d030.json",
+          "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "The front foot shows five separate toes with five nails, but it has the same toe order as the unchanged rear foot: little toe nearest the viewer, big toe farthest, both pointing right. The figure therefore has two right feet. Hands were not rechecked."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The edited foot joins the ankle with a continuous outline, but it is a right foot on the left leg."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No ghost or doubled outline seen in the edited area; the rest of the picture was not rechecked."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "The edited area was compared with its base; full-picture continuity was not judged."
+        }
+      },
+      "findings": [
+        {
+          "id": "D030-S007-v017-TWO-RIGHT-FEET",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The new front foot and the unchanged rear foot both point right with the little toe nearest the viewer and the big toe farthest, so both are right feet. v014 had the correct left-foot order, with the big toe nearest. The new foot has five cream nails, while the four smaller rear nails are bluish.",
+          "repair": "v017 is rejected. v019, made from v014, is the repair candidate and corrects the toe order. All four image tries are used and no further try is wanted."
+        },
+        {
+          "id": "D030-S007-v017-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker gave no verdict on this rejected try (data/nara-recheck-book/report.md, 24 Dec 2026).",
+          "repair": "None while it stays rejected; an independent check is needed if it is ever put forward again."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d025/s008/landscape/candidate-v013.png",
+      "version": "v013",
+      "sha256": "6ae832a290039fff6e2a2642d21206cadc14076d4b9ab239cc99af03d6aed169",
+      "reviewer": "Claude (nara-repair-a, relaunched worker)",
+      "inspected_at": "2026-12-24T23:21:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "INTERIM: failed the independent check; rejected. Tool: PIL plain pixel copy from original-v006 onto base v008, no image model. Judgments cover the edited box only. Inspected at 3x at the recorded time; the review-fix session later compared it with its base at 4x to 5x.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "The pixel copy brought in the original's lap arm with its open hand, and a ghost forearm over the praying arms, so Brahma reads as having five arms. The lotus hand and the scroll hand with its scroll are drawn. Other hands and feet were not rechecked. Inherited from the base: Narasimha has eight arms against two in the character contract and plan."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The elbow of the praying arm is cut away and its outline fades out where the copied lap arm crosses it."
+        },
+        "faces": {
+          "status": "needs-fix",
+          "observations": "Brahma's right-hand face lies inside the changed area and was altered from v008. Other faces were not rechecked."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "An extra lap arm and a ghost forearm lie over the praying arms, a seam crosses the thigh, and a patch fades out at the devotee's arm. The changed pixels lie in x 1333-1499, y 350-439; nothing outside that box differs from v008."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The green flower is cut off at the patch edge and the pillar ledge on the scroll side is changed. Full-picture continuity was not judged. Inherited from the base: the eight-arm Narasimha departs from the plan and character contract."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S008-v013-FIFTH-ARM",
+          "severity": "high",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The copy from original v006 brought in the original's lap arm and a ghost forearm over the praying arms, so Brahma reads as having five arms. The elbow of the praying arm is cut away.",
+          "repair": "v013 is rejected and v008 stands. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands. Image-model outputs for 25-8 are three by the best figure: v009, v010 and v012. v011 and v013 are pixel work and do not count. The previous worker's notes list v011 as an image try, which would make four; the report gives the evidence."
+        },
+        {
+          "id": "D025-S008-v013-PATCH-EDGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A seam crosses the thigh, a patch fades out at the devotee's arm, and the green flower is cut off at the patch edge.",
+          "repair": "v013 is rejected and v008 stands. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands."
+        },
+        {
+          "id": "D025-S008-v013-COLLATERAL-CHANGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The copy changed areas outside the ordered repair: Brahma's right-hand face and the pillar ledge on the scroll side.",
+          "repair": "v013 is rejected and v008 stands. No image-model try remains for 25-8. The next version starts from v008 and copies only v009's lotus hand with its lotus and scroll hand with its scroll, by plain pixel copy through a soft mask, never the pot hand. Brahma must then have four arms and hands."
+        },
+        {
+          "id": "D025-S008-v013-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S008-v008-ARM-COUNT, outside the edited area: Narasimha has eight arms. The reviewer asked for the accepted D025 S4 form in S6-S10, but narasimha character-v001 limits this stanza to two arms, as does the plan.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D025-S008-v013-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S008-v008-LIMITS for the parts not covered by the findings above: The distant devas are not individually countable; Shiva, Brahma and Indra were not individually identified, and faces, attachments, fingers and toes were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
+        },
+        {
+          "id": "D025-S008-v013-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker failed v013 (data/nara-recheck-book/report.md, 24 Dec 2026).",
+          "repair": "v013 is rejected and v008 stands. A new version needs its own independent check."
+        }
+      ]
+    },
+    {
+      "chapter": 30,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d030/s007/landscape/candidate-v019.png",
+      "version": "v019",
+      "sha256": "bb310f8a1a4c982cdd4a5aa55dabec4d90763f884ed806dc1951e37922428933",
+      "reviewer": "Claude (nara-repair-a, relaunched worker)",
+      "inspected_at": "2026-12-24T23:24:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "INTERIM: passed one independent check; owner decision pending; not final. Tool: Codex native ImageGen crop edit with local masked blend onto base v014. Judgments cover the edited front foot, compared with v014 and the unchanged rear foot. Inspected at 3x at the recorded time; the review-fix session later compared it with its base at 4x to 5x.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d030.json",
+          "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d031-mahabali/character.json",
+          "sha256": "e334bbe06ab91249be71bfe5ed494b5b7dff837a32b30fe5391a29796854dfc9"
+        },
+        {
+          "path": "art/bible/characters/d031-shukracharya/character.json",
+          "sha256": "c493d4cfa5d61cb35e6cf5b318819d563f98825038ba456fd5a47fb37658b3c8"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Krishna's front foot (left foot) at 3x: five separate toes with five bluish nails, big toe nearest the viewer, small toes stepping down and away; the ankle outline continues into the foot. The rear foot was not changed. Hands were not rechecked."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The heel outline is slightly thicker than in v014 and the foot is a little longer; judged acceptable at 3x but not measured."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "duplication_fusion": {
+          "status": "needs-human-review",
+          "observations": "No ghost or doubled outline seen. The ground above and right of the toes, about x 825-875, y 830-875, has lost its line texture and reads as a flat orange patch. Changed pixels lie within x 714-873, y 818-908; every pixel outside that box is identical to v014 (measured)."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The foot's blue is flatter and more saturated than in v014, and the ground beside the toes is smoother than the ground around it. Full-picture continuity was not judged."
+        }
+      },
+      "findings": [
+        {
+          "id": "D030-S007-v019-TOE-ORDER",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Five toes read clearly and, unlike v017, the big toe is nearest the viewer. Heel outline is a little heavier than v014; uncertain.",
+          "repair": "Keep v019 as the repair candidate for owner review. Image-model outputs for 30-7 are v015, v017, v018 and v019, so all four tries are used. v015 was rejected; it differs from v014 in 24,518 pixels. v016 was a PIL pixel edit and does not count. No further try is wanted."
+        },
+        {
+          "id": "D030-S007-v019-GROUND-PATCH",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The ground above and right of the toes, about x 825-875, y 830-875, lost its line texture and reads as a flat orange patch. The foot's blue is flatter and more saturated than in v014.",
+          "repair": "The independent checker passed v019, but this finding stays open for the owner to judge."
+        },
+        {
+          "id": "D030-S007-v019-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The independent checker passed v019 (data/nara-recheck-book/report.md, 24 Dec 2026). That is one checker's report; the order asks for two.",
+          "repair": "Second independent look, then the owner's decision on this exact picture."
+        }
+      ]
     }
   ]
 }
