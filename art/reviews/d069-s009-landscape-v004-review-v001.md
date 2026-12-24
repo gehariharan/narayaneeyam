@@ -4,7 +4,7 @@
 - SHA-256: `0b07fbbf5fe00ad18671aed9b23067e728d40acf2682e7292292687c5a8392d1`
 - Dimensions: 1672 × 941
 - Original reviewer: Codex, 2026-12-24T20:45:26Z.
-- Rechecked by: Claude Opus 5.6, 2026-12-24T21:06:42Z. The counts, scene conflicts and findings below come from the recheck.
+- Rechecked by: Claude Opus 5.6, 2026-12-24T21:13:30Z. The counts, scene conflicts and findings below come from the recheck.
 - Method: individual native-resolution inspection in session, including enlarged target region.
 - Generation/edit: Codex native ImageGen; 1 Codex ImageGen attempt(s) for this picture; best result retained.
 - Outcome: uncertain where stated below.
@@ -20,6 +20,6 @@ Blend boundary verification: every pixel outside the crop blend area is identica
 ## 3x sheet recheck (2026-12-24)
 
 - Sheet: `/home/gehariharan/firstmate-nara/data/nara-fix-g/sheets/d069-s009-hands.jpg`. It enlarges the full frame 3x; it does not contain separate crops for each limb.
-- Sheet summary: 5 humans (Krishna + 4 Gopikas); 10 hands, overlapping joined hands unclear; 10 feet, edited Krishna feet show five toes each.
+- Sheet summary: 5 humans (Krishna + 4 Gopikas); 10 hands, overlapping joined hands unclear; 10 feet, edited Krishna feet show five toes each. The rear-foot toe count in this summary was not confirmed on recheck; see Observations.
 - Edited areas checked in enlarged crops: no leftover outlines seen.
 - Counts above are what can be seen on the sheet. Unclear or hidden details stay uncertain.

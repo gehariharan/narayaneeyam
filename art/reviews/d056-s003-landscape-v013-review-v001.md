@@ -4,7 +4,7 @@
 - SHA-256: `5f7f7219a3b11b3391a7d84729acd1609495ad180cf4119d643899897e784cee`
 - Dimensions: 1672 × 941
 - Original reviewer: Codex, 2026-12-24T20:45:26Z.
-- Rechecked by: Claude Opus 5.6, 2026-12-24T21:06:42Z. The counts, scene conflicts and findings below come from the recheck.
+- Rechecked by: Claude Opus 5.6, 2026-12-24T21:13:30Z. The counts, scene conflicts and findings below come from the recheck.
 - Method: individual native-resolution inspection in session, including enlarged target region.
 - Generation/edit: Codex native ImageGen; 1 Codex ImageGen attempt(s) for this picture; best result retained.
 - Outcome: needs-fix.
@@ -26,4 +26,5 @@ Blend boundary verification: every pixel outside the crop blend area is identica
 
 ## For the owner
 
-- `d056-s003-v013-blend-ghost` (needs-fix): Translucent old thumb and fingertips remain beside the new, smaller fingers of Krishna's edited hand on the right of the frame (about x 1090-1120, y 360-425).
+- `d056-s003-v013-blend-ghost` (needs-fix): Translucent old thumb, index and middle fingertips remain beside the new, smaller fingers of Krishna's edited hand on the right of the frame (about x 1090-1120, y 360-425).
+- Repair in progress as a new version; tries used so far: 1 Codex, 0 Nano Banana. The needs-fix faults above remain in this version.

@@ -4,7 +4,7 @@
 - SHA-256: `e694c031f509fb240cc9e39b7874d0a897dbf87529f6a5b3fa878d1064d8e16e`
 - Dimensions: 1672 × 941
 - Original reviewer: Codex, 2026-12-24T20:45:26Z.
-- Rechecked by: Claude Opus 5.6, 2026-12-24T21:06:42Z. The counts, scene conflicts and findings below come from the recheck.
+- Rechecked by: Claude Opus 5.6, 2026-12-24T21:13:30Z. The counts, scene conflicts and findings below come from the recheck.
 - Method: individual native-resolution inspection in session, including enlarged target region.
 - Generation/edit: Codex native ImageGen; 1 Codex ImageGen attempt(s) for this picture; best result retained.
 - Outcome: uncertain where stated below.
@@ -23,3 +23,7 @@ Blend boundary verification: every pixel outside the crop blend area is identica
 - Sheet summary: 2 humans (Krishna + Bhattathiri); 4 hands, Bhattathiri joined hands overlap; 4 feet, Krishna edited foot shows five toes.
 - Edited areas checked in enlarged crops: no leftover outlines seen.
 - Counts above are what can be seen on the sheet. Unclear or hidden details stay uncertain.
+
+## For the owner
+
+- `d066-s010-v005-skin-tone` (needs-human-review): Point samples of Bhattathiri's skin read R-B about 171 to 215. The D066 plan does not bind the numeric amendment, but his character contract asks for warm medium-brown and the skin reads light orange. The skin is outside the edited area and unchanged from v004.
