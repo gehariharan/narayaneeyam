@@ -12,7 +12,7 @@ The plan, series bible and all ten plan-bound character references were read. Br
 - Brahma, both images: three faces visible from the front (the fourth head is hidden, as the contract requires), four attached arms and hands holding scripture, lotus, water pot and beads, cream and saffron cloth, lotus seat.
 - Bhudevi, both images: one figure, two attached arms, green sari, no injury, no globe and no Varaha.
 - S002 witnesses: three distinct figures with two hands each in prayer.
-- S001 witnesses: four figures. The deva at the far left, beside the wind-blown scarf, has two joined hands plus a third hand behind the shoulder. The contract allows exactly two arms. The same extra hand is in the original v002, outside the foot edit. Open finding for the owner; it is not caused by this edit.
+- S001 witnesses: four figures. The deva at the far left, beside the wind-blown scarf, has two joined hands plus a third hand behind the shoulder. The contract allows exactly two arms. The same extra hand is in the original v002, outside the foot edit. It is not caused by the foot edit and stays open in v003. v004 removes the hand but leaves other defects open; see `art/reviews/d037-s001-landscape-v004-followup-review-v001.md`. v003 stays the accepted version for now, and another local repair follows as a new version.
 
 ## Foot corrections
 

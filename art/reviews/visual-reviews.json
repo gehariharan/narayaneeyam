@@ -139819,7 +139819,7 @@
         },
         {
           "path": "art/reviews/d037-contract-followup-review-v001.md",
-          "sha256": "56b62d7424a22952e71d4e1c0d34e9849d9518f711da238e674af2c0b2e5b04f"
+          "sha256": "48cdd9397374b1cb2d6463223e48725de4e45b3a0e6b51ab346b536b9db8c380"
         }
       ],
       "checks": {
@@ -139863,7 +139863,7 @@
           "confidence": "high",
           "status": "needs-human-review",
           "observed": "The far-left deva has two joined hands plus a third hand behind the shoulder, against the two-arm deva contract. It is unchanged from v002 and outside the foot edit.",
-          "repair": "Owner to decide whether to remove the extra hand in a new version."
+          "repair": "v003 stays the accepted version for now. v004 removes the hand but leaves an elbow ghost and a doubled shoulder line open. Another local repair follows as a new version."
         }
       ],
       "tool": "Codex ImageGen"
@@ -139941,7 +139941,7 @@
         },
         {
           "path": "art/reviews/d037-contract-followup-review-v001.md",
-          "sha256": "56b62d7424a22952e71d4e1c0d34e9849d9518f711da238e674af2c0b2e5b04f"
+          "sha256": "48cdd9397374b1cb2d6463223e48725de4e45b3a0e6b51ab346b536b9db8c380"
         }
       ],
       "checks": {
@@ -144711,11 +144711,11 @@
       "file": "artifacts/d037/s001/landscape/candidate-v004.png",
       "version": "v004",
       "sha256": "fa11e49d8dd4598da90151efbca84aec18e0039612afb28f850608649e6ddc58",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T22:08:10Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T22:08:10Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T22:20:59Z",
+      "inspected_at": "2026-12-24T22:20:59Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
-      "anatomy_basis": "Brahma has four attached arms under the D037 scene and Brahma contract; Bhudevi and each deva have two. The extra wind-holding arm on Vayu is removed while his joined hands remain.",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Brahma has four attached arms under the D037 scene and Brahma contract; Bhudevi and each deva have two. The edit was meant to remove the extra wind-holding arm on Vayu, the far-left deva, and keep his joined hands.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -144730,32 +144730,64 @@
           "sha256": "ad3c93f01db5a0e569e4079bb2ddd1ac3254ce8bf15f3aee47e0e0a3a755f86c"
         },
         {
-          "path": "art/bible/characters/d037/scene-contracts.json",
-          "sha256": "fe11ed8228d1b3c9faafb8b29731ecbbdbad2f28f9a0d3ceae3db6fd19d0cb1e"
-        },
-        {
           "path": "art/bible/characters/brahma/character.json",
           "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
         },
         {
           "path": "art/bible/characters/bhudevi/character.json",
           "sha256": "8fba662e0bf6f7257c4b09e3efd6d75a78fa242728f66fa5e39a73562dad04bf"
+        },
+        {
+          "path": "art/bible/characters/vasudeva/character.json",
+          "sha256": "b48f743c0d11b884adecf7f61e0d33d26f5f58a5b58dbb21197c1469c54d0ec8"
+        },
+        {
+          "path": "art/bible/characters/devaki/character.json",
+          "sha256": "bec219a76ee6e61b859a8232e6951090c35ac83ecca1471d00b40e607c064dd6"
+        },
+        {
+          "path": "art/bible/characters/guruvayurappan/character.json",
+          "sha256": "84376d4a9007d9ce191f243989719e121bdc026c9453ae1d8fd347d0387f4456"
+        },
+        {
+          "path": "art/bible/characters/yogamaya/character.json",
+          "sha256": "759bed23397912cc03a765560ac613ef4e7d5dca8c5b2e7c937b06034bd02122"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/d037/scene-contracts.json",
+          "sha256": "fe11ed8228d1b3c9faafb8b29731ecbbdbad2f28f9a0d3ceae3db6fd19d0cb1e"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/narada/character.json",
+          "sha256": "841aa373baad9230944390a5019523cea424d23fd3f96ef81b149e7aa4f98806"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d037-s001-landscape-v004-fix-review-v001.md",
-          "sha256": "d374048fd638107ae10aef4dff8cb78800734b27d0bcfc81dd9d00b59fbbe82d"
+          "sha256": "368f0fa904c5ba5cc671afc0831b32eb5edcc59e35d591425fccf24f12369491"
+        },
+        {
+          "path": "art/reviews/d037-s001-landscape-v004-followup-review-v001.md",
+          "sha256": "f131f4a5c0197ef8d81ccb137a41c4e4192a64b7f943cf4413c3345dbe405ec3"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Six figures are visible: Brahma, Bhudevi and four devas. Brahma has four attached arms and hands; Bhudevi has two; each deva has two, for fourteen arms/hands total. Vayu’s wind-holding arm and hand are gone and his joined hands remain. The ordinary figures have ten legs total and Brahma has two seated legs. Individual fingers and toes are too small to count conclusively at full-frame scale."
+          "status": "needs-human-review",
+          "observations": "Six figures are visible: Brahma with four attached arms and hands, Bhudevi with two, and four devas with two each. Vayu's third hand, wrist and bangle are gone and his joined hands remain, but the removed arm's pointed elbow is still a faint contour near x=437..450, y=394..404. Brahma's foot shows five separate toes at 8x. Other small fingers and toes were not counted."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "The retained shoulder and armlet contours are connected. Vayu’s joined arms remain attached to his shoulders; no detached hand or wrist from the removed arm remains in the 6× target crop."
+          "status": "needs-human-review",
+          "observations": "Vayu's joined arms are attached, but his shoulder outline is doubled and broken: a blurred stub of the old line fades out near x=437..450, y=304..321 beside the new line. The elbow remnant of the removed arm sits in the open background."
         },
         "faces": {
           "status": "pass",
@@ -144770,18 +144802,50 @@
           "observations": "No lettering, caption, signature, logo, watermark or outer border is visible."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "The wide earth-to-Brahma refuge scene and warm matte temple-mural palette are preserved. The wind swirl remains behind Vayu’s shoulder. The measured difference is confined to the soft mask; all pixels outside it are identical to v003."
+          "status": "needs-human-review",
+          "observations": "The scene and warm matte mural palette are preserved, and nothing outside x=360..475, y=287..430 differs from v003. Inside the edit, the elbow remnant and doubled shoulder line are visible when enlarged, and the lower scarf fold fades out without a drawn edge. The cut petal line beside Brahma's foot is inherited from v003."
         }
       },
       "findings": [
+        {
+          "id": "D037-S001-v004-ELBOW-REMNANT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The removed arm's pointed elbow remains as a faint V-shaped contour in the background near x=437..450, y=394..404.",
+          "repair": "v003 stays the accepted version for now. v004 is repair try 1 of 4: the third hand is removed, but an elbow ghost and a doubled shoulder line remain at 3x (both open, needs-human-review). Another local repair follows as a new version."
+        },
+        {
+          "id": "D037-S001-v004-DOUBLED-SHOULDER-LINE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Vayu's shoulder outline is doubled and broken: a blurred stub of the old line fades out near x=437..450, y=304..321 beside the new line.",
+          "repair": "v003 stays the accepted version for now. v004 is repair try 1 of 4: the third hand is removed, but an elbow ghost and a doubled shoulder line remain at 3x (both open, needs-human-review). Another local repair follows as a new version."
+        },
+        {
+          "id": "D037-S001-v004-SCARF-FOLD-FADE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The lower scarf fold that passed behind the removed hand fades into the background without a drawn edge near x=390..445, y=300..325.",
+          "repair": "Review the fold with the next local repair."
+        },
+        {
+          "id": "D037-S001-v004-PETAL-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The petal line beside Brahma's foot stops at a cut vertical edge near x=1384, y=690. It is inherited from v003.",
+          "repair": "The owner should see the petal edge before final approval."
+        },
         {
           "id": "D037-S001-v004-SMALL-DIGITS",
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Individual fingers and toes are too small to count conclusively at full-frame scale.",
-          "repair": "Inspect the small hand and foot details in a print-scale proof if conclusive digit counts are required; the localized arm-removal target is readable at 6×."
+          "observed": "Brahma's foot shows five toes at 8x. The other small fingers and toes were not counted.",
+          "repair": "Inspect the small hand and foot details in a print-scale proof if conclusive digit counts are required."
         }
       ],
       "tool": "Codex ImageGen"
