@@ -139862,8 +139862,8 @@
       "file": "artifacts/d058/s004/landscape/candidate-v004.png",
       "version": "v004",
       "sha256": "61dde587d316896e1f34d59ffa493e80e91967fed3f5d7122bbfd3edc2b14396",
-      "reviewer": "Codex (original review, 2026-12-24T20:29:36Z); Claude Opus 5.6 (recheck, 2026-12-24T21:06:42Z; source of the revised counts, scene conflicts and findings)",
-      "inspected_at": "2026-12-24T21:06:42Z",
+      "reviewer": "Codex (original review, 2026-12-24T20:29:36Z); Claude Opus 5.6 (recheck, 2026-12-24T21:21:45Z; source of the revised counts, scene conflicts and findings)",
+      "inspected_at": "2026-12-24T21:21:45Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Krishna is a youthful two-armed deity; gopas are ordinary humans with two arms and two legs.",
@@ -139892,13 +139892,13 @@
       "evidence": [
         {
           "path": "art/reviews/d058-s004-landscape-v004-review-v001.md",
-          "sha256": "74958539b50d4a25419999c75feb770848ef7ffe7c03a31514827711481db7cd"
+          "sha256": "0fec923f69229b225e2bea9ec671943aeeaf063aad7925602c84e4cba3437c04"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Krishna and 4 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The gopa holding the calf shows one hand. Krishna shows 2 feet and the front kneeling gopa shows 2, partly overlapped; the other gopas' feet are hidden. Joined fingers and overlapped toes are uncertain."
+          "observations": "Krishna and 4 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The gopa holding the calf shows one hand. Krishna shows 2 feet. The front kneeling gopa shows 1 visible foot; the maroon shape behind it at x 1140-1182, y 785-823 reads as cloth, not a confirmed second foot. The small skin-coloured patch at x 1155-1182, y 778-797 between maroon cloth and calf is unidentified and uncertain. The other gopas' feet are hidden. Joined fingers and overlapped toes are uncertain."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -139927,7 +139927,7 @@
           "severity": "medium",
           "confidence": "high",
           "status": "uncertain",
-          "observed": "Krishna and 4 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The gopa holding the calf shows one hand. Krishna shows 2 feet and the front kneeling gopa shows 2, partly overlapped; the other gopas' feet are hidden. Joined fingers and overlapped toes are uncertain.",
+          "observed": "Krishna and 4 gopas: 5 heads. The sheet total of 10 hands and 10 feet is the expected number, not a visible count. The gopa holding the calf shows one hand. Krishna shows 2 feet. The front kneeling gopa shows 1 visible foot; the maroon shape behind it at x 1140-1182, y 785-823 reads as cloth, not a confirmed second foot. The small skin-coloured patch at x 1155-1182, y 778-797 between maroon cloth and calf is unidentified and uncertain. The other gopas' feet are hidden. Joined fingers and overlapped toes are uncertain.",
           "repair": "Independent check of the details marked uncertain before any selection."
         },
         {
@@ -139945,6 +139945,14 @@
           "status": "open",
           "observed": "Point samples of gopa skin read R-B 172, 167 and 146. The first two exceed the plan's accepted limit of about 145; 146 is at the limit, not a clear breach.",
           "repair": "Take a full skin-only patch measurement and obtain an owner decision; the bound plan accepts readings up to about 145 when the skin reads warm brown."
+        },
+        {
+          "id": "d058-s004-v004-front-gopa-foot",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The front kneeling gopa shows 1 visible foot; the maroon shape behind it at x 1140-1182, y 785-823 reads as cloth, not a confirmed second foot. The small skin-coloured patch at x 1155-1182, y 778-797 between maroon cloth and calf is unidentified and uncertain. The visible foot (about x 1060-1165, y 755-832) shows four clear toes; a fifth is hidden or missing and remains uncertain.",
+          "repair": "Independent check of this foot and the patch behind it before any selection."
         }
       ]
     },
