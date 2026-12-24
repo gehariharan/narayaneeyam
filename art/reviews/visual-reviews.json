@@ -139886,7 +139886,7 @@
       "inspected_at": "2026-12-24T19:42:04Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
-      "anatomy_basis": "Krishna, devas and gopas are ordinary two-armed figures; Keshi is one horse with one head and four legs.",
+      "anatomy_basis": "Krishna, the five sky devas and the three ground figures are ordinary two-armed figures; Keshi is one horse with one head and four legs.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -139936,7 +139936,7 @@
       "evidence": [
         {
           "path": "art/reviews/d071-s006-landscape-v006-review-v001.md",
-          "sha256": "d2729edfb3825938d5cb3ff81e5cec897671769d543e8100055ba223bb5f8133"
+          "sha256": "44086198c2441ac67e402e69ade745c8d9cec11d488c7faf85ed05fb194b8c21"
         }
       ],
       "checks": {
@@ -139950,11 +139950,11 @@
         },
         "faces": {
           "status": "pass",
-          "observations": "Krishna and the visible devas and gopas have distinct faces."
+          "observations": "Krishna, the five sky devas and the three ground figures have distinct faces."
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "Five separate devas, three cowherds, Krishna and one fallen horse are visible; no fused figures."
+          "observations": "Five sky devas, three ground figures carried over from v005, Krishna and one fallen horse are visible; no fused figures."
         },
         "text_artifacts": {
           "status": "pass",
@@ -139962,7 +139962,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Five adorned devas in the sky praise Krishna after Keshi's fall. Their skin no longer reads pale beige as in v005, but reads warm gold/peach: cheek pixel (490,110) RGB (250,160,70), R-B 180; face patch medians 171 to 180, above the bound limit of about 140. The cowherds read brown at R-B 147 to 150, slightly above it."
+          "observations": "Five richly adorned devas in the sky praise Krishna after Keshi's fall. Their skin reads warm gold/peach: cheek pixel (490,110) RGB (250,160,70), R-B 180; face patch medians 171 to 180, above the bound limit of about 140. The three unadorned ground figures keep their v005 design and read brown, at R-B 130 to 155. Firstmate's reviewer accepted v006 and its deva skin by eye."
         }
       },
       "findings": [
@@ -139972,15 +139972,15 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "Deva skin reads warm gold/peach; cheek pixel (490,110) is RGB (250,160,70), R-B 180, and five face patch medians give R-B 171 to 180, above the bound limit of about 140.",
-          "repair": "Recolour deva skin to a clear warm brown in a new version."
+          "repair": "Firstmate's reviewer accepted this skin by eye and asked not to repaint it for the number; owner to confirm or request a recolour."
         },
         {
-          "id": "D071-S006-V006-COWHERD-SKIN",
+          "id": "D071-S006-V006-GROUND-FIGURE-SKIN",
           "severity": "low",
           "confidence": "medium",
           "status": "needs-fix",
-          "observed": "The three cowherds' arm patches give R-B 147 to 150, slightly above the bound limit of about 140, although the skin reads brown.",
-          "repair": "Bring the cowherds' skin within the limit in the same new version, or obtain an owner decision."
+          "observed": "The three ground figures' cheek and arm patches give R-B 130 to 155, partly above the bound limit of about 140, although the skin reads brown.",
+          "repair": "Owner to confirm the tone or request a recolour."
         },
         {
           "id": "D071-S006-V006-DIGITS",
@@ -139989,10 +139989,18 @@
           "status": "uncertain",
           "observed": "Joined palms, small toes and the horse's merged legs prevent complete finger, toe and leg counts.",
           "repair": "Check these areas again when a new version is made."
+        },
+        {
+          "id": "D071-S006-V006-GROUND-FIGURE-IDENTITY",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "needs-human-review",
+          "observed": "The three unadorned ground figures, devas in v005's record, could be read as gopas.",
+          "repair": "Owner to decide whether they stay as they are, are adorned as devas or are removed."
         }
       ],
       "disclosed_deviations": [
-        "The plan describes three devas with open hands; the candidate shows five devas with joined palms and adds three cowherds."
+        "The plan describes three devas with open hands; the candidate keeps v005's three unadorned ground figures, recorded there as devas, and adds five adorned devas in the sky, all with joined palms."
       ],
       "notes": "Counts and skin readings corrected on 2026-12-24 by the review-fix agent from enlarged crops of this exact file; not an independent review."
     },
