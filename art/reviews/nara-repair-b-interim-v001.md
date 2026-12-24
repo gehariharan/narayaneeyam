@@ -14,6 +14,8 @@ INTERIM. The independent checker pass is pending for everything below. Nothing h
 | D032 S002 | v002 | 1 of 2 | 0 | The far foot has four toes. |
 | D057 S001 | v007 | 1 of 2 | 0 | Krishna's raised rear foot shows four toes, as in v006. The earlier v007 pass, which recorded five, is disputed; its verdict text is kept and a clearance blocker is now on that record. |
 
+The original records (D057 S001 v006, D034 S004 v001) predate the 2026-12-24 independent hand check and are left unchanged; that check found Krishna's raised rear foot in 57-1 has four toes in v006 too, and found Kaikeyi's foot in 34-4 v001 drawn with four toe shapes (style, same as the original). No selection changes in this work.
+
 "ImageGen" counts generations; blending a generated crop into the base is not counted as a PIL try. The D034 S009 split follows the producer's final report (four PIL recolours, v005–v008, and three ImageGen crops). An earlier progress note counted v005 with the ImageGen tries.
 
 After this run's PR, D032 S002 and D057 S001 may each have one final try (2 of 2), kept only if clearly better. A further pixel try for D034 S004 is also allowed only after the PR.
