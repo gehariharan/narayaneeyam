@@ -26,9 +26,11 @@ The detached tail-like mark remains in v008 and, whole or in part, in v020-v023.
 
 ## S006 generation total
 
-Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds the original limit of four tries per tool per picture. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.
+Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.
 
 ## S007 ornaments
 
 - v013 has the full crown, necklaces, both armlets and bangles, but it is a full-frame repaint: 1,569,525 of 1,573,352 pixels differ from v012.
 - v015 changes 83,469 pixels, all within x=1186..1557, y=46..552. Its ornaments are incomplete: the crown's top is cut off, the armlet at the viewer's left has a clipped edge, the arm at the viewer's right has no armlet, and the lowest pendant fades into the cloth.
+
+Firstmate chose v015 as the retained version of D053 S007. The ornament note stays open: the crown, armlets and lowest pendant are incomplete. v013 is a full-frame repaint and is not the retained alternative.

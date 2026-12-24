@@ -139753,8 +139753,8 @@
       "file": "artifacts/d037/s001/landscape/candidate-v003.png",
       "version": "v003",
       "sha256": "06ccd9f812fcee131c3e32924e73cbda0f91cfbf3bd3e3eb3990f8ea3f5ef0e3",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T18:45:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution",
       "outcome": "needs-human-review",
       "anatomy_basis": "Per the plan and character contracts, Brahma has four heads (three visible from the front) and four attached arms; Bhudevi and every deva have two attached arms.",
@@ -139836,8 +139836,8 @@
           "observations": "Faces are present and readable at full frame; fine expression details are limited by scale."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "No unintended duplicate full figures observed; overlapping limbs in the central action remain a concern where noted."
+          "status": "needs-human-review",
+          "observations": "One Bhudevi, one Brahma and four separate devas are visible. The far-left deva's third hand is an extra limb already present in v002."
         },
         "text_artifacts": {
           "status": "uncertain",
@@ -139845,7 +139845,7 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Composition answers the note in part; same-size output is 1672x941. Continuity/style limitation is stated above."
+          "observations": "Only 3,530 pixels within x=1312..1384, y=674..732 differ from v002, so the rest of the scene is unchanged. The petal line beside the foot stops at a faint vertical edge."
         }
       },
       "findings": [
@@ -139875,8 +139875,8 @@
       "file": "artifacts/d037/s002/landscape/candidate-v003.png",
       "version": "v003",
       "sha256": "4d637cadfb72a48e44a7de85ec32227ab092be887dd828fbc5ceecc030d26cd3",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T18:45:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Per the plan and character contracts, Brahma has four heads (three visible from the front) and four attached arms; Bhudevi and every deva have two attached arms.",
@@ -139959,7 +139959,7 @@
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "No unintended duplicate full figures observed; overlapping limbs in the central action remain a concern where noted."
+          "observations": "One Bhudevi, one Brahma and three separate witnesses are visible; foliage hides part of the rear witness."
         },
         "text_artifacts": {
           "status": "uncertain",
@@ -139967,7 +139967,7 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Composition answers the note in part; same-size output is 1672x941. Continuity/style limitation is stated above."
+          "observations": "Only 6,796 pixels within x=1042..1148, y=784..859 differ from v001, so the rest of the scene is unchanged. Full style clearance was not assessed."
         }
       },
       "findings": [
@@ -139989,8 +139989,8 @@
       "file": "artifacts/d053/s006/landscape/candidate-v006.png",
       "version": "v006",
       "sha256": "da502f4191c4c6ead31066cbf2fa0c82c0ff05ccf9f46a381b5ce9175d041bda",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T18:45:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
@@ -140047,7 +140047,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
@@ -140065,7 +140065,7 @@
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "No unintended duplicate full figures observed; overlapping limbs in the central action remain a concern where noted."
+          "observations": "Two brothers and six separate jackals are visible; the upper-centre jackal appears to have five limb ends."
         },
         "text_artifacts": {
           "status": "uncertain",
@@ -140095,7 +140095,7 @@
         }
       ],
       "tool": "Codex ImageGen",
-      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds the original limit of four tries per tool per picture. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
       "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
     },
     {
@@ -140105,10 +140105,10 @@
       "file": "artifacts/d053/s007/landscape/candidate-v013.png",
       "version": "v013",
       "sha256": "88746303f87e5538c32406dc7bf84938e5fe8310209c142e50c98f8c12d6cf0d",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T18:45:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Apply the stanza plan and character contract; ordinary figures have two arms, Vishnu and Brahma retain four attached arms where specified.",
       "contracts": [
         {
@@ -140163,17 +140163,17 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Krishna and Varuna remain the two figures. Varuna has added crown and layered ornaments. The edited image has not been checked against a pixel mask; hands and small fingers remain uncertain. Counted/visible figures and arms are stated above; small fingers and toes remain uncertain."
+          "observations": "Krishna and Varuna each have two attached arms. Krishna's open hand shows a thumb and four fingers. Varuna's legs and feet are covered; his small fingers are not certified."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "At full-frame view, major limbs appear connected; the targeted small foot/hand detail is uncertain or visibly defective as stated above."
+          "observations": "Krishna's and Varuna's arms trace to their shoulders, and both jackals on the ground are whole. Fine joints are not certified."
         },
         "faces": {
           "status": "uncertain",
@@ -140181,15 +140181,15 @@
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "No unintended duplicate full figures observed; overlapping limbs in the central action remain a concern where noted."
+          "observations": "One Krishna, one Varuna and two separate jackals are visible."
         },
         "text_artifacts": {
           "status": "uncertain",
           "observations": "No readable lettering, signature, logo, watermark or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "Composition answers the note in part; same-size output is 1672x941. Continuity/style limitation is stated above."
+          "status": "needs-fix",
+          "observations": "Full-frame repaint: 1,569,525 of 1,573,352 pixels differ from v012, although the note allowed only a local edit. The composition stays close to the original, but the rest of the picture is not preserved."
         }
       },
       "findings": [
@@ -140198,8 +140198,16 @@
           "severity": "medium",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Krishna and Varuna remain the two figures. Varuna has added crown and layered ornaments. The edited image has not been checked against a pixel mask; hands and small fingers remain uncertain.",
+          "observed": "Krishna and Varuna remain the two figures. Varuna has a complete crown, necklaces, both armlets and bangles, but the whole picture was repainted.",
           "repair": "Make a new version addressing the stated defect, then inspect native resolution and exact pixel locality."
+        },
+        {
+          "id": "D053-S007-v013-FULL-FRAME-REPAINT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Full-frame repaint: 1,569,525 of 1,573,352 pixels differ from v012, although the note allowed only a local edit.",
+          "repair": "Not retained; v015 is the retained version, with its ornament defects open."
         }
       ],
       "tool": "Codex ImageGen"
@@ -140211,10 +140219,10 @@
       "file": "artifacts/d028/s003/landscape/v003/candidate-v004.png",
       "version": "v004",
       "sha256": "4849f1238e88f8d361b7efabd553dddd81d1cc8a3e97f116d237fc0b58f3bdcf",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T18:45:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Apply the stanza plan and character contract; ordinary figures have two arms, Vishnu and Brahma retain four attached arms where specified.",
       "contracts": [
         {
@@ -140245,17 +140253,17 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Mahalakshmi and two attendants are visible. The added necklaces, armlets, bangles and crown details answer the note. Her two arms remain attached; the small attendant hands and fingers are not resolvable. Counted/visible figures and arms are stated above; small fingers and toes remain uncertain."
+          "observations": "Lakshmi and the two devas each have two attached arms. Lakshmi's raised palm shows a thumb and four fingers. Her feet are hidden by the lotus; the devas' small fingers are not certified."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "At full-frame view, major limbs appear connected; the targeted small foot/hand detail is uncertain or visibly defective as stated above."
+          "observations": "Lakshmi's two arms trace to her shoulders, and each deva's joined hands meet attached forearms. Her legs are hidden by the lotus."
         },
         "faces": {
           "status": "uncertain",
@@ -140263,15 +140271,15 @@
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "No unintended duplicate full figures observed; overlapping limbs in the central action remain a concern where noted."
+          "observations": "One Lakshmi and two separate devas are visible."
         },
         "text_artifacts": {
           "status": "uncertain",
           "observations": "No readable lettering, signature, logo, watermark or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "Composition answers the note in part; same-size output is 1672x941. Continuity/style limitation is stated above."
+          "status": "needs-fix",
+          "observations": "Full-frame repaint: 1,570,217 of 1,573,352 pixels differ from v003, although the note allowed only a local edit. The composition stays close to the original, but the rest of the picture is not preserved."
         }
       },
       "findings": [
@@ -140280,8 +140288,16 @@
           "severity": "medium",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Mahalakshmi and two attendants are visible. The added necklaces, armlets, bangles and crown details answer the note. Her two arms remain attached; the small attendant hands and fingers are not resolvable.",
+          "observed": "Lakshmi has a full crown band, earrings, necklaces, both armlets, bangles and waist ornament, but the whole picture was repainted.",
           "repair": "Make a new version addressing the stated defect, then inspect native resolution and exact pixel locality."
+        },
+        {
+          "id": "D028-S003-v004-FULL-FRAME-REPAINT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Full-frame repaint: 1,570,217 of 1,573,352 pixels differ from v003, although the note allowed only a local edit.",
+          "repair": "Not retained; v006 is the retained version, with its ornament defects open."
         }
       ],
       "tool": "Codex ImageGen"
@@ -140293,8 +140309,8 @@
       "file": "artifacts/d028/s007/landscape/v002/candidate-v003.png",
       "version": "v003",
       "sha256": "20d2c1446893b243109ffaefd018a7147e29fb1b5beeba0def544cc6e99fdcdc",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T18:45:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z and 2026-12-24T20:29:00Z",
+      "inspected_at": "2026-12-24T20:29:00Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Apply the stanza plan and character contract; ordinary figures have two arms, Vishnu and Brahma retain four attached arms where specified.",
@@ -140327,17 +140343,17 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Four-armed Vishnu and two-armed Lakshmi are visible. Vishnu has four attached arms; one lower palm still appears malformed and the requested hand correction is not verified. Multiple hands overlap near the garland. Counted/visible figures and arms are stated above; small fingers and toes remain uncertain."
+          "observations": "Vishnu has four attached arms and Lakshmi two. The lower hand at the viewer's right shows one thumb and four fingers, nearly the same as in v002, so no correction is visible there. The earlier review recorded one lower palm as malformed. Small digits are not certified."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "At full-frame view, major limbs appear connected; the targeted small foot/hand detail is uncertain or visibly defective as stated above."
+          "observations": "Vishnu's four arms and Lakshmi's two trace to their shoulders. Lakshmi's hands overlap the garland, so their contact points are not certified."
         },
         "faces": {
           "status": "uncertain",
@@ -140345,15 +140361,15 @@
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "No unintended duplicate full figures observed; overlapping limbs in the central action remain a concern where noted."
+          "observations": "One Vishnu and one Lakshmi are visible; their bodies are separate."
         },
         "text_artifacts": {
           "status": "uncertain",
           "observations": "No readable lettering, signature, logo, watermark or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "Composition answers the note in part; same-size output is 1672x941. Continuity/style limitation is stated above."
+          "status": "needs-fix",
+          "observations": "Full-frame repaint: 1,570,430 of 1,573,352 pixels differ from v002, although the note allowed only a local edit. The composition stays close to the original, but the rest of the picture is not preserved."
         }
       },
       "findings": [
@@ -140362,8 +140378,16 @@
           "severity": "high",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Four-armed Vishnu and two-armed Lakshmi are visible. Vishnu has four attached arms; one lower palm still appears malformed and the requested hand correction is not verified. Multiple hands overlap near the garland.",
+          "observed": "Vishnu has four attached arms and Lakshmi two. The lower hand at the viewer's right shows one thumb and four fingers, nearly the same as in v002, so no correction is visible there. The earlier review recorded one lower palm as malformed.",
           "repair": "Make a new version addressing the stated defect, then inspect native resolution and exact pixel locality."
+        },
+        {
+          "id": "D028-S007-v003-FULL-FRAME-REPAINT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Full-frame repaint: 1,570,430 of 1,573,352 pixels differ from v002, although the note allowed only a local edit.",
+          "repair": "Not retained; v007 is the retained version."
         }
       ],
       "tool": "Codex ImageGen"
@@ -140375,8 +140399,8 @@
       "file": "artifacts/d028/s008/landscape/v002/candidate-v003.png",
       "version": "v003",
       "sha256": "35c015d8da87412b92e035ebeeabb98dae00f2b7ebb9e3a84a27ac3ef0e1b846",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T18:45:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T18:45:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Apply the stanza plan and character contract; ordinary figures have two arms, Vishnu and Brahma retain four attached arms where specified.",
@@ -140409,17 +140433,17 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Four-armed Vishnu and two-armed Lakshmi are visible. Four arms are attached, but the targeted forearm still looks short relative to the other arms. Small toe and finger details are not all individually resolvable. Counted/visible figures and arms are stated above; small fingers and toes remain uncertain."
+          "observations": "Vishnu has four attached arms and Lakshmi two. The earlier review judged the target forearm still short relative to the other arms. The follow-up found a continuous forearm outline with no smudge. Small fingers and toes are not certified."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "At full-frame view, major limbs appear connected; the targeted small foot/hand detail is uncertain or visibly defective as stated above."
+          "observations": "Vishnu's four arms and Lakshmi's two are attached, and the target forearm outline is continuous. Its length remains in doubt from the earlier review."
         },
         "faces": {
           "status": "uncertain",
@@ -140427,15 +140451,15 @@
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "No unintended duplicate full figures observed; overlapping limbs in the central action remain a concern where noted."
+          "observations": "One Vishnu and one Lakshmi are visible, seated side by side as separate bodies."
         },
         "text_artifacts": {
           "status": "uncertain",
           "observations": "No readable lettering, signature, logo, watermark or outer border observed."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "Composition answers the note in part; same-size output is 1672x941. Continuity/style limitation is stated above."
+          "status": "needs-fix",
+          "observations": "Full-frame repaint: 1,571,319 of 1,573,352 pixels differ from v002, although the note allowed only a local edit. The composition stays close to the original, but the rest of the picture is not preserved."
         }
       },
       "findings": [
@@ -140444,8 +140468,16 @@
           "severity": "high",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Four-armed Vishnu and two-armed Lakshmi are visible. Four arms are attached, but the targeted forearm still looks short relative to the other arms. Small toe and finger details are not all individually resolvable.",
+          "observed": "Vishnu has four attached arms and Lakshmi two. The earlier review judged the target forearm still short relative to the other arms. The follow-up found a continuous forearm outline with no smudge.",
           "repair": "Make a new version addressing the stated defect, then inspect native resolution and exact pixel locality."
+        },
+        {
+          "id": "D028-S008-v003-FULL-FRAME-REPAINT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Full-frame repaint: 1,571,319 of 1,573,352 pixels differ from v002, although the note allowed only a local edit.",
+          "repair": "Not retained; v007 is the retained version, with its smudge open."
         }
       ],
       "tool": "Codex ImageGen",
@@ -140458,8 +140490,8 @@
       "file": "artifacts/d053/s006/landscape/candidate-v008.png",
       "version": "v008",
       "sha256": "8bf3bcda26a21ea3a0bcca9d4d18a5b9fc4e2e69e8ff4a37d5d8da05f6a92d97",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T19:15:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
@@ -140516,7 +140548,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
@@ -140572,8 +140604,9 @@
         }
       ],
       "tool": "Codex ImageGen",
-      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds the original limit of four tries per tool per picture. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
-      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
+      "retention": "Firstmate keeps v008 as the retained version of D053 S006. The detached tail-like mark and the incomplete jackals stay open."
     },
     {
       "chapter": 53,
@@ -140582,8 +140615,8 @@
       "file": "artifacts/d053/s007/landscape/candidate-v015.png",
       "version": "v015",
       "sha256": "7994f446e6c855e21a666b3eb150bde439ded15402061bbfa9388c8674fe05de",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T19:15:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Scene and character contracts; ordinary figures have two attached arms, while Vishnu/Brahma retain their specified four arms.",
@@ -140640,7 +140673,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
@@ -140687,7 +140720,8 @@
           "repair": "Make a new local edit whose masks cover each ornament completely, then inspect it enlarged."
         }
       ],
-      "tool": "Codex ImageGen with PIL local soft-mask composition"
+      "tool": "Codex ImageGen with PIL local soft-mask composition",
+      "retention": "Firstmate chose v015 as the retained version of D053 S007. The ornament note stays open: the crown, armlets and lowest pendant are incomplete. v013 is a full-frame repaint and is not the retained alternative."
     },
     {
       "chapter": 28,
@@ -140696,8 +140730,8 @@
       "file": "artifacts/d028/s003/landscape/v003/candidate-v006.png",
       "version": "v006",
       "sha256": "6427d932516209ebc68120e200a17ebfd85ddac6976b324c5697a516104f8136",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T19:15:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Scene and character contracts; ordinary figures have two attached arms, while Vishnu/Brahma retain their specified four arms.",
@@ -140730,7 +140764,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
@@ -140777,7 +140811,8 @@
           "repair": "Make a new local edit whose masks cover each ornament completely, then inspect it enlarged."
         }
       ],
-      "tool": "Codex ImageGen with PIL local soft-mask composition"
+      "tool": "Codex ImageGen with PIL local soft-mask composition",
+      "retention": "Firstmate chose v006 as the retained version of D028 S003. The jewelry note stays open: the crown band, armlets, bangles and faded ornament edges are incomplete. v004 is a full-frame repaint and is not the retained alternative."
     },
     {
       "chapter": 28,
@@ -140786,8 +140821,8 @@
       "file": "artifacts/d028/s007/landscape/v002/candidate-v007.png",
       "version": "v007",
       "sha256": "63240d557e312dd21bb0d374c55f2425795453f72262170a5189fcab2b7de778",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T19:15:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Scene and character contracts; ordinary figures have two attached arms, while Vishnu/Brahma retain their specified four arms.",
@@ -140820,7 +140855,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
@@ -140859,7 +140894,8 @@
           "repair": "Keep the candidate unapproved; owner review or a new corrected version is required."
         }
       ],
-      "tool": "Codex ImageGen with PIL local soft-mask composition"
+      "tool": "Codex ImageGen with PIL local soft-mask composition",
+      "retention": "Firstmate chose v007 as the retained version of D028 S007. The corrected hand shows one thumb and four fingers; toes and small digits are not certified."
     },
     {
       "chapter": 28,
@@ -140868,8 +140904,8 @@
       "file": "artifacts/d028/s008/landscape/v002/candidate-v007.png",
       "version": "v007",
       "sha256": "63d5e51976877f3f21032f17aa7f1fb779bb6cef8a758d6891144c81e5f65d2f",
-      "reviewer": "Codex (visual inspection)",
-      "inspected_at": "2026-12-24T19:15:00Z",
+      "reviewer": "Codex (visual inspection), 2026-12-24T19:15:00Z; Codex worker fm/nara-fix-e, 2026-12-24T20:10:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Scene and character contracts; ordinary figures have two attached arms, while Vishnu/Brahma retain their specified four arms.",
@@ -140906,7 +140942,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
@@ -140954,7 +140990,8 @@
         }
       ],
       "tool": "Codex ImageGen with PIL local soft-mask composition",
-      "generation_disclosure": "Recorded Codex ImageGen generations for D028 S008: four. Two are the earlier generations (v003, a full image; v007, a generated donor blended locally); two are crop-repair calls. v020 and v021 cite the same generated crop and v022 cites the second. Firstmate authorized a separate four-try allowance for small crop repairs, of which two were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v004-v006 and v008-v015 have no generation entries in the retained logs, so the true total may be higher; image files for v005 and v006 exist in the fix output folder but have no review record."
+      "generation_disclosure": "Recorded Codex ImageGen generations for D028 S008: four. Two are the earlier generations (v003, a full image; v007, a generated donor blended locally); two are crop-repair calls. v020 and v021 cite the same generated crop and v022 cites the second. Firstmate authorized a separate four-try allowance for small crop repairs, of which two were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v004-v006 and v008-v015 have no generation entries in the retained logs, so the true total may be higher; image files for v005 and v006 exist in the fix output folder but have no review record.",
+      "retention": "Firstmate keeps v007 as the retained version of D028 S008. The forearm smudge stays open."
     },
     {
       "chapter": 53,
@@ -140963,8 +141000,8 @@
       "file": "artifacts/d053/s006/landscape/candidate-v016.png",
       "version": "v016",
       "sha256": "3c63ffadb5566c17c10a99f272dc083c3aeac7c99e9ca14d99185fb953d08252",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T19:35:46Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:35:46Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged edited-area crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
@@ -141021,7 +141058,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
@@ -141071,7 +141108,7 @@
       "native_dimensions": "1672x941",
       "tool": "PIL local soft-mask composition from existing candidate material",
       "outside_mask_difference_pixels": 0,
-      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds the original limit of four tries per tool per picture. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
       "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
     },
     {
@@ -141081,8 +141118,8 @@
       "file": "artifacts/d028/s008/landscape/v002/candidate-v016.png",
       "version": "v016",
       "sha256": "bc9477c3c3936e84fe3e857db3700779bff9fc510dc33f77b741e5be727821ea",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T19:35:46Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:35:46Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged edited-area crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; their scene-specific poses are checked against the D028 S008 plan and shared character contracts.",
@@ -141115,7 +141152,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
@@ -141166,8 +141203,8 @@
       "file": "artifacts/d028/s008/landscape/v002/candidate-v017.png",
       "version": "v017",
       "sha256": "26f60eca71e9de8202fa116857c9dcbd2eb909d6a2629b6d72b195852ea9ee11",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T19:48:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged edited-area crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; inspect the planned seated scene.",
@@ -141200,7 +141237,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
@@ -141251,8 +141288,8 @@
       "file": "artifacts/d028/s008/landscape/v002/candidate-v018.png",
       "version": "v018",
       "sha256": "9d071ad4193395fa6fc694b85a2bad9ec8407eacedd62873428616f548fcc559",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T19:48:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged edited-area crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; inspect the planned seated scene.",
@@ -141285,7 +141322,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
@@ -141336,8 +141373,8 @@
       "file": "artifacts/d028/s008/landscape/v002/candidate-v019.png",
       "version": "v019",
       "sha256": "326d0b1645b464c90bb232155c4e2f6e96f73e5fa8f014bc0f00501a8b637c1f",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T19:48:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged edited-area crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; inspect the planned seated scene.",
@@ -141370,7 +141407,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
@@ -141421,8 +141458,8 @@
       "file": "artifacts/d053/s006/landscape/candidate-v017.png",
       "version": "v017",
       "sha256": "158e87df4f3a8bc92e07c12c40d5a70faeeb72c0b4477812d61a2110d93c1ff1",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T19:48:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged edited-area crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
@@ -141479,7 +141516,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
@@ -141529,7 +141566,7 @@
       "native_dimensions": "1672x941",
       "tool": "PIL local pixel-clone composition",
       "outside_mask_difference_pixels": 3918,
-      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds the original limit of four tries per tool per picture. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
       "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
     },
     {
@@ -141539,8 +141576,8 @@
       "file": "artifacts/d053/s006/landscape/candidate-v018.png",
       "version": "v018",
       "sha256": "1f284d281df513102dea7764eb223bd39c1f39fe0860242c2141c4559d9190be",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T19:48:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged edited-area crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
@@ -141597,7 +141634,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
@@ -141647,7 +141684,7 @@
       "native_dimensions": "1672x941",
       "tool": "PIL local pixel-clone composition",
       "outside_mask_difference_pixels": 3573,
-      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds the original limit of four tries per tool per picture. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
       "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
     },
     {
@@ -141657,8 +141694,8 @@
       "file": "artifacts/d053/s006/landscape/candidate-v019.png",
       "version": "v019",
       "sha256": "f31838179551ac2b7c8db3a77b00148c5ae3601a5c15c809c7c0227d9f3031bf",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T19:48:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T19:48:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged edited-area crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
@@ -141715,7 +141752,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
@@ -141765,7 +141802,7 @@
       "native_dimensions": "1672x941",
       "tool": "PIL local pixel-clone composition",
       "outside_mask_difference_pixels": 4458,
-      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds the original limit of four tries per tool per picture. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
       "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
     },
     {
@@ -141775,8 +141812,8 @@
       "file": "artifacts/d053/s006/landscape/candidate-v020.png",
       "version": "v020",
       "sha256": "39462394dc3ca245e56ed28ec428a04107f0c64b42289ffdf130f5f69884d1ad",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T20:05:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged repair crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
@@ -141833,7 +141870,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
@@ -141884,7 +141921,7 @@
       "tool": "Codex native ImageGen crop edit with local PIL soft-mask composition",
       "outside_mask_difference_pixels": 0,
       "generated_crop_path": "/home/gehariharan/.codex/generated_images/01a2a94e-d066-7fb1-a2d1-eb36fa4a5a7f/exec-9c693cf2-2dc8-4a86-af62-fb8200d5600d.png",
-      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds the original limit of four tries per tool per picture. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
       "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
     },
     {
@@ -141894,8 +141931,8 @@
       "file": "artifacts/d053/s006/landscape/candidate-v021.png",
       "version": "v021",
       "sha256": "3540802658dcc5fa75782953eae95ba36a9b7095bceb4cfc76b2d803a199add8",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T20:05:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged repair crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
@@ -141952,7 +141989,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
@@ -142003,7 +142040,7 @@
       "tool": "Codex native ImageGen crop edit with local PIL soft-mask composition",
       "outside_mask_difference_pixels": 0,
       "generated_crop_path": "/home/gehariharan/.codex/generated_images/01a2a94e-d066-7fb1-a2d1-eb36fa4a5a7f/exec-7f2fa1e2-60c6-41fc-9509-8e46f94c979e.png",
-      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds the original limit of four tries per tool per picture. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
       "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
     },
     {
@@ -142013,8 +142050,8 @@
       "file": "artifacts/d053/s006/landscape/candidate-v022.png",
       "version": "v022",
       "sha256": "4b134a7bdfa5e962dcf0cf7517f69cc6b08296e5cb2ec433e0b305fd36e4676b",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T20:05:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged repair crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
@@ -142071,7 +142108,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
@@ -142122,7 +142159,7 @@
       "tool": "Codex native ImageGen crop edit with local PIL soft-mask composition",
       "outside_mask_difference_pixels": 0,
       "generated_crop_path": "/home/gehariharan/.codex/generated_images/01a2a94e-d066-7fb1-a2d1-eb36fa4a5a7f/exec-c96be4e1-662d-4def-a167-6bbd666ccf9f.png",
-      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds the original limit of four tries per tool per picture. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
       "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
     },
     {
@@ -142132,8 +142169,8 @@
       "file": "artifacts/d053/s006/landscape/candidate-v023.png",
       "version": "v023",
       "sha256": "3c960c292399fced254a1c3853e24e09bdeb91f50427df3ed70dca3788de5dec",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T20:05:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged repair crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and Balarama are two-armed youths shown waist-up; each jackal must be a complete quadruped. The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.",
@@ -142190,7 +142227,7 @@
         },
         {
           "path": "art/reviews/d053-contract-followup-review-v001.md",
-          "sha256": "a72447452c278ed7fbb3ea6e3aec08c5d8ea3159e3c308e25db8ccbde7bff1e8"
+          "sha256": "92f8adc3b208ce8a60c218d1bf8d42ae732bfcf6d5e84f0d6a263f2988ddbf52"
         }
       ],
       "checks": {
@@ -142241,7 +142278,7 @@
       "tool": "Codex native ImageGen crop edit with local PIL soft-mask composition",
       "outside_mask_difference_pixels": 0,
       "generated_crop_path": "/home/gehariharan/.codex/generated_images/01a2a94e-d066-7fb1-a2d1-eb36fa4a5a7f/exec-e6ef81d3-b7a4-4dcd-9400-474f885e4fe5.png",
-      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds the original limit of four tries per tool per picture. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
+      "generation_disclosure": "Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls (v006 and v008); four are crop-repair calls (v020, v021, v022 and v023). This exceeds Firstmate's limit of four tries per tool per picture, which stays in force: any further try needs Firstmate's permission. Firstmate authorized a separate four-try allowance for small crop repairs, and all four were used; the allowance is listed for the owner. v016-v019 were local patches, not ImageGen. Versions v007 and v009-v015 have no generation entries in the retained logs, so the true total may be higher.",
       "plan_conflict": "The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible."
     },
     {
@@ -142251,8 +142288,8 @@
       "file": "artifacts/d028/s008/landscape/v002/candidate-v020.png",
       "version": "v020",
       "sha256": "70deb37114b1234e083ed892f3dee07d05b206f26de4daf2fd12b679053eb24e",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T20:05:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged repair crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; review follows the seated D028 S008 scene.",
@@ -142285,7 +142322,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
@@ -142337,8 +142374,8 @@
       "file": "artifacts/d028/s008/landscape/v002/candidate-v021.png",
       "version": "v021",
       "sha256": "7a25f6c10291912eef032632bcbfb3f7fd8ad3fa27cc55798cf19569089c5de1",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T20:05:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged repair crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; review follows the seated D028 S008 scene.",
@@ -142371,7 +142408,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
@@ -142423,8 +142460,8 @@
       "file": "artifacts/d028/s008/landscape/v002/candidate-v022.png",
       "version": "v022",
       "sha256": "5e4d3d79ca638cc0f666476444ca74614b5050a8c23fd5a5de36ee8c387e9aea",
-      "reviewer": "Codex worker fm/nara-fix-e",
-      "inspected_at": "2026-12-24T20:05:00Z",
+      "reviewer": "Codex worker fm/nara-fix-e, 2026-12-24T20:05:00Z; follow-up by no-mistakes review-fix agent (Claude), 2026-12-24T20:20:00Z",
+      "inspected_at": "2026-12-24T20:20:00Z",
       "method": "individual-native-resolution plus enlarged repair crop",
       "outcome": "needs-fix",
       "anatomy_basis": "Lakshmi is two-armed and Vishnu four-armed; review follows the seated D028 S008 scene.",
@@ -142457,7 +142494,7 @@
         },
         {
           "path": "art/reviews/d028-contract-followup-review-v001.md",
-          "sha256": "d873a1dbbbef5fe1d46d2770608aefb70e536e1fb625a22d8b143b25e0d7df0d"
+          "sha256": "ac36a2535b46e6a5f406a3116d275deec2e09cc6cebd538fef3dd88f9aaa2b31"
         }
       ],
       "checks": {
