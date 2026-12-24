@@ -10,18 +10,18 @@ This report covers 25-6, 25-7, 25-8, 25-9, 27-7 and 30-7. The other ordered pict
 
 ## Comparison sheet
 
-`/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/nara-repair-a-now-repaired.jpg` (SHA-256 `72db47bd35e7dc98f7ed0f3e9fa388fcf54a0e8c3c98d9836dca8d8ae1652171`) shows each base beside the latest try. Each crop contains the whole changed area:
+`/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/nara-repair-a-now-repaired.jpg` (SHA-256 `d0da624cdbffd5e76b8010a30139f5cafec20ad56fc41ef4ee5b01f3f92a58f0`) shows each base beside the latest try. Each crop contains the whole changed area:
 
 | Picture | Shown | Crop on both sides (x, y) |
 |---|---|---|
 | 25-6 | v011 / v014 | (850,435)-(1050,590) |
 | 25-7 | v006 / v008 | (245,300)-(420,455) |
-| 25-8 | v008 / v013 | (1321,324)-(1507,442) |
+| 25-8 | v008 / v014 | (1321,324)-(1507,442) |
 | 25-9 | v006 / v008 | (433,328)-(626,455) |
 | 27-7 | v005 / v007 | (662,258)-(781,380) |
 | 30-7 | v014 / v019 | (707,810)-(880,916) |
 
-The sheet labels every left crop "now". It marks 25-6 v014, 25-7 v008, 25-8 v013 and 25-9 v008 in red as "REJECTED try", and 27-7 v007 and 30-7 v019 as "repaired (interim)". 25-8 v012 and 30-7 v017 are not shown.
+The sheet labels every left crop "now". It marks 25-6 v014, 25-7 v008, 25-9 v008 in red as "REJECTED try", and 27-7 v007 and 30-7 v019 as "repaired (interim)". 25-8 v012 and 30-7 v017 are not shown.
 
 ## Measured changes
 
@@ -39,6 +39,7 @@ Dimensions are 1672x941, except 25-7 v006, v007 and v008, which are 1671x941. Ea
 | 25-8 | v008 | v011 | 18,907 | (1315,320)-(1511,481) |
 | 25-8 | v008 | v012 | 7,465 | (1331,334)-(1497,428) |
 | 25-8 | v008 | v013 | 6,961 | (1333,350)-(1500,440) |
+| 25-8 | v008 | v014 | 7,514 | (1338,330)-(1481,430) |
 | 25-9 | v006 | v007 | 11,587 | (438,341)-(610,438) |
 | 25-9 | v006 | v008 | 12,949 | (443,338)-(616,445) |
 | 27-7 | v005 | v006 | 78 | (700,328)-(734,341) |
@@ -88,6 +89,7 @@ ImageGen output paths are relative to `/home/gehariharan/.codex/generated_images
 | `artifacts/d027/s007/landscape/candidate-v007.png` | `01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9` | 2026-12-24T22:14:49Z | 2026-12-24T22:50:42Z |
 | `artifacts/d030/s007/landscape/candidate-v017.png` | `96f3876aada21f1a91f49ff62429e93dc05912ff00c877cfa8f71aeb43fe3b1b` | 2026-12-24T22:10:43Z | 2026-12-24T22:51:04Z |
 | `artifacts/d025/s008/landscape/candidate-v013.png` | `6ae832a290039fff6e2a2642d21206cadc14076d4b9ab239cc99af03d6aed169` | 2026-12-24T23:00:46Z | 2026-12-24T23:21:00Z |
+| `artifacts/d025/s008/landscape/candidate-v014.png` | `f758df077c8ffd6931a50508e3949bf1409105229659292adf278843ac795662` | 2026-12-24T23:47:41Z | 2026-12-24T23:55:00Z |
 | `artifacts/d030/s007/landscape/candidate-v019.png` | `bb310f8a1a4c982cdd4a5aa55dabec4d90763f884ed806dc1951e37922428933` | 2026-12-24T23:03:38Z | 2026-12-24T23:24:00Z |
 
 - **25-8 v009, v010 and v011, all rejected:** these have no record of their own. The previous worker's notes give seams as the reason for v009 and v010, and say that two of the three tries regenerated the scene, without naming which two. No separate reason was recorded for v011. The review-fix session's look at 5x found the following:
@@ -97,6 +99,7 @@ ImageGen output paths are relative to `/home/gehariharan/.codex/generated_images
 - **25-8 v012:** the scroll and the hand around it read clearly. Semi-transparent second finger outlines remain left of the lotus hand, and there is a smear to its right. The lotus stem does not match: it is pale cream above the fist and bright green below it. The scroll forearm's lower outline fades out in mid-air near (1450,405) and does not reach the body, so the arm is open there. That line is the arm's own edge, not a stray mark. A separate short, faint stray stroke lies beside it near (1447,402). The edit also adds a gold bangle to each of these two wrists.
 - **25-8 v012, changes outside the ordered repair:** Brahma's right-hand face was altered, and the pale spot at its lips is gone and the lip line is softer. The stepped ledge on the pillar behind the scroll is erased, as is the small ledge beside the lotus wrist. The lower petals of the green flower are faded. Low-level changes also reach the praying attendant's arm.
 - **25-8 v012, standing:** rejected for these faults, not for its try count. v008 stays accepted, with its face, pillar, flower and attendant unchanged.
+- **25-8 v014, interim candidate (plain pixel work, no image model; not a try counted against the image-model limit):** made from v008 by copying only Brahma's lotus hand with its lotus and the scroll hand with its scroll from v009, through a soft mask over two boxes, (1343,338)-(1392,424) with the part above y 372 cut at x 1376 to keep Brahma's left face out, and (1425,335)-(1476,404), limited to pixels that differ between v008 and v009. The pot hand was not copied. At 4x to 6x Brahma has four arms: the two joined praying arms, the lotus arm and the scroll arm; the pot rests at the hip with no hand. The lotus hand grips the stem and the scroll hand holds the scroll, but fingers cannot be counted with certainty at this size (uncertain). A stray stroke left near (1450,402) and a speck near (1453,398) were painted out by copying clean ledge pixels from beside them. The soft edge changed 131 pixels (largest difference 58 over three channels) in the left face region x 1376-1394, y 330-369, so Brahma's left face is not strictly pixel-identical to v008; all changes lie in x 1338-1480, y 330-429, measured, and the picture size is unchanged. The independent check is pending.
 - **25-8 v013, rejected; the independent checker failed it:** the scroll and lotus hand came across from original v006, but so did the original's lap arm with its open hand and a ghost forearm over the praying arms. Brahma now reads as having five arms. The elbow of the praying arm is cut away, a seam crosses the thigh, and a patch fades out at the devotee's arm. The green flower is cut off at the patch edge, Brahma's right-hand face is altered, and the pillar ledge on the scroll side is changed.
 - **25-9 v008, rejected:** four fingertips and a thumb can be counted; v006 shows three fingertips and a thumb, with the little finger hidden as in the original. The two left fingertips are doubled, and there is a brown smudge below the third.
 - **27-7 v007:** the faded pink-to-blue wrist seam is gone, with no ghost or detached stroke seen. A firm dark line now closes the base of the palm. The palm creases were redrawn slightly, and low-level changes reach the bangles and the nearby background.
@@ -121,12 +124,12 @@ INTERIM: one independent check done, owner decision pending; not final
 |---|---|---|
 | 25-6 | v011 | Not repaired; one image try left |
 | 25-7 | v006 | Not repaired; two image tries left |
-| 25-8 | v008 | Not repaired; all tries rejected, no image tries left |
+| 25-8 | v014 | Interim repair candidate (plain pixel copy of the lotus and scroll hands from v009 into v008); independent check pending; v009 to v013 rejected, no image tries left |
 | 25-9 | v006 | Kept as in the original; no tries left |
 | 27-7 | v007 | Repair candidate; independent check passed |
 | 30-7 | v019 | Repair candidate; independent check passed, ground patch open for the owner |
 
-- Follow-up for 25-8, by Firstmate's decision of 24 Dec 2026, 23:35Z (`data/nara-fixes/review-14-cleanups.md`, item 1): start from v008 and copy only the lotus hand with its lotus and the scroll hand with its scroll from v009. Keep the same place and size, go up to the shoulder or hidden edge, and use a soft mask. Never copy the pot hand, and use no image model. Then count Brahma's arms and hands at 4x; there must be four. This comes after this change, as a new version with its own interim record and run.
+- Done as v014 (see the v014 note above). Follow-up for 25-8, by Firstmate's decision of 24 Dec 2026, 23:35Z (`data/nara-fixes/review-14-cleanups.md`, item 1): start from v008 and copy only the lotus hand with its lotus and the scroll hand with its scroll from v009. Keep the same place and size, go up to the shoulder or hidden edge, and use a soft mask. Never copy the pot hand, and use no image model. Then count Brahma's arms and hands at 4x; there must be four. This comes after this change, as a new version with its own interim record and run.
 - Follow-up for 25-6 and 25-7: their remaining image tries, after the Codex allowance returns.
 - No further try is wanted for 27-7 or 30-7.
 

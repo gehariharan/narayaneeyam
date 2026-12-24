@@ -146526,7 +146526,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+          "sha256": "3f3b7783f2253eb4022f9f079765e37b6e5ead641313cfe9e61da8f847eb23ec"
         }
       ],
       "checks": {
@@ -146663,7 +146663,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+          "sha256": "3f3b7783f2253eb4022f9f079765e37b6e5ead641313cfe9e61da8f847eb23ec"
         }
       ],
       "checks": {
@@ -146772,7 +146772,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+          "sha256": "3f3b7783f2253eb4022f9f079765e37b6e5ead641313cfe9e61da8f847eb23ec"
         }
       ],
       "checks": {
@@ -146893,7 +146893,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+          "sha256": "3f3b7783f2253eb4022f9f079765e37b6e5ead641313cfe9e61da8f847eb23ec"
         }
       ],
       "checks": {
@@ -146998,7 +146998,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+          "sha256": "3f3b7783f2253eb4022f9f079765e37b6e5ead641313cfe9e61da8f847eb23ec"
         }
       ],
       "checks": {
@@ -147143,7 +147143,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1031bc758b46e1c422080d60ebcf8c248f976e476903f7212fc2477bdefe422a"
+          "sha256": "3f3b7783f2253eb4022f9f079765e37b6e5ead641313cfe9e61da8f847eb23ec"
         }
       ],
       "checks": {
@@ -147196,6 +147196,111 @@
           "status": "open",
           "observed": "The independent checker passed v019 (data/nara-recheck-book/report.md, 24 Dec 2026). That is one checker's report; the order asks for two.",
           "repair": "Second independent look, then the owner's decision on this exact picture."
+        }
+      ]
+    },
+    {
+      "chapter": 25,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d025/s008/landscape/candidate-v014.png",
+      "version": "v014",
+      "sha256": "f758df077c8ffd6931a50508e3949bf1409105229659292adf278843ac795662",
+      "reviewer": "Claude (nara-repair-a, relaunched worker)",
+      "inspected_at": "2026-12-24T23:55:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "uncertain",
+      "anatomy_basis": "INTERIM: independent checker pass pending; not final. Tool: plain pixel copy (PIL) of Brahma's lotus hand with lotus and scroll hand with scroll from v009 into v008 through a soft mask; no image model, so no image-model try is used. Judgments cover the edited box only, compared with v008 and v009.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-a-report.md",
+          "sha256": "3f3b7783f2253eb4022f9f079765e37b6e5ead641313cfe9e61da8f847eb23ec"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "At 4x to 6x Brahma has four arms: two joined praying arms, a lotus arm and a scroll arm; the pot rests at the hip with no hand (the pot hand of v009 was not copied). The lotus hand grips the stem and the scroll hand holds the scroll, each with the thumb side readable, but individual fingers cannot be counted with certainty at this size. The other hands and feet were not rechecked."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The lotus forearm and the scroll forearm both run behind the praying upper arms at a hidden edge with continuous outlines and gold bangles; no open or floating arm seen at 6x."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Brahma's three faces look unchanged at 6x, but the soft mask edge changed 131 pixels (largest difference 58 over three channels) in x 1376-1394, y 330-369, which is the left face. Not strictly pixel-identical; judged visually unchanged."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No ghost outline, second arm or seam seen at 4x to 8x on the copied hands or on the mask edges. A stray stroke near (1450,402) and a speck near (1453,398) were painted out and look clean at 8x."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Not rechecked in this target-only pass."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Only the edit box was compared. Changed pixels lie within x 1338-1480, y 330-429; nothing outside differs from v008 (measured). Inherited from the base: the eight-arm Narasimha departs from the plan and contract."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S008-v014-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "INTERIM: independent checker pass pending; not final.",
+          "repair": "Independent exact-checksum check of this picture by the two checkers. v008 stays the accepted picture until the owner has seen before and after."
+        },
+        {
+          "id": "D025-S008-v014-FINGER-COUNT",
+          "severity": "low",
+          "confidence": "low",
+          "status": "open",
+          "observed": "Fingers on the lotus hand and the scroll hand cannot be counted with certainty at the picture's size; they read as a natural grip.",
+          "repair": "Checker to confirm at their own enlargement."
         }
       ]
     }
