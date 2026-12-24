@@ -140392,8 +140392,8 @@
       "file": "artifacts/d052/s008/landscape/candidate-v009.png",
       "version": "v009",
       "sha256": "d454b550369d91eeddd66f4da7e0faebfedf57ac47f607ee89eb23b37aa9a07c",
-      "reviewer": "Codex",
-      "inspected_at": "2026-12-24T22:24:09Z",
+      "reviewer": "Claude (test-fix agent)",
+      "inspected_at": "2026-12-24T20:57:38Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Narayana has four arms; Brahma has four arms and four heads, three of them visible from the front; Lakshmi and the sages have two arms. The serpent has seven heads on one body.",
@@ -140458,7 +140458,7 @@
         },
         {
           "path": "art/reviews/d052-s008-landscape-v009-review-v002.md",
-          "sha256": "56b8be8a6796779165be57ae897203fe5d2775d64bacaa2724118fc2f750bcbe"
+          "sha256": "fcfea768da9e7df6673ec77bbe9be1103e4426fe1323209d07017462ec15afa5"
         }
       ],
       "checks": {
@@ -140521,7 +140521,7 @@
           "repair": "Owner to decide whether the ornament needs repainting."
         }
       ],
-      "notes": "Tool and number of tries were not recorded with the file. Inspected by the test-fix agent; not art approval. Follow-up inspection reopened the same source bytes at native size; generation tool and attempt count remain unrecorded in the available provenance. Interim record: independent checker pass pending; not final. Generation tool and attempt count were not recorded."
+      "notes": "Inspected by the test-fix agent, whose observations, checks and findings are recorded here; not art approval. Codex made a follow-up inspection of the same source bytes at native size, recorded 2026-12-24T22:24:09Z, in the v002 report. Tool: Codex native ImageGen crop edit, output exec-bccb2d28…, blended locally; the v002 report gives the comparison. The number of tries was not recorded. Interim record: independent checker pass pending; not final."
     },
     {
       "chapter": 71,
@@ -141911,7 +141911,7 @@
       "reviewer": "Codex",
       "inspected_at": "2026-12-24T22:24:09Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "Krishna and the three cowherd boys are ordinary two-armed people; the stanza has no calves in the search scene.",
       "contracts": [
         {
@@ -141970,13 +141970,13 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s002-landscape-v007-review-v001.md",
-          "sha256": "d05a941867424677f530a446185d1e32482c09cf156659a30de91c7f838a05e8"
+          "sha256": "2faeb43588b3db46bc16b67267f614fe8c968db5019348f7b14eaed2ca5015d2"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Four people, four heads and eight arms. Seven hands are visible; the upper-left boy’s other hand is hidden behind the foreground boy’s raised hand. Six legs and feet are visible; the upper-left boy’s legs are hidden. Krishna’s larger foot has five toes; his smaller foot has three clear forms and a possible fourth. The foreground boy’s bent foot and the right boy’s rear foot each appear to have four toe forms. Exact counts on several overlapping hands remain uncertain. No calves, tusks or serpents."
+          "status": "needs-fix",
+          "observations": "Four people, four heads and eight arms. Seven hands are visible; the upper-left boy’s other hand is hidden behind the foreground boy’s raised hand. Six legs and feet are visible; the upper-left boy’s legs are hidden. Krishna’s larger foot has five toes; his smaller foot has three clear forms and a possible fourth. The foreground boy’s front foot and the right boy’s rear foot each appear to show only four toes, unrepaired from v003. The lowered hands of the foreground and right boys each show a thumb and four fingers. Exact counts on the staff, shading and right boy’s outstretched hands remain uncertain. No calves, tusks or serpents."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -141995,37 +141995,61 @@
           "observations": "No lettering, signature, logo, watermark or border is visible."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "The calves are absent and Krishna searches with half-eaten rice. The boys’ exposed skin now reads warm brown across faces, bodies and limbs; the orange strip under the foreground boy’s hand is gone. A few tiny pale texture flecks remain on the right boy’s lower leg. Krishna, clothing, forest and ground are unchanged outside the edit masks."
+          "status": "needs-fix",
+          "observations": "The calves are absent and Krishna searches with half-eaten rice. Most of the boys’ exposed skin reads warm brown by eye, but the upper-left boy’s second arm is still pale peach at the shoulder edge and from elbow to forearm. No R-B skin readings were taken for v007. The orange strip under the foreground boy’s hand is gone; a small gold bracelet remnant remains on his raised wrist, and pale flecks remain on the boys’ hands, feet and lower leg. Krishna, clothing, forest and ground are unchanged outside the edit masks."
         }
       },
       "findings": [
         {
-          "id": "D052-S002-V007-SKIN-FLECKS",
-          "severity": "low",
-          "confidence": "medium",
-          "status": "uncertain",
-          "observed": "A few tiny pale flecks remain on the right boy’s lower leg in an enlarged crop, although the larger pale limb patches are gone.",
-          "repair": "Owner to judge whether the remaining marks need a further local cleanup."
+          "id": "D052-S002-V007-PALE-ARM",
+          "severity": "major",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The upper-left boy’s second arm is still pale peach at the shoulder edge and from elbow to forearm, about x 326-365, y 371-428, beside a brown patch.",
+          "repair": "Recolour the whole arm to match his face and body in a new version."
         },
         {
           "id": "D052-S002-V007-TOES",
           "severity": "low",
           "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "The foreground boy’s front foot and the right boy’s rear foot each appear to show only four toes, as in v003; this version did not repair them.",
+          "repair": "Correct both feet to five toes in a new version."
+        },
+        {
+          "id": "D052-S002-V007-SKIN-UNMEASURED",
+          "severity": "low",
+          "confidence": "high",
           "status": "uncertain",
-          "observed": "The foreground boy’s bent foot and the right boy’s rear foot each appear to show four toe forms at native size.",
-          "repair": "Owner to judge whether to request a local toe correction."
+          "observed": "No R-B skin readings were taken for v007; v003 failed the limit of about 140 to 145.",
+          "repair": "Measure the boys’ skin on this exact file or its next version."
+        },
+        {
+          "id": "D052-S002-V007-KRISHNA-TOES",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Krishna’s smaller foot shows three clear toes and a possible fourth, unchanged from v003.",
+          "repair": "Check this foot again when a new version is made."
         },
         {
           "id": "D052-S002-V007-HAND-DIGITS",
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "The rice grip, staff grip, forehead-shading hand and right boy’s outstretched hand have overlapped or small digits whose exact counts are not clear.",
-          "repair": "Owner to judge the overlapping digits at print size."
+          "observed": "The rice grip hides its thumb, and the staff grip, forehead-shading hand and right boy’s outstretched hand have overlapped or small digits whose exact counts are not clear. The lowered hands of the foreground and right boys each show a thumb and four fingers, but the recolour left pale dotted marks across the right boy’s fingers and hardened the foreground boy’s finger lines.",
+          "repair": "Owner to judge the overlapping digits at print size; keep both lowered hands’ counts when the marks are cleaned."
+        },
+        {
+          "id": "D052-S002-V007-SKIN-FLECKS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Pale flecks remain on the right boy’s lowered hand, feet and lower leg and on the foreground boy’s raised hand and rear heel; a small gold bracelet remnant remains on the foreground boy’s raised wrist, near (361,438).",
+          "repair": "Clean these marks when a new version is made."
         }
       ],
-      "notes": "Four Codex ImageGen attempts were made; Nano Banana was not used. PIL applied the all-boy skin mask and the final small hairline blend. Attempt 1 supplied the first local hairline patch; attempts 2 and 3 were rejected for composition drift; attempt 4 supplied the last 173-pixel hairline patch. Measured changes total 71,497 pixels, with zero changed pixels outside the combined skin and hairline masks. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final."
+      "notes": "Codex ImageGen outputs for 52-2: 1 full repaint (exec-5dc17a91, v003), 5 earlier crop edits of the boys (exec-518b46ed, -d29285f9, -f7bb7419, -f2270e98, -d5bdf9b6), and 4 in the v006-v007 round, 10 in all. Firstmate authorized the v006-v007 round as a new whole-boys edit with up to 4 tries; the total is over the 4-per-tool limit, and this is disclosed to firstmate. Nano Banana was not used. PIL applied the all-boy skin mask and the final small hairline blend. In the v006-v007 round, attempt 1 supplied the first local hairline patch; attempts 2 and 3 were rejected for composition drift; attempt 4 supplied the last 173-pixel hairline patch. Measured changes total 71,497 pixels, with zero changed pixels outside the combined skin and hairline masks. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final. Hand, foot and skin findings corrected on 2026-12-24 by the review-fix agent (Claude) from enlarged crops of this exact file; not an independent review."
     },
     {
       "chapter": 71,

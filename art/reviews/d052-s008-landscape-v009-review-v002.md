@@ -4,7 +4,12 @@ Reviewer: Codex. Reopened `artifacts/d052/s008/landscape/candidate-v009.png` ind
 Candidate SHA-256 is `d454b550369d91eeddd66f4da7e0faebfedf57ac47f607ee89eb23b37aa9a07c`.
 The source is short of 600 dpi at A5 size and was not upscaled.
 
-Tool: not recorded. Attempt count: not recorded. The source file and supplied records do not identify either value.
+Tool: Codex native ImageGen crop edit, output exec-bccb2d28…, blended locally.
+Attempt count: not recorded.
+Basis for the tool: on 2026-12-24 the review-fix agent (Claude) aligned `/home/gehariharan/.codex/generated_images/01a2a980-9e39-70e1-9db7-f715fd0bd969/exec-bccb2d28-b10f-4950-8d78-2ebee44c4516.png` with the hand region of the exact v009 file by scale and position.
+At a uniform scale of about 11.2 output pixels to one candidate pixel, the mean colour difference over the hand was 2.3 of 255 for v009, against 19.9 for v006 and 25.6 for v008.
+The raised index, three curled fingers, thumb and pale speck coincide.
+This supersedes the tool line in the v001 report.
 No image edits were made during this inspection.
 This is not art approval.
 
