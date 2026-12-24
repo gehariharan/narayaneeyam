@@ -1,7 +1,7 @@
 # D053 S006 and S007 contract follow-up
 
 - Reviewer: no-mistakes review-fix agent (Claude)
-- Inspected at: 2026-12-24T20:20:00Z
+- Inspected at: 2026-12-24T20:20:00Z; the S007 v015 crown, armlets and lowest pendant were enlarged again at 2026-12-24T21:04:30Z
 - Method: each candidate's SHA-256 was matched to its record. Main versions were opened individually at native size and enlarged at the areas named below; the local S006 repair versions v016-v023 were compared with v008 by pixel difference and in enlarged crops of the changed sky area.
 - This report supplements the earlier reports, which are kept unchanged. Where they disagree, this report takes precedence. It clears nothing and approves nothing.
 
@@ -31,8 +31,8 @@ Recorded Codex ImageGen generations for D053 S006: six. Two are full-image calls
 ## S007 ornaments
 
 - v013 has the full crown, necklaces, both armlets and bangles, but it is a full-frame repaint: 1,569,525 of 1,573,352 pixels differ from v012.
-- v015 changes 83,469 pixels, all within x=1186..1557, y=46..552. Its ornaments are incomplete: the crown's top is cut off, the armlet at the viewer's left has a clipped edge, the arm at the viewer's right has no armlet, and the lowest pendant fades into the cloth.
+- v015 changes 83,469 pixels, all within x=1186..1557, y=46..552. Its ornaments are incomplete. Varuna's crown is incomplete at the top: the upper tiers and finial seen in v013 are missing, the dome's upper edge fades into the blue background, and part of the original brown hair shows at the peak. The armlet at the viewer's left has a clipped edge. The arm at the viewer's right has no armlet, only a small stray gold fragment on its inner edge. The lowest pendant fades into the cloth.
 
-Firstmate chose v015 as the retained version of D053 S007. The ornament note stays open: the crown, armlets and lowest pendant are incomplete. v013 is a full-frame repaint and is not the retained alternative.
+Firstmate keeps v015 as the retained version of D053 S007. The ornament note is not resolved: the incomplete crown top, clipped armlet, missing armlet and faded pendant stay open for human review. v013 is a full-frame repaint and is not the retained alternative.
 
 Recorded Codex ImageGen results for D053 S007: v013 and v015. v014 is missing. The retained logs do not establish how the missing versions were made, so no total is stated and the four-try limit cannot be checked for this picture.
