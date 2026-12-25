@@ -21,6 +21,10 @@
 - Text and artifacts: no lettering, signature, logo, watermark or border is visible. Needs-fix: the bangle outline break above is a remaining edit artifact.
 - Scene and style: Limited check: this is a local pixel retouch with no broad composition change. The cheek-to-cheek devotional dance moment and shoulder-up composition are the same as v014.
 
+## Best available version
+
+Best available of v015 and v016: v016, because it rejoins the line between the first and second bangles. The top bangle's upper outline is still broken at about x 840-845, y 784-792, so it is not clean. Both stay needs-fix; no further retouch is planned, and owner review remains open.
+
 ## For the owner
 
 Owner review remains open.

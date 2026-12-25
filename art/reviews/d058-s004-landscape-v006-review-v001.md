@@ -24,6 +24,10 @@
 - Text and artifacts: No lettering, signature, logo, watermark or outer border is visible. The smoke patch copied over the ghost feather has a visible rectangular boundary at about x 559-596, y 135-170, and brings in a cut-off orange flame wedge at its left edge, about x 559-568, y 137-160.
 - Scene and style: The reference photo shows Krishna drinking the fire. In v006 the stream enters His mouth as He faces it. The scene is unchanged from v005 outside the two retouched areas. Bound plan asks for fire beyond a clear safe gap and for Krishna to face the gopas and cows with calm reassurance. In v006 flames still surround the group with no clear safe gap, and Krishna's face is turned away from them toward the fire. The fire-drinking action is not stated in the plan scene or the stanza commentary, which says they took shelter in Him; it follows the mapped reference photo and the condition set by Firstmate review. Carried forward from v004; the gopas are outside every changed area. Point samples of gopa skin read R-B 172, 167 and 146. The first two exceed the plan's accepted limit of about 145; 146 is at the limit, not a clear breach. Owner review remains open. The smoke patch copied over the ghost feather has a visible rectangular boundary at about x 559-596, y 135-170, and brings in a cut-off orange flame wedge at its left edge, about x 559-568, y 137-160.
 
+## Best available version
+
+Best available of v005 and v006: v005. Its ghost feather (about x 563-592, y 135-170) and arm seam (about x 800, y 300-400) remain, so it is not clean. v006 repairs the seam, but its rectangular clone boundary and cut-off orange flame wedge (about x 559-596, y 135-170) are more disruptive. Both stay needs-fix; no further retouch is planned, and owner review remains open.
+
 ## For the owner
 
 Owner review remains open.

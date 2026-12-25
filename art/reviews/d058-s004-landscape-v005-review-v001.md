@@ -24,6 +24,10 @@
 
 - The front kneeling gopa's fifth toe is not clearly visible; other gopa feet are occluded. Individual digits in joined hands remain difficult to distinguish. These are recorded as uncertain rather than inferred.
 
+## Best available version
+
+Best available of v005 and v006: v005. Its ghost feather (about x 563-592, y 135-170) and arm seam (about x 800, y 300-400) remain, so it is not clean. v006 repairs the seam, but its rectangular clone boundary and cut-off orange flame wedge (about x 559-596, y 135-170) are more disruptive. Both stay needs-fix; no further retouch is planned, and owner review remains open.
+
 ## For the owner
 
 Owner review remains open.
