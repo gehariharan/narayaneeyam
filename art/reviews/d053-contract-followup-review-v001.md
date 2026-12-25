@@ -16,7 +16,7 @@ The plan, series bible, series amendment v001 and all seven plan-bound character
 
 ## S006 count and plan conflict
 
-The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count. v041, with five jackals, is Firstmate's final choice; v008, with six, was the earlier accepted candidate. The review site still selects v005, and nothing is replaced until the owner decides. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.
+The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for more jackals, in pain and fear, with no number; five to six was the team's working range. The note overrides the plan's count. v041, with five jackals, is Firstmate's final choice; v008, with six, was the earlier accepted candidate. The review site still selects v005, and nothing is replaced until the owner decides. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.
 
 Six jackals are visible in v006 (the earlier report counted five) and in v008. v016-v023 change only the sky area around the detached mark, so the same six remain. The earlier statement that each brother shows two legs is wrong.
 
