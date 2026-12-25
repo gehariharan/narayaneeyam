@@ -140,3 +140,10 @@ INTERIM: one independent check done for 27-7 v007 and 30-7 v019, still pending f
 - No further try is wanted for 27-7 or 30-7.
 
 All tries remain beside their bases under their own version numbers. No art approval manifest, master, source content, published preview or book image was replaced.
+
+## 2026-12-25 addendum: 25-6 and 25-7 claw hands
+
+- **25-6:** v015 was the fourth and final Codex ImageGen output (4/4), based on v011. It has four claw tips and a thumb, but the 4× check shows a softened bracelet boundary and texture discontinuity. v015 is rejected; v011 remains. See `d025-s006-landscape-v015-repair-report.md`.
+- **25-7:** v009 was the third output (3/4), correcting the doubled lower claw on the viewer-left hand. v010 was the fourth and final output (4/4), strengthening the viewer-right hand. At 4× both lower hands show four distinct claws, no doubled claw or ghost, connected wrists, and no hard seam or color patch. v010 is the repair candidate pending two independent checks and owner review; it is not approved. See the v009 and v010 repair reports.
+- The latest now/repaired sheet is `/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/nara-repair-a-now-repaired.jpg`; 25-6 is labelled rejected and v011 remains the picture.
+- These are local candidates only. Review-site selections, published material, approval manifests and masters were not changed.
