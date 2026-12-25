@@ -8,19 +8,29 @@ The candidate keeps the base dimensions; the native pixel dimensions remain shor
 Tool record: no image model was used for v008. Firstmate decided that 52-2 gets no more image tries, because the 10 Codex ImageGen outputs already made for 52-2 (see the v007 record) are over the 4-per-tool limit, which is disclosed. v008 is plain pixel work in PIL (median filter and colour shift), script `/home/gehariharan/firstmate-nara/data/nara-fix-f/pixel-clean-d052-s002.py`. Nano Banana was not used.
 
 What the script did, on v007:
-1. Orange-gold speckles inside the boys' skin were replaced by the local 7x7 median skin colour: the right boy's outstretched hand, shins and front foot (x 690-1075, y 490-790), the foreground boy's raised hand and forearm (x 290-410, y 380-520) and his bent rear foot and lower leg (x 30-300, y 640-930). The small gold bangle on the foreground boy's wrist, about x 355-372, y 428-450, was left in place.
+1. Orange-gold speckles were replaced by the local 7x7 median colour over whole rectangles, not only the boys' skin, so bright cloth, petals, leaves and ground beside dark outlines were changed too. The rectangles cover the right boy's outstretched hand, shins and front foot (x 690-1075, y 490-790), the foreground boy's raised hand and forearm (x 290-410, y 380-520) and his bent rear foot and lower leg (x 30-300, y 640-930). The small gold bangle on the foreground boy's wrist, about x 355-372, y 428-450, was left in place.
 2. The upper-left boy's pale skin was pulled to his body colour: the staff arm and hand, the back patch with the hard seam at about x 205, and the second arm from shoulder to forearm (x 150-385, y 300-450, filled outward from his back, both forearms and the elbow, never past an outline or the cream cloth). Dark outline pixels were left alone.
-3. The upper-left boy's mouth (x 321-338, y 252-285): the hard-edged orange block and gold flecks on the lower lip and chin were set to his cheek colour. His lower lip is therefore plain skin colour, not a drawn lip; a single faint pink mark remains at the mouth line.
+3. The upper-left boy's mouth (x 321-338, y 252-285): the hard-edged orange block and gold flecks on the lower lip and chin were set to his cheek colour. His lower lip is therefore plain skin colour, not a drawn lip; a single faint pink mark remains at the mouth line, and the patch leaves a faint straight edge at x 321 above the lip and on the chin.
 
-Measured: 8,818 pixels differ from v007 (0.56 percent of the picture). Zero pixels differ outside the union of the edit boxes. Size 1672 × 941 RGB, same as v007. Outlines, clothing, Krishna, forest and ground are byte-identical to v007.
+Measured: 9,846 pixels differ from v007 (0.63 percent of the picture). Zero pixels differ outside the union of the edit boxes. Size 1672 × 941 RGB, same as v007. Only the pixels outside the boxes are byte-identical to v007; clothing, plants, flowers and ground inside the boxes did change.
+
+Damage from step 1, none of it in v007:
+- Foreground boy's cream cloth: brown smudges within about x 159-172, y 712-758 and x 235-245, y 686-742. For example, (244,740) went from (255,220,155) to (122,76,44).
+- Right boy's cream cloth: dark flecks at about x 772-774, y 561-605, and at (808,673).
+- Flower petals at about x 40-90, y 864-900, with nearby leaves and ground. For example, (86,897) went from (255,220,129) to (106,89,47).
+- Edges of the orange and red cloth, and some toe and finger tips.
 
 Count, enlarged: four people with four heads and eight arms; seven hands visible (the upper-left boy's second hand is hidden behind the foreground boy's raised hand); six legs and feet visible. No calves, tusks or serpents. Krishna was not edited.
-The right boy's lowered hand shows a thumb and four fingers and the foreground boy's lowered hand a thumb and four fingers, as before; the pale dots on the right boy's fingers are gone.
+The right boy's lowered hand shows a thumb and four fingers and the foreground boy's lowered hand a thumb and four fingers, as before; most pale dots on the right boy's fingers are gone, but some remain on one finger at about x 725-731, y 575-581.
 Feet are unchanged in shape. The foreground boy's front foot and the right boy's rear foot still show about four toes; v007's toe findings are not repaired, and Krishna's smaller foot is still uncertain. Armlets and bangles removed earlier stay missing, which firstmate accepted.
 
 Skin colour (R minus B, mean of 3x3 pixels): the upper-left boy's staff-arm elbow at (190,385) went from 173 to 130 and at (195,375) from 153 to 128; his second arm at (345,400) from 174 to 130 and at (350,415) from 173 to 130. His back at (260,320) is 126 and the other boys read 116 to 125, so his arms now match his body. No hard seam is visible at x 205.
 Remaining at 4x: the staff hand has a very faint tone step near its top edge, and the second arm reads a little lighter than the back near the foreground boy's hand. Both are small. Not independently checked yet.
 
-Before/after sheet, rebuilt 2026-12-25: `/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/d052-before-after.jpg`, SHA-256 `d1ec97fa02719b40f6d3500ba574d7d7434f9bba23625f4cbf3cc581d564d09f`. It shows 52-2 original v002 against v008 and 52-8 original v006 against v009. It replaces the sheet hash quoted in the 52-8 v009 record.
+The earlier before/after sheet that showed v008 (SHA-256 `d1ec97fa02719b40f6d3500ba574d7d7434f9bba23625f4cbf3cc581d564d09f`) was replaced on 2026-12-25; the v009 report gives the current sheet.
+
+Outcome: needs-fix. v008 is a rejected try because of the cloth and plant damage, and v009 replaces it. The leftover finger dots and the toe findings also stay open.
+
+Record correction, 2026-12-25: the changed-pixel count, the claim that clothing and ground were untouched, and the claim that the finger dots were gone were wrong in the first version of this report and are corrected above.
 
 This is not art approval. Interim record: independent checker pending; not final.
