@@ -18,4 +18,6 @@ An ear-like shape and two horn-like tips sit behind one cow at about (905,432) w
 
 Reviewer decision: Firstmate's reviewer accepted v003 on 2026-12-24. This is not owner approval, and it does not settle the missing finger or the uncertain counts.
 
-Outcome: needs-fix for the middle cowherd's forward hand; uncertain for closed or overlapping hands, the cowherds' small toes and the unclear shape behind one cow.
+Ghost lines, added 2026-12-24 by the test-fix agent (Claude) from enlarged crops of the exact v002, v003, v005, v006 and v007 files; not an independent review: Two leaf tops above the cowherds' hands have doubled, ghosted edge lines at about x 772-797 and x 804-814, y 468-474, and a faint striped ghost sits under a cow's hoof at about x 767-771, y 469-474. v002 is clean there; the marks first appear in v003.
+
+Outcome: needs-fix for the middle cowherd's forward hand and the ghosted leaf tops and hoof; uncertain for closed or overlapping hands, the cowherds' small toes and the unclear shape behind one cow.

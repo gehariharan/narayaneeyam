@@ -1,6 +1,6 @@
 # D032 S010 v018 hand and foot repair inspection (INTERIM)
 
-- Status: INTERIM. Rejected try; v015 is retained. The independent checker pass is pending; this is not final clearance.
+- Status: INTERIM. Rejected try; v015 is retained. The independent check gave no verdict on this try; this is not final clearance.
 - Reviewer: Codex, Firstmate repair task (producer); crop re-read in the review fix round. Neither is an independent check.
 - Exact source: `artifacts/d032/s010/landscape/candidate-v018.png` (canonical path; the file is still in the external repair task folder)
 - SHA-256: `2f87976a042cfc9bd3fb4e81e9025b8e0122af54f1f7937462afff8acbe12dac`
@@ -8,7 +8,7 @@
 - Dimensions: 1670×942
 - Tool: Built-in ImageGen, then local soft-mask blend
 - Try number: ImageGen generation 1 of 2, blend 1
-- Viewing: Focused enlarged target crop only, compared with the same crop of the base. Native whole-image inspection and independent checking are pending.
+- Viewing: Focused enlarged target crop only, compared with the same crop of the base. Native whole-image inspection is pending.
 - Changed area against the base: x 1150–1314, y 440–542; every pixel outside that box is identical.
 
 ## Provisional checks
