@@ -1,6 +1,6 @@
 # D025 S006 landscape v015 local hand-repair inspection
 
-- Reviewer: Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); independent review pending.
+- Reviewer: Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); the independent check also found no usable candidate in v015 (data/nara-recheck-book-2/report.md, section 1).
 - Candidate: `artifacts/d025/s006/landscape/candidate-v015.png`; working source `/home/gehariharan/firstmate-nara/data/nara-fixes/out/d025/s006/candidate-v015.png`.
 - SHA-256: `548c235392d75e1d39454a565a6d87d423a70ca5aa26efbc49179aec9bdd3d4f`; native size 1672×941.
 - Base: candidate v011.
@@ -22,7 +22,7 @@
 
 ## Findings and next steps
 
-- **D025-S006-v015-CLAW-FRAGMENT** (needs-fix): The edited hand has only three full fingers and a thumb. A cut-off, half-transparent grey claw with a sliver of finger behind it sits between the first and second fingers, about x 890-905, y 520-560. Next step: Keep v011; do not use v015. All four image-model tries for 25-6 are used, so another image-model try needs a new decision by Firstmate or the owner.
+- **D025-S006-v015-CLAW-FRAGMENT** (needs-fix): The edited hand has only three full fingers and a thumb. A cut-off, half-transparent grey claw with a sliver of finger behind it sits between the first and second fingers, about x 890-905, y 520-560. The independent checker saw a faint ghost beside the first claw and an unclear digit layout, and kept v011. Next step: Keep v011; do not use v015. All four image-model tries for 25-6 are used, so another image-model try needs a new decision by Firstmate or the owner.
 - **D025-S006-v015-COLLATERAL-CHANGES** (needs-fix): Compared with v011, the upper gold necklace strands at Hiranyakashipu's neck, about x 957-1010, y 525-550, are gone, and an extra red mark appears on the chest near (908,565). Next step: Keep v011, which has the necklace strands and no extra mark. Any later version must keep v011's pixels in both places.
 - **D025-S006-v015-ARM-COUNT** (needs-human-review): Inherited from D025-S006-v011-VISUAL-REVIEW: the picture uses the reviewer-requested eight-arm form, while the character contract specifies two arms outside stanza 4. Next step: Have the owner confirm or reject this departure on v011, the picture that stays, before any approval.
 - **D025-S006-v015-LIMITS** (uncertain): Inherited from D025-S006-v011-LIMITS for the parts not covered above: Hiranyakashipu's limbs, fingers, toes and proportions were not individually recorded. Next step: Record the missing counts on v011, the picture that stays, before any clearance.

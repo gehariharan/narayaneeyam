@@ -40,4 +40,4 @@ Outcome: needs-fix. v008 is a rejected try because of the cloth and plant damage
 
 Record correction, 2026-12-25: the changed-pixel count, the claim that clothing and ground were untouched, and the claim that the finger dots were gone were wrong in the first version of this report and are corrected above. A later correction the same day added the foreground boy's face damage and the items carried over from v007, which this report had left out.
 
-This is not art approval. Interim record: independent checker pending; not final.
+This is not art approval. The independent check did not judge this version; it failed v009, made from v007 (data/nara-recheck-book-2/report.md, section 1). Firstmate's final choice is v011, which replaces nothing until the owner decides.

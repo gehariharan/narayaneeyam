@@ -38,4 +38,4 @@ Outcome: needs-fix for the greyish marks on the two boys' upper lips, the finger
 
 Record correction, 2026-12-25: the first version of this report said only skin and the mouth were changed, and listed fingertip marks on the right boy only. Both are corrected above. A later correction the same day added the two lip marks, the peach sliver and the overlapping finger counts, which are carried over from v007 and had been left out.
 
-This is not art approval. Interim record: independent checker pending; not final.
+This is not art approval. The independent check failed v009 (data/nara-recheck-book-2/report.md, section 1) for gold specks round the foreground boy's wrist, a striped gold patch on a finger of the right boy, flat skin without paper texture, and jagged outlines on the rear and right boys. Firstmate's final choice is v011, which replaces nothing until the owner decides.

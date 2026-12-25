@@ -1,6 +1,6 @@
 # D025 S007 landscape v009 local hand-repair inspection
 
-- Reviewer: Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); independent review pending.
+- Reviewer: Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); no independent check of v009 itself; v010, made from it, passed one and Firstmate accepted it (data/nara-recheck-book-2/report.md).
 - Candidate: `artifacts/d025/s007/landscape/candidate-v009.png`; working source `/home/gehariharan/firstmate-nara/data/nara-fixes/out/d025/s007/candidate-v009.png`.
 - SHA-256: `4096cf05d23af279768e58d7fa4b96d413af24ce925e3d405cea20820fcfd9de`; native size 1671×941.
 - Base: candidate v006.
@@ -23,9 +23,9 @@
 ## Findings and next steps
 
 - **D025-S007-v009-RIGHT-HAND-THIN** (needs-fix): The viewer-right lower claw hand is unchanged from v006 and remains thin beside the repaired viewer-left hand. Next step: Superseded by v010, which redraws this hand. Do not use v009; it was the third of four image-model tries.
-- **D025-S007-v009-DIGIT-COUNT** (needs-human-review): Each lower claw hand shows four digits in total, with no fifth digit or thumb shown or visibly hidden. The plan forbids missing digits. Next step: The checkers and the owner should decide whether four-digit claw hands are acceptable. Judge this on v010, the current candidate, not on v009.
-- **D025-S007-v009-FAR-FOOT-TOES** (uncertain): On Narasimha's viewer-right foot, about x 730-770, y 525-540, only about four toes can be made out. The edit did not touch this foot. Next step: The checkers should count these toes at their own enlargement. Judge this on v010, the current candidate, not on v009.
-- **D025-S007-v009-CLAW-SMEAR** (open): The third claw of the viewer-left lower hand has a soft, smeared tip near (294,385). Next step: The checkers and the owner should judge whether it shows at normal size. Judge this on v010, the current candidate, not on v009.
+- **D025-S007-v009-DIGIT-COUNT** (needs-human-review): Each lower claw hand shows four digits in total, with no fifth digit or thumb shown or visibly hidden. The plan forbids missing digits. Next step: The owner should decide whether four-digit claw hands are acceptable. Judge this on v010, which passed one independent check, not on v009.
+- **D025-S007-v009-FAR-FOOT-TOES** (uncertain): On Narasimha's viewer-right foot, about x 730-770, y 525-540, only about four toes can be made out. The edit did not touch this foot. Next step: The owner should judge this foot at print size. Judge this on v010, which passed one independent check, not on v009.
+- **D025-S007-v009-CLAW-SMEAR** (open): The third claw of the viewer-left lower hand has a soft, smeared tip near (294,385). Next step: The owner should judge whether it shows at normal size. Judge this on v010, which passed one independent check, not on v009.
 - **D025-S007-v009-ARM-COUNT** (needs-human-review): Outside the edited area: Narasimha has eight arms, while the character contract and plan allow two outside stanza 4. The records of the earlier versions did not raise this for 25-7. Next step: Have the owner confirm or reject this departure before any approval. Judge this on v010, the current candidate, not on v009.
 - **D025-S007-v009-CROWD-ANATOMY** (needs-human-review): Inherited from D025-S007-v004-VISUAL-REVIEW: the lower crowd is dense and small figures overlap, so exact anatomy and counts need close human inspection. Next step: Have the owner inspect the crowd at native resolution before any approval. Judge this on v010, the current candidate, not on v009.
 - **D025-S007-v009-SCENE-CONTRACT** (needs-human-review): Inherited from D025-S007-v004-SCENE-CONTRACT: a dense foreground asura crowd and the defeated king are shown; the plan places small, distinct asuras at a distance and omits Hiranyakashipu from this stanza's cast. Next step: Have the owner confirm or reject this departure before any approval. Judge this on v010, the current candidate, not on v009.

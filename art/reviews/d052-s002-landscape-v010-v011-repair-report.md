@@ -4,7 +4,7 @@
 
 - Reviewer: Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); one independent check recorded (data/nara-recheck-book-2/report.md, section C).
 - Base: candidate v009, SHA-256 `5c797622d54debbdb14f870a36a040420e5a575a54f52f08b7e7dd1ba24d4d3b`.
-- Tool: two Codex native ImageGen whole-image edits, both permitted tries; no paid key or external image API.
+- Tool: two Codex native ImageGen whole-image edits, both permitted tries; no paid key or external image API. These two bring the recorded Codex ImageGen total for 52-2 to 12, over the four-per-tool limit; Firstmate permitted them in `data/nara-fixes/review-16-last-round.md`, item 6.
 - Files: both are 1672x941, under `/home/gehariharan/firstmate-nara/data/nara-fixes/out/d052/s002/`.
 - Pixel check: 1,571,997 pixels of v010 and 1,572,202 of v011 differ from v009, out of 1,573,352, so both are whole-picture redraws.
 - Inspection times: one for each picture, given below. The first record used one time, 2026-12-25T01:45:07Z, for all three of 25-6 v016, 52-2 v010 and 52-2 v011.
@@ -56,4 +56,4 @@ Findings and next steps:
 - **D052-S002-v011-KRISHNA-TOES** (uncertain): Carried over from D052-S002-V009-KRISHNA-TOES: Krishna's smaller foot shows three clear toes and a possible fourth. The independent checker counted five. Next step: Owner to judge at print size.
 - **D052-S002-v011-HAND-DIGITS** (uncertain): Carried over from D052-S002-V009-HAND-DIGITS: the rice grip hides its thumb, and the staff grip, the brow hand and the right boy's outstretched hand have overlapped or small digits whose exact counts are not clear. Next step: Owner to judge the overlapping digits at print size.
 
-v011 is Firstmate's final choice. v011 replaces nothing until the owner decides. Both permitted tries are used. This is not art approval.
+v011 is Firstmate's final choice. v011 replaces nothing until the owner decides. Both permitted tries are used, and the recorded total is 12 Codex ImageGen outputs, over the limit of four. This is not art approval.
