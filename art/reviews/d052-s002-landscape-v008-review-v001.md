@@ -29,14 +29,14 @@ Carried over from v007, not repaired:
 
 Count, enlarged: four people with four heads and eight arms; seven hands visible (the upper-left boy's second hand is hidden behind the foreground boy's raised hand); six legs and feet visible. No calves, tusks or serpents. Krishna was not edited.
 The right boy's lowered hand shows a thumb and four fingers and the foreground boy's lowered hand a thumb and four fingers, as before; most pale dots on the right boy's fingers are gone, but some remain on one finger at about x 725-731, y 575-581.
-Feet are unchanged in shape. The foreground boy's front foot and the right boy's rear foot still show about four toes; v007's toe findings are not repaired, and Krishna's smaller foot is still uncertain. Armlets and bangles removed earlier stay missing, which firstmate accepted.
+Feet are unchanged in shape. The foreground boy's front foot and the right boy's rear foot still show about four toes, and the foreground boy's rear foot (about x 95-115, y 850-865) and the right boy's front foot (about x 900-922, y 745-765) each show about three; v007's toe findings are not repaired, and Krishna's smaller foot is still uncertain. Armlets and bangles removed earlier stay missing, which firstmate accepted.
 
 Skin colour (R minus B, mean of 3x3 pixels): the upper-left boy's staff-arm elbow at (190,385) went from 173 to 130 and at (195,375) from 153 to 128; his second arm at (345,400) from 174 to 130 and at (350,415) from 173 to 130. His back at (260,320) is 126 and the other boys read 116 to 125, so his arms now match his body. No hard seam is visible at x 205.
 Remaining at 4x: the staff hand has a very faint tone step near its top edge, and the second arm reads a little lighter than the back near the foreground boy's hand. Both are small. Not independently checked yet.
 
 The earlier before/after sheet that showed v008 (SHA-256 `d1ec97fa02719b40f6d3500ba574d7d7434f9bba23625f4cbf3cc581d564d09f`) was replaced on 2026-12-25; the v009 report gives the current sheet.
 
-Outcome: needs-fix. v008 is a rejected try because of the cloth and plant damage, and v009 replaces it. The foreground boy's dulled face, the right boy's lip mark, the leftover finger dots and the toe findings also need fixing. The mouth patch, arm tone, wrist flecks, peach sliver, overlapping finger counts and Krishna's smaller foot are uncertain.
+Outcome: needs-fix. v008 is a rejected try because of the cloth and plant damage, and v009 was made in its place. v009 failed the independent check; Firstmate's final choice is v011, and nothing is replaced until the owner decides. The foreground boy's dulled face, the right boy's lip mark, the leftover finger dots and the toe findings also need fixing. The mouth patch, arm tone, wrist flecks, peach sliver, overlapping finger counts and Krishna's smaller foot are uncertain.
 
 Record correction, 2026-12-25: the changed-pixel count, the claim that clothing and ground were untouched, and the claim that the finger dots were gone were wrong in the first version of this report and are corrected above. A later correction the same day added the foreground boy's face damage and the items carried over from v007, which this report had left out.
 
