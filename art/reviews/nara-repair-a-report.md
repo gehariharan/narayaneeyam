@@ -1,8 +1,8 @@
 # Narayaneeyam repair A hand and foot review
 
-INTERIM: one independent check done for 27-7 v007 and 30-7 v019, still pending for 25-8 v015; owner decision pending; not final
+INTERIM: one independent check done for 27-7 v007 and 30-7 v019, still pending for 25-7 v010 and 25-8 v015; owner decision pending; not final
 
-An independent checker, who painted none of these pictures, reported on 24 Dec 2026 (`data/nara-recheck-book/report.md` in `/home/gehariharan/firstmate-nara/`): 27-7 v007 PASS, 30-7 v019 PASS, 25-8 v013 FAIL. It gave no verdict on the other rejected tries. 25-8 v014 and v015 were made after that report and have had no independent check. This is one checker's report; the order asks for two checkers, and no second report is recorded here. A pass is not an owner approval. Firstmate has accepted this change going in as interim.
+An independent checker, who painted none of these pictures, reported on 24 Dec 2026 (`data/nara-recheck-book/report.md` in `/home/gehariharan/firstmate-nara/`): 27-7 v007 PASS, 30-7 v019 PASS, 25-8 v013 FAIL. It gave no verdict on the other rejected tries. 25-6 v015, 25-7 v009 and v010, and 25-8 v014 and v015 were made after that report and have had no independent check. This is one checker's report; the order asks for two checkers, and no second report is recorded here. A pass is not an owner approval. Firstmate has accepted this change going in as interim.
 
 ## Scope
 
@@ -10,30 +10,38 @@ This report covers 25-6, 25-7, 25-8, 25-9, 27-7 and 30-7. The other ordered pict
 
 ## Comparison sheet
 
-`/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/nara-repair-a-now-repaired.jpg` (SHA-256 `b3f3f5d1704b1c485dc49c840cf9167e353596be9e3d416c67aea7fba5204df5`) shows each base beside the latest try. Each crop contains the whole changed area:
+`/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/nara-repair-a-now-repaired-v002.jpg` (SHA-256 `62c8e55986f3f405740ca7b3d50000795f7ca85b1535e6935675a521a4ea6b35`) shows each base beside its tries:
 
-| Picture | Shown | Crop on both sides (x, y) |
-|---|---|---|
-| 25-6 | v011 / v014 | (850,435)-(1050,590) |
-| 25-7 | v006 / v008 | (245,300)-(420,455) |
-| 25-8 | v008 / v015 | (1321,324)-(1507,442) |
-| 25-9 | v006 / v008 | (433,328)-(626,455) |
-| 27-7 | v005 / v007 | (662,258)-(781,380) |
-| 30-7 | v014 / v019 | (707,810)-(880,916) |
+| Picture | Now | Tries shown | Crop on every side (x, y) |
+|---|---|---|---|
+| 25-6 | v011 | v012, v013, v014, v015 | (850,435)-(1050,590) |
+| 25-7 | v006 | v007, v008, v009, v010 | (250,300)-(410,450) and (680,300)-(840,450) |
+| 25-8 | v008 | v015 | (1321,324)-(1507,442) |
+| 25-9 | v006 | v008 | (433,328)-(626,455) |
+| 27-7 | v005 | v007 | (662,258)-(781,380) |
+| 30-7 | v014 | v019 | (707,810)-(880,916) |
 
-The sheet labels every left crop "now". It marks 25-6 v014, 25-7 v008, 25-9 v008 in red as "REJECTED try", and 25-8 v015, 27-7 v007 and 30-7 v019 as "repaired (interim)". 25-8 v012, v013 and v014 and 30-7 v017 are not shown.
+The crops contain the whole changed area, with two small exceptions: 13 faintly changed pixels of 25-6 v015 lie just below its crop (y 590-591), and 35 faintly changed pixels of 25-7 v010 lie just right of its second crop (x 840-843).
+
+The sheet labels every base "NOW". It marks 25-6 v012 to v015, 25-7 v007 to v009 and 25-9 v008 in red as "REJECTED", and 25-7 v010, 25-8 v015, 27-7 v007 and 30-7 v019 as "repaired (interim, awaiting independent check)". For 27-7 v007 and 30-7 v019 that label is behind this report: one independent check has passed, and no second one is recorded. The rejected 25-8 v014 is left out, and the other rejected tries of 25-8, 25-9, 27-7 and 30-7 are not shown.
+
+The earlier sheet, `nara-repair-a-now-repaired.jpg` in the same folder (SHA-256 `0d9258ae4db46c0e5a39b151bc59d381ef29556545c1d08163504d65c0759f7a`), is kept but superseded. It shows the rejected 25-8 v014 as the repair and must not be used for the owner's review.
 
 ## Measured changes
 
-Dimensions are 1672x941, except 25-7 v006, v007 and v008, which are 1671x941. Each try has the same dimensions as its base. 25-8 v015 was made from v014, so it is also measured against v014. The original mask files were not kept. The bounds below are the bounding box of every RGB pixel that differs from the base, with exclusive right and lower edges; pixels outside each box are identical to the base.
+Dimensions are 1672x941, except 25-7 v006 to v010, which are 1671x941. Each try has the same dimensions as its base. 25-8 v015 was made from v014, so it is also measured against v014. In the same way, 25-7 v010 was made from v009 and is also measured against v009. The original mask files were not kept. The bounds below are the bounding box of every RGB pixel that differs from the base, with exclusive right and lower edges; pixels outside each box are identical to the base.
 
 | Picture | Base | Try | Changed pixels | Changed area |
 |---|---|---|---:|---|
 | 25-6 | v011 | v012 | 17,628 | (860,460)-(1040,575) |
 | 25-6 | v011 | v013 | 14,503 | (869,452)-(1021,577) |
 | 25-6 | v011 | v014 | 15,950 | (862,443)-(1022,580) |
+| 25-6 | v011 | v015 | 12,214 | (888,463)-(1023,592) |
 | 25-7 | v006 | v007 | 15,383 | (253,310)-(409,448) |
 | 25-7 | v006 | v008 | 11,098 | (266,319)-(398,440) |
+| 25-7 | v006 | v009 | 6,735 | (286,323)-(394,408) |
+| 25-7 | v006 | v010 | 16,396 | two areas: (286,323)-(394,408) and (718,325)-(844,432) |
+| 25-7 | v009 | v010 | 9,661 | (718,325)-(844,432) |
 | 25-8 | v008 | v009 | 23,756 | (1314,310)-(1520,497) |
 | 25-8 | v008 | v010 | 8,450 | (1311,321)-(1513,479) |
 | 25-8 | v008 | v011 | 18,907 | (1315,320)-(1511,481) |
@@ -62,8 +70,8 @@ ImageGen output paths are relative to `/home/gehariharan/.codex/generated_images
 
 | Picture | Tries by tool | Result |
 |---|---|---|
-| 25-6 | ImageGen 3: v012, v013, v014 | All rejected; v011 stays. v011's right claw hand shows only three clawed digits and no thumb. v014 remains rejected for soft/doubled outlines. Three of four image tries are used. |
-| 25-7 | ImageGen 2: v007, v008. Plain pixel: 1 reported, no output file kept | All rejected; v006 stays. v007 misplaced hand pieces and v008 left soft doubled outlines at the thumb and wrist. In v006 the two lowest claws are still crowded onto one digit, and a misplaced nub sits beside the bangles. Two of four image tries are used. |
+| 25-6 | ImageGen 4: v012, v013, v014, v015 | All rejected; v011 stays. v011's right claw hand shows only three clawed digits and no thumb. v014 is rejected for soft, doubled outlines, and v015 for a cut-off claw fragment, lost necklace strands and an extra red mark. All four image tries are used. |
+| 25-7 | ImageGen 4: v007, v008, v009, v010. Plain pixel: 1 reported, no output file kept | v010 is the interim repair candidate; its independent checks are pending, and v006 stays until they pass and the owner decides. v007, v008 and v009 are rejected. v007 misplaced hand pieces and v008 left soft doubled outlines at the thumb and wrist, and v009 repaired only the viewer-left hand. In v006 the two lowest claws are still crowded onto one digit, and a misplaced nub sits beside the bangles. All four image tries are used. |
 | 25-8 | ImageGen 3 (best figure, see below): v009, v010, v012. Plain pixel: the registration try, v011, v013, v014 and v015 | v015 is the interim repair candidate; its independent check is pending, and v008 stays the accepted picture until it passes. All earlier tries, v009 to v014, are rejected for the reasons given below. No image-model try remains. In v008 the lotus fingers are not separate, and the scroll is a shapeless form merged with the hand. |
 | 25-9 | ImageGen 2: v007, v008 | v006 shows the original's three fingertips with the little finger hidden; v008 shows four fingertips plus thumb, but has doubled fingertips on the two left fingers and a brown smudge below the third. Keep v006; v008 is not clearly better overall. This is Firstmate's decision, and both allowed image tries are used. |
 | 27-7 | ImageGen 3: two earlier outputs that were not kept as candidates, then v007. Plain pixel 1: v006, rejected | v007 is the repair candidate and passed the independent check. Three of four image tries are used. |
@@ -72,19 +80,22 @@ ImageGen output paths are relative to `/home/gehariharan/.codex/generated_images
 - **25-7 base:** v006 (SHA-256 `f3742b6143e527a6e011fbc0c153fb0a89f3e1c743dc891debd3f84f039ea57b`) is an ImageGen edit of v004, written at 18:04:32Z before this repair round. It is the base, not a rejected try from this round. The earlier report named a "PIL v006 retouch"; no such separate file was found, so that try cannot be checked.
 - **25-8 counts:** the best figure is three image-model outputs: v009, v010 and v012. Three raw outputs were found, and the last was saved at 22:11:36Z, just before v012 at 22:11:53Z. No raw output was found for v011, which shows the original's pot and lap arm, as a pixel copy would. The previous worker's notes instead list v009, v010 and v011 as the Codex tries; if v011 was one as well, the count is four. No separate file was kept for the registration try.
 - **25-8 image tries:** none remains. Firstmate's note says "No more image-model tries on 25-8" (`review-13-plan-and-limit.md`, item 2). v014 and v015 are plain pixel work and used no image try.
-- **25-6 and 25-7, tries left:** 25-6 has one image try left and 25-7 has two. The reported 25-7 plain-pixel try does not count. These tries come after the Codex allowance returns.
+- **25-6 and 25-7, tries left:** none on either picture; 25-6 v015 and 25-7 v010 were the fourth outputs. The reported 25-7 plain-pixel try does not count.
 - **25-8 raw outputs:** three were found: `01a2a9f5-6b7b-7af3-9ce2-2dd10ade1783/exec-923ed49b-223a-4561-9108-6a1128d632cc.png`, `01a2a9f5-6b7b-7af3-9ce2-2dd10ade1783/exec-4e568247-5ade-4f06-b74b-2a13fc768397.png` and `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-f33154bd-65f3-4682-ab89-303a19ac06b8.png`. The last is the source of v012.
 - **27-7 raw outputs:** `01a2a9ff-3098-76e2-83bf-675501608005/exec-4747cdb4-4d87-4ec0-a65f-53ba7baf1eab.png`, `01a2a9ff-3098-76e2-83bf-675501608005/exec-01eab767-c599-4249-b977-6e40e2c8084b.png` and, for v007, `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-28287100-b623-442e-8ad0-b2f579adbb0d.png`.
 - **30-7 raw outputs:** v015 `01a2a9ff-3098-76e2-83bf-675501608005/exec-7e51d8b0-1f8a-44c1-b594-eb959508cf80.png`; v017 `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-3bf5a19e-6d5a-477e-a0e1-ee747ec32ee8.png`; v018 `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-c5292cfc-b160-41db-913f-3d8a946b66cc.png`; v019 `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/exec-c75ab446-c2b1-4843-94f8-93b3e371e7bc.png`. v018 and v019 were blended onto v014 with a soft mask.
 - **Other raw outputs**, all in `01a2aa0b-d73e-77c0-bf8f-49edcf5df68f/`: 25-6 v012 `exec-2c5b8fdb-c128-44c7-b48c-c7c755b343be.png`, v013 `exec-8d146b4d-018a-4e4d-bd39-4b4c2e411b0a.png`, v014 `exec-27d45688-5ef2-4a24-9784-490da27eecf7.png`; 25-7 v007 `exec-8eab3cc1-0fea-4bab-a00d-4bbdbe0e9d1d.png`, v008 `exec-6d2a1cc4-a4b0-44eb-af4e-c7353489960b.png`; 25-9 v007 `exec-de81f9c7-bdf0-406f-923f-bee273df6b26.png`, v008 `exec-84cb2b46-097e-4351-b512-cc3b1d64b370.png`.
+- **Later raw outputs**, all in `01a2aa90-a2ed-7670-9833-9bf2a0621b83/`: 25-6 v015 `exec-69095e46-1284-4fce-9bff-ccc8669a10fd.png`; 25-7 v009 `exec-91bd32fb-60b0-400b-a59c-5a20c55e9df0.png`, v010 `exec-01cb9c8f-e460-4c5b-9eee-7b58933ca9a1.png`.
 
-## Inspection of the eight recorded files
+## Inspection of the eleven recorded files
 
 25-8 v012, 25-9 v008, 27-7 v007 and 30-7 v017 were inspected by Claude (no-mistakes review-fix session). This is not the independent check. Each exact file was opened whole at 1672x941, and its edited area was compared with the base at 5x to 9x enlargement. All four files were then enlarged again, at 3x to 7x beside the base and a map of the changed pixels. The enlargements were made together, then viewed one at a time. Each time shown was logged separately, after that picture was viewed and before the next was opened, and all are later than the files. For 30-7 the view covered both feet. The first records used one shared time, 22:14:00Z, which was earlier than two of the files. Judgments cover the whole changed area, including the 25-8 face inside it, the 30-7 rear foot and the inherited faults listed below; other hands and feet, other faces and full-picture anatomy were not checked.
 
 25-8 v013 and 30-7 v019 were inspected at 3x by Claude (nara-repair-a, relaunched worker), who gave the times below to the minute. The review-fix session later compared both with their bases at 4x to 5x. The faults listed below include what that later look showed.
 
 25-8 v014 was inspected at 4x to 8x and v015 at 4x to 14x by the same worker, who gave the times below to the minute. The review-fix session later viewed v008, v014 and v015 side by side at 4x and 14x, at about 23:53Z. That look confirmed the v014 damage and the v015 repair described below. A second look at 9x to 14x, at about 23:55Z, covered both copied areas and found the changes outside the ordered repair that are listed for v014 and v015.
+
+25-6 v015 and 25-7 v009 and v010 were first inspected at 4x by Codex (nara-repair-a), which made them. Those records used one shared time, 2026-12-25T00:25:15Z. The review-fix session then opened each exact file whole and enlarged its edited areas 6x to 10x; the times below were logged separately, after each picture was viewed and before the next was opened. Each has its own repair report: `d025-s006-landscape-v015-repair-report.md`, `d025-s007-landscape-v009-repair-report.md` and `d025-s007-landscape-v010-repair-report.md`.
 
 | File | SHA-256 | File written (UTC) | Inspected (UTC) |
 |---|---|---|---|
@@ -96,7 +107,13 @@ ImageGen output paths are relative to `/home/gehariharan/.codex/generated_images
 | `artifacts/d025/s008/landscape/candidate-v014.png` | `f758df077c8ffd6931a50508e3949bf1409105229659292adf278843ac795662` | 2026-12-24T23:47:41Z | 2026-12-24T23:48:00Z |
 | `artifacts/d025/s008/landscape/candidate-v015.png` | `60eadcd8ac895c6a8dd8e943998909ed6e39992035a67ba2e47a82b8ebf7e422` | 2026-12-24T23:51:53Z | 2026-12-24T23:52:00Z |
 | `artifacts/d030/s007/landscape/candidate-v019.png` | `bb310f8a1a4c982cdd4a5aa55dabec4d90763f884ed806dc1951e37922428933` | 2026-12-24T23:03:38Z | 2026-12-24T23:24:00Z |
+| `artifacts/d025/s006/landscape/candidate-v015.png` | `548c235392d75e1d39454a565a6d87d423a70ca5aa26efbc49179aec9bdd3d4f` | 2026-12-25T00:21:17Z | 2026-12-25T00:44:47Z |
+| `artifacts/d025/s007/landscape/candidate-v009.png` | `4096cf05d23af279768e58d7fa4b96d413af24ce925e3d405cea20820fcfd9de` | 2026-12-25T00:22:21Z | 2026-12-25T00:44:57Z |
+| `artifacts/d025/s007/landscape/candidate-v010.png` | `8e032098a3f33a90f6ddd58d17fa17e16f50c2fe03cd13ae0c110e03818846d5` | 2026-12-25T00:23:14Z | 2026-12-25T00:45:08Z |
 
+- **25-6 v015, rejected:** only three full fingers and a thumb are clearly drawn. Between the first and second fingers there is a cut-off, half-transparent grey claw with a sliver of finger behind it, about x 890-905, y 520-560. The upper gold necklace strands at Hiranyakashipu's neck, about x 957-1010, y 525-550, are gone, and an extra red mark appears on the chest near (908,565). The soft bracelet boundary that the producer noted is minor beside these.
+- **25-7 v009, rejected:** the doubled lower claw and the nub on the viewer-left hand are gone, but the viewer-right lower hand is still thin. v010 supersedes it.
+- **25-7 v010, interim candidate:** made from v009 by redrawing the viewer-right lower claw hand. The claws on both lower hands are separate and both wrists connect. Open for the checkers and the owner: each lower claw hand has four digits in total, with no fifth digit or thumb shown or visibly hidden, while the plan forbids missing digits; the third claw of the viewer-left hand has a soft, smeared tip near (294,385), also in v009; and only about four toes can be made out on the viewer-right foot, about x 730-770, y 525-540, which the edit did not touch.
 - **25-8 v009, v010 and v011, all rejected:** these have no record of their own. The previous worker's notes give seams as the reason for v009 and v010, and say that two of the three tries regenerated the scene, without naming which two. No separate reason was recorded for v011. The review-fix session's look at 5x found the following:
   - **v009:** the lotus, scroll and pot hands are all clean, and the independent checker remarked that it looks better than v013. But Brahma has five hands: two joined, lotus, scroll and pot. That is one arm too many. v008 has the correct four: two joined, lotus and scroll, with the pot resting at the hip and no hand on it.
   - **v010:** the new scroll and hand sit over the old scroll, which still shows at the left, with a pale smear at the wrist. The lotus hand looks the same as in v008.
@@ -114,36 +131,32 @@ ImageGen output paths are relative to `/home/gehariharan/.codex/generated_images
 
 Faults inherited from the base pictures, still open for the owner because the edits did not touch them:
 
+- **25-6 v015**, from `D025-S006-v011-VISUAL-REVIEW`: Narasimha has eight arms; his contract and the plan allow two outside stanza 4. This also applies to v011, which stays.
+- **25-7 v009 and v010**, from the v004 record, because v006 was edited from v004 and has no record of its own: the dense crowd's anatomy needs a human look (`D025-S007-v004-VISUAL-REVIEW`), and the plan wants small, distant asuras and leaves Hiranyakashipu out of the cast (`D025-S007-v004-SCENE-CONTRACT`). The same eight-arm departure applies here too, though the v004 record did not raise it.
 - **25-8 v012, v013, v014 and v015**, from `D025-S008-v008-ARM-COUNT`: Narasimha has eight arms; his contract and the plan allow two.
 - **25-9 v008**, from `D025-S009-v006-ARM-COUNT`: the same eight-arm departure.
 - **27-7 v007**, from `D027-S007-v005-VISHNU-PRESENCE`: a four-armed Vishnu appears, but the plan and scene contract name only Kurma.
 
 The limits recorded for these bases also carry over to the new versions.
 
-The `artifacts/` paths are the project's canonical candidate paths and are ignored by git. Byte-identical copies of the earlier files were placed there in the review worktree; this was not done for 25-8 v015. The working originals are under `/home/gehariharan/firstmate-nara/data/nara-fixes/out/dNNN/sNNN/`, and must be copied to the same `artifacts/` paths in any other checkout that needs them.
+The `artifacts/` paths are the project's canonical candidate paths and are ignored by git. Byte-identical copies of the earlier files were placed there in the review worktree; this was not done for 25-6 v015, 25-7 v009 and v010, or 25-8 v015. The working originals are under `/home/gehariharan/firstmate-nara/data/nara-fixes/out/dNNN/sNNN/`, and must be copied to the same `artifacts/` paths in any other checkout that needs them.
 
 ## Interim standing
 
-INTERIM: one independent check done for 27-7 v007 and 30-7 v019, still pending for 25-8 v015; owner decision pending; not final
+INTERIM: one independent check done for 27-7 v007 and 30-7 v019, still pending for 25-7 v010 and 25-8 v015; owner decision pending; not final
 
 | Picture | Interim final name | Standing |
 |---|---|---|
-| 25-6 | v011 | Not repaired; one image try left |
-| 25-7 | v006 | Not repaired; two image tries left |
+| 25-6 | v011 | Not repaired; v012 to v015 rejected, no image tries left |
+| 25-7 | v010 | Interim repair candidate; two independent checks pending, and v006 stays until they pass and the owner decides; four-digit claw hands, claw smear and far-foot toes open; v007 to v009 rejected, no image tries left |
 | 25-8 | v015 | Interim repair candidate (plain pixel work); independent check pending, and v008 stays the accepted picture until it passes; changes outside the ordered repair open for the checker and the owner; v009 to v014 rejected, no image tries left |
 | 25-9 | v006 | Kept as in the original; no tries left |
 | 27-7 | v007 | Repair candidate; independent check passed |
 | 30-7 | v019 | Repair candidate; independent check passed, ground patch open for the owner |
 
 - 25-8: the plain pixel repair ordered by Firstmate on 24 Dec 2026, 23:35Z (`data/nara-fixes/review-14-cleanups.md`, item 1) is done as v015. It copies only the lotus hand with its lotus and the scroll hand with its scroll from v009 onto v008, without the pot hand and with no image model. What remains is the independent check, which should count Brahma's arms and hands (there must be four) and look at these places: the notch near (1446,399), the grey smudge near (1444,401), the cloth corner at x 1351-1362, y 422-428, the wall stones at x 1345-1363, y 409-424, the missing stone piece near (1441,385) and the gold bangles on both repaired wrists. A v016 that restores the cloth-corner outline and removes the smudge, using v008's pixels and no image model, is possible but has not been made. That is Firstmate's decision.
-- Follow-up for 25-6 and 25-7: their remaining image tries, after the Codex allowance returns.
+- 25-6: no image try remains, so v011 stays with its known fault. Another image-model try needs a new decision by Firstmate or the owner.
+- 25-7: what remains for v010 is two independent checks, which should look at the digit counts, the smear and the far foot listed above, and then the owner's decision. No image try remains.
 - No further try is wanted for 27-7 or 30-7.
 
-All tries remain beside their bases under their own version numbers. No art approval manifest, master, source content, published preview or book image was replaced.
-
-## 2026-12-25 addendum: 25-6 and 25-7 claw hands
-
-- **25-6:** v015 was the fourth and final Codex ImageGen output (4/4), based on v011. It has four claw tips and a thumb, but the 4× check shows a softened bracelet boundary and texture discontinuity. v015 is rejected; v011 remains. See `d025-s006-landscape-v015-repair-report.md`.
-- **25-7:** v009 was the third output (3/4), correcting the doubled lower claw on the viewer-left hand. v010 was the fourth and final output (4/4), strengthening the viewer-right hand. At 4× both lower hands show four distinct claws, no doubled claw or ghost, connected wrists, and no hard seam or color patch. v010 is the repair candidate pending two independent checks and owner review; it is not approved. See the v009 and v010 repair reports.
-- The latest now/repaired sheet is `/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/nara-repair-a-now-repaired.jpg`; 25-6 is labelled rejected and v011 remains the picture.
-- These are local candidates only. Review-site selections, published material, approval manifests and masters were not changed.
+All tries remain beside their bases under their own version numbers. These are local candidates only. No art approval manifest, master, review-site selection, source content, published preview or book image was replaced.

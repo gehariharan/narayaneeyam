@@ -146680,7 +146680,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "e45986211854913d6c919b55876b14436820a0fae95f62fe00eb27ce5a196a34"
+          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
         }
       ],
       "checks": {
@@ -146817,7 +146817,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "e45986211854913d6c919b55876b14436820a0fae95f62fe00eb27ce5a196a34"
+          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
         }
       ],
       "checks": {
@@ -146926,7 +146926,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "e45986211854913d6c919b55876b14436820a0fae95f62fe00eb27ce5a196a34"
+          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
         }
       ],
       "checks": {
@@ -147047,7 +147047,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "e45986211854913d6c919b55876b14436820a0fae95f62fe00eb27ce5a196a34"
+          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
         }
       ],
       "checks": {
@@ -147152,7 +147152,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "e45986211854913d6c919b55876b14436820a0fae95f62fe00eb27ce5a196a34"
+          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
         }
       ],
       "checks": {
@@ -147297,7 +147297,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "e45986211854913d6c919b55876b14436820a0fae95f62fe00eb27ce5a196a34"
+          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
         }
       ],
       "checks": {
@@ -147410,7 +147410,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "e45986211854913d6c919b55876b14436820a0fae95f62fe00eb27ce5a196a34"
+          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
         }
       ],
       "checks": {
@@ -147547,7 +147547,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "e45986211854913d6c919b55876b14436820a0fae95f62fe00eb27ce5a196a34"
+          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
         }
       ],
       "checks": {
@@ -147634,11 +147634,11 @@
       "file": "artifacts/d025/s006/landscape/candidate-v015.png",
       "version": "v015",
       "sha256": "548c235392d75e1d39454a565a6d87d423a70ca5aa26efbc49179aec9bdd3d4f",
-      "reviewer": "Codex (nara-repair-a), producer inspection; independent review pending",
-      "inspected_at": "2026-12-25T00:25:15Z",
+      "reviewer": "Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); independent review pending",
+      "inspected_at": "2026-12-25T00:44:47Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
-      "anatomy_basis": "Narasimha has eight visibly attached arms and two legs in these paintings. The lower two hands are claw hands; the target evidence and any small/occluded figures are described per check.",
+      "anatomy_basis": "INTERIM: rejected try; not final. The picture shows Narasimha with eight arms and two legs, the lower two hands as claw hands; his character contract and the plan allow two arms outside stanza 4, and the owner has not decided on this departure.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -147668,25 +147668,25 @@
       "evidence": [
         {
           "path": "art/reviews/d025-s006-landscape-v015-repair-report.md",
-          "sha256": "d75727adb29fd4f54405c6953d95b11f8bd71ff06451b2c6cfd6cb2b1b9ecb30"
+          "sha256": "b9c9fe30a2ccb2ef440a48ed34d2c5043e98b1f212e11ece48abbbb7aed3fdb1"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Narasimha has eight attached arms and two legs; six upper hands carry their attributes/gestures and two lower hands are claws. Both visible feet show five toes."
+          "status": "needs-fix",
+          "observations": "Narasimha has eight attached arms and two legs; six upper hands carry their attributes or gestures. The edited hand clearly shows only three full fingers and a thumb. Between the first and second fingers there is a cut-off, half-transparent grey claw with a sliver of finger behind it, about x 890-905, y 520-560, which is not a complete fourth finger. Both of Narasimha's visible feet show five toes. Narasimha has eight arms, but his character contract and the plan allow two outside stanza 4; the owner has not decided on this departure."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "All eight arms connect to the torso; the edited hand reaches the bracelet boundary, but that boundary is softened."
+          "status": "needs-human-review",
+          "observations": "All eight arms connect to the torso, and the edited hand meets the bracelet. The producer noted a soft bracelet boundary at 4x; at 6x it is a minor difference in texture. Narasimha has eight arms, but his character contract and the plan allow two outside stanza 4; the owner has not decided on this departure."
         },
         "faces": {
           "status": "pass",
-          "observations": "Narasimha and Hiranyakashipu faces are unchanged at native view; no face is included in the mask."
+          "observations": "The faces of Narasimha and Hiranyakashipu read coherently at native size and look the same as in v011."
         },
         "duplication_fusion": {
           "status": "needs-fix",
-          "observations": "No extra hand appears. At 4× the edited wrist has a soft style/colour seam and texture discontinuity; reject v015."
+          "observations": "A cut-off, half-transparent grey claw fragment with a sliver of finger behind it remains between the first and second fingers, about x 890-905, y 520-560. No extra whole hand appears."
         },
         "text_artifacts": {
           "status": "pass",
@@ -147694,17 +147694,41 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "The hand shows four separate claws and a thumb, but the bracelet-side blend is worse than the base; retain v011."
+          "observations": "The upper gold necklace strands at Hiranyakashipu's neck, about x 957-1010, y 525-550 in v011, are gone. An extra red mark appears on the chest near (908,565). The hand is slightly smoother than the forearm. The eight-arm form also departs from the plan and character contract."
         }
       },
       "findings": [
         {
-          "id": "D025-S006-v015-LOCAL-REPAIR",
+          "id": "D025-S006-v015-CLAW-FRAGMENT",
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "No extra hand appears. At 4× the edited wrist has a soft style/colour seam and texture discontinuity; reject v015.",
-          "repair": "Retain the stated best base/candidate; further work requires a new permitted try and clean inspection."
+          "observed": "The edited hand has only three full fingers and a thumb. A cut-off, half-transparent grey claw with a sliver of finger behind it sits between the first and second fingers, about x 890-905, y 520-560.",
+          "repair": "Keep v011; do not use v015. All four image-model tries for 25-6 are used, so another image-model try needs a new decision by Firstmate or the owner."
+        },
+        {
+          "id": "D025-S006-v015-COLLATERAL-CHANGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Compared with v011, the upper gold necklace strands at Hiranyakashipu's neck, about x 957-1010, y 525-550, are gone, and an extra red mark appears on the chest near (908,565).",
+          "repair": "Keep v011, which has the necklace strands and no extra mark. Any later version must keep v011's pixels in both places."
+        },
+        {
+          "id": "D025-S006-v015-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S006-v011-VISUAL-REVIEW: the picture uses the reviewer-requested eight-arm form, while the character contract specifies two arms outside stanza 4.",
+          "repair": "Have the owner confirm or reject this departure on v011, the picture that stays, before any approval."
+        },
+        {
+          "id": "D025-S006-v015-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S006-v011-LIMITS for the parts not covered above: Hiranyakashipu's limbs, fingers, toes and proportions were not individually recorded.",
+          "repair": "Record the missing counts on v011, the picture that stays, before any clearance."
         }
       ],
       "repair_metadata": {
@@ -147722,11 +147746,11 @@
       "file": "artifacts/d025/s007/landscape/candidate-v009.png",
       "version": "v009",
       "sha256": "4096cf05d23af279768e58d7fa4b96d413af24ce925e3d405cea20820fcfd9de",
-      "reviewer": "Codex (nara-repair-a), producer inspection; independent review pending",
-      "inspected_at": "2026-12-25T00:25:15Z",
+      "reviewer": "Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); independent review pending",
+      "inspected_at": "2026-12-25T00:44:57Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
-      "anatomy_basis": "Narasimha has eight visibly attached arms and two legs in these paintings. The lower two hands are claw hands; the target evidence and any small/occluded figures are described per check.",
+      "anatomy_basis": "INTERIM: rejected try, superseded by v010; not final. The picture shows Narasimha with eight arms and two legs, the lower two hands as claw hands; his character contract and the plan allow two arms outside stanza 4, and the owner has not decided on this departure.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -147756,25 +147780,25 @@
       "evidence": [
         {
           "path": "art/reviews/d025-s007-landscape-v009-repair-report.md",
-          "sha256": "43106ce505b9d604cbd0079c435ca6d100d6ca1ac04cefcc0ac402c6b1aaaa0d"
+          "sha256": "877b88bb99d12cb9e4155636c3911273739806e552f0c20e16f8cdad5371fdb2"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Narasimha has eight attached arms and two legs; the six upper hands carry their attributes/gestures. The edited viewer-left lower hand has four distinct claw tips."
+          "status": "needs-human-review",
+          "observations": "Narasimha has eight attached arms and two legs; six upper hands carry their attributes or gestures. The viewer-left lower claw hand shows four digits in total; no fifth digit or thumb is shown, and none is visibly hidden behind another form. The viewer-right lower claw hand is unchanged from v006 and also shows four digits in total. The viewer-left foot shows five toes. On the viewer-right foot, about x 730-770, y 525-540, only about four toes can be made out. Narasimha has eight arms, but his character contract and the plan allow two outside stanza 4; the owner has not decided on this departure. Small limbs in the crowd overlap and cannot all be counted."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "The lower-left arm remains connected and its whole hand meets the gold cuff."
+          "status": "needs-human-review",
+          "observations": "The edited viewer-left lower hand meets its gold cuff and its arm stays connected. Narasimha has eight arms, but his character contract and the plan allow two outside stanza 4; the owner has not decided on this departure. Overlaps in the crowd prevent tracing every attachment."
         },
         "faces": {
-          "status": "needs-fix",
-          "observations": "Narasimha’s lion face and larger foreground faces are coherent; tiny crowd faces cannot be checked individually."
+          "status": "uncertain",
+          "observations": "Narasimha's lion face and the larger foreground faces are coherent; tiny crowd faces cannot be checked individually."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "The doubled lower claw trace is removed. At 4× no ghost claw remains; slight hand-to-arm texture variation is visible."
+          "status": "uncertain",
+          "observations": "The doubled lower claw and the nub beside the bangles in v006 are gone. The third claw of the viewer-left lower hand has a soft, smeared tip near (294,385). The crowd's small figures overlap, so fused or duplicated bodies there cannot be ruled out."
         },
         "text_artifacts": {
           "status": "pass",
@@ -147782,17 +147806,73 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "The hand keeps the same pose and palette. This is intermediate: the viewer-right lower claw hand remains thin."
+          "observations": "The edited hand keeps the pose and palette, but the viewer-right lower claw hand remains thin beside it. A dense foreground crowd and the defeated king are shown; the plan wants small, distant asuras and leaves the king out of the cast. The eight-arm form also departs from the plan and character contract."
         }
       },
       "findings": [
         {
-          "id": "D025-S007-v009-LOCAL-REPAIR",
+          "id": "D025-S007-v009-RIGHT-HAND-THIN",
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "The hand keeps the same pose and palette. This is intermediate: the viewer-right lower claw hand remains thin.",
-          "repair": "Retain the stated best base/candidate; further work requires a new permitted try and clean inspection."
+          "observed": "The viewer-right lower claw hand is unchanged from v006 and remains thin beside the repaired viewer-left hand.",
+          "repair": "Superseded by v010, which redraws this hand. Do not use v009; it was the third of four image-model tries."
+        },
+        {
+          "id": "D025-S007-v009-DIGIT-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Each lower claw hand shows four digits in total, with no fifth digit or thumb shown or visibly hidden. The plan forbids missing digits.",
+          "repair": "The checkers and the owner should decide whether four-digit claw hands are acceptable. Judge this on v010, the current candidate, not on v009."
+        },
+        {
+          "id": "D025-S007-v009-FAR-FOOT-TOES",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "On Narasimha's viewer-right foot, about x 730-770, y 525-540, only about four toes can be made out. The edit did not touch this foot.",
+          "repair": "The checkers should count these toes at their own enlargement. Judge this on v010, the current candidate, not on v009."
+        },
+        {
+          "id": "D025-S007-v009-CLAW-SMEAR",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The third claw of the viewer-left lower hand has a soft, smeared tip near (294,385).",
+          "repair": "The checkers and the owner should judge whether it shows at normal size. Judge this on v010, the current candidate, not on v009."
+        },
+        {
+          "id": "D025-S007-v009-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Outside the edited area: Narasimha has eight arms, while the character contract and plan allow two outside stanza 4. The records of the earlier versions did not raise this for 25-7.",
+          "repair": "Have the owner confirm or reject this departure before any approval. Judge this on v010, the current candidate, not on v009."
+        },
+        {
+          "id": "D025-S007-v009-CROWD-ANATOMY",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S007-v004-VISUAL-REVIEW: the lower crowd is dense and small figures overlap, so exact anatomy and counts need close human inspection.",
+          "repair": "Have the owner inspect the crowd at native resolution before any approval. Judge this on v010, the current candidate, not on v009."
+        },
+        {
+          "id": "D025-S007-v009-SCENE-CONTRACT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S007-v004-SCENE-CONTRACT: a dense foreground asura crowd and the defeated king are shown; the plan places small, distinct asuras at a distance and omits Hiranyakashipu from this stanza's cast.",
+          "repair": "Have the owner confirm or reject this departure before any approval. Judge this on v010, the current candidate, not on v009."
+        },
+        {
+          "id": "D025-S007-v009-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S007-v004-LIMITS for the parts not covered above: Narasimha's proportions and the smaller faces were not individually recorded.",
+          "repair": "Record the missing observations at native resolution before any clearance. Judge this on v010, the current candidate, not on v009."
         }
       ],
       "repair_metadata": {
@@ -147810,11 +147890,11 @@
       "file": "artifacts/d025/s007/landscape/candidate-v010.png",
       "version": "v010",
       "sha256": "8e032098a3f33a90f6ddd58d17fa17e16f50c2fe03cd13ae0c110e03818846d5",
-      "reviewer": "Codex (nara-repair-a), producer inspection; independent review pending",
-      "inspected_at": "2026-12-25T00:25:15Z",
+      "reviewer": "Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); independent review pending",
+      "inspected_at": "2026-12-25T00:45:08Z",
       "method": "individual-native-resolution",
-      "outcome": "uncertain",
-      "anatomy_basis": "Narasimha has eight visibly attached arms and two legs in these paintings. The lower two hands are claw hands; the target evidence and any small/occluded figures are described per check.",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "INTERIM: independent checks pending; not final. The picture shows Narasimha with eight arms and two legs, the lower two hands as claw hands; his character contract and the plan allow two arms outside stanza 4, and the owner has not decided on this departure.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -147844,51 +147924,109 @@
       "evidence": [
         {
           "path": "art/reviews/d025-s007-landscape-v010-repair-report.md",
-          "sha256": "48595bb592d33691d9ebd78e39fc0cd0465b468eeea5df1ceca57426c9484588"
+          "sha256": "7df9c169f891ea3e12d3c48eeca0f4aa4cdb14800593f643a93b81b6785b697a"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Narasimha has eight attached arms and two legs. Both lower claw hands show four separate claw tips at 4×; six upper hands retain their attributes/gestures. Both visible feet show five toes."
+          "status": "needs-human-review",
+          "observations": "Narasimha has eight attached arms and two legs; six upper hands carry their attributes or gestures. The viewer-left lower claw hand shows four digits in total; no fifth digit or thumb is shown, and none is visibly hidden behind another form. The viewer-right lower claw hand was redrawn in this version and also shows four digits in total, with no fifth digit or thumb shown or visibly hidden. The viewer-left foot shows five toes. On the viewer-right foot, about x 730-770, y 525-540, only about four toes can be made out. Narasimha has eight arms, but his character contract and the plan allow two outside stanza 4; the owner has not decided on this departure. Small limbs in the crowd overlap and cannot all be counted."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Both lower arms remain connected; each hand meets its gold cuff. No changed pixels fall outside the two masks compared with v006."
+          "status": "needs-human-review",
+          "observations": "Both lower claw hands meet their gold cuffs and both arms stay connected. Narasimha has eight arms, but his character contract and the plan allow two outside stanza 4; the owner has not decided on this departure. Overlaps in the crowd prevent tracing every attachment."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Narasimha and larger foreground faces remain visually coherent; distant crowd faces are too small for individual review."
+          "observations": "Narasimha's lion face and the larger foreground faces are coherent; distant crowd faces are too small for individual review."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "No doubled claw or ghost outline is visible at 4×. The right hand is slightly smoother than its forearm; no hard seam or color patch is visible at the mask edge."
+          "status": "uncertain",
+          "observations": "The doubled lower claw and the nub beside the bangles in v006 are gone. The third claw of the viewer-left lower hand has a soft, smeared tip near (294,385). No ghost, hard seam or colour patch was seen at the viewer-right hand, which is slightly smoother than its forearm. The crowd's small figures overlap, so fused or duplicated bodies there cannot be ruled out."
         },
         "text_artifacts": {
           "status": "pass",
           "observations": "No readable text, signature, logo or watermark is visible."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "Both claws read clearly and preserve pose and palette. Crowd hands and feet remain too small and overlapping to count reliably."
+          "status": "needs-human-review",
+          "observations": "Both claw hands keep the pose and palette. A dense foreground crowd and the defeated king are shown; the plan wants small, distant asuras and leaves the king out of the cast. The eight-arm form also departs from the plan and character contract."
         }
       },
       "findings": [
         {
-          "id": "D025-S007-v010-LOCAL-REPAIR",
+          "id": "D025-S007-v010-INDEPENDENT-CHECK",
           "severity": "medium",
           "confidence": "high",
+          "status": "open",
+          "observed": "INTERIM: no independent check of v010 has been made; not final.",
+          "repair": "Two independent checks of this exact file, then the owner's decision on before and after. v006 stays until then. All four image-model tries for 25-7 are used, so another image-model try needs a new decision by Firstmate or the owner."
+        },
+        {
+          "id": "D025-S007-v010-DIGIT-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Each lower claw hand shows four digits in total, with no fifth digit or thumb shown or visibly hidden. The plan forbids missing digits.",
+          "repair": "The checkers and the owner should decide whether four-digit claw hands are acceptable."
+        },
+        {
+          "id": "D025-S007-v010-FAR-FOOT-TOES",
+          "severity": "low",
+          "confidence": "medium",
           "status": "uncertain",
-          "observed": "Both claws read clearly and preserve pose and palette. Crowd hands and feet remain too small and overlapping to count reliably.",
-          "repair": "Retain the stated best base/candidate; further work requires a new permitted try and clean inspection."
+          "observed": "On Narasimha's viewer-right foot, about x 730-770, y 525-540, only about four toes can be made out. The edit did not touch this foot.",
+          "repair": "The checkers should count these toes at their own enlargement."
+        },
+        {
+          "id": "D025-S007-v010-CLAW-SMEAR",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The third claw of the viewer-left lower hand has a soft, smeared tip near (294,385).",
+          "repair": "The checkers and the owner should judge whether it shows at normal size."
+        },
+        {
+          "id": "D025-S007-v010-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Outside the edited area: Narasimha has eight arms, while the character contract and plan allow two outside stanza 4. The records of the earlier versions did not raise this for 25-7.",
+          "repair": "Have the owner confirm or reject this departure before any approval."
+        },
+        {
+          "id": "D025-S007-v010-CROWD-ANATOMY",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S007-v004-VISUAL-REVIEW: the lower crowd is dense and small figures overlap, so exact anatomy and counts need close human inspection.",
+          "repair": "Have the owner inspect the crowd at native resolution before any approval."
+        },
+        {
+          "id": "D025-S007-v010-SCENE-CONTRACT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Inherited from D025-S007-v004-SCENE-CONTRACT: a dense foreground asura crowd and the defeated king are shown; the plan places small, distinct asuras at a distance and omits Hiranyakashipu from this stanza's cast.",
+          "repair": "Have the owner confirm or reject this departure before any approval."
+        },
+        {
+          "id": "D025-S007-v010-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S007-v004-LIMITS for the parts not covered above: Narasimha's proportions and the smaller faces were not individually recorded.",
+          "repair": "Record the missing observations at native resolution before any clearance."
         }
       ],
       "repair_metadata": {
         "base_version": "v006",
         "tool": "Codex native ImageGen square crop followed by PIL resize and 1.7 px Gaussian soft mask; layered after v009",
         "imagegen_tries_used": "4/4",
-        "changed_pixels": 9661,
-        "outside_mask_identical": true
+        "changed_pixels": 16396,
+        "outside_mask_identical": true,
+        "intermediate_version": "v009",
+        "changed_pixels_from_intermediate": 9661
       }
     }
   ]
