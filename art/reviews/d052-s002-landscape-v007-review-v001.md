@@ -49,4 +49,4 @@ No lettering, signature, logo, watermark or border is visible.
 
 Outcome: needs-fix for the two four-toed feet and the pale skin and seams left on both of the upper-left boy's arms, and the recolour marks on the faces, hands, arms, feet and legs, including the bracelet remnant; the peach sliver, overlapping finger counts and Krishna's smaller foot remain uncertain.
 
-Status: interim. Independent checker pass pending; not final.
+The independent check did not judge this version; it failed v009, made from v007 (data/nara-recheck-book-2/report.md, section 1). Firstmate's final choice is v011, which replaces nothing until the owner decides.

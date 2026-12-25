@@ -16,13 +16,13 @@ The plan, series bible, series amendment v001 and all seven plan-bound character
 
 ## S006 count and plan conflict
 
-The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for five or six fearful jackals and overrides that count; Firstmate accepted the six-jackal version. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.
+The plan (art/plans/d053.json, S006) requires exactly two jackal-form attendants. The owner's review note asks for more jackals, in pain and fear, with no number; five to six was the team's working range. The note overrides the plan's count. v041, with five jackals, is Firstmate's final choice; v008, with six, was the earlier accepted candidate. The review site still selects v005, and nothing is replaced until the owner decides. The plan file itself has not been versioned for this change. The plan's waist-up framing is kept: zero human legs and zero human feet are visible.
 
 Six jackals are visible in v006 (the earlier report counted five) and in v008. v016-v023 change only the sky area around the detached mark, so the same six remain. The earlier statement that each brother shows two legs is wrong.
 
 Enlarged, the jackals do not all show four legs: in v008 several show only two or three. The lower-left jackal shows no readable eye or mouth and no attached tail, and the far-right jackal has no visible tail. In v006 one jackal appears to show five limb ends and others show three. These are open findings.
 
-The detached tail-like mark remains in v008 and, whole or in part, in v020-v023. v016-v019 replace it with visible patches or ghost contours, and v017-v019 also cut into the lower-left jackal's muzzle. v008 stays the retained version because no repair is clean. The mark needs human review.
+The detached tail-like mark remains in v008 and, whole or in part, in v020-v023. v016-v019 replace it with visible patches or ghost contours, and v017-v019 also cut into the lower-left jackal's muzzle. None of these repairs is clean, so the mark stays open on v008. The later v041 removes it and is Firstmate's final choice (`data/nara-fixes/review-18-last-decisions.md`, 2026-12-25 02:02Z).
 
 ## S006 generation total
 
