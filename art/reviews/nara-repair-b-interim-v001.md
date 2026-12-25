@@ -77,3 +77,11 @@ These labels replace the ones on the first external sheet, `nara-repair-b-now-re
 - D034 S009: retained, unresolved v004. v010 failed the independent check; v009 is a rejected try.
 - D032 S010 (fish picture): retained, unresolved v010. v017 failed the independent check.
 - D034 S010: repaired v004, passed the independent check.
+
+## Last round (25 December 2026, firstmate's `review-16-last-round.md`)
+
+Plain pixel work, no image model, one round each. Both are INTERIM, with no independent verdict yet.
+
+- D034 S004 `v007` (from `v002`, five toes kept): toe-tip smear cleaned, continuous dark brown outline round the toe tips. Records: `d034-s004-landscape-v007-repair-interim-v001.md`. The book stays on `v002`.
+- D034 S009 `v012` (from `v011`): smooth skin on both lower legs, dark outlines redrawn, rear knee ends in one dark fold line. Legs are still grey, not blue. Records: `d034-s009-landscape-v012-repair-interim-v001.md`. The book stays on `v004`; `v011` is the fallback.
+- D052 S002 was taken off this task's list and goes to an image-model worker.

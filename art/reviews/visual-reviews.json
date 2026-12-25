@@ -150180,6 +150180,160 @@
         }
       ],
       "tool": "Plain pixel edit (no image model); hand B copied back from v007 into v018. Recorded image-model outputs for this picture: v003 and v007. v004 is missing, and v005, v006 and v008-v013 have no review record, so the true total cannot be established and the four-try limit cannot be checked."
+    },
+    {
+      "chapter": 34,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d034/s004/landscape/candidate-v007.png",
+      "version": "v007",
+      "sha256": "60ee780cfa295b141b9375eca56da2ca21ba836f1afe3f5f78d16a2b945cdccd",
+      "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-25T01:38:00Z",
+      "method": "focused-target-crop-only",
+      "outcome": "uncertain",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/dasharatha/character.json",
+          "sha256": "bf6cef81086eb6a39f144e0b1b28ab9fec92c4d014407f9269e0ceee5f89b813"
+        },
+        {
+          "path": "art/bible/characters/kaikeyi/character.json",
+          "sha256": "97d3667a7156c2999b66ed3adfea17f29af550fc674c02d6c0eb9bf24d475313"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s004-landscape-v007-repair-interim-v001.md",
+          "sha256": "8e9fcdb99469cf6afcfde71bf8770fdf0fb99b8f143b59f97cabccaa9b235764"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "The foot shows five toes with nails (four grooves), unchanged in number from v002. Other hands and feet were not recounted; Kaikeyi's other foot is hidden under the sari and Dasharatha's hands and feet are untouched (identical to v002)."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Contour of the foot unchanged except the new outline round the toe tips."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "The brown smear and ghost around the toe tips are gone at 12×; no new ghost seen."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "The outline round the toes is continuous and similar in width to the heel's; the carpet around the tips is plain. The outline fades out near x 96 where it meets the heel outline; a faint step may be visible there at 12×. The toe-tip skin is slightly flatter than v002's."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S004-v007-INTERIM",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "INTERIM. Tool: PIL pixel clean-up, no image model. Base: v002. Firstmate's written rules (`data/nara-fixes/review-13-plan-and-limit.md`, 24 December 2026, and `data/nara-fixes/review-16-last-round.md`, 25 December 2026, external task folder) say plain pixel copying does not count as an image-model try; the clean-up is the one ordered in `review-16-last-round.md`. Changed area: 2265 pixels inside x 28–99, y 879–926; every pixel outside is identical to v002. The outline round the toes is continuous and similar in width to the heel's; the carpet around the tips is plain. The outline fades out near x 96 where it meets the heel outline; a faint step may be visible there at 12×. The toe-tip skin is slightly flatter than v002's.",
+          "repair": "Independent checkers to inspect the exact candidate, the toe tips and the five toes. Book base stays v002 until then."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d034/s009/landscape/candidate-v012.png",
+      "version": "v012",
+      "sha256": "1dbf6fd46e0d664a26eb45726610dec661b9bd6ccb516fe29798946ce1c8f8df",
+      "reviewer": "Claude Code (Firstmate repair task; INTERIM, independent check pending)",
+      "inspected_at": "2026-12-25T01:38:00Z",
+      "method": "focused-target-crop-only",
+      "outcome": "uncertain",
+      "anatomy_basis": "D034 stanza plan and bound character contracts; this focused crop check does not clear other hands or feet.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/sita/character.json",
+          "sha256": "90c9f8b261e2515b3df07df1c2f08fc0e75482b60ac75d0ab006e44f72b361f6"
+        },
+        {
+          "path": "art/bible/characters/ravana/character.json",
+          "sha256": "cc6e5170aa01a28591383a7d8b2212a6b8585b589b1d62361dead9d554ac6fed"
+        },
+        {
+          "path": "art/bible/characters/rama/character.json",
+          "sha256": "6cddaa94cec95d18971ae728ec1dce2a77e99f5b673d1e17353d4df030912063"
+        },
+        {
+          "path": "art/bible/characters/maricha/character.json",
+          "sha256": "1c578d52fbc6cc50f346fb76021cc6ec1780135a47dbe9f84c297c5d25c023a5"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d034-s009-landscape-v012-repair-interim-v001.md",
+          "sha256": "a70331fb394937bf6b44fdf11b8e0b7b87f2d2f96e2fbba3933a22776ec3cc58"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "No hand or foot was edited. Both gold anklets are unchanged; Rama's two feet, Sita's and the sage's hands and feet are identical to v011."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Leg shapes are v011's; the rear leg ends under the dhoti hem at a dark diagonal fold line."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No ghost or seam seen at 20×. The earlier orange edges on the standing calf and the orange band at the top of the front knee are gone from the grey region, but a few orange-brown edge pixels may remain where the leg meets the dhoti hem."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Text and artifacts were not checked across the whole image."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Legs are now smooth skin; the rear calf measures about (123,106,72) and the standing calf about (130,113,79), against the target (127,110,76). Both are still grey, not the blue firstmate first asked for; keeping grey is firstmate's call (his arm and foot skin are the same grey). The lower edge of the rear calf has a thick dark line, 3 px at its heaviest."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-B-D034-S009-v012-INTERIM",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "INTERIM. Tool: PIL pixel clean-up, no image model. Base: v011. Firstmate's written rules (`data/nara-fixes/review-13-plan-and-limit.md`, 24 December 2026, and `data/nara-fixes/review-16-last-round.md`, 25 December 2026, external task folder) say plain pixel copying does not count as an image-model try; the clean-up is the one ordered in `review-16-last-round.md`. Changed area: 2343 pixels inside x 146–300, y 469–524; every pixel outside is identical to v011 (and to v004 outside the v011 repaint). Legs are now smooth skin; the rear calf measures about (123,106,72) and the standing calf about (130,113,79), against the target (127,110,76). Both are still grey, not the blue firstmate first asked for; keeping grey is firstmate's call (his arm and foot skin are the same grey). The lower edge of the rear calf has a thick dark line, 3 px at its heaviest.",
+          "repair": "Independent checkers to inspect the exact candidate, both legs and the knee. Book base stays v004 (v011 is the fallback) until then."
+        }
+      ]
     }
   ]
 }
