@@ -2,7 +2,7 @@
 
 No image model was used. Firstmate's written rule (`data/nara-fixes/review-13-plan-and-limit.md`, 24 December 2026, external task folder) says: "Plain pixel copying from the original or an earlier version does not count." It does not mention clean-up. These clean-ups are authorised by `data/nara-fixes/review-14-cleanups.md`, item 3, in the same folder: "Your list of plain clean-ups is agreed", which names "34-4 haze, 34-9 outlines in dark brown and the knee seam".
 
-This note updates the D034 S004 and D034 S009 rows of `nara-repair-b-interim-v001.md` and the D034 S009 row of `nara-repair-b-pixel-pass-v001.md`, where these clean-ups are said to follow as new versions. Pixel tries made, not counted against the limit: D034 S004 now 3 (v003–v005); D034 S009 now 6 (v006–v011).
+This note updates the D034 S004 and D034 S009 rows of `nara-repair-b-interim-v001.md` and the D034 S009 row of `nara-repair-b-pixel-pass-v001.md`, where these clean-ups are said to follow as new versions. It covers pixel tries up to D034 S004 v005 and D034 S009 v011; for the later versions and the current try totals, see "Last round" in `nara-repair-b-interim-v001.md`.
 
 | Picture | New version | Base | Result |
 |---|---|---|---|
