@@ -142053,6 +142053,132 @@
       "notes": "Codex ImageGen outputs for 52-2: 1 full repaint (exec-5dc17a91, v003), 5 earlier crop edits of the boys (exec-518b46ed, -d29285f9, -f7bb7419, -f2270e98, -d5bdf9b6), and 4 in the v006-v007 round, 10 in all. Firstmate authorized the v006-v007 round as a new whole-boys edit with up to 4 tries; the total is over the 4-per-tool limit, and this is disclosed to firstmate. Nano Banana was not used. PIL applied the all-boy skin mask and the final small hairline blend. In the v006-v007 round, attempt 1 supplied the first local hairline patch; attempts 2 and 3 were rejected for composition drift; attempt 4 supplied the last 173-pixel hairline patch. Measured changes total 71,497 pixels, with zero changed pixels outside the combined skin and hairline masks. This is inspection evidence, not art approval. Interim record: independent checker pass pending; not final. Face, hand, foot and skin findings corrected on 2026-12-24 by the review-fix agent (Claude) from enlarged crops of this exact file; not an independent review."
     },
     {
+      "chapter": 52,
+      "sloka": 2,
+      "role": "matte",
+      "file": "artifacts/d052/s002/landscape/candidate-v008.png",
+      "version": "v008",
+      "sha256": "0fdee4d3fd528a6189199d403d2d44d3100c191a2934c76f67f19e56c899273e",
+      "reviewer": "Claude (review-fix worker)",
+      "inspected_at": "2026-12-25T00:30:00Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and the three cowherd boys are ordinary two-armed people; the stanza has no calves in the search scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d052.json",
+          "sha256": "0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/vraja-boys/character.json",
+          "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/vraja-cattle/character.json",
+          "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d052-s002-landscape-v008-review-v001.md",
+          "sha256": "e57aa83f5762812076c2184189544553533e37df4e47ac57f96d9d7561c2ed32"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Enlarged: four people, four heads, eight arms; seven hands visible, the upper-left boy’s second hand hidden behind the foreground boy’s raised hand; six legs and feet visible. Thumb and four fingers on each lowered hand; the pale dots on the right boy’s fingers are gone. The foreground boy’s front foot and the right boy’s rear foot still show about four toes, not repaired. Krishna’s smaller foot is still uncertain. No calves, tusks or serpents."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Shapes are unchanged from v007; only colour was edited. Arms and legs attach to shoulders and hips as before."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Four distinct faces, none duplicated. The upper-left boy’s hard orange block on the lower lip and gold flecks on the lip and chin are replaced with his cheek colour, so the lower lip is plain skin colour with one faint pink mark at the mouth line. The foreground and right boys’ faces are unchanged and clean at 6x."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Krishna and three distinct boys; no calves, no fused figures."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo, watermark or border at full size or in the enlarged crops."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Orange speckles on the right boy’s hand, shins and front foot and on the foreground boy’s hand, forearm and rear foot are gone at 3x to 5x. The upper-left boy’s staff arm, back patch and second arm now read R-B 128 to 130 against his back at 126; the hard seam at x 205 is gone. A very faint tone step at the top of the staff hand and a slightly lighter second arm near the foreground boy’s hand remain. The gold bangle on the foreground wrist was kept. Krishna, clothing, forest and ground are byte-identical to v007 (zero changed pixels outside the edit boxes). Not independently checked."
+        }
+      },
+      "findings": [
+        {
+          "id": "D052-S002-V008-TOES",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "The foreground boy’s front foot and the right boy’s rear foot still show about four toes, as in v003 and v007; the pixel clean-up did not touch toe shapes.",
+          "repair": "Owner to judge at print size, or correct to five toes in a later version."
+        },
+        {
+          "id": "D052-S002-V008-ARM-TONE",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "A very faint tone step remains at the top of the upper-left boy’s staff hand and his second arm reads slightly lighter than his back near the foreground boy’s hand.",
+          "repair": "Independent checker to confirm at 4x whether it needs further evening."
+        },
+        {
+          "id": "D052-S002-V008-LIP",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "The upper-left boy’s lower lip is plain skin colour after the orange block was removed, with one faint pink mark at the mouth line.",
+          "repair": "Owner to judge; accept or have the lip redrawn."
+        }
+      ],
+      "notes": "Plain pixel clean-up of v007 by firstmate decision; no image model used for v008 (52-2 already has 10 Codex ImageGen outputs, over the 4-per-tool limit, disclosed). Pixel work, script /home/gehariharan/firstmate-nara/data/nara-fix-f/pixel-clean-d052-s002.py. 8,818 pixels differ from v007, none outside the edit boxes. Interim record: independent checker pass pending; not final. Not art approval."
+    },
+    {
       "chapter": 71,
       "sloka": 2,
       "role": "matte",
