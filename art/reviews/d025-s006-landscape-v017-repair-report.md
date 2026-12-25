@@ -1,6 +1,6 @@
 # D025 S006 v017 pixel repair review
 
-**Rejected: the ghost claw is still there and a black stripe was added. v011 stays.**
+**Rejected: the ghost claw is still there and a black stripe was added. Firstmate's final choice for owner review is v016.**
 
 - Reviewer: Claude (no-mistakes review-fix session); no independent check made.
 - Candidate: `/home/gehariharan/firstmate-nara/data/nara-fixes/out/d025/s006/candidate-v017.png`, 1672x941.
@@ -21,12 +21,12 @@
 
 ## Findings and next steps
 
-- **D025-S006-v017-CLAW-FRAGMENT** (needs-fix): Carried over from D025-S006-v015-CLAW-FRAGMENT and not repaired: a cut-off, half-transparent grey claw with a sliver of finger behind it remains between the first and second fingers of the edited hand, about x 890-897, y 533-561. Next step: Keep v011; do not use v017. Firstmate asked for no more new rounds.
-- **D025-S006-v017-BLACK-STRIPE** (needs-fix): The 45 changed pixels, (891,541)-(894,556), added a hard black vertical stripe beside the claw fragment. Next step: Keep v011, which does not have this stripe.
-- **D025-S006-v017-COLLATERAL-CHANGES** (needs-fix): Carried over from D025-S006-v015-COLLATERAL-CHANGES: compared with v011, the upper gold necklace strands at Hiranyakashipu's neck, about x 957-1010, y 525-550, are gone, and an extra red mark appears near (908,565). Next step: Keep v011, which has the necklace strands and no extra mark.
-- **D025-S006-v017-ARM-COUNT** (needs-human-review): Inherited from D025-S006-v011-VISUAL-REVIEW: the picture uses the reviewer-requested eight-arm form, while the character contract and plan specify two arms outside stanza 4. Next step: Have the owner confirm or reject this departure on v011, the picture that stays, before any approval.
-- **D025-S006-v017-LIMITS** (uncertain): Inherited from D025-S006-v015-LIMITS for the parts not covered above: Hiranyakashipu's hidden hand cannot be counted, and his proportions were not individually recorded. Next step: Record the missing observations on v011, the picture that stays, before any clearance.
+- **D025-S006-v017-CLAW-FRAGMENT** (needs-fix): Carried over from D025-S006-v015-CLAW-FRAGMENT and not repaired: a cut-off, half-transparent grey claw with a sliver of finger behind it remains between the first and second fingers of the edited hand, about x 890-897, y 533-561. Next step: Do not use v017; Firstmate's final choice for owner review is v016.
+- **D025-S006-v017-BLACK-STRIPE** (needs-fix): The 45 changed pixels, (891,541)-(894,556), added a hard black vertical stripe beside the claw fragment. Next step: Do not use v017; Firstmate's final choice for owner review is v016.
+- **D025-S006-v017-COLLATERAL-CHANGES** (needs-fix): Carried over from D025-S006-v015-COLLATERAL-CHANGES: compared with v011, the upper gold necklace strands at Hiranyakashipu's neck, about x 957-1010, y 525-550, are gone, and an extra red mark appears near (908,565). Next step: Do not use v017; Firstmate's final choice for owner review is v016, where these changes remain open.
+- **D025-S006-v017-ARM-COUNT** (needs-human-review): Inherited from D025-S006-v011-VISUAL-REVIEW: the picture uses the reviewer-requested eight-arm form, while the character contract and plan specify two arms outside stanza 4. Next step: Have the owner confirm or reject this departure on v016, Firstmate's final choice for owner review, before any approval.
+- **D025-S006-v017-LIMITS** (uncertain): Inherited from D025-S006-v015-LIMITS for the parts not covered above: Hiranyakashipu's hidden hand cannot be counted, and his proportions were not individually recorded. Next step: Record the missing observations on v016, Firstmate's final choice for owner review, before any clearance.
 
 ## Outcome
 
-Rejected. v011 stays as the final picture for 25-6 by Firstmate's decision; the owner's review is still open. This is not art approval.
+Rejected; Firstmate's final choice for owner review is v016. The owner has not decided on replacement. This is not art approval.

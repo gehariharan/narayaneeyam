@@ -1,8 +1,8 @@
 # Narayaneeyam repair A hand and foot review
 
-INTERIM: 25-7 v010 and 25-8 v015 each passed one independent check and Firstmate accepted them; 25-6 v016 failed its check and v017 is rejected too, so v011 stays; owner review open; not final
+INTERIM: 25-7 v010 and 25-8 v015 each passed one independent check and Firstmate accepted them. Firstmate's final choice for 25-6 is v016, replacing v011 for owner review. One checker failed v016 for its faint sliver beside the first claw; Firstmate accepts the sliver as invisible at page size and prefers v016's four clean claws over v011's three claws and no thumb. v017 is rejected. Owner review remains open; this is not art approval.
 
-An independent checker, who painted none of these pictures, reported on 24 Dec 2026 (`data/nara-recheck-book/report.md` in `/home/gehariharan/firstmate-nara/`): 27-7 v007 PASS, 30-7 v019 PASS, 25-8 v013 FAIL. It gave no verdict on the other rejected tries. A second report, of 25 Dec 2026 (`/home/gehariharan/firstmate-nara/data/nara-recheck-book-2/report.md`), covers later versions: 25-7 v010 PASS, 25-8 v015 PASS, 25-6 v016 FAIL, 28-7 v020 PASS, 53-6 v042 FAIL, 52-2 v009 FAIL (gold wrist specks, a gold patch on a finger, flat skin, jagged outlines), and 52-2 v010 and v011 FAIL on the order to keep Krishna and the scenery, with clean figures. For 25-6 it also looked at v015, found a faint ghost beside the first claw, and recorded no candidate, so v011 stays. It gives no verdict on 25-6 v017, 25-7 v009 or 25-8 v014. Each passed picture has had one independent check; the order asks for two checkers. A pass is not an owner approval. Firstmate has accepted this change going in as interim.
+An independent checker, who painted none of these pictures, reported on 24 Dec 2026 (`data/nara-recheck-book/report.md` in `/home/gehariharan/firstmate-nara/`): 27-7 v007 PASS, 30-7 v019 PASS, 25-8 v013 FAIL. It gave no verdict on the other rejected tries. A second report, of 25 Dec 2026 (`/home/gehariharan/firstmate-nara/data/nara-recheck-book-2/report.md`), covers later versions: 25-7 v010 PASS, 25-8 v015 PASS, 25-6 v016 FAIL, 28-7 v020 PASS, 53-6 v042 FAIL, 52-2 v009 FAIL (gold wrist specks, a gold patch on a finger, flat skin, jagged outlines), and 52-2 v010 and v011 FAIL on the order to keep Krishna and the scenery, with clean figures. For 25-6 the checker also looked at v015, found a faint ghost beside the first claw, and recorded no candidate. Firstmate later chose v016 as the final review candidate and accepts its faint sliver at page size; the checker failure remains disclosed. The checker gave no verdict on 25-6 v017, 25-7 v009 or 25-8 v014. Each passed picture has had one independent check; the order asks for two checkers. A pass is not an owner approval. Firstmate has accepted this change going in as interim.
 
 ## Scope
 
@@ -76,7 +76,7 @@ ImageGen output paths are relative to `/home/gehariharan/.codex/generated_images
 
 | Picture | Tries by tool | Result |
 |---|---|---|
-| 25-6 | ImageGen 4: v012, v013, v014, v015. Plain pixel 2: v016, v017 | All rejected; v011 stays. v011's right claw hand shows only three clawed digits and no thumb. v014 is rejected for soft, doubled outlines, and v015 for a cut-off claw fragment, lost necklace strands and an extra red mark. v016 keeps all three of these faults: its copy removed only a speck by the wound. v017 keeps them too and adds a black stripe. All four image tries are used. |
+| 25-6 | ImageGen 4: v012, v013, v014, v015. Plain pixel 2: v016, v017 | Firstmate's final choice is v016, replacing v011 for owner review. One checker failed v016 for the faint sliver beside the first claw; Firstmate accepts it as invisible at page size and prefers its four clean claws to v011's three claws and no thumb. v016 also retains the wound-speck patch, lost necklace strands and extra red mark. v017 is rejected and adds a black stripe. All four image-model tries are used. |
 | 25-7 | ImageGen 4: v007, v008, v009, v010. Plain pixel: 1 reported, no output file kept | v010 is the interim repair candidate; it passed one independent check and Firstmate accepted it. v006 stays until the owner decides. v007, v008 and v009 are rejected. v007 misplaced hand pieces and v008 left soft doubled outlines at the thumb and wrist, and v009 repaired only the viewer-left hand. In v006 the two lowest claws are still crowded onto one digit, and a misplaced nub sits beside the bangles. All four image tries are used. |
 | 25-8 | ImageGen 3 (best figure, see below): v009, v010, v012. Plain pixel: the registration try, v011, v013, v014 and v015 | v015 is the interim repair candidate; it passed one independent check and Firstmate accepted it. v008 stays until the owner decides. All earlier tries, v009 to v014, are rejected for the reasons given below. No image-model try remains. In v008 the lotus fingers are not separate, and the scroll is a shapeless form merged with the hand. |
 | 25-9 | ImageGen 2: v007, v008 | v006 shows the original's three fingertips with the little finger hidden; v008 shows four fingertips plus thumb, but has doubled fingertips on the two left fingers and a brown smudge below the third. Keep v006; v008 is not clearly better overall. This is Firstmate's decision, and both allowed image tries are used. |
@@ -148,7 +148,7 @@ ImageGen output paths are relative to `/home/gehariharan/.codex/generated_images
 
 Faults inherited from the base pictures, still open for the owner because the edits did not touch them:
 
-- **25-6 v015, v016 and v017**, from `D025-S006-v011-VISUAL-REVIEW`: Narasimha has eight arms; his contract and the plan allow two outside stanza 4. This also applies to v011, which stays.
+- **25-6 v015, v016 and v017**, from `D025-S006-v011-VISUAL-REVIEW`: Narasimha has eight arms; his contract and the plan allow two outside stanza 4. This also applies to v011 and Firstmate's final choice v016; owner review of the plan and contract departure remains open.
 - **25-7 v009 and v010**, from the v004 record, because v006 was edited from v004 and has no record of its own: the dense crowd's anatomy needs a human look (`D025-S007-v004-VISUAL-REVIEW`), and the plan wants small, distant asuras and leaves Hiranyakashipu out of the cast (`D025-S007-v004-SCENE-CONTRACT`). The same eight-arm departure applies here too, though the v004 record did not raise it.
 - **25-8 v012, v013, v014 and v015**, from `D025-S008-v008-ARM-COUNT`: Narasimha has eight arms; his contract and the plan allow two.
 - **25-9 v008**, from `D025-S009-v006-ARM-COUNT`: the same eight-arm departure.
@@ -160,11 +160,11 @@ The `artifacts/` paths are the project's canonical candidate paths and are ignor
 
 ## Interim standing
 
-INTERIM: 25-7 v010 and 25-8 v015 each passed one independent check and Firstmate accepted them; 25-6 v016 failed its check and v017 is rejected too, so v011 stays; owner review open; not final
+INTERIM: 25-7 v010 and 25-8 v015 each passed one independent check and Firstmate accepted them. Firstmate's final choice for 25-6 is v016, replacing v011 for owner review. One checker failed v016 for its faint sliver beside the first claw; Firstmate accepts the sliver as invisible at page size and prefers v016's four clean claws over v011's three claws and no thumb. v017 is rejected. Owner review remains open; this is not art approval.
 
 | Picture | Interim final name | Standing |
 |---|---|---|
-| 25-6 | v011 | Not repaired; v012 to v017 rejected, no image tries left |
+| 25-6 | v016 | Firstmate's final choice for owner review; one checker failed the faint claw sliver, which Firstmate accepts at page size because v016 has four clean claws versus v011's three claws and no thumb. v017 is rejected. The wound-speck patch and collateral changes remain for owner review; no book or site replacement before owner decision. |
 | 25-7 | v010 | One independent check passed and Firstmate accepted it; owner review open; four-digit claw hands, claw smear and far-foot toes open for the owner |
 | 25-8 | v015 | One independent check passed and Firstmate accepted it; owner review open; changes outside the ordered repair open for the owner |
 | 25-9 | v006 | Kept as in the original; no tries left |
@@ -175,7 +175,7 @@ INTERIM: 25-7 v010 and 25-8 v015 each passed one independent check and Firstmate
 | 28-7 | v020 | Independent check passed; Firstmate's final choice; owner review open |
 
 - 25-8: Firstmate accepted v015 after one independent check. The cloth-corner outline, wall stones, missing stone piece, grey smudge, notch and repaired-wrist bangles are open for the owner; v008 stays until the owner decides.
-- 25-6: Firstmate allowed one pixel-only cleanup from v015, and v011 if it did not come clean. v016 did not remove the ghost claw and failed its independent check. A second pixel copy, v017, did not remove it either and added a black stripe. So v011 stays with its known fault.
+- 25-6: Firstmate's 2026-12-25 decision makes v016 the final choice for owner review, replacing v011. The checker failed v016 for the faint sliver beside the first claw; Firstmate accepts it as invisible at page size because v016 shows four clean claws while v011 has three claws and no thumb. v017 is rejected because the sliver remains and a black stripe was added. The wound-speck patch, lost necklace strands, extra red mark, eight-arm departure and limits remain disclosed for the owner's before-and-after review. Nothing is replaced before the owner decides.
 - 25-7: Firstmate accepted v010 after one independent check. The four-digit claw hands, the smear and the far foot are open for the owner; v006 stays until the owner decides. No image try remains.
 - No further try is wanted for 27-7 or 30-7.
 
