@@ -1,6 +1,6 @@
 # D052 S002 whole-image edit review
 
-**v011 is Firstmate's final choice, recorded as a recomposed picture. v010 is rejected. The owner's review is still open.**
+**v011 is Firstmate's final choice, recorded as a recomposed picture. v010 is rejected. v011 replaces nothing until the owner decides. The owner's review is still open.**
 
 - Reviewer: Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); one independent check recorded (data/nara-recheck-book-2/report.md, section C).
 - Base: candidate v009, SHA-256 `5c797622d54debbdb14f870a36a040420e5a575a54f52f08b7e7dd1ba24d4d3b`.
@@ -27,11 +27,11 @@ The first version of this report said that a gold band was painted on the foregr
 
 Findings and next steps:
 
-- **D052-S002-v010-WRIST-BANGLE** (needs-fix): The gold on the foreground boy's wrist comes from v009 (D052-S002-V009-BANGLE-FLECKS). v010 kept it and reshaped it into a thin, broken band; it did not add it. The order asked for a plain wrist. Next step: v010 is rejected and v011, the second and last permitted try, is used instead. No try remains.
-- **D052-S002-v010-WHOLE-PICTURE-REDRAW** (needs-fix): The edit redrew the whole picture, including Krishna and the scenery, although the order was to keep both the same. The independent checker failed it on that order, compared with v003, and found the figures themselves clean. Next step: Rejected; use v011. No try remains.
-- **D052-S002-v010-TOES** (needs-human-review): Carried over from D052-S002-V009-TOES: the foreground boy's front foot and the right boy's rear foot still show about four toes. The independent checker counted five on each foot. Next step: Owner to judge at print size. Judge this on v011, the version in use.
-- **D052-S002-v010-KRISHNA-TOES** (uncertain): Carried over from D052-S002-V009-KRISHNA-TOES: Krishna's smaller foot shows three clear toes and a possible fourth. The independent checker counted five. Next step: Owner to judge at print size. Judge this on v011, the version in use.
-- **D052-S002-v010-HAND-DIGITS** (uncertain): Carried over from D052-S002-V009-HAND-DIGITS: the rice grip hides its thumb, and the staff grip, the brow hand and the right boy's outstretched hand have overlapped or small digits whose exact counts are not clear. Next step: Owner to judge the overlapping digits at print size. Judge this on v011, the version in use.
+- **D052-S002-v010-WRIST-BANGLE** (needs-fix): The gold on the foreground boy's wrist comes from v009 (D052-S002-V009-BANGLE-FLECKS). v010 kept it and reshaped it into a thin, broken band; it did not add it. The order asked for a plain wrist. Next step: v010 is rejected and v011, the second and last permitted try, is Firstmate's final choice. No try remains.
+- **D052-S002-v010-WHOLE-PICTURE-REDRAW** (needs-fix): The edit redrew the whole picture, including Krishna and the scenery, although the order was to keep both the same. The independent checker failed it on that order, compared with v003, and found the figures themselves clean. Next step: Rejected; v011 is Firstmate's final choice. No try remains.
+- **D052-S002-v010-TOES** (needs-human-review): Carried over from D052-S002-V009-TOES: the foreground boy's front foot and the right boy's rear foot still show about four toes. The independent checker counted five on each foot. Next step: Owner to judge at print size. Judge this on v011, Firstmate's final choice.
+- **D052-S002-v010-KRISHNA-TOES** (uncertain): Carried over from D052-S002-V009-KRISHNA-TOES: Krishna's smaller foot shows three clear toes and a possible fourth. The independent checker counted five. Next step: Owner to judge at print size. Judge this on v011, Firstmate's final choice.
+- **D052-S002-v010-HAND-DIGITS** (uncertain): Carried over from D052-S002-V009-HAND-DIGITS: the rice grip hides its thumb, and the staff grip, the brow hand and the right boy's outstretched hand have overlapped or small digits whose exact counts are not clear. Next step: Owner to judge the overlapping digits at print size. Judge this on v011, Firstmate's final choice.
 - **D052-S002-v010-PEACH-SLIVER** (uncertain): Carried over from D052-S002-V009-PEACH-SLIVER: a small peach sliver remains below the rear-left boy's cloth, about x 185-200, y 486-501. Next step: None while v010 stays rejected; the sliver is not in v011.
 
 v010 is rejected in favour of v011.
@@ -56,4 +56,4 @@ Findings and next steps:
 - **D052-S002-v011-KRISHNA-TOES** (uncertain): Carried over from D052-S002-V009-KRISHNA-TOES: Krishna's smaller foot shows three clear toes and a possible fourth. The independent checker counted five. Next step: Owner to judge at print size.
 - **D052-S002-v011-HAND-DIGITS** (uncertain): Carried over from D052-S002-V009-HAND-DIGITS: the rice grip hides its thumb, and the staff grip, the brow hand and the right boy's outstretched hand have overlapped or small digits whose exact counts are not clear. Next step: Owner to judge the overlapping digits at print size.
 
-v011 is Firstmate's final choice. Both permitted tries are used. This is not art approval.
+v011 is Firstmate's final choice. v011 replaces nothing until the owner decides. Both permitted tries are used. This is not art approval.
