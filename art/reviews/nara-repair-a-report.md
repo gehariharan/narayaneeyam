@@ -1,6 +1,6 @@
 # Narayaneeyam repair A hand and foot review
 
-INTERIM: one independent check done for 27-7 v007 and 30-7 v019, still pending for 25-7 v010 and 25-8 v015; owner decision pending; not final
+INTERIM: Firstmate accepted 25-7 v010 and 25-8 v015 after independent checks; 25-6 v016 has a producer check and awaits independent review; owner review pending; not final
 
 An independent checker, who painted none of these pictures, reported on 24 Dec 2026 (`data/nara-recheck-book/report.md` in `/home/gehariharan/firstmate-nara/`): 27-7 v007 PASS, 30-7 v019 PASS, 25-8 v013 FAIL. It gave no verdict on the other rejected tries. 25-6 v015, 25-7 v009 and v010, and 25-8 v014 and v015 were made after that report and have had no independent check. This is one checker's report; the order asks for two checkers, and no second report is recorded here. A pass is not an owner approval. Firstmate has accepted this change going in as interim.
 
@@ -143,20 +143,32 @@ The `artifacts/` paths are the project's canonical candidate paths and are ignor
 
 ## Interim standing
 
-INTERIM: one independent check done for 27-7 v007 and 30-7 v019, still pending for 25-7 v010 and 25-8 v015; owner decision pending; not final
+INTERIM: Firstmate accepted 25-7 v010 and 25-8 v015 after independent checks; 25-6 v016 has a producer check and awaits independent review; owner review pending; not final
 
 | Picture | Interim final name | Standing |
 |---|---|---|
-| 25-6 | v011 | Not repaired; v012 to v015 rejected, no image tries left |
-| 25-7 | v010 | Interim repair candidate; two independent checks pending, and v006 stays until they pass and the owner decides; four-digit claw hands, claw smear and far-foot toes open; v007 to v009 rejected, no image tries left |
-| 25-8 | v015 | Interim repair candidate (plain pixel work); independent check pending, and v008 stays the accepted picture until it passes; changes outside the ordered repair open for the checker and the owner; v009 to v014 rejected, no image tries left |
+| 25-6 | v016 | Pixel cleanup candidate; independent check and owner review pending; v012 to v015 rejected, and no image-model try was used for v016 |
+| 25-7 | v010 | Firstmate accepted after independent checks; owner review pending; four-digit claw hands remain documented |
+| 25-8 | v015 | Firstmate accepted after independent check; owner review pending; reported collateral changes remain documented |
 | 25-9 | v006 | Kept as in the original; no tries left |
 | 27-7 | v007 | Repair candidate; independent check passed |
 | 30-7 | v019 | Repair candidate; independent check passed, ground patch open for the owner |
 
-- 25-8: the plain pixel repair ordered by Firstmate on 24 Dec 2026, 23:35Z (`data/nara-fixes/review-14-cleanups.md`, item 1) is done as v015. It copies only the lotus hand with its lotus and the scroll hand with its scroll from v009 onto v008, without the pot hand and with no image model. What remains is the independent check, which should count Brahma's arms and hands (there must be four) and look at these places: the notch near (1446,399), the grey smudge near (1444,401), the cloth corner at x 1351-1362, y 422-428, the wall stones at x 1345-1363, y 409-424, the missing stone piece near (1441,385) and the gold bangles on both repaired wrists. A v016 that restores the cloth-corner outline and removes the smudge, using v008's pixels and no image model, is possible but has not been made. That is Firstmate's decision.
-- 25-6: no image try remains, so v011 stays with its known fault. Another image-model try needs a new decision by Firstmate or the owner.
-- 25-7: what remains for v010 is two independent checks, which should look at the digit counts, the smear and the far foot listed above, and then the owner's decision. No image try remains.
+- 25-8: Firstmate accepted v015 after the independent check. The cloth-corner outline, wall stones, missing stone piece and repaired-wrist bangles remain documented for owner review; v008 remains the accepted picture until the owner chooses otherwise.
+- 25-6: Firstmate authorized one pixel-only cleanup from v015. v016 removes the detached mark beside the first claw in a 6x8-pixel box, with all pixels outside that box identical to v015. It uses no image-model try and awaits an independent check.
+- 25-7: Firstmate accepted v010 after independent checks. The four-digit claw hands remain documented for owner review, and no image try remains.
 - No further try is wanted for 27-7 or 30-7.
 
 All tries remain beside their bases under their own version numbers. These are local candidates only. No art approval manifest, master, review-site selection, source content, published preview or book image was replaced.
+
+## Later review round
+
+Firstmate authorized one pixel-only clean-up for 25-6 and two whole-image ImageGen edits for 52-2.
+
+25-6 v016 is a producer-checked candidate from v015; its exact pixel area, counts and outstanding eight-arm contract question are in `d025-s006-landscape-v016-repair-report.md`.
+
+52-2 v010 and v011 are both rejected after two authorized Codex native ImageGen whole-image edits from v009.
+
+Both 52-2 outputs remove the finger specks and improve the boys' texture, but both add a gold wrist band to the foreground boy, so 52-2 remains open.
+
+The exact per-version counts and observations are in `d052-s002-landscape-v010-v011-repair-report.md`.

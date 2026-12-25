@@ -146700,7 +146700,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
+          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
         }
       ],
       "checks": {
@@ -146837,7 +146837,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
+          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
         }
       ],
       "checks": {
@@ -146946,7 +146946,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
+          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
         }
       ],
       "checks": {
@@ -147067,7 +147067,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
+          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
         }
       ],
       "checks": {
@@ -147172,7 +147172,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
+          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
         }
       ],
       "checks": {
@@ -147317,7 +147317,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
+          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
         }
       ],
       "checks": {
@@ -147430,7 +147430,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
+          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
         }
       ],
       "checks": {
@@ -147567,7 +147567,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "0375e5ba6cbab32638311e32d1bf1aced20c34840ed5d8c97c792249a4596ca7"
+          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
         }
       ],
       "checks": {
@@ -151161,6 +151161,324 @@
       ],
       "tool": "Plain pixel edit (no image model); far-right jackal replaced by a mirrored, turned copy of the top-right jackal over synthesized sky from the same picture. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher.",
       "retention": "Firstmate keeps v008 as the accepted version of D053 S006 until the independent check passes a candidate. v042 is an interim candidate awaiting that check."
+    },
+    {
+      "chapter": 25,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d025/s006/landscape/candidate-v016.png",
+      "version": "v016",
+      "sha256": "7dd80258088c6e7739a62b6b1b15c07ed8fe312d5dfba4b637a766794fe614aa",
+      "reviewer": "Codex (nara-repair-a, pixel repair); independent review pending",
+      "inspected_at": "2026-12-25T01:45:07Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "Producer check of the whole picture and 5x/8x claw crop. The picture retains the eight-arm Narasimha form; owner confirmation is still required because the character contract and plan allow two arms outside stanza 4.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d025.json",
+          "sha256": "3990440c027bec4bc261fe7dd504c7b4340bb1acded670dd62fe7c47a18f6651"
+        },
+        {
+          "path": "art/bible/characters/narasimha/character-v001.json",
+          "sha256": "2cbaa391e2ef1bd352d940c0be7ef6301202cf01f719b9aea19ef5088e59d99a"
+        },
+        {
+          "path": "art/bible/characters/hiranyakashipu/character-v001.json",
+          "sha256": "2a0083141bef47681d7136e085f6d57dfa552d91b8c1a2d23d7f7637d4e6d7c1"
+        },
+        {
+          "path": "art/bible/characters/prahlada-child/character-v001.json",
+          "sha256": "014eee46cf162cdcd320c48a4f51a512025bce4a4277e745dca36fb5a69a9031"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/shiva/character.json",
+          "sha256": "cf55e863899b7c948208f234295ad20ed723393ee879d4b16f8cd9251010228f"
+        },
+        {
+          "path": "art/bible/characters/indra/character.json",
+          "sha256": "1830d705fd78f05ded85faab1fb11787e426ffcc0f7c3f4326005c3ccee20195"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/d025-asura-host/character-v001.json",
+          "sha256": "34d79d6aeabcd05e87c3e94c0dcfed660e158425de4401053e7a847e49fd15bf"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d025-s006-landscape-v016-repair-report.md",
+          "sha256": "318a1bcc98ed78ec227d26d550043e2c9fd039302964bd64b21af85805cc7fc8"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Narasimha has 8 attached arms and 8 hands; the two lower claw hands each show 4 distinct claw tips. Both visible feet show 5 toes. Hiranyakashipu has 2 arms; one visible open hand shows a thumb and 4 fingers, while the other is obscured. One foot shows 5 toes and the other is obscured by drapery."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The 6 upper arms and both edited lower arms remain attached. The edited hand meets the wrist and bracelet; no seam or color patch appears at the pixel-copy boundary."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Narasimha and Hiranyakashipu remain distinct and their faces are unchanged by the local pixel cleanup."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "The detached mark beside the first claw is removed. The edited claw hand has no detached or doubled claw outline."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, signature, logo or watermark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The cleanup changes only 48 pixels in (894,574)-(900,582); every pixel outside that rectangle is identical to v015. The clone blends into the adjacent skin at 5x and 8x. The inherited eight-arm departure remains unresolved."
+        }
+      },
+      "findings": [
+        {
+          "id": "D025-S006-V016-ARM-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Narasimha has eight visibly attached arms, while the character contract and plan allow two outside stanza 4.",
+          "repair": "Owner to confirm or reject the eight-arm departure before any art approval."
+        }
+      ],
+      "notes": "One local pixel-copy cleanup round from v015; no image model used and no image-model try consumed. The edit copies clean neighboring belly-skin pixels over the detached mark at (894,574)-(900,582). Exactly 48 pixels changed, all inside that rectangle; the rest is byte-identical to v015. Producer check only; independent review pending; not art approval."
+    },
+    {
+      "chapter": 52,
+      "sloka": 2,
+      "role": "matte",
+      "file": "artifacts/d052/s002/landscape/candidate-v010.png",
+      "version": "v010",
+      "sha256": "6b70ddfe4196453d06cf7d50ad3d6b19b4526e2a6ad668b06fca55c44c9e4058",
+      "reviewer": "Codex (nara-repair-a, producer check); independent review pending",
+      "inspected_at": "2026-12-25T01:45:07Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and the 3 boys are ordinary two-armed figures; counts are recorded from 4x crops and compared with v009.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d052.json",
+          "sha256": "0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/vraja-boys/character.json",
+          "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/vraja-cattle/character.json",
+          "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d052-s002-landscape-v010-v011-repair-report.md",
+          "sha256": "0b9f8edd791af11deace5c6c325b3c9f53f20076640727a4c9273c3f2d09a5a2"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "At 4x, the scene has Krishna and 3 boys, 8 arms total and 7 visible hands; the rear-left boy’s second hand is hidden behind the foreground boy. Krishna has 2 arms/hands: the open hand shows 4 fingers plus thumb, and the rice grip has 4 visible fingers with its thumb obscured. The rear-left boy has 2 arms; his staff hand shows 4 fingers. The foreground boy has 2 arms/hands; the brow hand shows 4 fingers plus thumb and 4 fingers are clear on the lowered hand, with its thumb indistinct. The right boy has 2 arms/hands; the outstretched hand shows 4 fingers plus thumb and the lowered hand has 4 clear fingers with its thumb partly hidden. Krishna’s larger foot shows 5 toes and the smaller foot shows 3 clear toes plus a possible fourth. The foreground boy’s front foot and both right-boy feet show about 4 toe forms. A partly occluded foot at the left edge shows 2 clear toe tips; other small foot contours are partly hidden, so exact full counts for the boys’ feet remain uncertain."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "All visible arms and legs attach to their figures. No extra arm, hand or foot is introduced; the obscured staff-side hand remains hidden behind the foreground boy."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Krishna and all three boys retain distinct faces and curly hair; no doubled face is visible."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Krishna and three separate boys remain; there are no calves or fused figures."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo or watermark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The right boy’s striped gold finger patch is removed and the boys’ skin has more texture, but the full-frame edit changes details throughout Krishna and the scenery."
+        }
+      },
+      "findings": [
+        {
+          "id": "D052-S002-V010-WRIST-BANGLE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A bright gold band was painted around the foreground boy’s wrist, despite the instruction to leave the wrist plain and jewelry-free.",
+          "repair": "One authorized whole-image edit try remains; if it also fails, keep the established base and list D052 S002 as open."
+        }
+      ],
+      "notes": "Codex native ImageGen whole-image edit from candidate-v009, authorized try 1/2 in the separate clean-painting round. Exact ImageGen output: /home/gehariharan/.codex/generated_images/01a2aa90-a2ed-7670-9833-9bf2a0621b83/exec-085f9017-7975-4c89-a6c7-bf9cf14b899d.png. No paid key or external image API used. The 1672x941 output changes pixel values across the full image; the scene and framing remain recognizable, but Krishna and scenery details are not pixel-identical. Rejected; producer check only; not art approval."
+    },
+    {
+      "chapter": 52,
+      "sloka": 2,
+      "role": "matte",
+      "file": "artifacts/d052/s002/landscape/candidate-v011.png",
+      "version": "v011",
+      "sha256": "048b9641b9b352edb28ad05fc9ddd7eb23fac8d048ba0b64966e011db979e77e",
+      "reviewer": "Codex (nara-repair-a, producer check); independent review pending",
+      "inspected_at": "2026-12-25T01:45:07Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Krishna and the 3 boys are ordinary two-armed figures; counts are recorded from 4x crops and compared with v009.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d052.json",
+          "sha256": "0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/vraja-boys/character.json",
+          "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/vraja-cattle/character.json",
+          "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d052-s002-landscape-v010-v011-repair-report.md",
+          "sha256": "0b9f8edd791af11deace5c6c325b3c9f53f20076640727a4c9273c3f2d09a5a2"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "At 4x, the scene has Krishna and 3 boys, 8 arms total and 7 visible hands; the rear-left boy’s second hand is hidden behind the foreground boy. Krishna has 2 arms/hands: the open hand shows 4 fingers plus thumb, and the rice grip has 4 visible fingers with its thumb obscured. The rear-left boy has 2 arms; his staff hand shows 4 fingers. The foreground boy has 2 arms/hands; the brow hand shows 4 fingers plus thumb and 4 fingers are clear on the lowered hand, with its thumb indistinct. The right boy has 2 arms/hands; the outstretched hand shows 4 fingers plus thumb and the lowered hand has 4 clear fingers with its thumb partly hidden. Krishna’s larger foot shows 5 toes and the smaller foot shows 3 clear toes plus a possible fourth. The foreground boy’s front foot and both right-boy feet show about 4 toe forms. A partly occluded foot at the left edge shows 2 clear toe tips; other small foot contours are partly hidden, so exact full counts for the boys’ feet remain uncertain."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "All visible arms and legs attach to their figures. No extra arm, hand or foot is introduced; the obscured staff-side hand remains hidden behind the foreground boy."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Krishna and all three boys retain distinct faces and curly hair; no doubled face is visible."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "One Krishna and three separate boys remain; there are no calves or fused figures."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo or watermark is visible."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The right boy’s finger patch is absent and the boys’ skin texture and outlines look more consistent, but the whole-frame edit again changes details throughout Krishna and the scenery."
+        }
+      },
+      "findings": [
+        {
+          "id": "D052-S002-V011-WRIST-BANGLE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A gold band remains around the foreground boy’s wrist, so the no-bangles requirement is still unmet.",
+          "repair": "Both authorized whole-image edit tries are used. Keep the established base and list D052 S002 as open."
+        }
+      ],
+      "notes": "Codex native ImageGen whole-image edit from candidate-v009, authorized try 2/2 in the separate clean-painting round. Exact ImageGen output: /home/gehariharan/.codex/generated_images/01a2aa90-a2ed-7670-9833-9bf2a0621b83/exec-f0b6f6e1-6550-40d7-9254-44844e553ef6.png. No paid key or external image API used. The 1672x941 output changes pixel values across the full image; the scene and framing remain recognizable, but Krishna and scenery details are not pixel-identical. Rejected; producer check only; not art approval."
     }
   ]
 }
