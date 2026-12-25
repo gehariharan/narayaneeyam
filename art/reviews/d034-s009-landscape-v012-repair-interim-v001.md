@@ -1,6 +1,6 @@
 # D034 S009 v012 leg skin clean-up inspection (INTERIM)
 
-- Status: INTERIM, needs-fix. Not cleared; v011 is the fallback. Not an independent check.
+- Status: INTERIM, needs-fix. Not cleared; v011 is the fallback, although it failed the independent check. This is not an independent check.
 - Reviewer: Claude Code, Firstmate repair task (producer).
 - Exact source: `artifacts/d034/s009/landscape/candidate-v012.png` (canonical path; the file is in the external repair task folder, not in the repository)
 - SHA-256: `1dbf6fd46e0d664a26eb45726610dec661b9bd6ccb516fe29798946ce1c8f8df`
@@ -28,4 +28,4 @@
 - A new dark bar was drawn across the standing leg just above the anklet (for example (275,520): (133,101,57) became (55,32,12)).
 - The redrawn outlines are visibly jagged and thicker than v011's, 3 px at the heaviest under the rear calf.
 - The leg skin is now smooth; the rear calf measures about (123,106,72) and the standing calf about (130,113,79), against the target (127,110,76). Both legs are still grey, not the blue firstmate first asked for; whether grey is acceptable is firstmate's call.
-- Review-16 item 4 says "If not clean, use v011, which is still better than v004." v012 is not clean, so v011 is the fallback; the book base stays v004 until v011 has an independent check.
+- Review-16 item 4 says "If not clean, use v011, which is still better than v004." v012 is not clean, so v011 is the fallback. v011 failed the independent check (second re-check, `data/nara-recheck-book-2/report.md`), but firstmate still names it as the fallback over v004. The book base stays v004; nothing is replaced in the book until the owner has seen before and after.
