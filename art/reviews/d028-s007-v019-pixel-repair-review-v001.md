@@ -11,7 +11,7 @@
 
 Hand A shows a thumb and four fingers with a clean outline. Hand B has a single outline without v018's ghost tip or smudge, but firstmate's enlarged recount shows a thumb plus five fingers, six digits in all, exactly as in v007. The original v002 has a thumb and four fingers on that hand. v019 is rejected for this reason.
 
-The earlier independent check wrongly called v007's hand B clean. The six-digit count in `d028-contract-followup-review-v001.md` is correct. The planned next step is v020 = v018 with hand B copied from original v002 through a soft mask, a later pixel job that is not part of this change.
+The earlier independent check wrongly called v007's hand B clean. The six-digit count in `d028-contract-followup-review-v001.md` is correct. The later candidate is v020; see `d028-s007-v020-pixel-repair-review-v001.md`.
 
 Vishnu has one head and four attached arms: two raised (chakra and conch) and two lower hands; Lakshmi has one head and two arms. Vishnu's two feet and Lakshmi's two feet are visible; toe counts are uncertain at this scale. No tusks or serpents. No lettering, signature, logo, watermark or border.
 
