@@ -11,7 +11,7 @@
 
 ## Findings
 
-- The pointed elbow contour and doubled shoulder stub reported in v004 are no longer visible in the 8x close view. Vayu's joined hands remain and the shoulder/arm contour reads as one connected outline.
+- The pointed elbow contour and doubled shoulder stub reported in v004 are no longer visible in the 8x close view. Vayu's joined hands remain, but the shoulder contour is not clean. The later v006 inspection (`d037-s001-v006-pixel-repair-review-v001.md`) found a torn back outline on Vayu's shoulder from the neck join near (450,304) to (440,326), a dark smudge near (444,310) with a faded outline beneath it, a faint grey shadow left of the outline at y 383-393, and a dark speck on the wall near (436,406) in v005. These are needs-fix in v005.
 - The lower pale-scarf fold still fades into the background without a complete drawn edge near the repair area. This remains open.
 - The petal line beside Brahma's foot still terminates at the inherited cut vertical edge near `(1384,690)`. This remains open from v003.
 - Brahma's visible foot has five separated toes at 8x. Other small fingers and toes were not individually counted, so their count remains uncertain.
@@ -20,4 +20,4 @@
 
 ## Version to keep
 
-v003 remains the version kept for now. v005 is local repair try 2 of 4 after v004: the elbow ghost and doubled shoulder line are no longer visible, while the scarf-fold fade and petal edge remain unresolved. The candidate should remain needs-fix until those picture issues are inspected or repaired.
+v003 remains the version kept for now. v005 is local repair try 2 of 4 after v004: the elbow ghost and doubled shoulder line are no longer visible, while the torn shoulder outline and wall marks above, the scarf-fold fade and the petal edge remain unresolved. `d037-s001-v005-model-count-followup-v001.md` corrects the try count. The candidate should remain needs-fix until those picture issues are inspected or repaired.

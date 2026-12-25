@@ -13,4 +13,4 @@ At 7x and 14x the back outline of the shoulder now runs unbroken from the hair a
 
 Six people: Brahma with four arms, four hands and four heads (three visible); Bhudevi and four devas, each with two arms and one head. Small digits and toes of the far figures were not individually counted; Brahma's foot shows five toes. No lettering, signature or border. The earlier petal-edge finding near (1384,690) was not touched in this version.
 
-Recorded image-model outputs for this picture: v002, v003 and v004. v005 and v006 are pixel edits and do not count. Candidate v006 remains unapproved.
+Recorded image-model outputs for this picture: v002, v003 and v004. v005 and v006 are pixel edits and do not count. Candidate v006 is needs-fix and unapproved; see `d037-s001-v006-followup-v001.md` for the two findings still open. Firstmate keeps v003 as the accepted version of D037 S001 until the independent check passes a candidate. v006 is an interim candidate awaiting that check.

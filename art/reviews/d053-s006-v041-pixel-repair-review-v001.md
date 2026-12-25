@@ -25,6 +25,16 @@ The open leg counts and the missing tail carry forward D053-S006-v008-JACKAL-ANA
 
 The edges this repair replaced were defects in v040: the top-left jackal's smeared belly and tail edge, about x 385-470, y 232-248; the smeared bush top, about x 340-510, y 375-392; a blunt palm leaf stub near (275,310); and a flat sky patch.
 
-The owner's note asked for more jackals in pain and fear; five is the working number in art/plans/d053-v002.json. d053.json still says exactly two jackals; d053-v002.json (more jackals, five in the kept picture) is not yet read by the tools; how it takes effect is pending firstmate.
+The owner's note asked for more jackals in pain and fear; five is the team's working number. art/plans/d053.json, the plan the tools read, still requires exactly two jackals. The proposed sloka 6 text in art/plans/d053-v002.json asks for more jackals, frightened and in pain: five jackals (the candidate pictures from v040 on show five; the accepted v008 still shows six until a candidate passes the independent check). Moving that text into d053.json is on hold; see below.
 
-Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in `d053-contract-followup-review-v001.md`, and v020-v023 used it. Earlier versions without generation entries mean the true total may be higher. v039-v041 are pixel edits and do not count. Candidate v041 is needs-fix and unapproved.
+Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in `d053-contract-followup-review-v001.md`, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher. v039-v041 are pixel edits and do not count. Candidate v041 is needs-fix and unapproved. Firstmate keeps v008 as the accepted version of D053 S006 until the independent check passes a candidate. v041 is an interim candidate awaiting that check.
+
+## Plan move on hold
+
+Firstmate decided to move the new sloka 6 text into `art/plans/d053.json` and delete `art/plans/d053-v002.json`. That is not done yet, for this reason:
+
+- The review site still selects v005 for sloka 6 (`art/batches/d053-comparison-v015.json`), not v008. v005 shows exactly two jackals, and its pass record is bound to the present plan text.
+- Under the new text v005 cannot pass, so re-binding its pass record would be a false clearance. Marking it needs-fix makes `npm run art:review:validate` and the site build refuse the selection, because v005 has no recorded publication exception.
+- A real review of the picture against the new text needs the image files, which are not in the repository.
+
+Firstmate or the owner needs to choose: record an accepted exception for v005, or make the plan move together with the selection of a passing new picture. The plan text, the re-binding of the other slokas and the deletion of `d053-v002.json` should then go in as one change.
