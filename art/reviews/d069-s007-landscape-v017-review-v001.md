@@ -14,11 +14,15 @@
 
 ## Counts
 
-Unchanged from v016, and counted by the second re-check for v016 (`data/nara-recheck-book-2/report.md`, section B2): Krishna 1 arm visible, raised hand pinching the betel leaf, thumb and four fingers; the other arm hidden. Kissing gopi 2 arms. Three dancing gopis: upper-left raised hand thumb and four fingers, upper-right raised hand thumb and four fingers, front-right gopi's two hands thumb and four fingers each. No feet are in the picture. The three repaired hands were not edited in this round.
+No hand was edited in v017 and no new count was made; the two earlier v016 counts disagree, are stated here side by side, and neither is treated as cleared. Second re-check for v016 (`data/nara-recheck-book-2/report.md`, section B2, external task folder): Krishna 1 arm visible, raised hand pinching the betel leaf, thumb and four fingers; the other arm hidden. Kissing gopi 2 arms, one hand on Krishna's shoulder with fingers partly hidden, the other not visible. Three dancing gopis: upper-left raised hand thumb and four fingers, upper-right raised hand thumb and four fingers, front-right gopi's two hands thumb and four fingers each. No feet are in the picture. Committed v016 review (`art/reviews/d069-s007-landscape-v016-review-v001.md`): 7 hands visible and 3 clipped or hidden; the shoulder hand shows a thumb and four fingers; the yellow-dressed Gopika's two hands show no visible thumb; other digits are partly hidden and not count-verified. The front-right gopi appears to be the yellow-dressed Gopika, so her thumbs stay open and uncertain.
 
 ## Marks that remain
 
-Small marks that remain: (a) the stroke at x 840-848 is about 1 px thicker than the outline on either side; (b) a dark arc left over from the original wrist outline in the blue background left of the bangle (also in original-v002) is untouched; (c) the flattened wrist edge is slightly smoother than the grain beside it.
+Small marks that remain: (a) the stroke at x 840-848 is about 1 px thicker than the outline on either side; (b) a dark arc left over from the original wrist outline in the blue background left of the bangle (also in original-v002) is untouched; (c) the flattened wrist edge is slightly smoother than the grain beside it. The v016 findings `d069-s007-v016-bangle-outline-break` and `d069-s007-v016-right-wrist-remnant` are the two places edited in this round; the producer's repair of them is not independently checked.
+
+Unresolved findings carried forward from the base review, each with its original severity:
+
+- `d069-s007-v017-digits-uncertain` (low, uncertain): Carried forward from v016; outside the areas edited in v017. The shoulder hand shows a thumb and four fingers. The left and purple-dressed Gopikas' raised hands are unchanged from v014. Other digits are partly hidden by gesture or overlap and are not count-verified; the yellow-dressed Gopika's two hands show no visible thumb. The second re-check for v016 instead counts a thumb and four fingers on each of the front-right gopi's two hands; she appears to be the same yellow-dressed Gopika. The two counts disagree and the disagreement is not settled.
 
 ## Final
 
