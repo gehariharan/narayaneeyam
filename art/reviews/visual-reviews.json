@@ -146700,7 +146700,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
+          "sha256": "5faaa5cd4991dd4e1b7a5ac86d7b1eea49f7b78c9942dbb2733c8117113e07ee"
         }
       ],
       "checks": {
@@ -146837,7 +146837,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
+          "sha256": "5faaa5cd4991dd4e1b7a5ac86d7b1eea49f7b78c9942dbb2733c8117113e07ee"
         }
       ],
       "checks": {
@@ -146946,7 +146946,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
+          "sha256": "5faaa5cd4991dd4e1b7a5ac86d7b1eea49f7b78c9942dbb2733c8117113e07ee"
         }
       ],
       "checks": {
@@ -147067,7 +147067,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
+          "sha256": "5faaa5cd4991dd4e1b7a5ac86d7b1eea49f7b78c9942dbb2733c8117113e07ee"
         }
       ],
       "checks": {
@@ -147172,7 +147172,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
+          "sha256": "5faaa5cd4991dd4e1b7a5ac86d7b1eea49f7b78c9942dbb2733c8117113e07ee"
         }
       ],
       "checks": {
@@ -147317,7 +147317,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
+          "sha256": "5faaa5cd4991dd4e1b7a5ac86d7b1eea49f7b78c9942dbb2733c8117113e07ee"
         }
       ],
       "checks": {
@@ -147430,7 +147430,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
+          "sha256": "5faaa5cd4991dd4e1b7a5ac86d7b1eea49f7b78c9942dbb2733c8117113e07ee"
         }
       ],
       "checks": {
@@ -147466,7 +147466,7 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "The praying arm's dark outline is broken at about x 1441-1444, y 401-404. A stray crease from v009's pot arm lies near x 1431-1437, y 402-403. The gold cloth outline is damaged at about x 1435-1449, y 399-409.",
-          "repair": "v014 is rejected. v015 restores v008's pixels there by plain pixel work and is the interim candidate; v008 stays accepted until the independent check passes v015."
+          "repair": "v014 is rejected. v015 restores v008's pixels there by plain pixel work and is the interim candidate; v015 passed one independent check, and v008 stays until the owner decides."
         },
         {
           "id": "D025-S008-v014-COLLATERAL-CHANGES",
@@ -147517,11 +147517,11 @@
       "file": "artifacts/d025/s008/landscape/candidate-v015.png",
       "version": "v015",
       "sha256": "60eadcd8ac895c6a8dd8e943998909ed6e39992035a67ba2e47a82b8ebf7e422",
-      "reviewer": "Claude (nara-repair-a, relaunched worker)",
+      "reviewer": "Claude (nara-repair-a, relaunched worker); one independent check passed (data/nara-recheck-book-2/report.md)",
       "inspected_at": "2026-12-24T23:52:00Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
-      "anatomy_basis": "INTERIM: independent checker pass pending; not final. Tool: plain pixel work (PIL) on v014, restoring v008's pixels through a soft mask in x 1428-1458, y 403-422 and x 1435-1444, y 397-410; no image model, so no image-model try is used. Judgments cover the edited box only, compared with v008 and v014 at 4x to 14x. The changes outside the ordered repair were found in a later look by the review-fix session.",
+      "anatomy_basis": "INTERIM: one independent check passed; owner decision open; not final. Tool: plain pixel work (PIL) on v014, restoring v008's pixels through a soft mask in x 1428-1458, y 403-422 and x 1435-1444, y 397-410; no image model, so no image-model try is used. Judgments cover the edited box only, compared with v008 and v014 at 4x to 14x. The changes outside the ordered repair were found in a later look by the review-fix session.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -147567,7 +147567,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-a-report.md",
-          "sha256": "1edbe5f04bef4f9402b17fcaeb6323bfc5bf41e3f9c398aa46c1b5b57e62eb4e"
+          "sha256": "5faaa5cd4991dd4e1b7a5ac86d7b1eea49f7b78c9942dbb2733c8117113e07ee"
         }
       ],
       "checks": {
@@ -147577,7 +147577,7 @@
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "The praying arm's outline is continuous from the elbow to the hip, and the lotus and scroll forearms run behind the praying upper arms. A small notch remains near (1446,399), where the scroll forearm's outer outline breaks for a pixel or two; minor, for the checker to judge."
+          "observations": "The praying arm's outline is continuous from the elbow to the hip, and the lotus and scroll forearms run behind the praying upper arms. A small notch remains near (1446,399), where the scroll forearm's outer outline breaks for a pixel or two; minor, for the owner to judge."
         },
         "faces": {
           "status": "uncertain",
@@ -147602,32 +147602,32 @@
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "INTERIM: independent checker pass pending; not final.",
-          "repair": "Independent exact-checksum check of this picture by the two checkers. v008 stays the accepted picture until that check passes; the owner then decides on before and after."
+          "observed": "INTERIM: one independent check passed v015 (data/nara-recheck-book-2/report.md), and Firstmate accepted it. Not final.",
+          "repair": "The owner's decision on before and after; v008 stays the picture in use until then."
         },
         {
           "id": "D025-S008-v015-COLLATERAL-CHANGES",
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Compared with v008, the copy from v009 changed areas outside the ordered repair. The dark upper outline of the orange cloth corner at Brahma's knee, about x 1351-1362, y 422-428, is thinned and fades out; the wall stones at about x 1345-1363, y 409-424 are redrawn; a small stone piece behind the scroll arm near (1441,385) is gone; and both repaired wrists have a gold bangle where v008 shows no clear one. A small grey smudge also remains at the scroll forearm tip near (1444,401).",
-          "repair": "The checker and the owner should judge these. A v016 that restores the cloth-corner outline and removes the smudge, using v008's pixels and no image model, is possible but has not been made. That is Firstmate's decision."
+          "observed": "Compared with v008, the copy from v009 changed areas outside the ordered repair. The dark upper outline of the orange cloth corner at Brahma's knee, about x 1351-1362, y 422-428, is thinned and fades out; the wall stones at about x 1345-1363, y 409-424 are redrawn; a small stone piece behind the scroll arm near (1441,385) is gone; and both repaired wrists have a gold bangle where v008 shows no clear one. A small grey smudge also remains at the scroll forearm tip near (1444,401). The independent check passed the picture without mentioning these changes.",
+          "repair": "The owner should judge these. Firstmate asked for no more new rounds."
         },
         {
           "id": "D025-S008-v015-FINGER-COUNT",
           "severity": "low",
           "confidence": "low",
           "status": "open",
-          "observed": "Fingers on the lotus hand and the scroll hand cannot be counted with certainty at the picture's size; they read as a natural grip.",
-          "repair": "Checker to confirm at their own enlargement."
+          "observed": "Fingers on the lotus hand and the scroll hand cannot be counted with certainty at the picture's size; they read as a natural grip. The independent checker counted three curled fingers and a thumb on the lotus hand, and three fingers on the scroll hand with the thumb behind it.",
+          "repair": "The owner should judge at print size."
         },
         {
           "id": "D025-S008-v015-SCROLL-ARM-NOTCH",
           "severity": "low",
           "confidence": "low",
           "status": "uncertain",
-          "observed": "A small notch remains near (1446,399), where the scroll forearm's outer outline breaks for a pixel or two before it meets the praying arm's outline.",
-          "repair": "Checker to judge whether it shows at normal size."
+          "observed": "A small notch remains near (1446,399), where the scroll forearm's outer outline breaks for a pixel or two before it meets the praying arm's outline. The independent checker did not mention it.",
+          "repair": "The owner should judge whether it shows at normal size."
         },
         {
           "id": "D025-S008-v015-ARM-COUNT",
@@ -149732,11 +149732,11 @@
       "file": "artifacts/d025/s007/landscape/candidate-v010.png",
       "version": "v010",
       "sha256": "8e032098a3f33a90f6ddd58d17fa17e16f50c2fe03cd13ae0c110e03818846d5",
-      "reviewer": "Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); independent review pending",
+      "reviewer": "Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); one independent check passed (data/nara-recheck-book-2/report.md)",
       "inspected_at": "2026-12-25T00:45:08Z",
       "method": "individual-native-resolution",
       "outcome": "needs-human-review",
-      "anatomy_basis": "INTERIM: independent checks pending; not final. The picture shows Narasimha with eight arms and two legs, the lower two hands as claw hands; his character contract and the plan allow two arms outside stanza 4, and the owner has not decided on this departure.",
+      "anatomy_basis": "INTERIM: one independent check passed; owner decision open; not final. The picture shows Narasimha with eight arms and two legs, the lower two hands as claw hands; his character contract and the plan allow two arms outside stanza 4, and the owner has not decided on this departure.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -149782,7 +149782,7 @@
       "evidence": [
         {
           "path": "art/reviews/d025-s007-landscape-v010-repair-report.md",
-          "sha256": "7df9c169f891ea3e12d3c48eeca0f4aa4cdb14800593f643a93b81b6785b697a"
+          "sha256": "3cf00eb69b74c06c70af79abfb5c2ec387232281db5d5614cb1ac49b44283d11"
         }
       ],
       "checks": {
@@ -149817,32 +149817,32 @@
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "INTERIM: no independent check of v010 has been made; not final.",
-          "repair": "Two independent checks of this exact file, then the owner's decision on before and after. v006 stays until then. All four image-model tries for 25-7 are used, so another image-model try needs a new decision by Firstmate or the owner."
+          "observed": "INTERIM: one independent check passed v010 (data/nara-recheck-book-2/report.md), and Firstmate accepted it. Not final.",
+          "repair": "The owner's decision on before and after; v006 stays until then. All four image-model tries for 25-7 are used, so another image-model try needs a new decision by Firstmate or the owner."
         },
         {
           "id": "D025-S007-v010-DIGIT-COUNT",
           "severity": "medium",
           "confidence": "high",
           "status": "needs-human-review",
-          "observed": "Each lower claw hand shows four digits in total, with no fifth digit or thumb shown or visibly hidden. The plan forbids missing digits.",
-          "repair": "The checkers and the owner should decide whether four-digit claw hands are acceptable."
+          "observed": "Each lower claw hand shows four digits in total, with no fifth digit or thumb shown or visibly hidden. The plan forbids missing digits. The independent checker reads each as a thumb-like digit and three clawed fingers, and Firstmate accepts them.",
+          "repair": "The owner should decide whether four-digit claw hands are acceptable."
         },
         {
           "id": "D025-S007-v010-FAR-FOOT-TOES",
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "On Narasimha's viewer-right foot, about x 730-770, y 525-540, only about four toes can be made out. The edit did not touch this foot.",
-          "repair": "The checkers should count these toes at their own enlargement."
+          "observed": "On Narasimha's viewer-right foot, about x 730-770, y 525-540, only about four toes can be made out. The edit did not touch this foot. The independent checker also counted four, with the rest hidden by the side view.",
+          "repair": "The owner should judge this foot at print size."
         },
         {
           "id": "D025-S007-v010-CLAW-SMEAR",
           "severity": "low",
           "confidence": "high",
           "status": "open",
-          "observed": "The third claw of the viewer-left lower hand has a soft, smeared tip near (294,385).",
-          "repair": "The checkers and the owner should judge whether it shows at normal size."
+          "observed": "The third claw of the viewer-left lower hand has a soft, smeared tip near (294,385). The independent checker passed the picture and noted only a soft inner edge on this hand's lowest claw.",
+          "repair": "The owner should judge whether it shows at normal size."
         },
         {
           "id": "D025-S007-v010-ARM-COUNT",
@@ -150125,7 +150125,7 @@
         }
       ],
       "notes": "Pixel-only edit from v008; 35,667-pixel mask work was changed again in v040. v039 does not count as an image-model output. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher.",
-      "retention": "Firstmate keeps v008 as the accepted version of D053 S006 until the independent check passes a candidate. The later candidate is v042; see d053-s006-v042-pixel-repair-review-v001.md."
+      "retention": "Firstmate's final choice for D053 S006 is v041 (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). v008 stays in use until the owner has seen before and after. v042 is rejected; see d053-s006-v042-pixel-repair-review-v001.md."
     },
     {
       "chapter": 53,
@@ -150188,7 +150188,7 @@
         },
         {
           "path": "art/reviews/d053-s006-v041-pixel-repair-review-v001.md",
-          "sha256": "6de037e2fbcd1250537f2977b6692c9598121c7573c8760a8734b4869c8e93c6"
+          "sha256": "394f50f000a29842d0e813fa444c79c31d9b99d4c491419d0c02cc96a443df8f"
         }
       ],
       "checks": {
@@ -150236,7 +150236,7 @@
         }
       ],
       "notes": "Owner note asks for more jackals and pain/fear, with no number; team working range was five to six. v040 shows five. Pixel-only local repair. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher.",
-      "retention": "Firstmate keeps v008 as the accepted version of D053 S006 until the independent check passes a candidate. The later candidate is v042; see d053-s006-v042-pixel-repair-review-v001.md."
+      "retention": "Firstmate's final choice for D053 S006 is v041 (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). v008 stays in use until the owner has seen before and after. v042 is rejected; see d053-s006-v042-pixel-repair-review-v001.md."
     },
     {
       "chapter": 28,
@@ -150848,7 +150848,7 @@
       "evidence": [
         {
           "path": "art/reviews/d053-s006-v041-pixel-repair-review-v001.md",
-          "sha256": "6de037e2fbcd1250537f2977b6692c9598121c7573c8760a8734b4869c8e93c6"
+          "sha256": "394f50f000a29842d0e813fa444c79c31d9b99d4c491419d0c02cc96a443df8f"
         }
       ],
       "checks": {
@@ -150884,7 +150884,7 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "D053-S006-v008-JACKAL-ANATOMY carried forward. Firstmate's 3x recount of v041: Top-left and top-right jackals are complete with four legs and a tail. The middle-left upside-down jackal shows two or three legs; the lower-left jackal shows only two forelegs clearly, with hind legs not readable; the far-right lower jackal shows three paws and no visible tail. The plan requires complete quadrupeds.",
-          "repair": "Unresolved and listed for firstmate: accept the incomplete jackals or authorize a further repair. No repaint now."
+          "repair": "Firstmate accepts v041 with this known fault and stops work; the far-right jackal shows no tail. Owner to judge."
         },
         {
           "id": "D053-S006-v041-FEET-NOT-VISIBLE",
@@ -150896,7 +150896,7 @@
         }
       ],
       "tool": "Plain pixel edit (no image model); sky texture from the same picture, original edges copied from v008. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher.",
-      "retention": "Firstmate keeps v008 as the accepted version of D053 S006 until the independent check passes a candidate. The later candidate is v042; see d053-s006-v042-pixel-repair-review-v001.md."
+      "retention": "Firstmate's final choice for D053 S006 is v041, and work on this picture stops (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). The far-right jackal shows no tail; this stays as a known fault. The later v042 is rejected, see d053-s006-v042-pixel-repair-review-v001.md. The independent checker did not check v041 on its own and recommended v008. v008 stays in use until the owner has seen before and after."
     },
     {
       "chapter": 28,
@@ -150979,7 +150979,7 @@
       "file": "artifacts/d028/s007/landscape/v002/candidate-v020.png",
       "version": "v020",
       "sha256": "d232eb92081d040ba98015ee917f7b05789b935ad4e4b64e8bf1c1e5c2a6e3f1",
-      "reviewer": "Claude (visual inspection)",
+      "reviewer": "Claude (visual inspection); one independent check passed (data/nara-recheck-book-2/report.md)",
       "inspected_at": "2026-12-25T01:30:50Z",
       "method": "individual-native-resolution",
       "outcome": "needs-human-review",
@@ -151005,13 +151005,13 @@
       "evidence": [
         {
           "path": "art/reviews/d028-s007-v020-pixel-repair-review-v001.md",
-          "sha256": "50de2f8cc1ceb71d2860e069e61f0bca221b6297c736adb560c816195b18f9ce"
+          "sha256": "352ab4ac80a893b9548bba6a3555c9c3aae330ff54be0d461641256a028408c6"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Vishnu has four attached arms and four hands. Hand A and hand B each show a thumb and four fingers at 4x. Lakshmi has two arms and two hands. Both pairs of feet are visible but the toes are too small to count conclusively. No tusks or serpents."
+          "observations": "Vishnu has four attached arms and four hands. Hand A and hand B each show a thumb and four fingers at 4x. Lakshmi has two arms and two hands. Both pairs of feet are visible but the toes were too small to count conclusively in this review; the independent checker counted five on each of Vishnu's feet and Lakshmi's, with her near foot partly hidden. No tusks or serpents."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -151040,12 +151040,12 @@
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Toes on both pairs of feet are small at this scale.",
+          "observed": "Toes on both pairs of feet are small at this scale. The independent checker counted five on each foot; Lakshmi's near foot is partly hidden.",
           "repair": "Use a print-scale proof if a conclusive count is needed."
         }
       ],
       "tool": "Plain pixel edit (no image model); hand A kept from v018, hand B copied from the original v002 through a soft mask. Recorded image-model outputs for this picture: v003 and v007. v004 is missing and v005, v006 and v008-v013 have no review record, so the true total cannot be established and the four-try limit cannot be checked.",
-      "retention": "Firstmate keeps v007 as the accepted version of D028 S007 until the independent check passes a candidate, although v007's hand B has a thumb and five fingers (six digits), so the accepted version itself carries that defect. v020 is an interim candidate awaiting that check."
+      "retention": "v020 passed one independent check (data/nara-recheck-book-2/report.md, batch 3) and is Firstmate's final choice for D028 S007 (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). v007 stays in use until the owner has seen before and after. v007's hand B has a thumb and five fingers (six digits)."
     },
     {
       "chapter": 53,
@@ -151054,7 +151054,7 @@
       "file": "artifacts/d053/s006/landscape/candidate-v042.png",
       "version": "v042",
       "sha256": "c9ab72ae000ca63fdb30f7af3d44ca588b1bf834c9e0c5d23381f74adb9c7808",
-      "reviewer": "Claude (visual inspection)",
+      "reviewer": "Claude (visual inspection); one independent check failed this file (data/nara-recheck-book-2/report.md, batch 3)",
       "inspected_at": "2026-12-25T01:30:50Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
@@ -151104,7 +151104,7 @@
       "evidence": [
         {
           "path": "art/reviews/d053-s006-v042-pixel-repair-review-v001.md",
-          "sha256": "3136343f1b2486ebfe96ff697a046f181bfff86ce00c0431f3c92ac73018e928"
+          "sha256": "2f5b21572e665299bdb111e650adea9554038d1c1ea1f5ef58a397787e29107d"
         }
       ],
       "checks": {
@@ -151121,16 +151121,16 @@
           "observations": "Balarama and Krishna each have one head with open eyes; the five jackals each have one head with an open frightened mouth and a readable eye. The new jackal has one eye visible. No boy's face was changed."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "Five distinct jackals and two people; the new jackal is a mirrored, turned and smaller copy of the top-right one, so it is a repeated figure by construction, though it reads differently. The removed far-right jackal left no fragment. Unreadable legs on two jackals mean overlap or fusion cannot be ruled out there."
+          "status": "needs-fix",
+          "observations": "Five distinct jackals and two people. The new far-right jackal is a mirrored, turned and smaller copy of the running one, and the independent checker found that the two read as one animal drawn twice. The removed far-right jackal left no fragment. Unreadable legs on two jackals mean overlap or fusion cannot be ruled out there."
         },
         "text_artifacts": {
           "status": "pass",
           "observations": "No readable lettering, signature, logo, watermark or border."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "The sky around the new jackal has the same paper grain and faint pattern. A thin pale rim from the cut-out shows around its outline at 6x. Changes are limited to x 1260-1441, y 207-368 against v041; palette and daytime scene are unchanged."
+          "status": "needs-fix",
+          "observations": "The sky around the new jackal has the same paper grain and faint pattern. A thin pale rim from the cut-out shows around its outline, and the independent checker found its muzzle touching the palm frond at about x 1425-1440, y 340-370. Changes are limited to x 1260-1441, y 207-368 against v041; palette and daytime scene are unchanged."
         }
       },
       "findings": [
@@ -151140,15 +151140,31 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "D053-S006-v041-JACKAL-ANATOMY carried forward, narrowed: the far-right jackal is now complete (head, tail, four legs). The middle-left upside-down jackal still shows two or three legs and the lower-left jackal only two forelegs clearly.",
-          "repair": "Unresolved and listed for firstmate: accept those two jackals or authorize a further repair."
+          "repair": "v042 is rejected and v041 is used; no further repair is planned."
+        },
+        {
+          "id": "D053-S006-v042-TWIN-JACKAL",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The independent checker found the new far-right jackal an obvious twin of the running jackal above it: the same body, tail and open-mouth head, only smaller and tumbling.",
+          "repair": "v042 is rejected; use v041."
+        },
+        {
+          "id": "D053-S006-v042-MUZZLE-ON-FROND",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The independent checker found the new jackal's muzzle touching the palm frond at about x 1425-1440, y 340-370.",
+          "repair": "v042 is rejected; use v041."
         },
         {
           "id": "D053-S006-v042-PALE-RIM",
           "severity": "low",
-          "confidence": "medium",
-          "status": "uncertain",
-          "observed": "A thin pale rim from the cut-out shows around the new jackal's outline at 6x.",
-          "repair": "Soften the rim in a later pixel pass if the owner sees it."
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A thin pale rim from the cut-out shows around the new jackal's outline at 6x. The independent checker saw it at 8x and faintly at 4x.",
+          "repair": "v042 is rejected; use v041."
         },
         {
           "id": "D053-S006-v042-FEET-NOT-VISIBLE",
@@ -151160,7 +151176,7 @@
         }
       ],
       "tool": "Plain pixel edit (no image model); far-right jackal replaced by a mirrored, turned copy of the top-right jackal over synthesized sky from the same picture. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher.",
-      "retention": "Firstmate keeps v008 as the accepted version of D053 S006 until the independent check passes a candidate. v042 is an interim candidate awaiting that check."
+      "retention": "v042 is rejected: one independent checker failed it because the new jackal is a twin of the running one, its muzzle touches a palm frond, and a pale cut rim shows around it (data/nara-recheck-book-2/report.md, batch 3). Firstmate's final choice is v041, and work on this picture stops (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). v008 stays in use until the owner has seen before and after."
     },
     {
       "chapter": 25,
@@ -151169,11 +151185,11 @@
       "file": "artifacts/d025/s006/landscape/candidate-v016.png",
       "version": "v016",
       "sha256": "7dd80258088c6e7739a62b6b1b15c07ed8fe312d5dfba4b637a766794fe614aa",
-      "reviewer": "Codex (nara-repair-a, pixel repair); independent review pending",
-      "inspected_at": "2026-12-25T01:45:07Z",
+      "reviewer": "Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); one independent check failed this file (data/nara-recheck-book-2/report.md, batch 3)",
+      "inspected_at": "2026-12-25T02:06:15Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
-      "anatomy_basis": "Producer check of the whole picture and 5x/8x claw crop. The picture retains the eight-arm Narasimha form; owner confirmation is still required because the character contract and plan allow two arms outside stanza 4.",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Rejected try; v011 stays. The picture shows Narasimha with eight arms and two legs, the lower two hands as claw hands; his character contract and the plan allow two arms outside stanza 4, and the owner has not decided on this departure.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -151219,46 +151235,78 @@
       "evidence": [
         {
           "path": "art/reviews/d025-s006-landscape-v016-repair-report.md",
-          "sha256": "318a1bcc98ed78ec227d26d550043e2c9fd039302964bd64b21af85805cc7fc8"
+          "sha256": "24c64952f3fe420db95e029e6cee0e467458e14c3930995aa4110040502d9b9f"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "needs-human-review",
-          "observations": "Narasimha has 8 attached arms and 8 hands; the two lower claw hands each show 4 distinct claw tips. Both visible feet show 5 toes. Hiranyakashipu has 2 arms; one visible open hand shows a thumb and 4 fingers, while the other is obscured. One foot shows 5 toes and the other is obscured by drapery."
+          "status": "needs-fix",
+          "observations": "Narasimha has eight attached arms and two legs; six upper hands carry their attributes or gestures. The viewer-left claw hand shows four clawed digits. The edited viewer-right claw hand shows four clear clawed digits, and a cut-off, half-transparent grey claw with a sliver of finger behind it is still there between the first and second, about x 890-897, y 533-561. Both of Narasimha's feet show five toes. Hiranyakashipu has two arms; one open hand shows a thumb and four fingers and the other hand is hidden. Both of his feet are visible, with five toes each. The eight-arm departure from the contract is not decided."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "The 6 upper arms and both edited lower arms remain attached. The edited hand meets the wrist and bracelet; no seam or color patch appears at the pixel-copy boundary."
+          "status": "needs-human-review",
+          "observations": "All eight arms connect to the torso, and the edited hand meets its bracelet, as in v015. Narasimha has eight arms, but his character contract and the plan allow two outside stanza 4; the owner has not decided on this departure."
         },
         "faces": {
           "status": "pass",
-          "observations": "Narasimha and Hiranyakashipu remain distinct and their faces are unchanged by the local pixel cleanup."
+          "observations": "The faces of Narasimha and Hiranyakashipu read coherently; no pixel of either face differs from v011."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "The detached mark beside the first claw is removed. The edited claw hand has no detached or doubled claw outline."
+          "status": "needs-fix",
+          "observations": "The cut-off, half-transparent grey claw between the first and second fingers, about x 890-897, y 533-561, is still there, unchanged from v015. The pixel copy did not touch it."
         },
         "text_artifacts": {
           "status": "pass",
           "observations": "No readable text, signature, logo or watermark is visible."
         },
         "scene_style_continuity": {
-          "status": "needs-human-review",
-          "observations": "The cleanup changes only 48 pixels in (894,574)-(900,582); every pixel outside that rectangle is identical to v015. The clone blends into the adjacent skin at 5x and 8x. The inherited eight-arm departure remains unresolved."
+          "status": "needs-fix",
+          "observations": "The copy at (894,574)-(900,582) removed a small red-and-white speck by the wound, which is also in v011, and left a flat patch with a thin red line near x 893-894, y 576-580. As in v015, the upper gold necklace strands at Hiranyakashipu's neck, about x 957-1010, y 525-550 in v011, are gone and an extra red mark appears near (908,565). The eight-arm form also departs from the plan and character contract."
         }
       },
       "findings": [
         {
-          "id": "D025-S006-V016-ARM-COUNT",
+          "id": "D025-S006-v016-CLAW-FRAGMENT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried over from D025-S006-v015-CLAW-FRAGMENT and not repaired: a cut-off, half-transparent grey claw with a sliver of finger behind it remains between the first and second fingers of the edited hand, about x 890-897, y 533-561. The independent check fails v016 for this ghost claw.",
+          "repair": "Keep v011; do not use v016. Firstmate asked for no more new rounds."
+        },
+        {
+          "id": "D025-S006-v016-WOUND-SPECK-PATCH",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The 48 changed pixels, (894,574)-(900,582), removed a small red-and-white speck by the wound that is also in v011, not the claw fragment. They left a flat patch with a thin red line near x 893-894, y 576-580.",
+          "repair": "Keep v011, which does not have this patch."
+        },
+        {
+          "id": "D025-S006-v016-COLLATERAL-CHANGES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried over from D025-S006-v015-COLLATERAL-CHANGES: compared with v011, the upper gold necklace strands at Hiranyakashipu's neck, about x 957-1010, y 525-550, are gone, and an extra red mark appears near (908,565).",
+          "repair": "Keep v011, which has the necklace strands and no extra mark."
+        },
+        {
+          "id": "D025-S006-v016-ARM-COUNT",
           "severity": "medium",
           "confidence": "high",
           "status": "needs-human-review",
-          "observed": "Narasimha has eight visibly attached arms, while the character contract and plan allow two outside stanza 4.",
-          "repair": "Owner to confirm or reject the eight-arm departure before any art approval."
+          "observed": "Inherited from D025-S006-v011-VISUAL-REVIEW: the picture uses the reviewer-requested eight-arm form, while the character contract and plan specify two arms outside stanza 4.",
+          "repair": "Have the owner confirm or reject this departure on v011, the picture that stays, before any approval."
+        },
+        {
+          "id": "D025-S006-v016-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Inherited from D025-S006-v015-LIMITS for the parts not covered above: Hiranyakashipu's hidden hand cannot be counted, and his proportions were not individually recorded.",
+          "repair": "Record the missing observations on v011, the picture that stays, before any clearance."
         }
       ],
-      "notes": "One local pixel-copy cleanup round from v015; no image model used and no image-model try consumed. The edit copies clean neighboring belly-skin pixels over the detached mark at (894,574)-(900,582). Exactly 48 pixels changed, all inside that rectangle; the rest is byte-identical to v015. Producer check only; independent review pending; not art approval."
+      "notes": "Rejected; v011 stays. One local pixel-copy round from v015; no image model used and no image-model try consumed. The copy was meant to remove the ghost claw but changed only the wound speck: 48 pixels in (894,574)-(900,582), right and lower edges exclusive. The rest is identical to v015. Against v011, 12,260 pixels differ, all within (888,463)-(1023,592). Not art approval."
     },
     {
       "chapter": 52,
@@ -151267,11 +151315,11 @@
       "file": "artifacts/d052/s002/landscape/candidate-v010.png",
       "version": "v010",
       "sha256": "6b70ddfe4196453d06cf7d50ad3d6b19b4526e2a6ad668b06fca55c44c9e4058",
-      "reviewer": "Codex (nara-repair-a, producer check); independent review pending",
-      "inspected_at": "2026-12-25T01:45:07Z",
+      "reviewer": "Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); one independent check recorded (data/nara-recheck-book-2/report.md, section C)",
+      "inspected_at": "2026-12-25T02:06:44Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
-      "anatomy_basis": "Krishna and the 3 boys are ordinary two-armed figures; counts are recorded from 4x crops and compared with v009.",
+      "anatomy_basis": "Krishna and the 3 boys are ordinary two-armed figures; counts are recorded from 3x to 8x crops and compared with v009.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -151329,13 +151377,13 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s002-landscape-v010-v011-repair-report.md",
-          "sha256": "0b9f8edd791af11deace5c6c325b3c9f53f20076640727a4c9273c3f2d09a5a2"
+          "sha256": "538f26735253d53a149c080edc56f7232766582ab69ea118ae9f67fb6287421a"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-human-review",
-          "observations": "At 4x, the scene has Krishna and 3 boys, 8 arms total and 7 visible hands; the rear-left boy’s second hand is hidden behind the foreground boy. Krishna has 2 arms/hands: the open hand shows 4 fingers plus thumb, and the rice grip has 4 visible fingers with its thumb obscured. The rear-left boy has 2 arms; his staff hand shows 4 fingers. The foreground boy has 2 arms/hands; the brow hand shows 4 fingers plus thumb and 4 fingers are clear on the lowered hand, with its thumb indistinct. The right boy has 2 arms/hands; the outstretched hand shows 4 fingers plus thumb and the lowered hand has 4 clear fingers with its thumb partly hidden. Krishna’s larger foot shows 5 toes and the smaller foot shows 3 clear toes plus a possible fourth. The foreground boy’s front foot and both right-boy feet show about 4 toe forms. A partly occluded foot at the left edge shows 2 clear toe tips; other small foot contours are partly hidden, so exact full counts for the boys’ feet remain uncertain."
+          "observations": "Four people with eight arms; seven hands are visible, and the rear-left boy's second hand is hidden behind the foreground boy. Krishna's open hand shows a thumb and four fingers; the rice grip shows four fingers and hides its thumb. The rear-left boy's staff hand shows four fingers and a thumb tip. The foreground boy's brow hand has overlapped fingers, and the thumb of his lowered hand is indistinct. The right boy's lowered hand shows four fingers and a thumb; his outstretched hand has small, overlapped fingers. Krishna's larger foot shows five toes; the smaller shows three clear toes and a possible fourth. The foreground boy's front foot and the right boy's rear foot each show about four toes; the foreground boy's rear foot and the right boy's front foot each show about three. The independent checker counted five toes on every visible foot and found the figures clean, so the owner should judge these counts."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -151343,7 +151391,7 @@
         },
         "faces": {
           "status": "pass",
-          "observations": "Krishna and all three boys retain distinct faces and curly hair; no doubled face is visible."
+          "observations": "Krishna and all three boys keep distinct faces and curly hair; no doubled face is visible. The greyish lip marks and the lip patch recorded on v009 are gone. Krishna's face is redrawn with small differences."
         },
         "duplication_fusion": {
           "status": "pass",
@@ -151355,20 +151403,60 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "The right boy’s striped gold finger patch is removed and the boys’ skin has more texture, but the full-frame edit changes details throughout Krishna and the scenery."
+          "observations": "The right boy's gold finger dots are gone, but the boys' skin has a stippled, hairy-looking texture on the back and arms. The whole picture was redrawn: the scene, Krishna's pose and the cave match v009 in meaning, but Krishna's face, the trees and the cave differ in small details."
         }
       },
       "findings": [
         {
-          "id": "D052-S002-V010-WRIST-BANGLE",
+          "id": "D052-S002-v010-WRIST-BANGLE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The gold on the foreground boy's wrist comes from v009 (D052-S002-V009-BANGLE-FLECKS). v010 kept it and reshaped it into a thin, broken band; it did not add it. The order asked for a plain wrist.",
+          "repair": "v010 is rejected and v011, the second and last permitted try, is used instead. No try remains."
+        },
+        {
+          "id": "D052-S002-v010-WHOLE-PICTURE-REDRAW",
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "A bright gold band was painted around the foreground boy’s wrist, despite the instruction to leave the wrist plain and jewelry-free.",
-          "repair": "One authorized whole-image edit try remains; if it also fails, keep the established base and list D052 S002 as open."
+          "observed": "The edit redrew the whole picture, including Krishna and the scenery, although the order was to keep both the same. The independent checker failed it on that order, compared with v003, and found the figures themselves clean.",
+          "repair": "Rejected; use v011. No try remains."
+        },
+        {
+          "id": "D052-S002-v010-TOES",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "needs-human-review",
+          "observed": "Carried over from D052-S002-V009-TOES: the foreground boy's front foot and the right boy's rear foot still show about four toes. The independent checker counted five on each foot.",
+          "repair": "Owner to judge at print size. Judge this on v011, the version in use."
+        },
+        {
+          "id": "D052-S002-v010-KRISHNA-TOES",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Carried over from D052-S002-V009-KRISHNA-TOES: Krishna's smaller foot shows three clear toes and a possible fourth. The independent checker counted five.",
+          "repair": "Owner to judge at print size. Judge this on v011, the version in use."
+        },
+        {
+          "id": "D052-S002-v010-HAND-DIGITS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Carried over from D052-S002-V009-HAND-DIGITS: the rice grip hides its thumb, and the staff grip, the brow hand and the right boy's outstretched hand have overlapped or small digits whose exact counts are not clear.",
+          "repair": "Owner to judge the overlapping digits at print size. Judge this on v011, the version in use."
+        },
+        {
+          "id": "D052-S002-v010-PEACH-SLIVER",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Carried over from D052-S002-V009-PEACH-SLIVER: a small peach sliver remains below the rear-left boy's cloth, about x 185-200, y 486-501.",
+          "repair": "None while v010 stays rejected; the sliver is not in v011."
         }
       ],
-      "notes": "Codex native ImageGen whole-image edit from candidate-v009, authorized try 1/2 in the separate clean-painting round. Exact ImageGen output: /home/gehariharan/.codex/generated_images/01a2aa90-a2ed-7670-9833-9bf2a0621b83/exec-085f9017-7975-4c89-a6c7-bf9cf14b899d.png. No paid key or external image API used. The 1672x941 output changes pixel values across the full image; the scene and framing remain recognizable, but Krishna and scenery details are not pixel-identical. Rejected; producer check only; not art approval."
+      "notes": "Codex native ImageGen whole-image edit from candidate-v009, authorized try 1/2 in the separate clean-painting round. Exact ImageGen output: /home/gehariharan/.codex/generated_images/01a2aa90-a2ed-7670-9833-9bf2a0621b83/exec-085f9017-7975-4c89-a6c7-bf9cf14b899d.png. No paid key or external image API used. The 1672x941 output changes pixel values across the full image; the scene and framing remain recognizable, but Krishna and scenery details are not pixel-identical. Rejected in favour of v011; not art approval."
     },
     {
       "chapter": 52,
@@ -151377,11 +151465,11 @@
       "file": "artifacts/d052/s002/landscape/candidate-v011.png",
       "version": "v011",
       "sha256": "048b9641b9b352edb28ad05fc9ddd7eb23fac8d048ba0b64966e011db979e77e",
-      "reviewer": "Codex (nara-repair-a, producer check); independent review pending",
-      "inspected_at": "2026-12-25T01:45:07Z",
+      "reviewer": "Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); one independent check recorded (data/nara-recheck-book-2/report.md, section C)",
+      "inspected_at": "2026-12-25T02:07:09Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-fix",
-      "anatomy_basis": "Krishna and the 3 boys are ordinary two-armed figures; counts are recorded from 4x crops and compared with v009.",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "Krishna and the 3 boys are ordinary two-armed figures; counts are recorded from 3x to 8x crops and compared with v009.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -151439,13 +151527,13 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s002-landscape-v010-v011-repair-report.md",
-          "sha256": "0b9f8edd791af11deace5c6c325b3c9f53f20076640727a4c9273c3f2d09a5a2"
+          "sha256": "538f26735253d53a149c080edc56f7232766582ab69ea118ae9f67fb6287421a"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-human-review",
-          "observations": "At 4x, the scene has Krishna and 3 boys, 8 arms total and 7 visible hands; the rear-left boy’s second hand is hidden behind the foreground boy. Krishna has 2 arms/hands: the open hand shows 4 fingers plus thumb, and the rice grip has 4 visible fingers with its thumb obscured. The rear-left boy has 2 arms; his staff hand shows 4 fingers. The foreground boy has 2 arms/hands; the brow hand shows 4 fingers plus thumb and 4 fingers are clear on the lowered hand, with its thumb indistinct. The right boy has 2 arms/hands; the outstretched hand shows 4 fingers plus thumb and the lowered hand has 4 clear fingers with its thumb partly hidden. Krishna’s larger foot shows 5 toes and the smaller foot shows 3 clear toes plus a possible fourth. The foreground boy’s front foot and both right-boy feet show about 4 toe forms. A partly occluded foot at the left edge shows 2 clear toe tips; other small foot contours are partly hidden, so exact full counts for the boys’ feet remain uncertain."
+          "observations": "Four people with eight arms; seven hands are visible, and the rear-left boy's second hand is hidden behind the foreground boy. Krishna's open hand shows a thumb and four fingers; the rice grip shows four fingers and hides its thumb. The rear-left boy's staff hand shows four fingers and a thumb tip. The foreground boy's brow hand has overlapped fingers, and the thumb of his lowered hand is indistinct. The right boy's lowered hand shows four fingers and a thumb; his outstretched hand has small, overlapped fingers. Krishna's larger foot shows five toes; the smaller shows three clear toes and a possible fourth. The foreground boy's front foot and the right boy's rear foot each show about four toes; the foreground boy's rear foot and the right boy's front foot each show about three. The independent checker counted five toes on every visible foot and found the figures clean, so the owner should judge these counts."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -151453,7 +151541,7 @@
         },
         "faces": {
           "status": "pass",
-          "observations": "Krishna and all three boys retain distinct faces and curly hair; no doubled face is visible."
+          "observations": "Krishna and all three boys keep distinct faces and curly hair; no doubled face is visible. The greyish lip marks and the lip patch recorded on v009 are gone. Krishna's face is redrawn with small differences."
         },
         "duplication_fusion": {
           "status": "pass",
@@ -151464,21 +151552,53 @@
           "observations": "No lettering, signature, logo or watermark is visible."
         },
         "scene_style_continuity": {
-          "status": "needs-fix",
-          "observations": "The right boy’s finger patch is absent and the boys’ skin texture and outlines look more consistent, but the whole-frame edit again changes details throughout Krishna and the scenery."
+          "status": "needs-human-review",
+          "observations": "The right boy's gold finger dots are gone and the boys' skin is smoother than in v010. The whole picture was redrawn: the scene, Krishna's pose and the cave match v009 in meaning, but Krishna's face, the trees, the cave and the rear-left boy's cloth differ in small details. Firstmate accepts this as a recomposed picture; the owner's review is open."
         }
       },
       "findings": [
         {
-          "id": "D052-S002-V011-WRIST-BANGLE",
-          "severity": "medium",
+          "id": "D052-S002-v011-WRIST-BANGLE",
+          "severity": "low",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "A gold band remains around the foreground boy’s wrist, so the no-bangles requirement is still unmet.",
-          "repair": "Both authorized whole-image edit tries are used. Keep the established base and list D052 S002 as open."
+          "observed": "The gold on the foreground boy's wrist comes from v009 (D052-S002-V009-BANGLE-FLECKS). v011 kept it as a smaller, fainter remnant; it did not add it. The order asked for a plain wrist.",
+          "repair": "Both permitted tries are used. Owner to judge at print size."
+        },
+        {
+          "id": "D052-S002-v011-WHOLE-PICTURE-REDRAW",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The edit redrew the whole picture, including Krishna and the scenery, although the order was to keep both the same. The independent checker failed it on that order, compared with v003, and found the figures themselves clean.",
+          "repair": "Firstmate compared v011 with v009 and accepts it as a recomposed picture, not a local repair. Show the owner before and after."
+        },
+        {
+          "id": "D052-S002-v011-TOES",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "needs-human-review",
+          "observed": "Carried over from D052-S002-V009-TOES: the foreground boy's front foot and the right boy's rear foot still show about four toes. The independent checker counted five on each foot.",
+          "repair": "Owner to judge at print size."
+        },
+        {
+          "id": "D052-S002-v011-KRISHNA-TOES",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Carried over from D052-S002-V009-KRISHNA-TOES: Krishna's smaller foot shows three clear toes and a possible fourth. The independent checker counted five.",
+          "repair": "Owner to judge at print size."
+        },
+        {
+          "id": "D052-S002-v011-HAND-DIGITS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Carried over from D052-S002-V009-HAND-DIGITS: the rice grip hides its thumb, and the staff grip, the brow hand and the right boy's outstretched hand have overlapped or small digits whose exact counts are not clear.",
+          "repair": "Owner to judge the overlapping digits at print size."
         }
       ],
-      "notes": "Codex native ImageGen whole-image edit from candidate-v009, authorized try 2/2 in the separate clean-painting round. Exact ImageGen output: /home/gehariharan/.codex/generated_images/01a2aa90-a2ed-7670-9833-9bf2a0621b83/exec-f0b6f6e1-6550-40d7-9254-44844e553ef6.png. No paid key or external image API used. The 1672x941 output changes pixel values across the full image; the scene and framing remain recognizable, but Krishna and scenery details are not pixel-identical. Rejected; producer check only; not art approval."
+      "notes": "Codex native ImageGen whole-image edit from candidate-v009, authorized try 2/2 in the separate clean-painting round. Exact ImageGen output: /home/gehariharan/.codex/generated_images/01a2aa90-a2ed-7670-9833-9bf2a0621b83/exec-f0b6f6e1-6550-40d7-9254-44844e553ef6.png. No paid key or external image API used. The 1672x941 output changes pixel values across the full image; the scene and framing remain recognizable, but Krishna and scenery details are not pixel-identical. Firstmate's final choice for 52-2 (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z), recorded as a recomposed picture. Owner review open; not art approval."
     }
   ]
 }
