@@ -147723,8 +147723,8 @@
       "file": "artifacts/d058/s004/landscape/candidate-v005.png",
       "version": "v005",
       "sha256": "da0c672fa8140d7c0d794eb26a79c47d0e39f06484093d5f1d3f9d7c1bd1448f",
-      "reviewer": "Codex (original review, 2026-12-25T00:46:03.654Z); Claude Opus 5.6 (recheck, 2026-12-25T01:01:44Z; source of the picture hash, scene conflicts, try count and carried-forward findings); Claude Opus 5.6 (second recheck, 2026-12-25T01:09:29Z; source of the ghost feather, seam and needs-fix outcome)",
-      "inspected_at": "2026-12-25T01:09:29Z",
+      "reviewer": "Codex (original review, 2026-12-25T00:46:03.654Z); Claude Opus 5.6 (recheck, 2026-12-25T01:01:44Z; source of the picture hash, scene conflicts, try count and carried-forward findings); Claude Opus 5.6 (second recheck, 2026-12-25T01:09:29Z; source of the ghost feather, seam and needs-fix outcome); Claude Opus 5.6 (latest recheck, 2026-12-25T01:15:12Z; source of the top-edge seam and bark step)",
+      "inspected_at": "2026-12-25T01:15:12Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and each gopa are ordinary two-arm, two-leg human figures.",
@@ -147753,7 +147753,7 @@
       "evidence": [
         {
           "path": "art/reviews/d058-s004-landscape-v005-review-v001.md",
-          "sha256": "872c324f138bc23e116707c6dc0eba1d187b80efa54feba470878db26b299b50"
+          "sha256": "d890a75a7ae66e70cae9211aa8c4f117833e8567d6418a151be058f77c603242"
         }
       ],
       "checks": {
@@ -147775,7 +147775,7 @@
         },
         "text_artifacts": {
           "status": "needs-fix",
-          "observations": "No lettering, signature, logo, watermark or outer border is visible. A translucent remnant of the old v004 peacock feather floats in the smoke left of Krishna's head, at about x 563-592, y 135-170. A hard vertical seam runs along the right edge of the edit box, at about x 800, y 300-400. The lower outline of Krishna's outstretched arm steps at about x 800, y 366, and the skin shading and bark texture jump there. v004 is continuous at this place."
+          "observations": "No lettering, signature, logo, watermark or outer border is visible. A translucent remnant of the old v004 peacock feather floats in the smoke left of Krishna's head, at about x 563-592, y 135-170. A hard vertical seam runs along the right edge of the edit box, at about x 800, y 300-400. The lower outline of Krishna's outstretched arm steps at about x 800, y 366, and the skin shading and bark texture jump there. v004 is continuous at this place. A hard horizontal seam runs along the top edge of the v005 edit box, at about x 711-750, y 120: the smoke tone jumps and the outlines of both flame tongues step sideways. v004 is continuous there. The seam is in both v005 and v006. On the right edge of the v005 edit box, the tree bark also steps at about x 800, y 181-202, above the area v006 retouched. v004 is continuous there. The step is in both v005 and v006."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
@@ -147789,7 +147789,7 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "A translucent remnant of the old v004 peacock feather floats in the smoke left of Krishna's head, at about x 563-592, y 135-170.",
-          "repair": "Rejected try, kept in history. Follow-up is v006, a plain pixel retouch with no image model. Best available of v005 and v006: v005. Its ghost feather (about x 563-592, y 135-170) and arm seam (about x 800, y 300-400) remain, so it is not clean. v006 repairs the seam, but its rectangular clone boundary and cut-off orange flame wedge (about x 559-596, y 135-170) are more disruptive. Both stay needs-fix; no further retouch is planned, and owner review remains open."
+          "repair": "Rejected try, kept in history. Follow-up is v006, a plain pixel retouch with no image model. Best available of v005 and v006: v005. Its ghost feather (about x 563-592, y 135-170) and right-edge arm seam (about x 800, y 300-400) remain, so it is not clean. v006 repairs only the right-edge arm seam, and its rectangular clone boundary and cut-off orange flame wedge (about x 559-596, y 135-170) are more disruptive. The top-edge seam (about x 711-750, y 120) and the small bark step (about x 800, y 181-202) remain in both. Both stay needs-fix; no further retouch is planned, and owner review remains open."
         },
         {
           "id": "d058-s004-v005-arm-seam",
@@ -147797,7 +147797,23 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "A hard vertical seam runs along the right edge of the edit box, at about x 800, y 300-400. The lower outline of Krishna's outstretched arm steps at about x 800, y 366, and the skin shading and bark texture jump there. v004 is continuous at this place.",
-          "repair": "Rejected try, kept in history. Follow-up is v006, a plain pixel retouch with no image model. Best available of v005 and v006: v005. Its ghost feather (about x 563-592, y 135-170) and arm seam (about x 800, y 300-400) remain, so it is not clean. v006 repairs the seam, but its rectangular clone boundary and cut-off orange flame wedge (about x 559-596, y 135-170) are more disruptive. Both stay needs-fix; no further retouch is planned, and owner review remains open."
+          "repair": "Rejected try, kept in history. Follow-up is v006, a plain pixel retouch with no image model. Best available of v005 and v006: v005. Its ghost feather (about x 563-592, y 135-170) and right-edge arm seam (about x 800, y 300-400) remain, so it is not clean. v006 repairs only the right-edge arm seam, and its rectangular clone boundary and cut-off orange flame wedge (about x 559-596, y 135-170) are more disruptive. The top-edge seam (about x 711-750, y 120) and the small bark step (about x 800, y 181-202) remain in both. Both stay needs-fix; no further retouch is planned, and owner review remains open."
+        },
+        {
+          "id": "d058-s004-v005-top-edge-seam",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A hard horizontal seam runs along the top edge of the v005 edit box, at about x 711-750, y 120: the smoke tone jumps and the outlines of both flame tongues step sideways. v004 is continuous there. The seam is in both v005 and v006.",
+          "repair": "Recorded only; not repaired in v005 or v006. No further retouch without a new decision."
+        },
+        {
+          "id": "d058-s004-v005-bark-step",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "On the right edge of the v005 edit box, the tree bark also steps at about x 800, y 181-202, above the area v006 retouched. v004 is continuous there. The step is in both v005 and v006.",
+          "repair": "Recorded only; not repaired in v005 or v006. No further retouch without a new decision."
         },
         {
           "id": "d058-s004-v005-front-gopa-toes-uncertain",
@@ -147848,8 +147864,8 @@
       "file": "artifacts/d058/s004/landscape/candidate-v006.png",
       "version": "v006",
       "sha256": "40d831275f2e25788797439bde6e17678928dc82033773dc00459c146723c995",
-      "reviewer": "Claude Opus 5.6 (interim review of the plain pixel retouch)",
-      "inspected_at": "2026-12-25T01:09:29Z",
+      "reviewer": "Claude Opus 5.6 (interim review of the plain pixel retouch); Claude Opus 5.6 (latest recheck, 2026-12-25T01:15:12Z; source of the top-edge seam and bark step)",
+      "inspected_at": "2026-12-25T01:15:12Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and each gopa are ordinary two-arm, two-leg human figures.",
@@ -147878,7 +147894,7 @@
       "evidence": [
         {
           "path": "art/reviews/d058-s004-landscape-v006-review-v001.md",
-          "sha256": "e95f3bfbbfe2de3fee90dd355b6388a0aa74d307e4baa0759e0a50a189946875"
+          "sha256": "dddf272c3a93e4450848a2b1a9ecf684c62dccbff3260000f0c53aff86521ce5"
         }
       ],
       "checks": {
@@ -147900,7 +147916,7 @@
         },
         "text_artifacts": {
           "status": "needs-fix",
-          "observations": "No lettering, signature, logo, watermark or outer border is visible. The smoke patch copied over the ghost feather has a visible rectangular boundary at about x 559-596, y 135-170, and brings in a cut-off orange flame wedge at its left edge, about x 559-568, y 137-160."
+          "observations": "No lettering, signature, logo, watermark or outer border is visible. The smoke patch copied over the ghost feather has a visible rectangular boundary at about x 559-596, y 135-170, and brings in a cut-off orange flame wedge at its left edge, about x 559-568, y 137-160. A hard horizontal seam runs along the top edge of the v005 edit box, at about x 711-750, y 120: the smoke tone jumps and the outlines of both flame tongues step sideways. v004 is continuous there. The seam is in both v005 and v006. On the right edge of the v005 edit box, the tree bark also steps at about x 800, y 181-202, above the area v006 retouched. v004 is continuous there. The step is in both v005 and v006."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
@@ -147914,7 +147930,23 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "The smoke patch copied over the ghost feather has a visible rectangular boundary at about x 559-596, y 135-170, and brings in a cut-off orange flame wedge at its left edge, about x 559-568, y 137-160.",
-          "repair": "Rejected try, kept in history. The one authorized plain retouch is used; no further retouch without a new decision. Best available of v005 and v006: v005. Its ghost feather (about x 563-592, y 135-170) and arm seam (about x 800, y 300-400) remain, so it is not clean. v006 repairs the seam, but its rectangular clone boundary and cut-off orange flame wedge (about x 559-596, y 135-170) are more disruptive. Both stay needs-fix; no further retouch is planned, and owner review remains open."
+          "repair": "Rejected try, kept in history. The one authorized plain retouch is used; no further retouch without a new decision. Best available of v005 and v006: v005. Its ghost feather (about x 563-592, y 135-170) and right-edge arm seam (about x 800, y 300-400) remain, so it is not clean. v006 repairs only the right-edge arm seam, and its rectangular clone boundary and cut-off orange flame wedge (about x 559-596, y 135-170) are more disruptive. The top-edge seam (about x 711-750, y 120) and the small bark step (about x 800, y 181-202) remain in both. Both stay needs-fix; no further retouch is planned, and owner review remains open."
+        },
+        {
+          "id": "d058-s004-v006-top-edge-seam",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "A hard horizontal seam runs along the top edge of the v005 edit box, at about x 711-750, y 120: the smoke tone jumps and the outlines of both flame tongues step sideways. v004 is continuous there. The seam is in both v005 and v006.",
+          "repair": "Recorded only; not repaired in v005 or v006. No further retouch without a new decision."
+        },
+        {
+          "id": "d058-s004-v006-bark-step",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "On the right edge of the v005 edit box, the tree bark also steps at about x 800, y 181-202, above the area v006 retouched. v004 is continuous there. The step is in both v005 and v006.",
+          "repair": "Recorded only; not repaired in v005 or v006. No further retouch without a new decision."
         },
         {
           "id": "d058-s004-v006-front-gopa-toes-uncertain",
@@ -148054,8 +148086,8 @@
       "file": "artifacts/d069/s007/landscape/candidate-v014.png",
       "version": "v014",
       "sha256": "fdb7d573724defe5833462b5219f55504485198c0c5a2fa553d7c7caca79011e",
-      "reviewer": "Codex (original review, 2026-12-25T00:46:03.654Z); Claude Opus 5.6 (recheck, 2026-12-25T01:01:44Z; source of the bangle damage and needs-fix outcome)",
-      "inspected_at": "2026-12-25T01:01:44Z",
+      "reviewer": "Codex (original review, 2026-12-25T00:46:03.654Z); Claude Opus 5.6 (recheck, 2026-12-25T01:01:44Z; source of the bangle damage and needs-fix outcome); Claude Opus 5.6 (latest recheck, 2026-12-25T01:15:12Z; source of the right-side wrist remnant)",
+      "inspected_at": "2026-12-25T01:15:12Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and four gopikas are ordinary two-arm, two-leg figures; no feet are included in the shoulder-up composition.",
@@ -148104,7 +148136,7 @@
       "evidence": [
         {
           "path": "art/reviews/d069-s007-landscape-v014-review-v001.md",
-          "sha256": "2e91faa62af67e9560144813425db5108e49914dcb30399c47a30ce0ba7953a3"
+          "sha256": "950ed9e3b14e669dc11b9c88d6c441de6c2dac12a999cddc31acf32e6151ae08"
         }
       ],
       "checks": {
@@ -148114,7 +148146,7 @@
         },
         "attachment_proportions": {
           "status": "needs-fix",
-          "observations": "The repaired shoulder hand joins a continuous forearm down to the bangles; both raised hands connect at their bangles. No disconnected limb is visible. The hand repair introduced damage that is not in v005: a dark horizontal smear across Krishna's chest edge and the first bangles (about x 805-853, y 825-830), and a hard vertical cut through the top bangle and its outline (about x 865, y 771-798) with a doubled, blurred outline just left of it."
+          "observations": "The repaired shoulder hand joins a continuous forearm down to the bangles; both raised hands connect at their bangles. No disconnected limb is visible. The hand repair introduced damage that is not in v005: a dark horizontal smear across Krishna's chest edge and the first bangles (about x 805-853, y 825-830), and a hard vertical cut through the top bangle and its outline (about x 865, y 771-798) with a doubled, blurred outline just left of it. On the right side of the wrist, a faint grey-brown remnant of the old outline remains on the skin just above the top bangle, at about x 875-883, y 757-768. It is visible at 4x and clear at 14x. It is the same in v005, v014, v015 and v016; no retouch removed it."
         },
         "faces": {
           "status": "pass",
@@ -148126,7 +148158,7 @@
         },
         "text_artifacts": {
           "status": "needs-fix",
-          "observations": "No lettering, signature, logo, watermark or outer border is visible. The bangle smear and cut are visible edit artifacts. The hand repair introduced damage that is not in v005: a dark horizontal smear across Krishna's chest edge and the first bangles (about x 805-853, y 825-830), and a hard vertical cut through the top bangle and its outline (about x 865, y 771-798) with a doubled, blurred outline just left of it."
+          "observations": "No lettering, signature, logo, watermark or outer border is visible. The bangle smear and cut are visible edit artifacts. The hand repair introduced damage that is not in v005: a dark horizontal smear across Krishna's chest edge and the first bangles (about x 805-853, y 825-830), and a hard vertical cut through the top bangle and its outline (about x 865, y 771-798) with a doubled, blurred outline just left of it. On the right side of the wrist, a faint grey-brown remnant of the old outline remains on the skin just above the top bangle, at about x 875-883, y 757-768. It is visible at 4x and clear at 14x. It is the same in v005, v014, v015 and v016; no retouch removed it."
         },
         "scene_style_continuity": {
           "status": "pass",
@@ -148141,6 +148173,14 @@
           "status": "needs-fix",
           "observed": "The hand repair introduced damage that is not in v005: a dark horizontal smear across Krishna's chest edge and the first bangles (about x 805-853, y 825-830), and a hard vertical cut through the top bangle and its outline (about x 865, y 771-798) with a doubled, blurred outline just left of it.",
           "repair": "Rejected try, kept in history. Follow-up is v015, a plain pixel copy of the v005 bangles with no image model."
+        },
+        {
+          "id": "d069-s007-v014-right-wrist-remnant",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "On the right side of the wrist, a faint grey-brown remnant of the old outline remains on the skin just above the top bangle, at about x 875-883, y 757-768. It is visible at 4x and clear at 14x. It is the same in v005, v014, v015 and v016; no retouch removed it.",
+          "repair": "Recorded only; not repaired in v014, v015 or v016. No further retouch without a new decision."
         },
         {
           "id": "d069-s007-v014-yellow-thumbs-uncertain",
@@ -148159,8 +148199,8 @@
       "file": "artifacts/d069/s007/landscape/candidate-v015.png",
       "version": "v015",
       "sha256": "37bca01810a8cf36c43fb2bea53c72d666f66a55eeed9baf571927df02d0101a",
-      "reviewer": "Claude Opus 5.6 (interim review of the plain pixel retouch, 2026-12-25T01:01:44Z; recheck, 2026-12-25T01:09:29Z, source of the second bangle line and needs-fix outcome)",
-      "inspected_at": "2026-12-25T01:09:29Z",
+      "reviewer": "Claude Opus 5.6 (interim review of the plain pixel retouch, 2026-12-25T01:01:44Z; recheck, 2026-12-25T01:09:29Z, source of the second bangle line and needs-fix outcome); Claude Opus 5.6 (latest recheck, 2026-12-25T01:15:12Z; source of the right-side wrist remnant)",
+      "inspected_at": "2026-12-25T01:15:12Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and four gopikas are ordinary two-arm, two-leg figures; no feet are included in the shoulder-up composition.",
@@ -148209,7 +148249,7 @@
       "evidence": [
         {
           "path": "art/reviews/d069-s007-landscape-v015-review-v001.md",
-          "sha256": "74857258c52fbb095cafdf8d1efed15bdc4c0872973ded64ed25d04adc1cc613"
+          "sha256": "2316915d0a158e2a570388307b48078fb5e79b909a6e12ce367ac01d6b30367b"
         }
       ],
       "checks": {
@@ -148218,8 +148258,8 @@
           "observations": "Krishna and 4 Gopikas: 5 heads. 10 arms and 10 hands are the anatomical count, two of each per figure; 7 hands are visible and 3 are clipped or hidden. Two legs each are expected, but no legs or feet are in frame. No tusks or serpents. The shoulder hand shows a thumb and four fingers. The left and purple-dressed Gopikas' raised hands are unchanged from v014. Other digits are partly hidden by gesture or overlap and are not count-verified; the yellow-dressed Gopika's two hands show no visible thumb."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "The shoulder hand joins a continuous forearm at the bangles, and the v014 wrist repair is intact. No extra or disconnected limb is visible."
+          "status": "needs-fix",
+          "observations": "The shoulder hand joins a continuous forearm at the bangles, and the v014 wrist repair is intact on the left edge only. No extra or disconnected limb is visible. On the right side of the wrist, a faint grey-brown remnant of the old outline remains on the skin just above the top bangle, at about x 875-883, y 757-768. It is visible at 4x and clear at 14x. It is the same in v005, v014, v015 and v016; no retouch removed it."
         },
         "faces": {
           "status": "pass",
@@ -148231,7 +148271,7 @@
         },
         "text_artifacts": {
           "status": "needs-fix",
-          "observations": "No lettering, signature, logo, watermark or outer border is visible. The horizontal smear is gone and the hard vertical cut is softened, but two bangle lines are still broken, visible at 4x: the top bangle's upper outline at about x 854-858, y 774-783, where two blurred line ends do not meet, and the dark line between the first and second bangles at about x 854-868, y 791-801. Both lines are continuous in v005."
+          "observations": "No lettering, signature, logo, watermark or outer border is visible. The horizontal smear is gone and the hard vertical cut is softened, but two bangle lines are still broken, visible at 4x: the top bangle's upper outline at about x 854-858, y 774-783, where two blurred line ends do not meet, and the dark line between the first and second bangles at about x 854-868, y 791-801. Both lines are continuous in v005. On the right side of the wrist, a faint grey-brown remnant of the old outline remains on the skin just above the top bangle, at about x 875-883, y 757-768. It is visible at 4x and clear at 14x. It is the same in v005, v014, v015 and v016; no retouch removed it."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
@@ -148245,7 +148285,15 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "The horizontal smear is gone and the hard vertical cut is softened, but two bangle lines are still broken, visible at 4x: the top bangle's upper outline at about x 854-858, y 774-783, where two blurred line ends do not meet, and the dark line between the first and second bangles at about x 854-868, y 791-801. Both lines are continuous in v005.",
-          "repair": "Rejected try, kept in history. Follow-up is v016, a wider plain pixel copy with no image model. Best available of v015 and v016: v016, because it rejoins the line between the first and second bangles. The top bangle's upper outline is still broken at about x 840-845, y 784-792, so it is not clean. Both stay needs-fix; no further retouch is planned, and owner review remains open."
+          "repair": "Rejected try, kept in history. Follow-up is v016, a wider plain pixel copy with no image model. Best available of v015 and v016: v016, because it rejoins the line between the first and second bangles. The top bangle's upper outline is still broken at about x 840-845, y 784-792, so it is not clean. The faint right-side wrist outline remnant (about x 875-883, y 757-768) remains in both. Both stay needs-fix; no further retouch is planned, and owner review remains open."
+        },
+        {
+          "id": "d069-s007-v015-right-wrist-remnant",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "On the right side of the wrist, a faint grey-brown remnant of the old outline remains on the skin just above the top bangle, at about x 875-883, y 757-768. It is visible at 4x and clear at 14x. It is the same in v005, v014, v015 and v016; no retouch removed it.",
+          "repair": "Recorded only; not repaired in v014, v015 or v016. No further retouch without a new decision."
         },
         {
           "id": "d069-s007-v015-digits-uncertain",
@@ -148264,8 +148312,8 @@
       "file": "artifacts/d069/s007/landscape/candidate-v016.png",
       "version": "v016",
       "sha256": "a9bbf5fae3e438b3717c4ccd37b14091a2e3e747075b6dd26e79eba8be90bf73",
-      "reviewer": "Claude Opus 5.6 (interim review of the plain pixel retouch)",
-      "inspected_at": "2026-12-25T01:09:29Z",
+      "reviewer": "Claude Opus 5.6 (interim review of the plain pixel retouch); Claude Opus 5.6 (latest recheck, 2026-12-25T01:15:12Z; source of the right-side wrist remnant)",
+      "inspected_at": "2026-12-25T01:15:12Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and four gopikas are ordinary two-arm, two-leg figures; no feet are included in the shoulder-up composition.",
@@ -148314,7 +148362,7 @@
       "evidence": [
         {
           "path": "art/reviews/d069-s007-landscape-v016-review-v001.md",
-          "sha256": "93510ee342b71138d342eb45dc99d1d5399045edaacfa6d9f4a435842b51397d"
+          "sha256": "05b2a84b97d34a9e134fdb7294217fa4dd305be9f9952595b14a9a399eb3f4f9"
         }
       ],
       "checks": {
@@ -148323,8 +148371,8 @@
           "observations": "Krishna and 4 Gopikas: 5 heads. 10 arms and 10 hands are the anatomical count, two of each per figure; 7 hands are visible and 3 are clipped or hidden. Two legs each are expected, but no legs or feet are in frame. No tusks or serpents. The shoulder hand shows a thumb and four fingers. The left and purple-dressed Gopikas' raised hands are unchanged from v014. Other digits are partly hidden by gesture or overlap and are not count-verified; the yellow-dressed Gopika's two hands show no visible thumb."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "The shoulder hand joins a continuous forearm at the bangles, and the v014 wrist repair is intact. No extra or disconnected limb is visible."
+          "status": "needs-fix",
+          "observations": "The shoulder hand joins a continuous forearm at the bangles, and the v014 wrist repair is intact on the left edge only. No extra or disconnected limb is visible. On the right side of the wrist, a faint grey-brown remnant of the old outline remains on the skin just above the top bangle, at about x 875-883, y 757-768. It is visible at 4x and clear at 14x. It is the same in v005, v014, v015 and v016; no retouch removed it."
         },
         "faces": {
           "status": "pass",
@@ -148336,7 +148384,7 @@
         },
         "text_artifacts": {
           "status": "needs-fix",
-          "observations": "No lettering, signature, logo, watermark or outer border is visible. The dark line between the first and second bangles is now continuous, and the old break in the top bangle's upper outline at about x 854-858, y 774-783 is closed. The break has moved down the same outline to the edge of the copied area: at about x 840-845, y 784-792 two blurred line ends still do not meet. It is visible at 4x; the outline is continuous in v005."
+          "observations": "No lettering, signature, logo, watermark or outer border is visible. The dark line between the first and second bangles is now continuous, and the old break in the top bangle's upper outline at about x 854-858, y 774-783 is closed. The break has moved down the same outline to the edge of the copied area: at about x 840-845, y 784-792 two blurred line ends still do not meet. It is visible at 4x; the outline is continuous in v005. On the right side of the wrist, a faint grey-brown remnant of the old outline remains on the skin just above the top bangle, at about x 875-883, y 757-768. It is visible at 4x and clear at 14x. It is the same in v005, v014, v015 and v016; no retouch removed it."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
@@ -148350,7 +148398,15 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "The dark line between the first and second bangles is now continuous, and the old break in the top bangle's upper outline at about x 854-858, y 774-783 is closed. The break has moved down the same outline to the edge of the copied area: at about x 840-845, y 784-792 two blurred line ends still do not meet. It is visible at 4x; the outline is continuous in v005.",
-          "repair": "The one authorized plain retouch is used; no further retouch without a new decision. A further plain copy needs no image model. Best available of v015 and v016: v016, because it rejoins the line between the first and second bangles. The top bangle's upper outline is still broken at about x 840-845, y 784-792, so it is not clean. Both stay needs-fix; no further retouch is planned, and owner review remains open."
+          "repair": "The one authorized plain retouch is used; no further retouch without a new decision. A further plain copy needs no image model. Best available of v015 and v016: v016, because it rejoins the line between the first and second bangles. The top bangle's upper outline is still broken at about x 840-845, y 784-792, so it is not clean. The faint right-side wrist outline remnant (about x 875-883, y 757-768) remains in both. Both stay needs-fix; no further retouch is planned, and owner review remains open."
+        },
+        {
+          "id": "d069-s007-v016-right-wrist-remnant",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "On the right side of the wrist, a faint grey-brown remnant of the old outline remains on the skin just above the top bangle, at about x 875-883, y 757-768. It is visible at 4x and clear at 14x. It is the same in v005, v014, v015 and v016; no retouch removed it.",
+          "repair": "Recorded only; not repaired in v014, v015 or v016. No further retouch without a new decision."
         },
         {
           "id": "d069-s007-v016-digits-uncertain",
