@@ -142060,7 +142060,7 @@
       "version": "v008",
       "sha256": "0fdee4d3fd528a6189199d403d2d44d3100c191a2934c76f67f19e56c899273e",
       "reviewer": "Claude (review-fix worker)",
-      "inspected_at": "2026-12-25T00:30:00Z",
+      "inspected_at": "2026-12-25T00:15:35Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and the three cowherd boys are ordinary two-armed people; the stanza has no calves in the search scene.",
@@ -142157,7 +142157,7 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "Brown smudges not in v007: foreground boy’s cloth within about x 159-172, y 712-758 and x 235-245, y 686-742; right boy’s cloth at x 772-774, y 561-605 and (808,673); petals at x 40-90, y 864-900, with nearby leaves and ground.",
-          "repair": "Rejected try. Use v009, made again from v007 with the speckle step limited to skin."
+          "repair": "Rejected try. Use v009, made again from v007 with a much tighter speckle mask that leaves the cloth and petals unchanged."
         },
         {
           "id": "D052-S002-V008-FINGER-DOTS",
@@ -142202,7 +142202,7 @@
       "version": "v009",
       "sha256": "5c797622d54debbdb14f870a36a040420e5a575a54f52f08b7e7dd1ba24d4d3b",
       "reviewer": "Claude (review-fix worker)",
-      "inspected_at": "2026-12-25T00:15:35Z",
+      "inspected_at": "2026-12-25T00:25:11Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Krishna and the three cowherd boys are ordinary two-armed people; the stanza has no calves in the search scene.",
@@ -142263,13 +142263,13 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s002-landscape-v009-review-v001.md",
-          "sha256": "ab41abedeb06149690abf9cd0152162083b32b223f6f5c01750b0896db66d18c"
+          "sha256": "db5e5f5fa557d4e84472ed6e393790b9492b5118ef095c403cf8d05e6e053512"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Enlarged: four people, four heads, eight arms; seven hands visible, the upper-left boy’s second hand hidden behind the foreground boy’s raised hand; six legs and feet visible. Orange dots remain on one finger of the right boy’s lowered hand, and small dull marks sit on some of his fingertips. The foreground boy’s front foot and the right boy’s rear foot still show about four toes. Krishna’s smaller foot is still uncertain. No calves, tusks or serpents."
+          "observations": "Enlarged: four people, four heads, eight arms; seven hands visible, the upper-left boy’s second hand hidden behind the foreground boy’s raised hand; six legs and feet visible. Orange dots remain on one finger of the right boy’s lowered hand, and small dull marks sit on some fingers and toes of the right boy and the foreground boy. The foreground boy’s front foot and the right boy’s rear foot still show about four toes. Krishna’s smaller foot is still uncertain. No calves, tusks or serpents."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -142288,8 +142288,8 @@
           "observations": "No lettering, signature, logo, watermark or border at full size or in the enlarged crops."
         },
         "scene_style_continuity": {
-          "status": "uncertain",
-          "observations": "No pixel outside the skin and mouth repair mask differs from v007, so Krishna, clothing, petals, forest and ground are unchanged. The cloth and petals damaged in v008 are clean. The upper-left boy’s arms read R-B 130 at (190,385) and (345,400) against 126 on his back, with no hard seam. A very faint tone step at the top of the staff hand and a few pale flecks beside the gold bangle remain. Not independently checked."
+          "status": "needs-fix",
+          "observations": "Zero pixels outside the repair mask differ from v007, but the mask is not only skin: 83 pixels of ground and plants beside the foreground boy’s legs were dulled. Krishna, clothing, petals and the rest of the forest and ground are unchanged. The cloth and petals damaged in v008 are clean. The upper-left boy’s arms read R-B 130 at (190,385) and (345,400) against 126 on his back, with no hard seam. A very faint tone step at the top of the staff hand and a few pale flecks beside the gold bangle remain. Not independently checked."
         }
       },
       "findings": [
@@ -142306,8 +142306,16 @@
           "severity": "low",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "The speckle step left small dull marks, not in v007, on the right boy’s fingertips: near (1028,520), (1052,532) and (1034,543) on the outstretched hand, and near (712,572) and (748,583) on the lowered hand.",
+          "observed": "The speckle step left small dull marks, not in v007, on fingers and toes. Right boy: near (1028,520), (1052,532) and (1034,543) on the outstretched hand, near (712,572) and (748,583) on the lowered hand, and near (919,758) on the front toe. Foreground boy: raised fingers at about x 299-322, y 414-431, rear toes at about x 98-110, y 854-866, and front toes at about x 256-276, y 905-911.",
           "repair": "Restore the v007 pixels at these marks in a later version."
+        },
+        {
+          "id": "D052-S002-V009-GROUND-PIXELS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The speckle mask also covered ground and plants of a similar brown beside the foreground boy’s legs, because some script start points sit there. 83 pixels were dulled: x 32-45, y 752-769; x 62-65, y 758-759; x 124-131, y 827-830; x 246-282, y 860-875. Hard to see at normal size.",
+          "repair": "Restore the v007 pixels in these areas in a later version."
         },
         {
           "id": "D052-S002-V009-TOES",
@@ -142342,7 +142350,7 @@
           "repair": "Independent checker to confirm at 4x whether it needs further evening."
         }
       ],
-      "notes": "Plain pixel clean-up of v007 that replaces the rejected v008; no image model used for v008 or v009 (52-2 already has 10 Codex ImageGen outputs, over the 4-per-tool limit, disclosed). Script /home/gehariharan/firstmate-nara/data/nara-fix-f/pixel-clean-d052-s002-v009.py. 6,810 pixels differ from v007 (0.43 percent), none outside the skin and mouth repair mask. Interim record: independent checker pending; not final. Not art approval."
+      "notes": "Plain pixel clean-up of v007 that replaces the rejected v008; no image model used for v008 or v009 (52-2 already has 10 Codex ImageGen outputs, over the 4-per-tool limit, disclosed). Script /home/gehariharan/firstmate-nara/data/nara-fix-f/pixel-clean-d052-s002-v009.py. 6,810 pixels differ from v007 (0.43 percent), zero outside the repair mask; the mask is not only skin and includes 83 changed pixels of ground and plants. Interim record: independent checker pending; not final. Not art approval."
     },
     {
       "chapter": 71,
