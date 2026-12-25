@@ -1,6 +1,6 @@
 # D025 S006 v016 pixel repair review
 
-**Firstmate's final choice for 25-6 is v016, replacing v011 for owner review. The faint sliver beside the first claw is accepted as invisible at page size; v016's four clean claws are preferred to v011's three claws and no thumb.**
+**Firstmate's final choice for 25-6 is v016, replacing v011 for owner review (`data/nara-fixes/review-19-finals-sent.md`). The faint sliver beside the first claw is accepted as invisible at page size; v016's four clean claws are preferred to v011's three claws and no thumb.**
 
 - Reviewer: Claude (no-mistakes review-fix session); earlier producer inspection by Codex (nara-repair-a); one independent check failed this file (data/nara-recheck-book-2/report.md, batch 3).
 - Candidate: `/home/gehariharan/firstmate-nara/data/nara-fixes/out/d025/s006/candidate-v016.png`, 1672x941.
@@ -32,4 +32,4 @@ The first version of this report said that the detached mark beside the first cl
 
 ## Outcome
 
-Firstmate's final choice for owner review is v016, replacing v011. The faint sliver beside the first claw is accepted as invisible at page size; the wound-speck patch and collateral changes remain disclosed. The owner has not decided on replacement. This is not art approval.
+Firstmate's final choice for owner review is v016, replacing v011. Sources: `data/nara-fixes/review-19-finals-sent.md` (2026-12-25 02:40Z) and `data/nara-fixes/final-book-pictures.md`, line 4. The reason came in a direct message from Firstmate (inbox message 046, 2026-12-25T02:40:17Z), not in those files: the faint sliver beside the first claw is invisible at page size, and v016's four clean claws are better than v011's three claws and no thumb. One independent checker failed v016 for the sliver. The wound-speck patch and collateral changes remain disclosed. The owner has not decided on replacement. This is not art approval.

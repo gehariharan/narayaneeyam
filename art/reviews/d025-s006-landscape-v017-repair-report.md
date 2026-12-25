@@ -29,4 +29,4 @@
 
 ## Outcome
 
-Rejected; Firstmate's final choice for owner review is v016. The owner has not decided on replacement. This is not art approval.
+Rejected; Firstmate's final choice for owner review is v016 (`data/nara-fixes/review-19-finals-sent.md`). The owner has not decided on replacement. This is not art approval.

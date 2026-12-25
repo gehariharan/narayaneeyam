@@ -29,4 +29,4 @@
 
 ## Outcome
 
-Rejected. Firstmate's final choice for owner review is v016; the owner has not decided on replacement. v015 has only three full fingers and a thumb plus a cut-off grey claw fragment, lost upper necklace strands and an extra red mark on the chest. All four image-model tries for 25-6 are used.
+Rejected. Firstmate's final choice for owner review is v016 (`data/nara-fixes/review-19-finals-sent.md`); the owner has not decided on replacement. v015 has only three full fingers and a thumb plus a cut-off grey claw fragment, lost upper necklace strands and an extra red mark on the chest. All four image-model tries for 25-6 are used.
