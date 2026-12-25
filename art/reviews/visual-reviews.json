@@ -142121,21 +142121,21 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s002-landscape-v008-review-v001.md",
-          "sha256": "4fe5220abc589673b483466a0dbf5cf1ca48fd8710935d4b8ef324b8a0c727cc"
+          "sha256": "1f6d9706156b7b7cce72f081d86ff2de572a9f5f7c03b8abfee095cbf969cbde"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Enlarged: four people, four heads, eight arms; seven hands visible, the upper-left boy’s second hand hidden behind the foreground boy’s raised hand; six legs and feet visible. Thumb and four fingers on each lowered hand; most pale dots on the right boy’s fingers are gone, but some remain on one finger at about x 725-731, y 575-581. The foreground boy’s front foot and the right boy’s rear foot still show about four toes, not repaired. Krishna’s smaller foot is still uncertain. No calves, tusks or serpents."
+          "observations": "Enlarged: four people, four heads, eight arms; seven hands visible, the upper-left boy’s second hand hidden behind the foreground boy’s raised hand; six legs and feet visible. Thumb and four fingers on each lowered hand; most pale dots on the right boy’s fingers are gone, but some remain on one finger at about x 725-731, y 575-581. The foreground boy’s front foot and the right boy’s rear foot still show about four toes, not repaired. Krishna’s smaller foot and the overlapped digits on the rice, staff, forehead-shading and outstretched hands are still uncertain. No calves, tusks or serpents."
         },
         "attachment_proportions": {
           "status": "pass",
           "observations": "Shapes are unchanged from v007; only colour was edited. Arms and legs attach to shoulders and hips as before."
         },
         "faces": {
-          "status": "uncertain",
-          "observations": "Four distinct faces, none duplicated. The upper-left boy’s hard orange block on the lower lip and gold flecks on the lip and chin are replaced with his cheek colour, so the lower lip is plain skin colour with one faint pink mark at the mouth line and a faint straight patch edge at x 321. The foreground and right boys’ faces are unchanged and clean at 6x."
+          "status": "needs-fix",
+          "observations": "Four distinct faces, none duplicated. The upper-left boy’s hard orange block on the lower lip and gold flecks on the lip and chin are replaced with his cheek colour, so the lower lip is plain skin colour with one faint pink mark at the mouth line and a faint straight patch edge at x 321. The speckle step dulled 18 pixels of the foreground boy’s face at the eye, nose, lips and chin and left a dull patch on his upper lip. The right boy’s face is identical to v007 and keeps its small greyish upper-lip mark."
         },
         "duplication_fusion": {
           "status": "pass",
@@ -142190,9 +142190,57 @@
           "status": "uncertain",
           "observed": "The upper-left boy’s lower lip is plain skin colour after the orange block was removed, with one faint pink mark at the mouth line and a faint straight patch edge at x 321.",
           "repair": "Owner to judge; accept or have the lip redrawn."
+        },
+        {
+          "id": "D052-S002-V008-FACE-DAMAGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The speckle step dulled 18 pixels of the foreground boy’s face, not in v007: eye (x 302-303, y 452), nose (x 326-327, y 458-460), upper lip (x 317-321, y 471-473), lower lip and chin (x 320-321, y 477-480). His greyish upper-lip mark became a dull brown patch.",
+          "repair": "Rejected try. v009 leaves this face as it was in v007, with the greyish lip mark still to repair."
+        },
+        {
+          "id": "D052-S002-V008-LIP-MARK",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The right boy’s upper lip still has a small greyish mark near (934,361), identical to v007.",
+          "repair": "Clean the mark in a later version."
+        },
+        {
+          "id": "D052-S002-V008-BANGLE-FLECKS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "A few pale flecks remain beside the gold bangle remnant on the foreground boy’s wrist, about x 352-368, y 425-439; the bangle was kept.",
+          "repair": "Owner to judge at print size."
+        },
+        {
+          "id": "D052-S002-V008-PEACH-SLIVER",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "A small peach sliver below the upper-left boy’s cloth, about x 185-200, y 486-501, may be cloth or skin; unchanged from v007.",
+          "repair": "Owner to judge at print size."
+        },
+        {
+          "id": "D052-S002-V008-HAND-DIGITS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The rice grip hides its thumb, and the staff grip, forehead-shading hand and right boy’s outstretched hand have overlapped or small digits whose exact counts are not clear, as in v007.",
+          "repair": "Owner to judge the overlapping digits at print size."
+        },
+        {
+          "id": "D052-S002-V008-KRISHNA-TOES",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Krishna’s smaller foot shows three clear toes and a possible fourth, unchanged from v007.",
+          "repair": "Check this foot again when a new version is made."
         }
       ],
-      "notes": "Rejected try, replaced by v009. Plain pixel clean-up of v007 by firstmate decision; no image model used for v008 (52-2 already has 10 Codex ImageGen outputs, over the 4-per-tool limit, disclosed). Pixel work, script /home/gehariharan/firstmate-nara/data/nara-fix-f/pixel-clean-d052-s002.py. 9,846 pixels differ from v007 (0.63 percent), none outside the edit boxes, but cloth, plants and ground inside the boxes were changed. Corrected 2026-12-25: the first version of this record gave a wrong count and said clothing and ground were untouched. Interim record: independent checker pass pending; not final. Not art approval."
+      "notes": "Rejected try, replaced by v009. Plain pixel clean-up of v007 by firstmate decision; no image model used for v008 (52-2 already has 10 Codex ImageGen outputs, over the 4-per-tool limit, disclosed). Pixel work, script /home/gehariharan/firstmate-nara/data/nara-fix-f/pixel-clean-d052-s002.py. 9,846 pixels differ from v007 (0.63 percent), none outside the edit boxes, but cloth, plants and ground inside the boxes were changed. Corrected 2026-12-25: the first version of this record gave a wrong count and said clothing and ground were untouched; a later correction added the face damage and the items carried over from v007. Interim record: independent checker pass pending; not final. Not art approval."
     },
     {
       "chapter": 52,
@@ -142263,21 +142311,21 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s002-landscape-v009-review-v001.md",
-          "sha256": "db5e5f5fa557d4e84472ed6e393790b9492b5118ef095c403cf8d05e6e053512"
+          "sha256": "e7c4a97ee4e995b4cf4781a860c7fe172d8b676880e258388e77458c78cbc56e"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Enlarged: four people, four heads, eight arms; seven hands visible, the upper-left boy’s second hand hidden behind the foreground boy’s raised hand; six legs and feet visible. Orange dots remain on one finger of the right boy’s lowered hand, and small dull marks sit on some fingers and toes of the right boy and the foreground boy. The foreground boy’s front foot and the right boy’s rear foot still show about four toes. Krishna’s smaller foot is still uncertain. No calves, tusks or serpents."
+          "observations": "Enlarged: four people, four heads, eight arms; seven hands visible, the upper-left boy’s second hand hidden behind the foreground boy’s raised hand; six legs and feet visible. Orange dots remain on one finger of the right boy’s lowered hand, and small dull marks sit on some fingers and toes of the right boy and the foreground boy. The foreground boy’s front foot and the right boy’s rear foot still show about four toes. Krishna’s smaller foot and the overlapped digits on the rice, staff, forehead-shading and outstretched hands are still uncertain. No calves, tusks or serpents."
         },
         "attachment_proportions": {
           "status": "pass",
           "observations": "Shapes are unchanged from v007; only colour was edited. Arms and legs attach to shoulders and hips as before."
         },
         "faces": {
-          "status": "uncertain",
-          "observations": "Four distinct faces, none duplicated. The upper-left boy’s orange lip block and gold flecks are gone; his lower lip is plain skin colour with one faint pink mark, and the patch leaves a faint straight edge at x 321. The other faces are unchanged from v007."
+          "status": "needs-fix",
+          "observations": "Four distinct faces, none duplicated. The upper-left boy’s orange lip block and gold flecks are gone; his lower lip is plain skin colour with one faint pink mark, and the patch leaves a faint straight edge at x 321. The other faces are unchanged from v007, so the foreground boy’s upper lip near (321,471) and the right boy’s near (934,361) each keep a small greyish mark."
         },
         "duplication_fusion": {
           "status": "pass",
@@ -142348,9 +142396,41 @@
           "status": "uncertain",
           "observed": "A very faint tone step remains at the top of the upper-left boy’s staff hand.",
           "repair": "Independent checker to confirm at 4x whether it needs further evening."
+        },
+        {
+          "id": "D052-S002-V009-LIP-MARKS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "The foreground boy’s upper lip near (321,471) and the right boy’s near (934,361) each have a small greyish mark left by the earlier recolour, identical to v007 and absent in v003.",
+          "repair": "Clean both marks in a later version."
+        },
+        {
+          "id": "D052-S002-V009-PEACH-SLIVER",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "A small peach sliver below the upper-left boy’s cloth, about x 185-200, y 486-501, may be cloth or skin; unchanged from v007.",
+          "repair": "Owner to judge at print size."
+        },
+        {
+          "id": "D052-S002-V009-HAND-DIGITS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The rice grip hides its thumb, and the staff grip, forehead-shading hand and right boy’s outstretched hand have overlapped or small digits whose exact counts are not clear, as in v007.",
+          "repair": "Owner to judge the overlapping digits at print size."
+        },
+        {
+          "id": "D052-S002-V009-KRISHNA-TOES",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Krishna’s smaller foot shows three clear toes and a possible fourth, unchanged from v007.",
+          "repair": "Check this foot again when a new version is made."
         }
       ],
-      "notes": "Plain pixel clean-up of v007 that replaces the rejected v008; no image model used for v008 or v009 (52-2 already has 10 Codex ImageGen outputs, over the 4-per-tool limit, disclosed). Script /home/gehariharan/firstmate-nara/data/nara-fix-f/pixel-clean-d052-s002-v009.py. 6,810 pixels differ from v007 (0.43 percent), zero outside the repair mask; the mask is not only skin and includes 83 changed pixels of ground and plants. Interim record: independent checker pending; not final. Not art approval."
+      "notes": "Plain pixel clean-up of v007 that replaces the rejected v008; no image model used for v008 or v009 (52-2 already has 10 Codex ImageGen outputs, over the 4-per-tool limit, disclosed). Script /home/gehariharan/firstmate-nara/data/nara-fix-f/pixel-clean-d052-s002-v009.py. 6,810 pixels differ from v007 (0.43 percent), zero outside the repair mask; the mask is not only skin and includes 83 changed pixels of ground and plants. Corrected 2026-12-25: open items carried over from v007 (two lip marks, peach sliver, overlapping finger counts, Krishna’s smaller foot) added. Interim record: independent checker pending; not final. Not art approval."
     },
     {
       "chapter": 71,

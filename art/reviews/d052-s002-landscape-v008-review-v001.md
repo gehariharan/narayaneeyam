@@ -19,6 +19,13 @@ Damage from step 1, none of it in v007:
 - Right boy's cream cloth: dark flecks at about x 772-774, y 561-605, and at (808,673).
 - Flower petals at about x 40-90, y 864-900, with nearby leaves and ground. For example, (86,897) went from (255,220,129) to (106,89,47).
 - Edges of the orange and red cloth, and some toe and finger tips.
+- Foreground boy's face: 18 pixels dulled at the eye (x 302-303, y 452), nose (x 326-327, y 458-460), upper lip (x 317-321, y 471-473) and lower lip and chin (x 320-321, y 477-480). The small greyish mark v007 had on his upper lip became a dull brown patch; for example, (321,472) went from (167,139,98) to (93,60,40).
+
+Carried over from v007, not repaired:
+- The right boy's upper lip still has a small greyish mark near (934,361); his face is identical to v007.
+- A small peach sliver below the upper-left boy's cloth, about x 185-200, y 486-501, may be cloth or skin.
+- A few pale flecks remain beside the gold bangle on the foreground boy's wrist, about x 352-368, y 425-439.
+- The rice grip hides its thumb, and the staff grip, forehead-shading hand and right boy's outstretched hand have overlapped or small digits whose exact counts are not clear, as in v007.
 
 Count, enlarged: four people with four heads and eight arms; seven hands visible (the upper-left boy's second hand is hidden behind the foreground boy's raised hand); six legs and feet visible. No calves, tusks or serpents. Krishna was not edited.
 The right boy's lowered hand shows a thumb and four fingers and the foreground boy's lowered hand a thumb and four fingers, as before; most pale dots on the right boy's fingers are gone, but some remain on one finger at about x 725-731, y 575-581.
@@ -29,8 +36,8 @@ Remaining at 4x: the staff hand has a very faint tone step near its top edge, an
 
 The earlier before/after sheet that showed v008 (SHA-256 `d1ec97fa02719b40f6d3500ba574d7d7434f9bba23625f4cbf3cc581d564d09f`) was replaced on 2026-12-25; the v009 report gives the current sheet.
 
-Outcome: needs-fix. v008 is a rejected try because of the cloth and plant damage, and v009 replaces it. The leftover finger dots and the toe findings also stay open.
+Outcome: needs-fix. v008 is a rejected try because of the cloth and plant damage, and v009 replaces it. The foreground boy's dulled face, the right boy's lip mark, the leftover finger dots and the toe findings also need fixing. The mouth patch, arm tone, wrist flecks, peach sliver, overlapping finger counts and Krishna's smaller foot are uncertain.
 
-Record correction, 2026-12-25: the changed-pixel count, the claim that clothing and ground were untouched, and the claim that the finger dots were gone were wrong in the first version of this report and are corrected above.
+Record correction, 2026-12-25: the changed-pixel count, the claim that clothing and ground were untouched, and the claim that the finger dots were gone were wrong in the first version of this report and are corrected above. A later correction the same day added the foreground boy's face damage and the items carried over from v007, which this report had left out.
 
 This is not art approval. Interim record: independent checker pending; not final.

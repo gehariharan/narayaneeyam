@@ -25,14 +25,17 @@ Still open:
 - The speckle step also dulled 83 pixels of ground and plants beside the foreground boy's legs: x 32-45, y 752-769 (25 pixels) and x 62-65, y 758-759 (6), left of the bent leg; x 124-131, y 827-830 (11), between the legs; and x 246-282, y 860-875 (41), above the front foot. For example, (125,828) went from (224,131,71) to (191,106,56). The marks are hard to see at normal size.
 - The foreground boy's front foot and the right boy's rear foot still show about four toes, as in v007. Krishna's smaller foot is still uncertain.
 - A few pale flecks remain beside the gold bangle on the foreground boy's wrist, about x 352-368, y 425-439. The bangle remnant was kept.
+- The foreground boy's upper lip near (321,471) and the right boy's near (934,361) each still have a small greyish mark from the earlier recolour. The pixels are identical to v007, and v003 has no such marks.
+- A small peach sliver below the upper-left boy's cloth, about x 185-200, y 486-501, may be cloth or skin; unchanged from v007.
+- The rice grip hides its thumb, and the staff grip, forehead-shading hand and right boy's outstretched hand have overlapped or small digits whose exact counts are not clear, as in v007.
 - The upper-left boy's lower lip is plain skin colour with one faint pink mark, and the mouth patch leaves a faint straight edge at x 321 above the lip and on the chin.
 - The staff hand has a very faint tone step near its top edge.
 No lettering, signature, logo, watermark or border is visible.
 
 Before/after sheet, rebuilt 2026-12-25: `/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/d052-before-after.jpg`, SHA-256 `9a2c2c617ee4f2de1cc36028b680b6226af96b6e3130aecec04c74d292360e5b`. It shows 52-2 original v002 against v009 and 52-8 original v006 against v009.
 
-Outcome: needs-fix for the finger dots, finger and toe marks, ground and plant pixels and four-toed feet; the bangle flecks, mouth and staff-hand tone are uncertain.
+Outcome: needs-fix for the greyish marks on the two boys' upper lips, the finger dots, finger and toe marks, ground and plant pixels and four-toed feet; the bangle flecks, peach sliver, upper-left boy's mouth, staff-hand tone, overlapping finger counts and Krishna's smaller foot are uncertain.
 
-Record correction, 2026-12-25: the first version of this report said only skin and the mouth were changed, and listed fingertip marks on the right boy only. Both are corrected above.
+Record correction, 2026-12-25: the first version of this report said only skin and the mouth were changed, and listed fingertip marks on the right boy only. Both are corrected above. A later correction the same day added the two lip marks, the peach sliver and the overlapping finger counts, which are carried over from v007 and had been left out.
 
 This is not art approval. Interim record: independent checker pending; not final.
