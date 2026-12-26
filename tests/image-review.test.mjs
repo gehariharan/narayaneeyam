@@ -1241,6 +1241,15 @@ test('owner picture-board approval of 26 Dec 2026 selects the 33 final book pict
       assert.ok(result.label.includes('not cleared for final publication'));
     }
   }
+  for (const [chapter, sloka, faults] of [
+    [30, 3, [/conspicuous seams or background fragments/, /d030-fix-review-v001\.md/]],
+    [32, 8, [/hands are muddy and merge with the armlet and gold blob/, /nara-repair-b-interim-v001\.md/]],
+    [32, 10, [/merged fingers/, /occluded rather than joined/, /nara-repair-b-interim-v001\.md/, /d032-s010-v024-repair-rejected-v001\.md/]],
+    [34, 3, [/drawing hand shows only four clear digits/, /nara-repair-b-interim-v001\.md/]]
+  ]) {
+    const image = images.find(item => item.chapter === chapter && item.sloka === sloka && item.role === 'matte');
+    for (const fault of faults) assert.match(reviewFor(validation, image).label, fault);
+  }
   // The nine pictures not yet approved keep their earlier selections.
   for (const [chapter, sloka, version] of [[30, 4, 'v010'], [30, 5, 'v019'], [30, 6, 'v015'], [32, 2, 'v001'], [32, 3, 'v004'], [34, 4, 'v001'], [34, 10, 'v002'], [36, 10, 'v002'], [27, 8, 'v005']]) {
     const image = images.find(item => item.chapter === chapter && item.sloka === sloka && item.role === 'matte');
