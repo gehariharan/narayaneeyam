@@ -87,7 +87,7 @@ test('the card API returns the fixed notes, and the board shows Fixed, re-check'
   assert.deepEqual([body.approved, body.total, body.allApproved, body.signoff, body.confirmation], [0, 3, false, null, null]);
   assert.deepEqual(await progress(env), { total: 3, decided: 0, approved: 0, waiting: 0, fixed: 2, state: 'fixed' });
   const html = renderIndex(dataset, '/narayaneeyam/', true, { 1: await progress(env) });
-  assert.ok(html.includes('aria-label="Dasakam 1: Fixed, re-check, 2 of 3 stanzas to re-check"'));
+  assert.ok(html.includes('aria-label="Dasakam 1: Fixed, re-check, 2 of 3 slokas to re-check"'));
   assert.ok(html.includes('<span>Re-check</span>'));
   assert.ok(html.includes('Fixed, re-check (1)'));
 });
@@ -104,11 +104,11 @@ test('state transitions: approve a fix, ask again, approve every stanza', async 
   assert.deepEqual([body.approved, body.allApproved], [3, true]);
 });
 
-test('sign-off opens only when every stanza is approved on its current painting, and stays current only while that holds', async () => {
+test('sign-off opens only when every sloka is approved on its current painting, and stays current only while that holds', async () => {
   const db = await fixtureDb(), env = makeEnv(db);
   const early = await signoff(post('signoff', signoffBody), env, dataset);
   assert.equal(early.status, 409);
-  assert.match((await early.json()).error, /Every stanza must be approved/);
+  assert.match((await early.json()).error, /Every sloka must be approved/);
   // An approval on the earlier S1 painting does not count.
   record(db, 1, 'approve', 'v001'); record(db, 2, 'approve', 'v001'); record(db, 3, 'approve', 'v001');
   assert.equal((await signoff(post('signoff', signoffBody), env, dataset)).status, 409);

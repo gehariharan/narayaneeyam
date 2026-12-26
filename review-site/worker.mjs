@@ -101,7 +101,7 @@ export async function feedback(request,env,dataset=data,now=new Date()){
  if(typeof chapter.revision!=='string'||!chapter.revision||input.revision!==chapter.revision||!('decision' in input))return json({error:'This review page has changed. Reload it before submitting.'},409);
  const decision=input.decision;
  if(!DECISIONS.includes(decision))return json({error:'Choose Approve, Redraw, Small edit or Text issue.'},400);
- if(chapter.awaiting&&!AWAITING_DECISIONS.includes(decision))return json({error:'This stanza is awaiting its painting. Use Text issue for the commentary or stanza text; Approve, Redraw and Small edit open once the painting is added.'},400);
+ if(chapter.awaiting&&!AWAITING_DECISIONS.includes(decision))return json({error:'This sloka is awaiting its painting. Use Text issue for the commentary or sloka text; Approve, Redraw and Small edit open once the painting is added.'},400);
  const reviewer=reviewerName(input.reviewer);
  if(!reviewer||reviewer.length>60)return json({error:'Enter your name (up to 60 characters) before deciding.'},400);
  let message='';
@@ -208,7 +208,7 @@ export async function signoff(request,env,dataset=data,now=new Date()){
  const body=await jsonBody(request);if(body instanceof Response)return body;
  const checked=await signoffRequest({...body.input,ip:request.headers.get('CF-Connecting-IP')||'local'},env,dataset);if(checked instanceof Response)return checked;
  const {chapter,reviewer}=checked,state=await chapterState(env,chapter);
- if(!state.snapshot)return json({error:'Every stanza must be approved on its current painting before sign-off.'},409);
+ if(!state.snapshot)return json({error:'Every sloka must be approved on its current painting before sign-off.'},409);
  if(state.signoff)return json({...state.signoff,existing:true});
  const id=crypto.randomUUID(),at=now.toISOString();
  await env.DB.prepare('INSERT INTO signoffs (id,created_at,daskam,kind,reviewer_name,revision,stanzas,signoff_id) VALUES (?,?,?,?,?,?,?,?)').bind(id,at,chapter.id,'signoff',reviewer,chapter.revision,state.snapshot,null).run();

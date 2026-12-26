@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import { renderChapter, isExcludedReference } from '../review-site/views.mjs';
+import { renderChapter, renderIndex, isExcludedReference } from '../review-site/views.mjs';
 
 // Two small chapters stand in for the ignored release bundle.
 const image = (role, n, extra = {}) => ({ role, label: role, version: role === 'reference' ? 'source' : 'v002', key: `media/d001-s00${n}-${role}-${extra.tag || 'a'}.webp`, ...extra });
@@ -42,7 +42,7 @@ test('each stanza card runs painting, alternates, reference, commentary, then th
     'src="/narayaneeyam/media/d001-s001-reference-a.webp"',
     '<span class="label">Commentary</span>',
     'Fixture commentary one',
-    '<span class="label">Stanza</span>',
+    '<span class="label">Sloka</span>',
     'सान्द्रानन्दावबोधात्मकम्',
     'sāndrānandāvabōdhātmakam',
     'data-decision="approve"',
@@ -61,7 +61,7 @@ test('each stanza card runs painting, alternates, reference, commentary, then th
 
 test('a translation is never shown on the card, even when one exists', () => {
   const card = sectionOf(renderChapter(d1), 2);
-  assert.ok(at(card, '<span class="label">Commentary</span>') < at(card, '<span class="label">Stanza</span>'));
+  assert.ok(at(card, '<span class="label">Commentary</span>') < at(card, '<span class="label">Sloka</span>'));
   assert.ok(!card.includes('Fixture translation two'));
   assert.ok(!/>Translation</i.test(card));
 });
@@ -118,9 +118,9 @@ test('on a desktop the painting sits beside the reference, commentary, stanza an
   // Left: the painting and its alternates only.
   assert.ok(art.includes('src="/narayaneeyam/media/d001-s001-matte-a.webp"'));
   assert.ok(art.includes('src="/narayaneeyam/media/d001-s001-alternate-b.webp"'));
-  for (const elsewhere of ['class="reference"', 'Commentary', 'Stanza', 'data-decide', 'Studio details']) assert.ok(!art.includes(elsewhere), `${elsewhere} stays out of the painting column`);
+  for (const elsewhere of ['class="reference"', 'Commentary', 'Sloka', 'data-decide', 'Studio details']) assert.ok(!art.includes(elsewhere), `${elsewhere} stays out of the painting column`);
   // Right: reference, commentary, stanza, decisions, then studio details, in that order.
-  const order = ['src="/narayaneeyam/media/d001-s001-reference-a.webp"', '<span class="label">Commentary</span>', '<span class="label">Stanza</span>', 'data-decision="approve"', '<form data-feedback', '<summary>Studio details</summary>'].map(needle => at(side, needle));
+  const order = ['src="/narayaneeyam/media/d001-s001-reference-a.webp"', '<span class="label">Commentary</span>', '<span class="label">Sloka</span>', 'data-decision="approve"', '<form data-feedback', '<summary>Studio details</summary>'].map(needle => at(side, needle));
   assert.deepEqual(order, [...order].sort((a, b) => a - b));
   assert.ok(side.includes('<a data-zoom href="/narayaneeyam/media/d001-s001-reference-a.webp">'));
   // A redrawn painting keeps its before/after toggle with the painting.
@@ -180,4 +180,14 @@ test('a chapter without its own revision accepts no feedback', async () => {
   assert.equal((await submit({ daskam: 1 }, env, legacy)).status, 409);
   assert.equal((await submit({ daskam: 1, revision: 'whole-dataset' }, env, legacy)).status, 409);
   assert.equal(env.writes.length, 0);
+});
+
+test('no built page shows the word "stanza" to a visitor; the book calls it a sloka', () => {
+  const dataset = { chapters: [d1, d2], awaiting: undefined };
+  const pages = [renderChapter(d1), renderChapter(d1, undefined, '/narayaneeyam/', true, [d1, d2]), renderIndex(dataset, './', false), renderIndex(dataset, './', true)];
+  for (const html of pages) {
+    assert.ok(html.includes('<span class="label">Sloka</span>') || html.includes('slokas'));
+    // The client script's own function and variable names (stanzaState, byStanza) are code, not text.
+    assert.doesNotMatch(html.replace(/stanzaState|byStanza/g, ''), /stanza/i, 'a built page must not show the word "stanza"');
+  }
 });
