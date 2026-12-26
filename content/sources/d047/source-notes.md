@@ -9,4 +9,4 @@ Canonical Devanagari and IAST are transcribed without editorial rewriting from S
 - Photo 009 depicts Yashoda with Krishna although the stanza and caption place her away and Krishna eating butter from the mortar hole.
 - Photo 010 is a Damodara Lila title/cover poster, not an illustration of the devas praising Krishna in stanza 10. The plan derives the scene from canonical text.
 - Photos 011 and 012 are Tamil text pages, retained as source material but excluded from scene mapping.
-- No vetted English translation is supplied. The chapter keeps English meaning fields empty and preserves supplied captions verbatim as commentary.
+- No vetted English translation is supplied. The chapter keeps English meaning fields empty and preserves supplied captions verbatim as commentary, except the corrections (which also cover one transliteration slip) recorded in `provenance.json`.
