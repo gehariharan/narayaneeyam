@@ -10,12 +10,14 @@
 //        open      still to do ("Still open"); no picture of an unshown repair goes with it
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import { statusOf } from './feedback-log.mjs';
 import { REPLY_STATES, REPLY_LABELS, replyDate } from './views.mjs';
 
 export { REPLY_STATES, REPLY_LABELS, replyDate };
 export const repliesPath = root => path.join(root, 'art/feedback/replies.json');
 const ID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const VERSION = /^v\d{3}$/;
+const pinned = item => typeof item.file === 'string' && /^[a-f0-9]{64}$/.test(item.sha256 || '');
 
 export function validateReplies(doc) {
   if (!doc || doc.schema_version !== 1 || !Array.isArray(doc.replies)) throw new Error('Invalid replies file');
@@ -33,8 +35,9 @@ export function validateReplies(doc) {
     if (r.state !== 'fixed' && r.kind !== undefined) throw new Error(`Only a fixed reply has a kind: ${where}`);
     const pictured = r.before !== undefined || r.after !== undefined;
     if (r.kind === 'image') {
-      if (!r.before || !VERSION.test(r.before.version || '') || typeof r.before.file !== 'string' || !/^[a-f0-9]{64}$/.test(r.before.sha256 || '')) throw new Error(`A redrawn painting's reply names the earlier painting by file and checksum: ${where}`);
+      if (!r.before || !VERSION.test(r.before.version || '') || !pinned(r.before)) throw new Error(`A redrawn painting's reply names the earlier painting by file and checksum: ${where}`);
       if (!r.after || !VERSION.test(r.after.version || '') || r.after.version === r.before.version) throw new Error(`A redrawn painting's reply names the new version: ${where}`);
+      if ((r.after.file !== undefined || r.after.sha256 !== undefined) && !pinned(r.after)) throw new Error(`A replaced painting is named by file and checksum: ${where}`);
     } else if (pictured) throw new Error(`Only a redrawn painting's reply shows pictures: ${where}`);
   }
   return doc;
@@ -49,12 +52,43 @@ export async function readReplies(root) {
 
 export const repliesFor = (doc, daskam, stanza) => doc.replies.filter(r => r.daskam === daskam && r.stanza === stanza);
 
-// The reply ids a stanza's card shows as fixed, added to the notes its fix answers; and the
-// earlier painting for the before/after toggle, which every image reply on one stanza must share.
-export function replyFix(replies, where) {
-  const fixed = replies.filter(r => r.state === 'fixed');
+// A later painting has replaced the one an image reply was fixed with. Such a reply keeps its own
+// pictures, so its fixed painting must be pinned by file and checksum.
+function isReplaced(r, matte, where) {
+  if (r.kind !== 'image' || r.after.version === matte.version) return false;
+  if (!r.after.file) throw new Error(`Reply ${r.id} says ${where} is fixed as ${r.after.version}, but the card shows ${matte.version}; a replaced painting needs its file and checksum`);
+  return true;
+}
+
+// The fix a stanza's card shows: the work list's own (rowFix) plus the fixed replies that are about
+// the painting shown now and that the reviewer has not confirmed. The before/after toggle uses the
+// most recent earlier painting among them.
+export function replyFix(replies, matte, log, workFix, where) {
+  const fixed = replies.filter(r => r.state === 'fixed' && !isReplaced(r, matte, where) && statusOf(log, r.id) !== 'confirmed');
+  if (!fixed.length) return workFix;
   const images = fixed.filter(r => r.kind === 'image');
-  const earlier = new Set(images.map(r => JSON.stringify(r.before)));
-  if (earlier.size > 1) throw new Error(`Image replies on one stanza name different earlier paintings: ${where}`);
-  return { notes: fixed.map(r => r.id), before: images[0]?.before || null, after: images[0]?.after || null };
+  const previous = [workFix?.previous, ...images.map(r => r.before)].filter(Boolean)
+    .reduce((latest, item) => (!latest || item.version > latest.version ? item : latest), null);
+  return {
+    notes: [...new Set([...(workFix?.notes || []), ...fixed.map(r => r.id)])],
+    kind: images.length ? 'image' : workFix?.kind || 'text',
+    version: matte.version,
+    previous,
+  };
+}
+
+// The replies as the card and the replies page show them. `painting` checks a pinned painting's
+// checksum and returns its picture; `shown` is the picture on the card.
+export async function replyViews(replies, shown, where, painting) {
+  const views = [];
+  for (const r of replies) {
+    const view = { id: r.id, state: r.state, ...(r.kind ? { kind: r.kind } : {}), at: r.at, reply: r.reply };
+    if (r.kind === 'image') {
+      const replaced = isReplaced(r, shown, where);
+      view.before = await painting(r.before);
+      view.after = replaced ? { ...await painting(r.after), replaced: true } : { key: shown.key, version: shown.version };
+    }
+    views.push(view);
+  }
+  return views;
 }

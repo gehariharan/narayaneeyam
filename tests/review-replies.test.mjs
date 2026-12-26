@@ -5,8 +5,9 @@ import os from 'node:os';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
-import { renderChapter, renderIndex, renderReplies, replyDate, REPLY_LABELS } from '../review-site/views.mjs';
-import { readReplies, validateReplies, replyFix } from '../review-site/replies.mjs';
+import { renderChapter, renderIndex, renderReplies, replyDate, stanzaState, REPLY_LABELS } from '../review-site/views.mjs';
+import { readReplies, validateReplies, replyFix, replyViews } from '../review-site/replies.mjs';
+import { emptyLog, rowFix } from '../review-site/feedback-log.mjs';
 import { validateSelections } from '../review-site/image-review.mjs';
 import { loadSelections } from '../review-site/selections.mjs';
 
@@ -67,9 +68,67 @@ test('the replies file is checked: one reply per comment id, a known state, plai
   assert.throws(() => validateReplies(doc([{ ...open, state: 'open' }])), /Only a redrawn painting's reply shows pictures/);
   assert.throws(() => validateReplies(doc([{ ...ok, state: 'open' }])), /Only a fixed reply has a kind/);
   assert.throws(() => validateReplies(doc([{ ...ok, kind: undefined, before: undefined, after: undefined }])), /painting or the text/);
-  const other = { ...ok, id: ID(2), before: { ...ok.before, version: 'v003' } };
-  assert.throws(() => replyFix([ok, other], 'D001 S001'), /different earlier paintings/);
-  assert.deepEqual(replyFix([ok, { ...open, id: ID(3), state: 'open', before: undefined, after: undefined }], 'D001 S001').notes, [ID(1)], 'only fixed replies count as the fix');
+  assert.doesNotThrow(() => validateReplies(doc([{ ...ok, after: { version: 'v002', file: 'artifacts/y.png', sha256: 'b'.repeat(64) } }])));
+  assert.throws(() => validateReplies(doc([{ ...ok, after: { version: 'v002', file: 'artifacts/y.png' } }])), /file and checksum/);
+  assert.throws(() => validateReplies(doc([{ ...ok, after: { version: 'v002', sha256: 'b'.repeat(64) } }])), /file and checksum/);
+  assert.deepEqual(replyFix([ok, { ...open, id: ID(3), state: 'open', before: undefined, after: undefined }], { version: 'v002' }, emptyLog(1), null, 'D001 S001').notes, [ID(1)], 'only fixed replies count as the fix');
+});
+
+const pin = (version, digit) => ({ version, file: `artifacts/d001/s001/landscape/candidate-${version}.png`, sha256: digit.repeat(64) });
+const imageReply = (n, before, after) => ({ id: ID(n), daskam: 1, stanza: 1, state: 'fixed', kind: 'image', at: '2026-12-26', reply: `Redrawn as ${after.version}.`, before, after });
+
+test('a second round on one sloka: each reply keeps its own pictures, and only the latest fix counts', async () => {
+  const a = imageReply(1, pin('v003', '3'), pin('v005', '5')), b = imageReply(2, pin('v005', '5'), { version: 'v006' });
+  const matte = { version: 'v006', key: 'media/d001-s001-matte-v006.webp' };
+  const painting = async item => ({ key: `media/d001-s001-previous-${item.version}.webp`, version: item.version });
+  validateReplies({ schema_version: 1, replies: [a, b] });
+  for (const replies of [[a, b], [b, a]]) {
+    const fix = replyFix(replies, matte, emptyLog(1), null, 'D001 S001');
+    assert.deepEqual(fix.notes, [ID(2)]);
+    assert.equal(fix.previous.version, 'v005');
+    assert.equal(stanzaState(fix, { id: ID(1), decision: 'redraw' }), 'redraw', 'the replaced fix does not answer for the painting shown now');
+    assert.equal(stanzaState(fix, { id: ID(2), decision: 'redraw' }), 'fixed');
+    const row = { n: 1, commentary: 'One', images: [{ role: 'matte', ...matte }], fix: { ...fix, previous: await painting(fix.previous) }, replies: await replyViews(replies, matte, 'D001 S001', painting) };
+    const html = renderChapter({ ...chapter, rows: [row] }, chapter.revision, '/narayaneeyam/', true, [chapter]);
+    const threadOf = id => html.split('data-thread="').find(part => part.startsWith(id)).split('</article>')[0];
+    const pictures = id => [...threadOf(id).matchAll(/<a data-zoom href="([^"]+)".*?<figcaption>([^<]+)</g)].map(m => [m[1], m[2]]);
+    assert.deepEqual(pictures(ID(1)), [['/narayaneeyam/media/d001-s001-previous-v003.webp', 'Before (v003)'], ['/narayaneeyam/media/d001-s001-previous-v005.webp', 'After (v005), since replaced']]);
+    assert.deepEqual(pictures(ID(2)), [['/narayaneeyam/media/d001-s001-previous-v005.webp', 'Before (v005)'], ['/narayaneeyam/media/d001-s001-matte-v006.webp', 'After (v006)']]);
+    assert.ok(html.includes('data-show-before="Show before (v005)"'));
+  }
+  // The older reply alone: its pictures stay, and the new painting is not shown as a fix.
+  assert.equal(replyFix([a], matte, emptyLog(1), null, 'D001 S001'), null);
+  // A fixed version that is neither shown nor pinned stops the build.
+  const unpinned = { ...a, after: { version: 'v005' } };
+  assert.throws(() => replyFix([unpinned], matte, emptyLog(1), null, 'D001 S001'), /the card shows v006/);
+  await assert.rejects(replyViews([unpinned], matte, 'D001 S001', painting), /the card shows v006/);
+});
+
+test('the toggle uses the most recent earlier painting among the work list and the replies', () => {
+  const note = (id, at, before) => ({ kind: 'note', id, stanza: 1, status: 'open', at, images: [{ role: 'matte', ...before }] });
+  const matte = { version: 'v006', answers_notes: ['b'] };
+  const fixWith = (listed, replied) => {
+    const log = { ...emptyLog(1), entries: [note('b', '2026-12-25T10:00:00.000Z', listed)] };
+    return replyFix([imageReply(1, replied, { version: 'v006' })], matte, log, rowFix(log, 1, 1, matte), 'D001 S001');
+  };
+  assert.deepEqual(fixWith(pin('v005', '5'), pin('v003', '3')).previous, pin('v005', '5'));
+  assert.deepEqual(fixWith(pin('v003', '3'), pin('v005', '5')).previous, pin('v005', '5'));
+  assert.deepEqual(fixWith(pin('v005', '5'), pin('v003', '3')).notes, ['b', ID(1)]);
+});
+
+test('a fix the reviewer already confirmed does not come back as "Fixed, re-check"', () => {
+  const text = { id: ID(1), daskam: 1, stanza: 1, state: 'fixed', kind: 'text', at: '2026-12-26', reply: 'Done.' };
+  const image = imageReply(2, pin('v001', '1'), { version: 'v002' });
+  const log = { ...emptyLog(1), entries: [ID(1), ID(2)].flatMap(id => [
+    { kind: 'note', id, stanza: 1, status: 'open', at: '2026-12-20T10:00:00.000Z' },
+    { kind: 'status', note: id, status: 'fixed', fix: 'text' },
+  ]) };
+  const matte = { version: 'v002' };
+  assert.deepEqual(replyFix([text, image], matte, log, rowFix(log, 1, 1, matte), 'D001 S001').notes, [ID(1), ID(2)]);
+  log.entries.push({ kind: 'status', note: ID(1), status: 'confirmed' }, { kind: 'status', note: ID(2), status: 'confirmed' });
+  const fix = replyFix([text, image], matte, log, rowFix(log, 1, 1, matte), 'D001 S001');
+  assert.equal(fix, null);
+  assert.equal(stanzaState(fix, null), 'none');
 });
 
 test('the project replies file names each comment once and carries no reviewer words', async () => {
@@ -83,9 +142,10 @@ test('the project replies file names each comment once and carries no reviewer w
   const all = (await Promise.all((await fs.readdir(path.join(root, 'art/batches'))).filter(f => f.endsWith('.json')).map(async f => JSON.parse(await fs.readFile(path.join(root, 'art/batches', f), 'utf8')))));
   for (const r of replies.filter(r => r.kind === 'image')) {
     const recorded = all.filter(b => b.daskam_id === r.daskam).flatMap(b => (b.rows || []).filter(row => row.n === r.stanza).flatMap(row => [row.matte, ...(row.alternates || [])]));
-    assert.ok(recorded.some(m => m?.file === r.before.file && m.sha256 === r.before.sha256 && m.version === r.before.version), `earlier painting not recorded for ${r.id}`);
+    const isRecorded = item => recorded.some(m => m?.file === item.file && m.sha256 === item.sha256 && m.version === item.version);
+    assert.ok(isRecorded(r.before), `earlier painting not recorded for ${r.id}`);
     const selected = batches.find(b => b.daskam_id === r.daskam).rows.find(row => row.n === r.stanza).matte;
-    assert.equal(selected.version, r.after.version, `reply ${r.id} says fixed as ${r.after.version}, but ${selected.version} is selected`);
+    assert.ok(selected.version === r.after.version || isRecorded(r.after), `reply ${r.id} says fixed as ${r.after.version}, but ${selected.version} is selected`);
   }
 });
 

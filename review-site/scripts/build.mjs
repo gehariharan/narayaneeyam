@@ -6,7 +6,7 @@ import { loadSelections } from '../selections.mjs';
 import { validateSelections, reviewFor, validateBundle } from '../image-review.mjs';
 import { renderIndex, renderChapter, renderReplies, chapterSlug, isExcludedReference } from '../views.mjs';
 import { readLog, rowFix } from '../feedback-log.mjs';
-import { readReplies, repliesFor, replyFix } from '../replies.mjs';
+import { readReplies, repliesFor, replyFix, replyViews } from '../replies.mjs';
 import { vettedCommentary, commentaryGaps, chapterRevision, contentDasakams, awaitingIds, awaitingChapter, validateAwaiting } from '../awaiting.mjs';
 import { reviewTitle } from '../titles.mjs';
 
@@ -67,45 +67,25 @@ for (const importedSelection of batches) {
     }
     // A fix shows on the card as "Fixed, re-check"; a redrawn painting also carries the earlier
     // painting the note was about, so the reviewer can toggle before/after.
-    const answered=rowFix(log,id,n,selected.matte);
+    const where=`${d} S${s}`,matte=selected.matte;
+    const painting=async item=>{
+      const actualHash=crypto.createHash('sha256').update(await fs.readFile(path.join(root,item.file))).digest('hex');
+      if(actualHash!==item.sha256)throw new Error(`Checksum mismatch for the earlier painting of ${where} ${item.version}`);
+      return {key:await asset(item.file,`${d}-s${s}-previous-${item.version}`),version:item.version};
+    };
+    // Replies to this stanza's comments. A fixed reply on a redrawn painting names the version shown
+    // now, or pins the replaced painting it was fixed with and no longer counts as this card's fix.
+    const stanzaReplies=repliesFor(replyDoc,id,n);
+    const answered=replyFix(stanzaReplies,matte,log,rowFix(log,id,n,matte),where);
     let fix;
     if(answered){
       fix={notes:answered.notes,kind:answered.kind,version:answered.version};
-      if(answered.previous){
-        const actualHash=crypto.createHash('sha256').update(await fs.readFile(path.join(root,answered.previous.file))).digest('hex');
-        if(actualHash!==answered.previous.sha256)throw new Error(`Checksum mismatch for the earlier painting of ${d} S${s} ${answered.previous.version}`);
-        fix.previous={key:await asset(answered.previous.file,`${d}-s${s}-previous-${answered.previous.version}`),version:answered.previous.version};
-      }
+      if(answered.previous)fix.previous=await painting(answered.previous);
     }
-    // Replies to this stanza's comments. A fixed reply on a redrawn painting must name the version
-    // shown now, so "Fixed, please check" appears only with the fixed painting in the same build.
-    const stanzaReplies=repliesFor(replyDoc,id,n);
     let replies;
     if(stanzaReplies.length){
-      const where=`${d} S${s}`,matte=selected.matte,matteKey=images.find(i=>i.role==='matte').key;
-      const fromReplies=replyFix(stanzaReplies,where);
-      replies=[];
-      for(const r of stanzaReplies){
-        usedReplies.add(r.id);
-        const view={id:r.id,state:r.state,...(r.kind?{kind:r.kind}:{}),at:r.at,reply:r.reply};
-        if(r.kind==='image'){
-          if(r.after.version!==matte.version)throw new Error(`Reply ${r.id} says ${where} is fixed as ${r.after.version}, but the card shows ${matte.version}`);
-          const actualHash=crypto.createHash('sha256').update(await fs.readFile(path.join(root,r.before.file))).digest('hex');
-          if(actualHash!==r.before.sha256)throw new Error(`Checksum mismatch for the earlier painting of ${where} ${r.before.version} (reply ${r.id})`);
-          view.before={key:await asset(r.before.file,`${d}-s${s}-previous-${r.before.version}`),version:r.before.version};
-          view.after={key:matteKey,version:matte.version};
-        }
-        replies.push(view);
-      }
-      if(fromReplies.notes.length){
-        fix=fix||{notes:[],kind:'text',version:matte.version};
-        for(const note of fromReplies.notes)if(!fix.notes.includes(note))fix.notes.push(note);
-        if(fromReplies.before){
-          const before=replies.find(r=>r.before).before;
-          if(fix.previous&&fix.previous.key!==before.key)throw new Error(`The work list and the replies name different earlier paintings for ${where}`);
-          fix.kind='image';fix.previous=before;
-        }
-      }
+      replies=await replyViews(stanzaReplies,{key:images.find(i=>i.role==='matte').key,version:matte.version},where,painting);
+      for(const r of stanzaReplies)usedReplies.add(r.id);
     }
     const gap=stanzaGaps[String(n)];
     chapter.rows.push({n,title:selected.title||reviewTitle(stanza,plan.stanzas.find(x=>x.n===n).alt),...(selected.candidate_status?{candidateStatus:selected.candidate_status}:{}),commentary:vettedCommentary(stanza,id,gap),...(gap?.commentary==='missing'?{commentaryPending:true}:{}),commentarySource:stanza.commentary_source,sanskrit:stanza.sanskrit||'',transliteration:stanza.stanza_roman||'',editorialStatus:stanza.review_status||'needs-review',images,...(fix?{fix}:{}),...(replies?{replies}:{})});

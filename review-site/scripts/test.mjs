@@ -1,6 +1,7 @@
 import { validateApprovalCandidate, validateBundle, validateSelections, reviewFor } from '../image-review.mjs';
 import { referenceMap, validateAwaiting } from '../awaiting.mjs';
 import { loadSelections, selectedImages } from '../selections.mjs';
+import { readLog, rowFix, statusOf } from '../feedback-log.mjs';
 import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { createHash, Hash } from 'node:crypto';
@@ -484,27 +485,35 @@ for(const c of data.awaiting||[]){const html=renderChapter(c);assert.equal((html
 console.log(`Passed: ${awaitingCheck.chapters} awaiting-painting dasakams with ${awaitingCheck.images} checked reference-photo derivatives.`);
 // A redrawn painting answering a reviewer note also carries the earlier painting the note was about.
 const previousPaintings=data.chapters.flatMap(c=>c.rows.filter(r=>r.fix?.previous).map(r=>({chapter:c,row:r})));
+// Each pictured reply also carries its own earlier painting, and its fixed one when that was since replaced.
+const earlierKeys=new Set([...previousPaintings.map(p=>p.row.fix.previous.key),...data.chapters.flatMap(c=>c.rows.flatMap(r=>(r.replies||[]).filter(x=>x.before).flatMap(x=>[x.before.key,...(x.after.replaced?[x.after.key]:[])])))]);
 // Awaiting-painting chapters add their mapped reference-photo derivatives (checked by validateAwaiting above).
 const awaitingMedia=new Set((data.awaiting||[]).flatMap(c=>c.rows.flatMap(r=>r.images.map(i=>i.key)))).size;
-assert.equal(Object.keys(data.assets).length,expectedMedia+new Set(previousPaintings.map(p=>p.row.fix.previous.key)).size+awaitingMedia);
+assert.equal(Object.keys(data.assets).length,expectedMedia+earlierKeys.size+awaitingMedia);
 {const provenance=JSON.parse(await fs.readFile(new URL('../../artifacts/review-site/asset-provenance.json',import.meta.url)));
  const replyDoc=JSON.parse(await fs.readFile(new URL('../../art/feedback/replies.json',import.meta.url)));
  // Every bundled reply is the replies file's, on its own stanza; a pictured reply shows the exact
- // earlier painting it names and the painting the card shows now.
+ // earlier painting it names and the painting the card shows now, or the pinned one since replaced.
  const bundled=data.chapters.flatMap(c=>c.rows.flatMap(r=>(r.replies||[]).map(reply=>({chapter:c,row:r,reply}))));
  assert.equal(bundled.length,replyDoc.replies.length);
  for(const {chapter,row,reply} of bundled){
   const source=replyDoc.replies.find(x=>x.id===reply.id);
   assert.deepEqual([source.daskam,source.stanza,source.state,source.at,source.reply,source.kind],[chapter.id,row.n,reply.state,reply.at,reply.reply,reply.kind]);
-  if(source.state==='fixed')assert.ok(row.fix.notes.includes(reply.id));else assert.ok(!row.fix?.notes.includes(reply.id));
+  const matte=row.images.find(i=>i.role==='matte'),replaced=source.kind==='image'&&source.after.version!==matte.version;
+  const log=await readLog(projectRoot,chapter.id),counted=row.fix?.notes.includes(reply.id)??false;
+  if(source.state!=='fixed'||statusOf(log,reply.id)==='confirmed')assert.equal(counted,false);
+  else if(!replaced)assert.equal(counted,true);
+  else assert.equal(counted,rowFix(log,chapter.id,row.n,selectionBatches.find(b=>b.daskam_id===chapter.id).rows.find(r=>r.n===row.n).matte)?.notes.includes(reply.id)??false);
   if(!source.before){assert.equal(reply.before,undefined);continue;}
-  assert.equal(reply.after.key,row.images.find(i=>i.role==='matte').key);
+  assert.equal(reply.after.replaced??false,replaced);
+  if(replaced)assert.ok(provenance.some(p=>p.key===reply.after.key&&p.source===source.after.file&&p.sourceHash===source.after.sha256),`stale replaced painting for reply ${reply.id}`);
+  else assert.equal(reply.after.key,matte.key);
   assert.equal(reply.after.version,source.after.version);
   assert.ok(provenance.some(p=>p.key===reply.before.key&&p.source===source.before.file&&p.sourceHash===source.before.sha256),`stale earlier painting for reply ${reply.id}`);
-  assert.equal(row.fix.previous.key,reply.before.key);
+  if(counted&&!replaced)assert.ok(row.fix.previous.version>=reply.before.version);
  }
  for(const {chapter,row} of previousPaintings){
-  if((row.replies||[]).some(r=>r.before))continue;
+  if((row.replies||[]).some(r=>r.before?.key===row.fix.previous.key&&row.fix.notes.includes(r.id)))continue;
   const log=JSON.parse(await fs.readFile(new URL(`../../art/feedback/${chapterSlug(chapter.id)}.json`,import.meta.url)));
   const notes=log.entries.filter(e=>e.kind==='note'&&row.fix.notes.includes(e.id)&&e.stanza===row.n);
   assert.ok(notes.length&&data.assets[row.fix.previous.key]);

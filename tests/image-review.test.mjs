@@ -1350,13 +1350,27 @@ test('the 42 owner-approved pictures, and only they, read "Approved by the owner
     const row = batches.find(batch => batch.daskam_id === item.chapter).rows.find(row => row.n === item.sloka);
     assert.match(row.candidate_status, /owner|Owner/);
   }
-  // Every other picture keeps its label; a one-byte checksum change, a different version or role loses the owner label.
+  // Every other picture keeps its label.
   for (const image of images.filter(image => !owned.includes(image))) assert.notEqual(reviewFor(validation, image).label, ownerApprovedLabel);
-  const sample = owned[0], batch = batches.find(b => b.daskam_id === sample.chapter);
-  const row = batch.rows.find(r => r.n === sample.sloka);
-  const changed = { ...batch, rows: [{ ...row, matte: { ...row.matte, sha256: row.matte.sha256.replace(/^./, c => c === 'a' ? 'b' : 'a') } }] };
-  await assert.rejects(validateSelections(root, [changed]));
-  const alternate = { ...batch, rows: [{ ...row, matte: undefined, alternates: [row.matte] }] };
-  const asAlternate = await validateSelections(root, [alternate]).catch(() => null);
-  if (asAlternate) for (const result of asAlternate.results.values()) assert.notEqual(result.label, ownerApprovedLabel);
+});
+
+test('a changed checksum, version or role loses the owner label even with its own passing review', async t => {
+  const f = await fixture(t);
+  const approved = ownerApprovedPictures[0], { chapter, sloka } = approved;
+  const planPath = `art/plans/d${String(chapter).padStart(3, '0')}.json`;
+  await f.write(planPath, { stanzas: [{ n: sloka, characters: ['brahma'] }] });
+  const contracts = [...f.review.contracts.filter(item => item.path !== 'art/plans/d001.json'), { path: planPath, sha256: sha256(await fs.readFile(path.join(f.root, planPath))) }];
+  const picture = { file: 'artifacts/fixture/approved.png', version: approved.version, sha256: approved.sha256 };
+  const label = async (matte, alternates = []) => {
+    const batch = { daskam_id: chapter, rows: [{ n: sloka, matte, alternates }] };
+    const images = selectedImages([batch]);
+    await f.save(images.map(image => ({ ...f.review, ...image, contracts })));
+    const validation = await validateSelections(f.root, [batch]);
+    return images.map(image => reviewFor(validation, image).label);
+  };
+  const [reviewed] = await label({ ...picture, sha256: sha256('other bytes') });
+  assert.match(reviewed, /^Visually inspected candidate/);
+  assert.deepEqual(await label(picture), [ownerApprovedLabel]);
+  assert.deepEqual(await label({ ...picture, version: 'v999' }), [reviewed]);
+  assert.deepEqual(await label({ ...picture, version: 'v999', sha256: sha256('other bytes') }, [picture]), [reviewed, reviewed]);
 });

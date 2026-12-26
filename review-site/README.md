@@ -294,14 +294,22 @@ name or comment text. On the live card the comment is read by id from D1
 name and date, and our reply follows it, marked "Our reply". A comment row is
 returned only when its dasakam and stanza are the reply's. A fixed image reply
 names the painting the comment was made on (file, version and checksum, built as
-the `previous` derivative) and the new version. The build refuses it unless that
-version is the one the card shows, so "Fixed, please check" goes live only with the
-fixed painting. The card then shows the two small, side by side, tap to enlarge. An
-open or answered reply shows no pictures. A fixed reply's comment counts toward the
-card's "Fixed, re-check" like a work-list note. Nothing here closes, approves or
-changes a reviewer's comment. That stays the reviewer's decision on the card.
+the `previous` derivative) and the new version. The reply then shows the two small,
+side by side, tap to enlarge. An open or answered reply shows no pictures. A fixed
+reply's comment counts toward the card's "Fixed, re-check" like a work-list note,
+until the work list records that the reviewer confirmed it. Nothing here closes,
+approves or changes a reviewer's comment. That stays the reviewer's decision on the
+card.
+
+When the reviewer asks again and a later version replaces the fixed one, add
+`after.file` and `after.sha256` to the older reply. It keeps its own two pictures,
+marked "since replaced", and no longer counts toward "Fixed, re-check". The build
+refuses a fixed image reply whose new version is neither the one the card shows nor
+pinned this way. The card's before/after button uses the most recent earlier
+painting among the fixes it shows.
+
 `/replies` lists every reply with its comment and state and can be filtered by
-dasakam and state (`?d=25&state=open` links straight to a filter). Its comments
+dasakam and state (`?d=25` links straight to a dasakam). Its comments
 come from `GET /api/replies`, a read-only SELECT by the bundled reply ids. Both are
 behind the lock.
 
