@@ -1500,7 +1500,7 @@ assert.equal(selected75.rows.length,10);
 assert.equal(selected75.plan_sha256,createHash('sha256').update(await fs.readFile(new URL(`../../${planPath75}`,import.meta.url))).digest('hex'));
 const page75=renderChapter(full75,full75.revision,'/narayaneeyam/',true,data.chapters);
 assert.match(page75,/unapproved/i);assert.match(page75,/publishing is not art approval/i);
-assert.match(page75,/caption #3 says the elephant dies[\s\S]*canonical Sanskrit says the tusk is removed while it is alive/i);assert.match(page75,/four nostanza photos remain unmapped/i);
+assert.match(page75,/caption #3 says the elephant dies[\s\S]*canonical Sanskrit says the tusk is removed while it is alive/i);assert.match(page75,/four nosloka photos remain unmapped/i);
 assert.match(page75,/photo #10 shows an embrace and omits Ugrasena and Uddhava\. The candidate follows the canonical salutation and Mathura hall scene/i);
 const residual75=new Map([[1,'skin-forehead-standing-rule-20261129'],[2,'skin-forehead-standing-rule-20261129'],[3,'skin-forehead-standing-rule-20261129'],[4,'content-touchup-standing-rule-20261129'],[5,'skin-forehead-standing-rule-20261129'],[7,'content-touchup-standing-rule-20261129'],[9,'skin-forehead-standing-rule-20261129'],[10,'skin-forehead-standing-rule-20261129']]);
 for(const row of full75.rows){

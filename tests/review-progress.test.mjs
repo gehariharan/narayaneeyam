@@ -88,7 +88,7 @@ test('a request closed on the same painting leaves its stanza undecided, not rev
   record(db, 2, 3, 'approve'); record(db, 2, 4, 'text-issue', { status: 'closed' });
   assert.deepEqual((await reviewProgress(d1(db), dataset))[2], { total: 4, decided: 3, approved: 3, waiting: 0, fixed: 0, state: 'in-review' });
   const html = await (await index(d1(db), { cookie: await cookie() })).text();
-  assert.deepEqual(tileOf(html, 2), { tag: 'a', state: 'in-review', short: '3/4', label: 'Dasakam 2: In review, 3 of 4 stanzas decided' });
+  assert.deepEqual(tileOf(html, 2), { tag: 'a', state: 'in-review', short: '3/4', label: 'Dasakam 2: In review, 3 of 4 slokas decided' });
 });
 
 test('the unlocked index shows 100 numbered tiles with state, counts and a legend, from two queries', async () => {
@@ -101,12 +101,12 @@ test('the unlocked index shows 100 numbered tiles with state, counts and a legen
   assert.equal((html.match(/class="tile"/g) || []).length, 100);
   const expected = {
     1: ['ready', 'Ready', 'Dasakam 1: Ready for review'],
-    2: ['in-review', '2/4', 'Dasakam 2: In review, 2 of 4 stanzas decided'],
-    3: ['waiting', 'Fixes', 'Dasakam 3: Waiting for fixes, 1 of 4 stanzas waiting'],
+    2: ['in-review', '2/4', 'Dasakam 2: In review, 2 of 4 slokas decided'],
+    3: ['waiting', 'Fixes', 'Dasakam 3: Waiting for fixes, 1 of 4 slokas waiting'],
     4: ['reviewed', 'Reviewed', 'Dasakam 4: Reviewed - awaiting sign-off'],
     5: ['ready', 'Ready', 'Dasakam 5: Ready for review'],
-    6: ['in-review', '1/4', 'Dasakam 6: In review, 1 of 4 stanzas decided'],
-    8: ['waiting', 'Fixes', 'Dasakam 8: Waiting for fixes, 2 of 4 stanzas waiting'],
+    6: ['in-review', '1/4', 'Dasakam 6: In review, 1 of 4 slokas decided'],
+    8: ['waiting', 'Fixes', 'Dasakam 8: Waiting for fixes, 2 of 4 slokas waiting'],
   };
   for (const [id, [state, short, label]] of Object.entries(expected)) {
     assert.deepEqual(tileOf(html, id), { tag: 'a', state, short, label }, `D00${id}`);
@@ -114,8 +114,8 @@ test('the unlocked index shows 100 numbered tiles with state, counts and a legen
   }
   for (const id of [7, 9, 50, 100]) assert.deepEqual(tileOf(html, id), { tag: 'div', state: 'none', short: 'No art', label: `Dasakam ${id}: Art not made yet` });
   assert.ok(!html.includes('href="/narayaneeyam/d007"'));
-  // 0+2+4+4+0+1+3 stanzas decided on the paintings shown now.
-  assert.ok(html.includes('7 of 100 dasakams have paintings · 14 of 28 stanzas reviewed'));
+  // 0+2+4+4+0+1+3 slokas decided on the paintings shown now.
+  assert.ok(html.includes('7 of 100 dasakams have paintings · 14 of 28 slokas reviewed'));
   for (const legend of ['Art not made yet (93)', 'Ready for review (2)', 'In review (2)', 'Waiting for fixes (2)', 'Reviewed - awaiting sign-off (1)']) assert.ok(html.includes(legend), legend);
   // The old picture cards and the header's chapter list are gone: each painted chapter is one tile link.
   assert.ok(!html.includes('class="card"') && !html.includes('<nav>'));
@@ -130,7 +130,7 @@ test('the index is locked: no tiles, no progress and no database query without t
     assert.equal(response.headers.get('cache-control'), 'no-store');
     const html = await response.text();
     assert.ok(html.includes('This site is locked.'));
-    assert.ok(!html.includes('class="tile"') && !html.includes('stanzas reviewed'));
+    assert.ok(!html.includes('class="tile"') && !html.includes('slokas reviewed'));
   }
   assert.equal(env.queries.length, 0);
 });
@@ -141,7 +141,7 @@ test('the index still links every chapter when progress cannot be read', async (
   const html = await response.text();
   assert.deepEqual(tileOf(html, 2), { tag: 'a', state: 'painted', short: 'Painted', label: 'Dasakam 2: Painted' });
   assert.deepEqual(tileOf(html, 7), { tag: 'div', state: 'none', short: 'No art', label: 'Dasakam 7: Art not made yet' });
-  assert.ok(html.includes('7 of 100 dasakams have paintings · 28 stanzas'));
+  assert.ok(html.includes('7 of 100 dasakams have paintings · 28 slokas'));
   assert.ok(html.includes('Review progress is unavailable right now.'));
 });
 
@@ -151,5 +151,5 @@ test('the static preview index links local chapter files and makes no progress c
   assert.deepEqual(tileOf(html, 4), { tag: 'a', state: 'painted', short: 'Painted', label: 'Dasakam 4: Painted' });
   assert.ok(html.includes('href="./d004.html"'));
   assert.ok(html.includes('Review progress shows on the live review site.'));
-  assert.ok(!html.includes('stanzas reviewed'));
+  assert.ok(!html.includes('slokas reviewed'));
 });

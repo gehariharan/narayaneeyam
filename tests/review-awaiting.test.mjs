@@ -76,8 +76,8 @@ test('an awaiting card keeps the card order with an "Awaiting painting" slot and
   const at = text => { const i = card.indexOf(text); assert.ok(i >= 0, text); return i; };
   assert.ok(at('Awaiting painting</div>') < at('Reference photo</figcaption>'));
   assert.ok(at('Reference photo</figcaption>') < at('<span class="label">Commentary</span>'));
-  assert.ok(at('<span class="label">Commentary</span>') < at('<span class="label">Stanza</span>'));
-  assert.ok(at('<span class="label">Stanza</span>') < at('data-decide'));
+  assert.ok(at('<span class="label">Commentary</span>') < at('<span class="label">Sloka</span>'));
+  assert.ok(at('<span class="label">Sloka</span>') < at('data-decide'));
   assert.ok(card.includes('src="/narayaneeyam/media/d015-s001-reference-0123456789abcdef.webp"'));
   // Desktop side-by-side: the placeholder holds the painting's place on the left; the reference
   // photo, text and decision are in the right-hand column.
@@ -127,7 +127,7 @@ test('progress tiles: awaiting painting is its own state, distinct from art not 
   assert.ok(live.includes('href="/narayaneeyam/d015"'));
   assert.deepEqual(tileOf(live, 1), { tag: 'a', state: 'ready', short: 'Ready', label: 'Dasakam 1: Ready for review' });
   assert.deepEqual(tileOf(live, 16), { tag: 'div', state: 'none', short: 'No art', label: 'Dasakam 16: Art not made yet' });
-  assert.ok(live.includes('1 of 100 dasakams have paintings · 1 awaiting painting · 0 of 2 stanzas reviewed'));
+  assert.ok(live.includes('1 of 100 dasakams have paintings · 1 awaiting painting · 0 of 2 slokas reviewed'));
   for (const legend of ['Art not made yet (98)', 'Awaiting painting (1)', 'Ready for review (1)']) assert.ok(live.includes(legend), legend);
   // Static preview and an unreadable database keep the awaiting state too.
   const preview = renderIndex(dataset, './', false);

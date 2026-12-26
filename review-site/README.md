@@ -121,8 +121,12 @@ truthy. Otherwise, and for awaiting-painting chapters, it uses the optional
 an absent or blank content override falls back to the visual plan's stanza `alt`
 (or no title if neither is available). Edit a batch-specific heading in its
 selected comparison row, or a content heading in the content file, without
-changing visual plans pinned by image-review evidence. Commentary
-is copied verbatim from content JSON only when its source is an allowlisted Facebook
+changing visual plans pinned by image-review evidence. The site says
+"sloka", never "stanza": `visibleText` in `review-site/views.mjs` swaps the word when
+a page shows repository prose (headings, commentary, our replies, Studio details),
+leaving the records, the API, reviewer comments and quoted `dNNN-...` record ids
+unchanged. Commentary
+is copied verbatim from content JSON into the site data only when its source is an allowlisted Facebook
 photo-caption file, the numbered `#N` captions of a Facebook post kept in
 `content/sources/dNNN/facebook-commentary.json` (source `...#captions.N`), or a
 user-supplied Google Drive commentary file. Each stanza is
@@ -229,7 +233,7 @@ confirmed. Like
 `/api/decisions`, each stanza counts only its latest decision on the painting shown
 now; decisions on an earlier version, legacy notes, and a Redraw, Small edit or
 Text issue closed on the current painting leave it undecided. A legend
-and a line such as "51 of 100 dasakams have paintings · 49 awaiting painting · 120 of 526 stanzas
+and a line such as "51 of 100 dasakams have paintings · 49 awaiting painting · 120 of 526 slokas
 reviewed" (the awaiting count appears only when there are any)
 sit above the tiles. If the database cannot be read, the tiles still link every
 chapter and the page says progress is unavailable. The static preview `index.html`
