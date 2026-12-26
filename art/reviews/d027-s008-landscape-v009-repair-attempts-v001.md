@@ -1,6 +1,6 @@
 # D027 S008 v009 snake repair attempts
 
-- Status: 8 ImageGen outputs in total; 7 rejected (tries 1–6 and 8); try 7 is the producer candidate v010, not selected. Independent check and owner comparison beside v009 pending.
+- Status: 8 ImageGen outputs in total; 7 rejected (tries 1–6 and 8); try 7 is v010, candidate, not selected. Independent check (2026-12-26): FAULT. Outcome needs-fix, pending Firstmate's decision. Owner comparison beside v009 pending.
 - Base: external `candidate-v009.png`, SHA-256 `0f89280d672392a8e1cb08b1f10e645e79f25793ececc554a593ca9488bee18c`.
 - Tool: Codex native ImageGen, eight calls total. Tries 1–4 each used a crop of v009 plus an approved D027 S010 v012 wrapping reference. No paid key or image API.
 - Goal in tries 1–4: replace only the loose S with close, level, stacked Vasuki coils that pass behind the mountain edges, retaining v009’s cream/ochre snake colors.
@@ -21,13 +21,13 @@ Firstmate's decision, 26 Dec 2026, message 181:
 
 > 27-8: the owner asked for this repair, so it is not left as it is. Do (a), 2 tries: only the mountain's middle band, snake ends and pullers' hands kept from v009. If (a) fails, do (c) without asking again, 2 tries: repaint 27-8 as a whole picture, starting from the approved 27-10 v012 ... snake in 27-8's orange. ... He sees it beside v009 before anything is selected.
 
-This later authorization permits tries 5–8 (two for (a), two for (c)) and the full-scene repaint, so pixel identity with v009 is not claimed. v010 is a producer candidate only and is not selected. The independent check and the owner's comparison beside v009 are both pending.
+This authorization preceded tries 5–8. It permits those tries (two for (a), two for (c)) and the whole-scene repaint, so pixel identity with v009 is not claimed. v010 is a candidate, not selected. The independent check found faults, and the owner's comparison beside v009 is still pending.
 
 ## Tries 5–8
 
 5. `/home/gehariharan/.codex/generated_images/01a2b0ee-5d51-7d33-a0f3-5bdf32351b5c/exec-87e0f2b2-e76a-4eaf-8437-1c68b96a01e9.png` — (a), middle-band crop excluding the serpent ends and hands; mountain rock redrawn and edge registration lost, not composited. Rejected.
 6. `/home/gehariharan/.codex/generated_images/01a2b0ee-5d51-7d33-a0f3-5bdf32351b5c/exec-4f312dc0-b196-4f92-b4ec-0a81bff4e5bb.png` — (a), second middle-band crop; same failure, not composited. Rejected.
-7. `/home/gehariharan/.codex/generated_images/01a2b0ee-5d51-7d33-a0f3-5bdf32351b5c/exec-01ee5be8-a571-4944-a5fd-19c0f3f2e603.png` — (c), full-scene repaint from approved D027 S010 v012 with v009 as reference; stacked turns, energy rays, no rain, dark cloud or poison smoke. Producer candidate v010, not selected.
+7. `/home/gehariharan/.codex/generated_images/01a2b0ee-5d51-7d33-a0f3-5bdf32351b5c/exec-01ee5be8-a571-4944-a5fd-19c0f3f2e603.png` — (c), full-scene repaint from approved D027 S010 v012 with v009 as reference; energy rays, no rain, dark cloud or poison smoke. Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established. v010: candidate, not selected; needs-fix after the independent check.
 8. `/home/gehariharan/.codex/generated_images/01a2b0ee-5d51-7d33-a0f3-5bdf32351b5c/exec-dc48832d-2d0a-42d5-a0dd-0dc55f796afa.png` — (c), full-scene repaint; the serpent returned to a loose S. Rejected.
 
 No further tries. No selection, approval or publication was made.
