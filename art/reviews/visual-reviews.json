@@ -152122,6 +152122,91 @@
           "repair": "Independent close review before any selection or approval."
         }
       ]
+    },
+    {
+      "chapter": 27,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d027/s008/landscape/candidate-v010.png",
+      "version": "v010",
+      "sha256": "ddb00b74bfdbc8a4c9e2cf83bce7afdb895b9127b7085f6867b6da146f7f954d",
+      "reviewer": "Codex (Firstmate repair task; producer interim, independent check pending)",
+      "inspected_at": "2026-12-26T06:18:00Z",
+      "method": "individual-native-resolution; full-scene candidate",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "Contract basis: scene contract 8 allows no second Vishnu figure and the plan shows his presence only as radiance; Vasuki is one serpent; devas and asuras have ordinary anatomy. The candidate shows a four-armed Vishnu.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d027.json",
+          "sha256": "460a75c84f61d3c66a94ad9303ebe2c14787c508ff5702b49177061ba1711002"
+        },
+        {
+          "path": "art/bible/characters/d027/scene-contracts.json",
+          "sha256": "d2783b2dac71cd777a732cfca5d9ea1e1f06729b9468ee90345c0d98efc52fa4"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d027-vasuki/character.json",
+          "sha256": "e4bcf5e23519179a49675f225174c05a4bd46f855532b5d688708444fea1999c"
+        },
+        {
+          "path": "art/bible/characters/d027-devas/character.json",
+          "sha256": "a63dfeb65ac3d191de56a9cabf0c4c347ba3755195c13b243fdd1473b0e9dba9"
+        },
+        {
+          "path": "art/bible/characters/d027-asuras/character.json",
+          "sha256": "1ef89cb356260859fa31ec5b8ba58beae4f670a0ec50f47020df6b7f9d99135b"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d027-s008-landscape-v010-repair-interim-v001.md",
+          "sha256": "0355326057bcd2a936e20916dcfdae96fd0dc6e2830b257ef2d16f2b20ca1f5d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Vishnu has four attached arms and four visible hands. Six asura and seven deva pullers are visible; grouped grips overlap, so individual fingers and all feet were not verified."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Both puller rows visibly grip the continuous rope. Snake attachment at the mountain edges needs independent close confirmation."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces not reviewed individually."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No obvious duplicate Vishnu or serpent; close crowd duplication/fusion check remains."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No lettering apparent in overview; detailed artifact check remains."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "Try 7/8 selected. Golden energy rays present; rain, dark cloud and poison smoke removed. Warm orange/cream Vasuki has stacked level turns around the mountain and links head-side asuras to tail-side devas. Whole scene is repainted under authorized Step C; not pixel-identical to v009. Try 8 returned to a loose S and was rejected."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-F-D027-S008-v010-INTERIM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Producer interim. Full-scene repaint from approved D027 S010 v012 with v009 visual reference; ImageGen try 7 of 8. The snake trace reads from left head through stacked mountain wraps to right tail. Exact edge-overlap and figure counts remain for independent check. All earlier tries and Step A attempts are rejected and recorded in the repair report.",
+          "repair": "Independent checker to trace the snake head-to-tail and count arms, hands, fingers, feet; inspect scene continuity and compare with v009."
+        }
+      ]
     }
   ]
 }
