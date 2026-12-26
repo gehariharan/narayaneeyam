@@ -32,7 +32,7 @@
 
 - Front big toe: a pale oval where the nail was, about 2.8 delta-E against the adjoining skin.
 - Rear big toe: a faint greyish disc where the nail was, about 1.8 delta-E against the adjoining skin.
-- Both show at 6x; neither is noticeable at normal size. Firstmate has been told of both and may still send this foot to the fallback. Any later checker should look at these two spots first.
+- Both show at 6x; neither is noticeable at normal size. Firstmate has been told of both and decided (message 186, 26 December 2026): "30-4 v015: good as it is, no further tries; it goes to the owner." Any later checker should look at these two spots first.
 
 No hand, arm or face was edited; no count is changed by this edit. Earlier findings on v012 outside the toes stay as recorded for that version.
 

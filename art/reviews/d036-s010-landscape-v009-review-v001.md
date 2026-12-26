@@ -18,6 +18,8 @@
 ## Independent check (26 December 2026)
 
 - Result: PASS. Minor note: "a soft mottled patch on toes 3-4, about x 262-285, y 858-872".
+- The check judged the soft mottled patch on toes 3-4 (about x 262-285, y 858-872) a minor note, not a fault.
+- Firstmate was told of the pass and of that patch on 26 December 2026, and ordered no further try. The candidate goes to the owner, who may still ask for one.
 - Scope: the retouched toes only. Faces, text and the wider scene were not part of this check.
 
 ## Toe by toe (producer)
@@ -45,4 +47,4 @@ No hand, arm or face was edited; no count is changed by this edit. Earlier findi
 
 ## Final
 
-Producer's pick for this foot: v009. It passed the independent check of 26 December 2026. Nothing is replaced in the book until the owner has seen before and after.
+Candidate for this foot: v009, pending the owner. It passed the independent check of 26 December 2026, and firstmate ordered no further try. Nothing is replaced in the book until the owner has seen before and after.
