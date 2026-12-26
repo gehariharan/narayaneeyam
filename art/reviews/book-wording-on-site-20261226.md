@@ -18,7 +18,7 @@ The 11-dasakam book (dasakams 1, 12, 25, 27, 30, 32, 34, 36, 38, 57 and 100) pri
 - **S-b**: The owner's standing capitals rule for Bhagwan. Approved by: owner (standing rule).
 - **S-c**: Plain slips of the kinds the owner approved. Approved by: owner (approved kinds).
 
-Every change is the book's own text for that verse: after the change, each of these commentaries is identical to the text the book prints. The one exception, 57-10, is listed at the end.
+Every change is the book's own text for that verse: after the change, each of these commentaries is identical to the text the book prints. The four exceptions, 34-7, 38-3, 57-6 and 57-10, are listed at the end.
 
 Not brought in: the two transliteration edits the book makes in 1-3 (`dāchChādita` to `dāchchādita`) and 1-10 (`bhagavachChabda` to `bhagavachchabda`). The book layer records them as owner-approved, but no record of that answer was found, so the sourced transliteration stays as it is. The D034 verse line breaks the book uses are layout only (the letters are identical) and are not wording.
 
@@ -338,5 +338,16 @@ Not brought in: the two transliteration edits the book makes in 1-3 (`dāchChād
 
 ## Added on firstmate's word (26 Dec 2026)
 
+The book does not carry these four changes yet, so 34-7, 38-3, 57-6 and 57-10 are the only verses here whose text differs from the book.
+
 ### 57-10
-- "Krishna embraced his brother" to "Krishna embraced HIS brother": the owner's standing capitals rule for Bhagwan, applied on firstmate's decision. The book does not carry this change yet, so 57-10 is the one verse here whose text differs from the book.
+- "Krishna embraced his brother" to "Krishna embraced HIS brother": the owner's standing capitals rule for Bhagwan, applied on firstmate's decision (message 193).
+
+### 34-7
+- "He met Sage Agastya" to "HE met Sage Agastya" ("He" is Rama): the owner's standing capitals rule for Bhagwan, applied on firstmate's decision (message 007).
+
+### 38-3
+- "His cloud-blue body" to "HIS cloud-blue body": the owner's standing capitals rule for Bhagwan, applied on firstmate's decision (message 007).
+
+### 57-6
+- "showing HIS affection for his devotees" to "showing HIS affection for HIS devotees": the owner's standing capitals rule for Bhagwan, applied on firstmate's decision (message 007).
