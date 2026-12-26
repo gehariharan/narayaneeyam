@@ -20,7 +20,7 @@ The 11-dasakam book (dasakams 1, 12, 25, 27, 30, 32, 34, 36, 38, 57 and 100) pri
 
 Every change is the book's own text for that verse: after the change, each of these commentaries is identical to the text the book prints. The four exceptions, 34-7, 38-3, 57-6 and 57-10, are listed at the end.
 
-Not brought in: the two transliteration edits the book makes in 1-3 (`dāchChādita` to `dāchchādita`) and 1-10 (`bhagavachChabda` to `bhagavachchabda`). The book layer records them as owner-approved, but no record of that answer was found, so the sourced transliteration stays as it is. The D034 verse line breaks the book uses are layout only (the letters are identical) and are not wording.
+The two transliteration edits the book makes in 1-3 and 1-10 were held back at first, because no record of the owner's answer was found. They went in afterwards on that answer, which firstmate relayed; see the end of this record. The D034 verse line breaks the book uses are layout only (the letters are identical) and are not wording.
 
 ## Changes by verse
 
@@ -351,3 +351,13 @@ The book does not carry these four changes yet, so 34-7, 38-3, 57-6 and 57-10 ar
 
 ### 57-6
 - "showing HIS affection for his devotees" to "showing HIS affection for HIS devotees": the owner's standing capitals rule for Bhagwan, applied on firstmate's decision (message 007).
+
+## Transliteration, on the owner's approval (24 Dec 2026)
+
+The owner approved both on 24 Dec 2026, in his words "fix the stray C" (relayed by firstmate, message 195). Only these two words of the transliteration change. The Sanskrit and dasakam 1's pictures are untouched, and the site now matches the book here.
+
+### 1-3 transliteration
+- `dāchChādita` to `dāchchādita`
+
+### 1-10 transliteration
+- `bhagavachChabda` to `bhagavachchabda`
