@@ -1270,7 +1270,7 @@ test('owner final-nine approval of 26 Dec 2026 selects the last nine book pictur
   const images = selectedImages(batches);
   const { reviews } = JSON.parse(await fs.readFile(path.join(root, 'art/reviews/visual-reviews.json'), 'utf8'));
   const chosen = [
-    [27, 8, 'v030', '98b0be285accba65a4933a4b7bc82372ba77c2d876af86a48b21f853bca52dcd', 'needs-fix'],
+    [27, 8, 'v030', '98b0be285accba65a4933a4b7bc82372ba77c2d876af86a48b21f853bca52dcd', 'pass-rubric-open'],
     [30, 4, 'v015', 'e3e44c85cff0a553009f3d444705287cb81651a7975406ee4f04413da2b7b235', 'uncertain'],
     [30, 5, 'v023', '3876872256b5ab52fe3ab9035b3ec7dbdba8270e806188c081d8e3a315919dcd', 'pass-focused'],
     [30, 6, 'v024', '9021782c8c36cec8b29819758fd277d238fb577a6eaa2d0a57f2c105c3064646', 'needs-human-review'],
@@ -1300,13 +1300,22 @@ test('owner final-nine approval of 26 Dec 2026 selects the last nine book pictur
   }
   // 30-5 v023 passed only a focused check of the repaired area, which the label discloses.
   assert.match(reviewFor(validation, images.find(item => item.chapter === 30 && item.sloka === 5 && item.role === 'matte')).label, /focused check of the repaired area only/);
-  // The owner's pick of 27-8 v030 confirms its four-armed Vishnu; the other open findings stay recorded and disclosed.
+  // 27-8 v030 has no open finding: the owner's pick or the independent Step 13 check resolved each one.
   const v030 = reviews.find(item => item.chapter === 27 && item.sloka === 8 && item.version === 'v030');
   assert.equal(v030.findings.find(item => item.id === 'D027-S008-v030-VISHNU-PRESENCE').status, 'resolved');
   assert.match(v030.findings.find(item => item.id === 'D027-S008-v030-VISHNU-PRESENCE').repair, /'Use B'/);
   const label278 = reviewFor(validation, images.find(item => item.chapter === 27 && item.sloka === 8 && item.role === 'matte')).label;
-  assert.ok(!label278.includes('VISHNU-PRESENCE'));
-  for (const id of ['SNAKE-TRACE', 'TURTLE-LEG', 'ASURA-COUNT', 'DRY-SHELL', 'INDEPENDENT-CHECK']) assert.ok(label278.includes(`D027-S008-v030-${id}`), id);
+  for (const [id, basis] of [['SNAKE-TRACE', /'Use B'/], ['TURTLE-LEG', /'Use B'/], ['ASURA-COUNT', /'Use B'/], ['DRY-SHELL', /Step 13.*PASS \(with minor notes\)/], ['INDEPENDENT-CHECK', /Step 13.*PASS \(with minor notes\)/]]) {
+    const finding = v030.findings.find(item => item.id === `D027-S008-v030-${id}`);
+    assert.equal(finding.status, 'resolved', id);
+    assert.match(finding.repair, basis, id);
+  }
+  assert.ok(v030.findings.every(item => ['resolved', 'pass'].includes(item.status)));
+  // The label reports the pass and names no finding as open, but discloses that the full rubric was not re-done.
+  assert.doesNotMatch(label278, /D027-S008-v030-|needs-fix|unresolved/);
+  assert.match(label278, /review outcome is now pass/);
+  assert.match(label278, /rubric checks remain as recorded and were not re-done/);
+  assert.notEqual(v030.checks.attachment_proportions.status, 'pass');
   // The later toenail retouches 34-10 v007 and 36-10 v009 passed the independent check but were not chosen.
   for (const [chapter, sloka, version] of [[34, 10, 'v007'], [36, 10, 'v009']]) {
     assert.ok(reviews.some(item => item.chapter === chapter && item.sloka === sloka && item.version === version));

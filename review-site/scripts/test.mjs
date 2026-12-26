@@ -517,7 +517,7 @@ const content27=JSON.parse(await fs.readFile(new URL('../../content/daskams/d027
 const selected27=JSON.parse(await fs.readFile(new URL('../../art/batches/d027-comparison-v003.json',import.meta.url)));
 assert.equal(selected27.rows.length,11);assert.equal(selected27.review_status,'needs-review');
 for(const row of d27.rows){assert.equal(row.commentary,content27.stanzas.find(s=>s.n===row.n).commentary_en);assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);}
-const matte278=d27.rows.find(r=>r.n===8).images.find(i=>i.role==='matte');assert.equal(matte278.version,'v030');assert.equal(matte278.inspectionStatus,'historical');assert.ok(matte278.inspectionLabel.includes('owner-final-nine-approval-20261226'));
+const matte278=d27.rows.find(r=>r.n===8).images.find(i=>i.role==='matte');assert.equal(matte278.version,'v030');assert.equal(matte278.inspectionStatus,'historical');assert.ok(matte278.inspectionLabel.includes('owner-final-nine-approval-20261226'));assert.match(matte278.inspectionLabel,/review outcome is now pass/);assert.doesNotMatch(matte278.inspectionLabel,/D027-S008-v030-|needs-fix|unresolved/);
 assert.equal((await feedback(req({...good,daskam:27,sloka:11}),env)).status,201);
 assert.equal((await feedback(req({...good,daskam:27,sloka:12}),env)).status,400);
 const d37=data.chapters.find(c=>c.id===37);
