@@ -152322,7 +152322,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-human-review",
-      "anatomy_basis": "D030 character contracts govern scene anatomy: Vamana is two-armed except the four-armed Vishnu infant in stanza 4; Brahma has four arms and four heads in stanza 6; Shiva is the contracted two-armed ascetic in stanza 10; ordinary humans retain ordinary anatomy.",
+      "anatomy_basis": "D030 character contracts govern scene anatomy: Vamana is two-armed except the four-armed Vishnu infant in stanza 4; Brahma has four arms and four heads in stanza 6; Shiva is the contracted two-armed ascetic in stanza 10; ordinary humans retain ordinary anatomy. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -152375,34 +152375,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Bindi position, shape and size retained from original v019; darker maroon color applied. Independent check pending."
+          "observations": "Hands and feet were not reviewed in this focused crop."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Bindi position, shape and size retained from original v019; darker maroon color applied. Independent check pending."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
-          "status": "uncertain",
-          "observations": "Bindi position, shape and size retained from original v019; darker maroon color applied. Independent check pending."
+          "status": "needs-human-review",
+          "observations": "Only Aditi's bindi was reviewed. The old mark measures at (415, 171) and was recoloured in place from original v019. The new RGB value was not recorded, so the match to v022's maroon is unconfirmed."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Bindi position, shape and size retained from original v019; darker maroon color applied. Independent check pending."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
           "status": "uncertain",
-          "observations": "Bindi position, shape and size retained from original v019; darker maroon color applied. Independent check pending."
+          "observations": "Text and artifacts were not checked across the whole image."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Bindi position, shape and size retained from original v019; darker maroon color applied. Independent check pending."
+          "observations": "The producer's full-image comparison with original v019 found 15 changed pixels, all within x=414..416, y=169..173. The scene itself was not reviewed."
         }
       },
       "findings": [
@@ -152411,8 +152411,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "needs-human-review",
-          "observed": "Bindi position, shape and size retained from original v019; darker maroon color applied. Independent check pending.",
-          "repair": "Independent visual check pending."
+          "observed": "Bindi recoloured in place at the original v019 position. The colour match to v022's maroon, RGB (70,12,13), was not measured in the record.",
+          "repair": "Independent visual check pending, including a measured colour comparison with v022."
         }
       ]
     },
@@ -152423,11 +152423,11 @@
       "file": "artifacts/d032/s003/landscape/candidate-v008.png",
       "version": "v008",
       "sha256": "1bf14a55c6bab364d8ed00965fdc4e788c8e3d9f5e1ae614da7fe65f04648116",
-      "reviewer": "Codex (Firstmate repair E; interim, independent check pending)",
+      "reviewer": "Codex (Firstmate repair E; producer review, independent check found a lower-hand defect)",
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
-      "outcome": "needs-human-review",
-      "anatomy_basis": "Satyavrata is an ordinary two-armed man; each fish is shown in fish form with one horn on the larger forms.",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Satyavrata is an ordinary two-armed man; each fish is shown in fish form with one horn on the larger forms. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -152468,34 +152468,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Both hands show separate fingers and clear thumbs. Rear-foot area is pixel-identical to candidate v005. Independent check pending."
+          "status": "needs-fix",
+          "observations": "The independent check found three fingers and a thumb on the lower hand; one finger is missing. Feet were not reviewed."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Both hands show separate fingers and clear thumbs. Rear-foot area is pixel-identical to candidate v005. Independent check pending."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Both hands show separate fingers and clear thumbs. Rear-foot area is pixel-identical to candidate v005. Independent check pending."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Both hands show separate fingers and clear thumbs. Rear-foot area is pixel-identical to candidate v005. Independent check pending."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
           "status": "uncertain",
-          "observations": "Both hands show separate fingers and clear thumbs. Rear-foot area is pixel-identical to candidate v005. Independent check pending."
+          "observations": "The recorded SHA-256 is the same as v007, which was rejected for stray changed pixels, so the claim that only the hands changed is withdrawn. Text was not checked."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Both hands show separate fingers and clear thumbs. Rear-foot area is pixel-identical to candidate v005. Independent check pending."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -152503,12 +152503,19 @@
           "id": "NARA-REPAIR-E-D032-S003-v008",
           "severity": "medium",
           "confidence": "high",
-          "status": "needs-human-review",
-          "observed": "Both hands show separate fingers and clear thumbs. Rear-foot area is pixel-identical to candidate v005. Independent check pending.",
-          "repair": "Independent visual check pending."
+          "status": "needs-fix",
+          "observed": "The independent check found that the lower hand has three fingers and a thumb; one finger is missing.",
+          "repair": "Correct the lower hand to four fingers and a thumb in a new version, as authorized by Firstmate message 181 (26 December 2026). Do not select v008."
+        },
+        {
+          "id": "NARA-REPAIR-E-D032-S003-v008-HASH-CONFLICT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "v007 and v008 are recorded with the same SHA-256 although their pixel-difference results contradict each other. Either one hash is wrong or the files are identical.",
+          "repair": "Hash both source files again and repeat the comparison with v005."
         }
-      ],
-      "notes": "Final selected-checksum report: art/reviews/d032-independent-review-h.md (SHA-256 59e03af0b72dfc6aff50c18b765361ab4e46e788ee9e6e3234e59458dd355143). Separate producer inspection: art/reviews/d032-s003-landscape-v004-producer-review-v002.md (SHA-256 06907600ae4e3f26c8b96bf20d991e53dd04163872f69986b5b43394c8537e47); that producer report remains producer evidence only. No art approval."
+      ]
     },
     {
       "chapter": 32,
@@ -152521,7 +152528,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
-      "anatomy_basis": "Satyavrata is an ordinary adult sage with two arms and two legs; Matsya is the tiny fish held in his palms.",
+      "anatomy_basis": "Satyavrata is an ordinary adult sage with two arms and two legs; Matsya is the tiny fish held in his palms. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -152562,34 +152569,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "status": "needs-fix",
+          "observations": "Pale nail-like marks remain on the feet. Toe counts and hands were not recorded."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
           "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "observations": "Text and artifacts were not checked across the whole image."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -152598,11 +152605,10 @@
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Retained pale nail-like marks.",
-          "repair": "Discard this version; use a new version if this picture is repaired."
+          "observed": "Retained pale nail-like marks on the feet.",
+          "repair": "Do not select or reuse this version; retain it as a rejected repair record."
         }
-      ],
-      "notes": "Final selected-checksum report: art/reviews/d032-independent-review-f.md (SHA-256 d9a1c73fc17b134cdf5a628f448e7261907ef6e28de56541e832825709b9a4a7). Separate producer inspection: art/reviews/d032-s002-landscape-v001-producer-review-v002.md (SHA-256 04c93e5825730feca965eb2ac896aa6afebb015c5d3eede9313f797013cd8456c); that producer report remains producer evidence only. No art approval."
+      ]
     },
     {
       "chapter": 32,
@@ -152615,7 +152621,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
-      "anatomy_basis": "Satyavrata is an ordinary adult sage with two arms and two legs; Matsya is the tiny fish held in his palms.",
+      "anatomy_basis": "Satyavrata is an ordinary adult sage with two arms and two legs; Matsya is the tiny fish held in his palms. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -152656,34 +152662,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "status": "needs-fix",
+          "observations": "Pale nail-like marks remain on the feet. Toe counts and hands were not recorded."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
           "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "observations": "Text and artifacts were not checked across the whole image."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Retained pale nail-like marks."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -152692,11 +152698,10 @@
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Retained pale nail-like marks.",
-          "repair": "Discard this version; use a new version if this picture is repaired."
+          "observed": "Retained pale nail-like marks on the feet.",
+          "repair": "Do not select or reuse this version; retain it as a rejected repair record."
         }
-      ],
-      "notes": "Final selected-checksum report: art/reviews/d032-independent-review-f.md (SHA-256 d9a1c73fc17b134cdf5a628f448e7261907ef6e28de56541e832825709b9a4a7). Separate producer inspection: art/reviews/d032-s002-landscape-v001-producer-review-v002.md (SHA-256 04c93e5825730feca965eb2ac896aa6afebb015c5d3eede9313f797013cd8456c); that producer report remains producer evidence only. No art approval."
+      ]
     },
     {
       "chapter": 32,
@@ -152709,7 +152714,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
-      "anatomy_basis": "Satyavrata is an ordinary adult sage with two arms and two legs; Matsya is the tiny fish held in his palms.",
+      "anatomy_basis": "Satyavrata is an ordinary adult sage with two arms and two legs; Matsya is the tiny fish held in his palms. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -152750,34 +152755,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "status": "needs-fix",
+          "observations": "Nail cleanup left blurred skin patches on the feet. Toe counts and hands were not recorded."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
-          "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "status": "needs-fix",
+          "observations": "Blurred skin patches remain where the nails were cleaned. Text was not checked."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -152786,11 +152791,10 @@
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Pixel cleanup left blurred patches.",
-          "repair": "Discard this version; use a new version if this picture is repaired."
+          "observed": "Pixel cleanup left blurred patches on the feet.",
+          "repair": "Do not select or reuse this version; retain it as a rejected repair record."
         }
-      ],
-      "notes": "Final selected-checksum report: art/reviews/d032-independent-review-f.md (SHA-256 d9a1c73fc17b134cdf5a628f448e7261907ef6e28de56541e832825709b9a4a7). Separate producer inspection: art/reviews/d032-s002-landscape-v001-producer-review-v002.md (SHA-256 04c93e5825730feca965eb2ac896aa6afebb015c5d3eede9313f797013cd8456c); that producer report remains producer evidence only. No art approval."
+      ]
     },
     {
       "chapter": 32,
@@ -152803,7 +152807,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
-      "anatomy_basis": "Satyavrata is an ordinary adult sage with two arms and two legs; Matsya is the tiny fish held in his palms.",
+      "anatomy_basis": "Satyavrata is an ordinary adult sage with two arms and two legs; Matsya is the tiny fish held in his palms. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -152844,34 +152848,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "status": "needs-fix",
+          "observations": "Nail cleanup left blurred skin patches on the feet. Toe counts and hands were not recorded."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
-          "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "status": "needs-fix",
+          "observations": "Blurred skin patches remain where the nails were cleaned. Text was not checked."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Pixel cleanup left blurred patches."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -152880,11 +152884,10 @@
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Pixel cleanup left blurred patches.",
-          "repair": "Discard this version; use a new version if this picture is repaired."
+          "observed": "Pixel cleanup left blurred patches on the feet.",
+          "repair": "Do not select or reuse this version; retain it as a rejected repair record."
         }
-      ],
-      "notes": "Final selected-checksum report: art/reviews/d032-independent-review-f.md (SHA-256 d9a1c73fc17b134cdf5a628f448e7261907ef6e28de56541e832825709b9a4a7). Separate producer inspection: art/reviews/d032-s002-landscape-v001-producer-review-v002.md (SHA-256 04c93e5825730feca965eb2ac896aa6afebb015c5d3eede9313f797013cd8456c); that producer report remains producer evidence only. No art approval."
+      ]
     },
     {
       "chapter": 30,
@@ -152897,7 +152900,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
-      "anatomy_basis": "D030 character contracts govern scene anatomy: Vamana is two-armed except the four-armed Vishnu infant in stanza 4; Brahma has four arms and four heads in stanza 6; Shiva is the contracted two-armed ascetic in stanza 10; ordinary humans retain ordinary anatomy.",
+      "anatomy_basis": "D030 character contracts govern scene anatomy: Vamana is two-armed except the four-armed Vishnu infant in stanza 4; Brahma has four arms and four heads in stanza 6; Shiva is the contracted two-armed ascetic in stanza 10; ordinary humans retain ordinary anatomy. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -152950,34 +152953,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Six-times check found artifacts and remaining nails."
+          "status": "needs-fix",
+          "observations": "Nails remain on the feet at six times enlargement. Toe counts and hands were not recorded."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Six-times check found artifacts and remaining nails."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Six-times check found artifacts and remaining nails."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Six-times check found artifacts and remaining nails."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
-          "status": "uncertain",
-          "observations": "Six-times check found artifacts and remaining nails."
+          "status": "needs-fix",
+          "observations": "Pixel cleanup left visible artifacts at the feet. Text was not checked."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Six-times check found artifacts and remaining nails."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -152987,7 +152990,7 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "Six-times check found artifacts and remaining nails.",
-          "repair": "Discard this version; use a new version if this picture is repaired."
+          "repair": "Do not select or reuse this version; retain it as a rejected repair record."
         }
       ]
     },
@@ -153002,7 +153005,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
-      "anatomy_basis": "Satyavrata is an ordinary two-armed man; each fish is shown in fish form with one horn on the larger forms.",
+      "anatomy_basis": "Satyavrata is an ordinary two-armed man; each fish is shown in fish form with one horn on the larger forms. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -153043,34 +153046,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Initial hand/foot composite contained unintended rear-foot changes; superseded."
+          "status": "needs-fix",
+          "observations": "The composite contains unintended rear-foot changes. A finger count was not recorded for this version."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Initial hand/foot composite contained unintended rear-foot changes; superseded."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Initial hand/foot composite contained unintended rear-foot changes; superseded."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Initial hand/foot composite contained unintended rear-foot changes; superseded."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
           "status": "uncertain",
-          "observations": "Initial hand/foot composite contained unintended rear-foot changes; superseded."
+          "observations": "Text and artifacts were not checked across the whole image."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Initial hand/foot composite contained unintended rear-foot changes; superseded."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -153079,11 +153082,10 @@
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Initial hand/foot composite contained unintended rear-foot changes; superseded.",
-          "repair": "Discard this version; use a new version if this picture is repaired."
+          "observed": "Initial hand/foot composite contained unintended rear-foot changes.",
+          "repair": "Do not select or reuse this version; retain it as a rejected repair record."
         }
-      ],
-      "notes": "Final selected-checksum report: art/reviews/d032-independent-review-h.md (SHA-256 59e03af0b72dfc6aff50c18b765361ab4e46e788ee9e6e3234e59458dd355143). Separate producer inspection: art/reviews/d032-s003-landscape-v004-producer-review-v002.md (SHA-256 06907600ae4e3f26c8b96bf20d991e53dd04163872f69986b5b43394c8537e47); that producer report remains producer evidence only. No art approval."
+      ]
     },
     {
       "chapter": 32,
@@ -153096,7 +153098,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
-      "anatomy_basis": "Satyavrata is an ordinary two-armed man; each fish is shown in fish form with one horn on the larger forms.",
+      "anatomy_basis": "Satyavrata is an ordinary two-armed man; each fish is shown in fish form with one horn on the larger forms. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -153137,34 +153139,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Foot restored, but 54 stray changed pixels remained outside hand crop; superseded."
+          "observations": "A finger count was not recorded for this version. Its recorded SHA-256 is the same as v008, whose lower hand is missing a finger."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Foot restored, but 54 stray changed pixels remained outside hand crop; superseded."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Foot restored, but 54 stray changed pixels remained outside hand crop; superseded."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Foot restored, but 54 stray changed pixels remained outside hand crop; superseded."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
-          "status": "uncertain",
-          "observations": "Foot restored, but 54 stray changed pixels remained outside hand crop; superseded."
+          "status": "needs-fix",
+          "observations": "The producer comparison found 54 stray changed pixels outside the hand crop. Text was not checked."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Foot restored, but 54 stray changed pixels remained outside hand crop; superseded."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -153173,11 +153175,18 @@
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Foot restored, but 54 stray changed pixels remained outside hand crop; superseded.",
-          "repair": "Discard this version; use a new version if this picture is repaired."
+          "observed": "54 stray changed pixels remained outside the hand crop.",
+          "repair": "Do not select or reuse this version; retain it as a rejected repair record."
+        },
+        {
+          "id": "NARA-REPAIR-E-D032-S003-v007-HASH-CONFLICT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "v007 and v008 are recorded with the same SHA-256 although their pixel-difference results contradict each other. Either one hash is wrong or the files are identical.",
+          "repair": "Hash both source files again and repeat the comparison with v005."
         }
-      ],
-      "notes": "Final selected-checksum report: art/reviews/d032-independent-review-h.md (SHA-256 59e03af0b72dfc6aff50c18b765361ab4e46e788ee9e6e3234e59458dd355143). Separate producer inspection: art/reviews/d032-s003-landscape-v004-producer-review-v002.md (SHA-256 06907600ae4e3f26c8b96bf20d991e53dd04163872f69986b5b43394c8537e47); that producer report remains producer evidence only. No art approval."
+      ]
     },
     {
       "chapter": 34,
@@ -153190,7 +153199,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
-      "anatomy_basis": "Two adults: Kaikeyi seated on the floor at left, Daśaratha seated on a throne at right; one unused crown on a draped stand.",
+      "anatomy_basis": "Two adults: Kaikeyi seated on the floor at left, Daśaratha seated on a throne at right; one unused crown on a draped stand. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -153219,34 +153228,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Close crop showed dark patches at toe tips; halo cleanup incomplete."
+          "status": "needs-fix",
+          "observations": "Nail cleanup left dark patches at the toe tips. Toe counts and hands were not recorded."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Close crop showed dark patches at toe tips; halo cleanup incomplete."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Close crop showed dark patches at toe tips; halo cleanup incomplete."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Close crop showed dark patches at toe tips; halo cleanup incomplete."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
-          "status": "uncertain",
-          "observations": "Close crop showed dark patches at toe tips; halo cleanup incomplete."
+          "status": "needs-fix",
+          "observations": "Dark patches remain at the toe tips, and the requested halo cleanup is incomplete. Text was not checked."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Close crop showed dark patches at toe tips; halo cleanup incomplete."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -153256,53 +153265,7 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "Close crop showed dark patches at toe tips; halo cleanup incomplete.",
-          "repair": "Discard this version; use a new version if this picture is repaired."
-        }
-      ],
-      "source_reference": {
-        "path": "intake/D034/010.jpg",
-        "sha256": "2227734f1453294134a2ac5730e8b96329f1924906a2179789282405cb8686e7",
-        "caption_path": "intake/D034/photo-captions.txt#4",
-        "caption_sha256": "2f42ba1935d490cc958d27eaaa2f69d853e4d03dacfe414eea17728a77655bbe",
-        "source_map_path": "content/sources/d034/intake-manifest.json",
-        "source_map_sha256": "f9564eb914e22898bc4d2564235a592db0f58e4cac2060aa2e44dc49e5160ef5"
-      },
-      "reference_images": [],
-      "views": [
-        {
-          "mode": "full-frame",
-          "path": "artifacts/d034/s004/landscape/candidate-v001.png",
-          "sha256": "dd268efea26e1d865269f934f21689363891d597931feeae07599544e0d6d908",
-          "region": "0,0 1672x941 (entire frame)",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s004-nw.png",
-          "sha256": "4058f8b9af1bdb9f5c489a6c15315563dca27fc2325d2f9fa4754d7bb31ab239",
-          "region": "836x470+0+0",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s004-ne.png",
-          "sha256": "c1ab836d53e1b7b6cc28aa37117439207c491690bfa1912025672856727296f7",
-          "region": "836x470+836+0",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s004-sw.png",
-          "sha256": "b115ede159081d01829bcc8a48ca904083a13ae1de54a7d6f69b6fc79b49e10b",
-          "region": "836x471+0+470",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s004-se.png",
-          "sha256": "8c9d81d1a565b31b4a30b09658922f88ead1a07093bed0bd19fc0acf1de7bc2c",
-          "region": "836x471+836+470",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
+          "repair": "Do not select or reuse this version; retain it as a rejected repair record."
         }
       ]
     },
@@ -153317,7 +153280,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
-      "anatomy_basis": "Rama kneeling (left), Jatayu resting on the ground (centre), Lakshmana standing (right).",
+      "anatomy_basis": "Rama kneeling (left), Jatayu resting on the ground (centre), Lakshmana standing (right). This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -153350,34 +153313,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Blend introduced black patches."
+          "status": "needs-fix",
+          "observations": "Nail cleanup introduced black blend patches. Toe counts and hands were not recorded."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Blend introduced black patches."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Blend introduced black patches."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Blend introduced black patches."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
-          "status": "uncertain",
-          "observations": "Blend introduced black patches."
+          "status": "needs-fix",
+          "observations": "Black blend patches are visible where the nails were cleaned. Text was not checked."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Blend introduced black patches."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -153387,53 +153350,7 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "Blend introduced black patches.",
-          "repair": "Discard this version; use a new version if this picture is repaired."
-        }
-      ],
-      "source_reference": {
-        "path": "intake/D034/022.jpg",
-        "sha256": "f54a90b8da04b048f9ef22ae54f1be5c75057c3dc294068f3f4829d830c706fa",
-        "caption_path": "intake/D034/photo-captions.txt#10",
-        "caption_sha256": "2f42ba1935d490cc958d27eaaa2f69d853e4d03dacfe414eea17728a77655bbe",
-        "source_map_path": "content/sources/d034/intake-manifest.json",
-        "source_map_sha256": "f9564eb914e22898bc4d2564235a592db0f58e4cac2060aa2e44dc49e5160ef5"
-      },
-      "reference_images": [],
-      "views": [
-        {
-          "mode": "full-frame",
-          "path": "artifacts/d034/s010/landscape/candidate-v001.png",
-          "sha256": "970c64da0389ddd36035c4794f33576ba1d32ea22ba2655fb727010852ce29a3",
-          "region": "0,0 1672x941 (entire frame)",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s010-nw.png",
-          "sha256": "ab323ef54ac27091902f380522724d47ac78cc7e30c26d0ff886d8343751dac1",
-          "region": "836x470+0+0",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s010-ne.png",
-          "sha256": "be4349561201a66983305cf9c413fd9ebcc2c8387d8745b4d9f00e5a53bf9970",
-          "region": "836x470+836+0",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s010-sw.png",
-          "sha256": "04610bd11058e4e0e7ffed4810c4a9e22ce0fa1873f3a36eac516f021d1d3e2e",
-          "region": "836x471+0+470",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s010-se.png",
-          "sha256": "1837e486fcd15ae320bc5acfb78127423f7b1ac2e4797264d2c8d6c3cb4793a7",
-          "region": "836x471+836+470",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
+          "repair": "Do not select or reuse this version; retain it as a rejected repair record."
         }
       ]
     },
@@ -153448,7 +153365,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
-      "anatomy_basis": "Rama kneeling (left), Jatayu resting on the ground (centre), Lakshmana standing (right).",
+      "anatomy_basis": "Rama kneeling (left), Jatayu resting on the ground (centre), Lakshmana standing (right). This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -153481,34 +153398,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Nail outlines remained."
+          "status": "needs-fix",
+          "observations": "Nail outlines remain. Toe counts and hands were not recorded."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Nail outlines remained."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Nail outlines remained."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Nail outlines remained."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
           "status": "uncertain",
-          "observations": "Nail outlines remained."
+          "observations": "Text and artifacts were not checked across the whole image."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Nail outlines remained."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -153518,53 +153435,7 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "Nail outlines remained.",
-          "repair": "Discard this version; use a new version if this picture is repaired."
-        }
-      ],
-      "source_reference": {
-        "path": "intake/D034/022.jpg",
-        "sha256": "f54a90b8da04b048f9ef22ae54f1be5c75057c3dc294068f3f4829d830c706fa",
-        "caption_path": "intake/D034/photo-captions.txt#10",
-        "caption_sha256": "2f42ba1935d490cc958d27eaaa2f69d853e4d03dacfe414eea17728a77655bbe",
-        "source_map_path": "content/sources/d034/intake-manifest.json",
-        "source_map_sha256": "f9564eb914e22898bc4d2564235a592db0f58e4cac2060aa2e44dc49e5160ef5"
-      },
-      "reference_images": [],
-      "views": [
-        {
-          "mode": "full-frame",
-          "path": "artifacts/d034/s010/landscape/candidate-v001.png",
-          "sha256": "970c64da0389ddd36035c4794f33576ba1d32ea22ba2655fb727010852ce29a3",
-          "region": "0,0 1672x941 (entire frame)",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s010-nw.png",
-          "sha256": "ab323ef54ac27091902f380522724d47ac78cc7e30c26d0ff886d8343751dac1",
-          "region": "836x470+0+0",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s010-ne.png",
-          "sha256": "be4349561201a66983305cf9c413fd9ebcc2c8387d8745b4d9f00e5a53bf9970",
-          "region": "836x470+836+0",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s010-sw.png",
-          "sha256": "04610bd11058e4e0e7ffed4810c4a9e22ce0fa1873f3a36eac516f021d1d3e2e",
-          "region": "836x471+0+470",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
-        },
-        {
-          "mode": "detail-native-crop",
-          "path": "artifacts/d034/review-evidence/managed-v001/s010-se.png",
-          "sha256": "1837e486fcd15ae320bc5acfb78127423f7b1ac2e4797264d2c8d6c3cb4793a7",
-          "region": "836x471+836+470",
-          "viewed_at": "between 2026-11-06T10:53:57Z and 2026-11-06T10:56:38Z"
+          "repair": "Do not select or reuse this version; retain it as a rejected repair record."
         }
       ]
     },
@@ -153579,7 +153450,7 @@
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
-      "anatomy_basis": "Parashurama and the foreground Sanatkumara sages have ordinary two-arm anatomy; ancestor faces are repeated as disclosed.",
+      "anatomy_basis": "Parashurama and the foreground Sanatkumara sages have ordinary two-arm anatomy. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -153604,34 +153475,34 @@
       ],
       "evidence": [
         {
-          "path": "art/reviews/nara-repair-e-v002.md",
-          "sha256": "8a7919f8d0ebabc2ec3b390d8e2963fcdfbbbaa88c7cf84e514bc32512f5af4e"
+          "path": "art/reviews/nara-repair-e-v003.md",
+          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Six-times check showed residual nail marks."
+          "status": "needs-fix",
+          "observations": "Nail marks remain at six times enlargement. Toe counts and hands were not recorded."
         },
         "attachment_proportions": {
           "status": "uncertain",
-          "observations": "Six-times check showed residual nail marks."
+          "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
           "status": "uncertain",
-          "observations": "Six-times check showed residual nail marks."
+          "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
           "status": "uncertain",
-          "observations": "Six-times check showed residual nail marks."
+          "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
           "status": "uncertain",
-          "observations": "Six-times check showed residual nail marks."
+          "observations": "Text and artifacts were not checked across the whole image."
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Six-times check showed residual nail marks."
+          "observations": "The full scene, style and framing were not reviewed in this focused crop."
         }
       },
       "findings": [
@@ -153641,10 +153512,9 @@
           "confidence": "high",
           "status": "needs-fix",
           "observed": "Six-times check showed residual nail marks.",
-          "repair": "Discard this version; use a new version if this picture is repaired."
+          "repair": "Do not select or reuse this version; retain it as a rejected repair record."
         }
-      ],
-      "notes": "Final independent exact-checksum review sourced from art/reviews/d036-independent-review-b-v001.md. Separate producer inspection: art/reviews/d036-s010-landscape-v002-producer-v001.md; producer evidence is not independent clearance. No art approval. S010’s repeated background ancestor faces are a disclosed deviation; the report records them as present. Captain art approval remains pending."
+      ]
     }
   ]
 }

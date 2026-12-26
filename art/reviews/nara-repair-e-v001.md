@@ -1,5 +1,7 @@
 # Nara repair E review record
 
+Superseded on 26 December 2026 by `nara-repair-e-v003.md`. In particular, D032 S003 v008 failed its independent hand check and its pixel-difference claims are withdrawn. The text below is kept as history.
+
 This record tracks the owner-note corrections produced in the repair E work session.
 
 ## 30-5 Aditi bindi
