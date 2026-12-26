@@ -152168,13 +152168,13 @@
       "evidence": [
         {
           "path": "art/reviews/d027-s008-landscape-v010-repair-interim-v001.md",
-          "sha256": "d0b3ca8734969c595ed7e4f3273e0dc979915658ee9b45e78342b5adc876cceb"
+          "sha256": "c4cb127cb7b06e75b0da46d65f2bb8885308799ba9146fd153ae6464c923e834"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "The turtle has only three legs; the far rear leg is missing, as in v009. The grey elder deva has one orange hand on a grey arm (about x 1218–1245, y 545–590). Vishnu has four attached arms and four visible hands, which his contract does not list for this stanza. Four asura and five deva pullers are visible; grouped grips overlap, so individual fingers and all feet were not verified."
+          "observations": "The turtle has three visible legs; the far rear leg is missing, as in v009. The grey elder deva has one orange hand on a grey arm (about x 1218–1245, y 545–590). v009's elder has the same mismatch. Vishnu has four attached arms and four visible hands, which his contract does not list for this stanza. v009 has five asura pullers and five deva pullers; v010 has four and five, so one asura puller was lost in the repaint; grouped grips overlap, so individual fingers and all feet were not verified."
         },
         "attachment_proportions": {
           "status": "needs-fix",
@@ -152194,7 +152194,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Try 7 of 8: candidate, not selected. Golden energy rays present; rain, dark cloud and poison smoke removed. Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established. Whole scene is repainted. Firstmate's decision, 26 Dec 2026, message 181: '27-8: the owner asked for this repair, so it is not left as it is. Do (a), 2 tries: only the mountain's middle band, snake ends and pullers' hands kept from v009. If (a) fails, do (c) without asking again, 2 tries: repaint 27-8 as a whole picture, starting from the approved 27-10 v012 ... snake in 27-8's orange. ... He sees it beside v009 before anything is selected.' This authorization preceded tries 5–8 and permits the whole-scene repaint; no pixel identity or snake-colour match with v009 is claimed. Whole-picture mean RGB of v010 (SHA-256 ddb00b74…), measured on the exact file, is (166.2, 126.9, 68.0). The independent check found the overall style and colour of v010 and v009 consistent, but its figures were supplied as v010 (168.3, 127.8, 67.2) and v009 (166.2, 126.9, 68.0). The second set matches the measured v010 file, so the two labels appear exchanged. v009 was not available here to confirm its value. The Vishnu figure departs from scene contract 8 and the plan. Try 8 returned to a loose S and was rejected."
+          "observations": "Try 7 of 8: candidate, not selected. Golden energy rays present; rain, dark cloud and poison smoke removed. Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established. Whole scene is repainted. Firstmate's decision, 26 Dec 2026, message 181: '27-8: the owner asked for this repair, so it is not left as it is. Do (a), 2 tries: only the mountain's middle band, snake ends and pullers' hands kept from v009. If (a) fails, do (c) without asking again, 2 tries: repaint 27-8 as a whole picture, starting from the approved 27-10 v012 ... snake in 27-8's orange. ... He sees it beside v009 before anything is selected.' This authorization preceded tries 5–8 and permits the whole-scene repaint, which is why v010 is not pixel-identical to v009. Mean RGB of the snake body is (218, 150, 66) in v009 and (219, 139, 57) in v010, each pooled over four rectangles that include scales, belly and scale outlines; no exact colour match is claimed. As supplied by Firstmate, whole-picture mean RGB is v010 (168.3, 127.8, 67.2) and v009 (166.2, 126.9, 68.0), with colour and style consistent. Measured on the exact files, the two labels are the other way round: v009 is (168.3, 127.8, 67.2) and v010 is (166.2, 126.9, 68.0). The difference is at most about 2 levels per channel. The Vishnu figure departs from scene contract 8 and the plan. Try 8 returned to a loose S and was rejected."
         }
       },
       "findings": [
@@ -152203,8 +152203,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Full-scene repaint from approved D027 S010 v012 with v009 visual reference; ImageGen try 7 of 8, candidate, not selected. Independent check (2026-12-26): FAULT. Outcome needs-fix, pending Firstmate's decision. The other seven tries are rejected and recorded in the repair report.",
-          "repair": "Firstmate to decide how to proceed on the faults below. No further image tries without that decision; the owner compares v010 with v009, including snake colour, before anything is selected."
+          "observed": "Full-scene repaint from approved D027 S010 v012 with v009 visual reference; ImageGen try 7 of 8, candidate, not selected. Independent check (2026-12-26): FAULT. Outcome needs-fix, pending Firstmate's decision. v010 must not go to the owner as currently selected. The other seven tries are rejected and recorded in the repair report.",
+          "repair": "Firstmate to decide how to proceed on the faults below. No further image tries without that decision; the owner compares v010 with v009 before anything is selected."
         },
         {
           "id": "D027-S008-v010-SNAKE-TRACE",
@@ -152219,7 +152219,7 @@
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "The turtle has only three legs; the far rear leg is missing, as in v009.",
+          "observed": "The turtle has three visible legs; the far rear leg is missing, as in v009.",
           "repair": "Restore the far rear leg, subject to Firstmate's decision."
         },
         {
@@ -152227,8 +152227,16 @@
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "The grey elder deva has one orange hand on a grey arm (about x 1218–1245, y 545–590).",
+          "observed": "The grey elder deva has one orange hand on a grey arm (about x 1218–1245, y 545–590). v009's elder has the same mismatch.",
           "repair": "Match the hand to the elder's grey skin, subject to Firstmate's decision."
+        },
+        {
+          "id": "D027-S008-v010-ASURA-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "v009 has five asura pullers and five deva pullers; v010 has four and five, so one asura puller was lost in the repaint.",
+          "repair": "Restore five asura pullers, subject to Firstmate's decision."
         },
         {
           "id": "D027-S008-v010-VISHNU-PRESENCE",

@@ -1,6 +1,6 @@
 # D027 S008 v009 snake repair attempts
 
-- Status: 8 ImageGen outputs in total; 7 rejected (tries 1–6 and 8); try 7 is v010, candidate, not selected. Independent check (2026-12-26): FAULT. Outcome needs-fix, pending Firstmate's decision. Owner comparison beside v009 pending.
+- Status: 8 ImageGen outputs in total; 7 rejected (tries 1–6 and 8); try 7 is v010, candidate, not selected. Independent check (2026-12-26): FAULT. Outcome needs-fix, pending Firstmate's decision. v010 must not go to the owner as currently selected. Owner comparison beside v009 pending.
 - Base: external `candidate-v009.png`, SHA-256 `0f89280d672392a8e1cb08b1f10e645e79f25793ececc554a593ca9488bee18c`.
 - Tool: Codex native ImageGen, eight calls total. Tries 1–4 each used a crop of v009 plus an approved D027 S010 v012 wrapping reference. No paid key or image API.
 - Goal in tries 1–4: replace only the loose S with close, level, stacked Vasuki coils that pass behind the mountain edges, retaining v009’s cream/ochre snake colors.
@@ -21,7 +21,7 @@ Firstmate's decision, 26 Dec 2026, message 181:
 
 > 27-8: the owner asked for this repair, so it is not left as it is. Do (a), 2 tries: only the mountain's middle band, snake ends and pullers' hands kept from v009. If (a) fails, do (c) without asking again, 2 tries: repaint 27-8 as a whole picture, starting from the approved 27-10 v012 ... snake in 27-8's orange. ... He sees it beside v009 before anything is selected.
 
-This authorization preceded tries 5–8. It permits those tries (two for (a), two for (c)) and the whole-scene repaint, so pixel identity with v009 is not claimed. v010 is a candidate, not selected. The independent check found faults, and the owner's comparison beside v009 is still pending.
+This authorization preceded tries 5–8. It permits those tries (two for (a), two for (c)) and the whole-scene repaint, which is why v010 is not pixel-identical to v009. v010 is a candidate, not selected. The independent check found faults, and the owner's comparison beside v009 is still pending.
 
 ## Tries 5–8
 
