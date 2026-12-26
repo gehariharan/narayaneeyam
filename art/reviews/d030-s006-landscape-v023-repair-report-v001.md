@@ -1,14 +1,16 @@
 # D030 S006 landscape v023 producer repair report
 
+Superseded by v024; see `art/reviews/d030-s006-landscape-v024-repair-report-v001.md`. v023 is needs-fix.
+
 - Reviewer: no-mistakes review-fix agent, which also made this repair
 - Candidate: `artifacts/d030/s006/landscape/candidate-v023.png`
 - Candidate SHA-256: `403960a8b7263d0fa7188db59c034f82d4f98ebdb2f0a2d44d643d5da1211dea`
-- Comparison sheet: `artifacts/d030/s006/landscape/d030-s006-arms-now-repaired-v2.jpg` (v021, v022, v023)
-- Both files were saved in the pipeline worktree only. They were not copied to the firstmate delivery folders, which are outside that workspace.
+- Comparison sheet: `artifacts/d030/s006/landscape/d030-s006-v021-v022-v023-sheet.jpg`
+- Working files only; v024 is the version for delivery.
 - Base: v021, SHA-256 `b7a806d56588586007bd0619b20d1afdcd49f6c729fcaa0666d90d0e1b0d1103`
 - Dimensions: 1672 x 941, same as v021
 - Inspected: 2026-12-26T05:39:09Z, whole image at native size and the repair area at 3x and 5x
-- Outcome: needs-human-review
+- Outcome: needs-fix
 
 ## Method
 
@@ -32,7 +34,7 @@ All counts here are producer counts.
 - Vamana and the two sages: two arms each, all unchanged v021 pixels. Fingers and toes were not recounted.
 - Small remaining marks, visible when enlarged: slightly smoother skin at the elbow, a small notch where the redrawn elbow outline meets the forearm outline at about x 719, y 451, and a slight tone change where the redrawn cord meets the grip at about y 390.
 
-Three v021 findings lie outside the edit and remain unresolved:
+The painted nail marks on both sages' toes also remain; v024 removes them. Three v021 findings lie outside the edit and remain unresolved:
 
 - glyph-like marks on the rug front border;
 - white forehead marks on Brahma and Vamana, whose basis in the plan is unresolved;

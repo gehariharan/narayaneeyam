@@ -23,7 +23,7 @@ Left sage: two arms are visible, including the hands at the rope ring; no repair
 
 Right sage: two arms are visible around the deerskin; no repair-area changes. Finger count is uncertain at this pass.
 
-The faces and other scene details are unchanged outside the changed area above. The palette stays warm, but the shawl colour shifted. No new text or watermark was seen in the edited area. Three v021 findings lie outside the edit and remain unresolved: the glyph-like marks on the rug border, the white forehead marks on Brahma and Vamana, and the near-mirrored elders.
+The faces and other scene details are unchanged outside the changed area above. The palette stays warm, but the shawl colour shifted. No new text or watermark was seen in the edited area. The painted nail marks on both sages' toes also remain; v024 removes them. Three v021 findings lie outside the edit and remain unresolved: the glyph-like marks on the rug border, the white forehead marks on Brahma and Vamana, and the near-mirrored elders.
 
 ## Remaining review
 
