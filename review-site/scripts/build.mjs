@@ -4,8 +4,9 @@ import crypto from 'node:crypto';
 import sharp from 'sharp';
 import { loadSelections } from '../selections.mjs';
 import { validateSelections, reviewFor, validateBundle } from '../image-review.mjs';
-import { renderIndex, renderChapter, chapterSlug, isExcludedReference } from '../views.mjs';
+import { renderIndex, renderChapter, renderReplies, chapterSlug, isExcludedReference } from '../views.mjs';
 import { readLog, rowFix } from '../feedback-log.mjs';
+import { readReplies, repliesFor, replyFix } from '../replies.mjs';
 import { vettedCommentary, commentaryGaps, chapterRevision, contentDasakams, awaitingIds, awaitingChapter, validateAwaiting } from '../awaiting.mjs';
 import { reviewTitle } from '../titles.mjs';
 
@@ -14,7 +15,11 @@ const dest = path.join(root, 'artifacts/review-site');
 await fs.mkdir(path.join(dest, 'media'), { recursive: true });
 const assets = {};
 const provenance = [];
+const made = new Map();
 async function asset(source, label) {
+  // The same file under the same label (an earlier painting a fix and a reply both show) is made once.
+  const once = JSON.stringify([source, label]);
+  if (made.has(once)) return made.get(once);
   const data = await fs.readFile(path.join(root, source));
   const sourceHash = crypto.createHash('sha256').update(data).digest('hex');
   const bytes = await sharp(data).rotate().resize({ width: 1672, withoutEnlargement: true }).webp({ quality: 90 }).toBuffer();
@@ -23,11 +28,15 @@ async function asset(source, label) {
   await fs.writeFile(path.join(dest, key), bytes);
   assets[key] = { type: 'image/webp', bytes: bytes.length, sha256: hash };
   provenance.push({ source, sourceHash, key });
+  made.set(once, key);
   return key;
 }
 const chapters = [];
 const batches = await loadSelections(root);
 const validation = await validateSelections(root, batches);
+// The studio's replies to reviewer comments (art/feedback/replies.json), matched by comment id.
+const replyDoc = await readReplies(root);
+const usedReplies = new Set();
 for (const importedSelection of batches) {
   const id = importedSelection.daskam_id;
   const d = chapterSlug(id);
@@ -68,8 +77,38 @@ for (const importedSelection of batches) {
         fix.previous={key:await asset(answered.previous.file,`${d}-s${s}-previous-${answered.previous.version}`),version:answered.previous.version};
       }
     }
+    // Replies to this stanza's comments. A fixed reply on a redrawn painting must name the version
+    // shown now, so "Fixed, please check" appears only with the fixed painting in the same build.
+    const stanzaReplies=repliesFor(replyDoc,id,n);
+    let replies;
+    if(stanzaReplies.length){
+      const where=`${d} S${s}`,matte=selected.matte,matteKey=images.find(i=>i.role==='matte').key;
+      const fromReplies=replyFix(stanzaReplies,where);
+      replies=[];
+      for(const r of stanzaReplies){
+        usedReplies.add(r.id);
+        const view={id:r.id,state:r.state,...(r.kind?{kind:r.kind}:{}),at:r.at,reply:r.reply};
+        if(r.kind==='image'){
+          if(r.after.version!==matte.version)throw new Error(`Reply ${r.id} says ${where} is fixed as ${r.after.version}, but the card shows ${matte.version}`);
+          const actualHash=crypto.createHash('sha256').update(await fs.readFile(path.join(root,r.before.file))).digest('hex');
+          if(actualHash!==r.before.sha256)throw new Error(`Checksum mismatch for the earlier painting of ${where} ${r.before.version} (reply ${r.id})`);
+          view.before={key:await asset(r.before.file,`${d}-s${s}-previous-${r.before.version}`),version:r.before.version};
+          view.after={key:matteKey,version:matte.version};
+        }
+        replies.push(view);
+      }
+      if(fromReplies.notes.length){
+        fix=fix||{notes:[],kind:'text',version:matte.version};
+        for(const note of fromReplies.notes)if(!fix.notes.includes(note))fix.notes.push(note);
+        if(fromReplies.before){
+          const before=replies.find(r=>r.before).before;
+          if(fix.previous&&fix.previous.key!==before.key)throw new Error(`The work list and the replies name different earlier paintings for ${where}`);
+          fix.kind='image';fix.previous=before;
+        }
+      }
+    }
     const gap=stanzaGaps[String(n)];
-    chapter.rows.push({n,title:selected.title||reviewTitle(stanza,plan.stanzas.find(x=>x.n===n).alt),...(selected.candidate_status?{candidateStatus:selected.candidate_status}:{}),commentary:vettedCommentary(stanza,id,gap),...(gap?.commentary==='missing'?{commentaryPending:true}:{}),commentarySource:stanza.commentary_source,sanskrit:stanza.sanskrit||'',transliteration:stanza.stanza_roman||'',editorialStatus:stanza.review_status||'needs-review',images,...(fix?{fix}:{})});
+    chapter.rows.push({n,title:selected.title||reviewTitle(stanza,plan.stanzas.find(x=>x.n===n).alt),...(selected.candidate_status?{candidateStatus:selected.candidate_status}:{}),commentary:vettedCommentary(stanza,id,gap),...(gap?.commentary==='missing'?{commentaryPending:true}:{}),commentarySource:stanza.commentary_source,sanskrit:stanza.sanskrit||'',transliteration:stanza.stanza_roman||'',editorialStatus:stanza.review_status||'needs-review',images,...(fix?{fix}:{}),...(replies?{replies}:{})});
   }
   chapter.representative=(id === 2 ? chapter.rows[0] : (chapter.rows[2]||chapter.rows[0])).images.find(image=>image.role==='matte').key;
   // Feedback is checked against this dasakam's own revision, so republishing one chapter leaves open forms on the others valid.
@@ -77,6 +116,8 @@ for (const importedSelection of batches) {
   chapters.push(chapter);
 }
 chapters.sort((a, b) => a.id - b.id);
+const unused=replyDoc.replies.filter(r=>!usedReplies.has(r.id));
+if(unused.length)throw new Error(`Replies to stanzas this build does not show: ${unused.map(r=>`D${r.daskam} S${r.stanza} ${r.id}`).join(', ')}`);
 // Dasakams with content but no selected batch yet: awaiting-painting cards (see awaiting.mjs).
 const awaiting = [];
 for (const id of awaitingIds(await contentDasakams(root), batches)) awaiting.push(await awaitingChapter(root, id, { asset }));
@@ -84,6 +125,7 @@ const dataset = { revision: crypto.createHash('sha256').update(JSON.stringify([c
 await fs.writeFile(path.join(dest, 'data.json'), JSON.stringify(dataset));
 await fs.writeFile(path.join(dest, 'asset-provenance.json'), JSON.stringify(provenance, null, 2));
 await fs.writeFile(path.join(dest, 'index.html'), renderIndex(dataset, './', false));
+await fs.writeFile(path.join(dest, 'replies.html'), renderReplies(dataset, './', false));
 const pages = [...chapters, ...awaiting].sort((a, b) => a.id - b.id);
 for (const chapter of pages) await fs.writeFile(path.join(dest, `${chapterSlug(chapter.id)}.html`), renderChapter(chapter, chapter.revision, './', false, pages));
 await validateBundle(root, dest);

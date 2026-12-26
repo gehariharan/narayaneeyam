@@ -105,7 +105,11 @@ D057 this way, each carrying its own latest recorded review outcome as the discl
 exact bytes pass review need no entry. It is not art approval. The owner's final-nine approval of the same day
 (decision `owner-final-nine-approval-20261226`, `art/reviews/owner-final-nine-approval-20261226.md`) selects the nine
 pictures that approval left open (27-8, 30-4, 30-5, 30-6, 32-2, 32-3, 34-4, 34-10 and 36-10) the same way; only 36-10
-v007 needs no entry, because it has a full pass on its exact bytes, from a producer review rather than an independent one. Final art approval requires separate passing evidence. Run `npm test`,
+v007 needs no entry, because it has a full pass on its exact bytes, from a producer review rather than an independent one. On the card these 42 pictures read "Approved by the
+owner", but only the selected painting at its exact approved version and checksum
+(`ownerApprovedPictures` in `image-review.mjs`, kept equal to the two records' tables by a test). Each one's
+latest recorded review and any open fault stay in its batch candidate status, shown under Studio details.
+Every other picture keeps its label. Final art approval requires separate passing evidence. Run `npm test`,
 `npm run art:review:validate`, and (after building)
 `npm run art:review:validate -- --bundle` before publication.
 
@@ -279,6 +283,34 @@ file and checksum, as `media/dNNN-sNNN-previous-vNNN-*.webp`) and the new one. A
 text-only fix shows "Fixed, re-check" without a new painting. The reviewer then
 approves, or asks again with a new note. The data bundle carries only note ids; the
 note text is read behind the lock from D1.
+
+**Replies under comments.** `art/feedback/replies.json` holds the studio's reply to
+each reviewer comment, matched by the comment's D1 id: the dasakam and stanza, the
+date, our reply in one or two plain sentences, and a state. The states are
+`fixed` ("Fixed, please check", with `kind` image or text), `answered` ("Answered,
+no change", with the reason) and `open` ("Still open"). The file keeps no reviewer
+name or comment text. On the live card the comment is read by id from D1
+(`GET /api/decisions` returns it under `comments`), shown exactly as stored with its
+name and date, and our reply follows it, marked "Our reply". A comment row is
+returned only when its dasakam and stanza are the reply's. A fixed image reply
+names the painting the comment was made on (file, version and checksum, built as
+the `previous` derivative) and the new version. The build refuses it unless that
+version is the one the card shows, so "Fixed, please check" goes live only with the
+fixed painting. The card then shows the two small, side by side, tap to enlarge. An
+open or answered reply shows no pictures. A fixed reply's comment counts toward the
+card's "Fixed, re-check" like a work-list note. Nothing here closes, approves or
+changes a reviewer's comment. That stays the reviewer's decision on the card.
+`/replies` lists every reply with its comment and state and can be filtered by
+dasakam and state (`?d=25&state=open` links straight to a filter). Its comments
+come from `GET /api/replies`, a read-only SELECT by the bundled reply ids. Both are
+behind the lock.
+
+**Content corrections after a review.** A picture review may pin the dasakam
+content file it was checked against. When the commentary changes later,
+`art/reviews/book-wording-on-site-20261226.json` records the earlier commentary of
+each changed stanza and the two checksums. The pinned binding stays valid only if
+putting that commentary back into the current file rebuilds the reviewed bytes
+exactly. Any other change to the file breaks it.
 
 **Sign-off.** When every stanza is approved on its current painting, the panel at
 the end of the dasakam page enables "Sign off this dasakam" (`POST /api/signoff`,
