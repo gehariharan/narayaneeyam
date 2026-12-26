@@ -1,10 +1,10 @@
 # D027 S008 v010 repair inspection (INTERIM)
 
-- Status: candidate, not selected, from step (c) authorized below. Independent check (2026-12-26): FAULT. Outcome needs-fix, pending Firstmate's decision. v010 must not go to the owner as currently selected. Owner comparison beside v009 pending. Not approved.
+- Status: candidate, not selected, from step (c) authorized below. Independent check (2026-12-26): FAULT. Outcome needs-fix. By Firstmate's decision (message 182), v010 is the candidate shown to the owner beside v009. The snake and the turtle are accepted as they are (the turtle's far rear leg is hidden behind the body, as in the approved 27-7 and 27-10). The only open repair is the grey elder deva's hand recolour, which follows as a new version. Not approved.
 - Base/reference: approved D027 S010 v012 for scene, plus D027 S008 v009 for golden energy and orange Vasuki cues.
 - Tool and try count: Codex native ImageGen. 8 outputs in total, 7 rejected: crop tries 1–4, step (a) middle-band tries 5–6 and step (c) whole-image try 8. This is try 7, also step (c). Exact output copied without resizing from `/home/gehariharan/.codex/generated_images/01a2b0ee-5d51-7d33-a0f3-5bdf32351b5c/exec-01ee5be8-a571-4944-a5fd-19c0f3f2e603.png`.
-- Candidate: external `candidate-v010.png`, 1672×941.
-- Compared to v009: whole-scene repaint, so no pixel-identity claim. Golden energy rays are present; rain, dark cloud and poison smoke are absent. Snake and whole-picture colour are measured below against the exact v009 file (SHA-256 `0f89280d…`).
+- Candidate: external `candidate-v010.png`, 1672×941, SHA-256 `ddb00b74bfdbc8a4c9e2cf83bce7afdb895b9127b7085f6867b6da146f7f954d`.
+- Compared to v009: whole-scene repaint, so no pixel-identity claim. Golden energy rays are present; rain, dark cloud and poison smoke are absent. Snake and whole-picture colour are measured below against the exact v009 file (SHA-256 `0f89280d672392a8e1cb08b1f10e645e79f25793ececc554a593ca9488bee18c`).
 
 ## Authorization
 
@@ -12,7 +12,13 @@ Firstmate's decision, 26 Dec 2026, message 181:
 
 > 27-8: the owner asked for this repair, so it is not left as it is. Do (a), 2 tries: only the mountain's middle band, snake ends and pullers' hands kept from v009. If (a) fails, do (c) without asking again, 2 tries: repaint 27-8 as a whole picture, starting from the approved 27-10 v012 ... snake in 27-8's orange. ... He sees it beside v009 before anything is selected.
 
-This authorization preceded tries 5–8. It permits those tries (two for (a), two for (c)) and the whole-scene repaint, which is why v010 is not pixel-identical to v009. v010 is a candidate, not selected. The independent check found faults, and the owner's comparison beside v009 is still pending.
+This authorization preceded tries 5–8. It permits those tries (two for (a), two for (c)) and the whole-scene repaint, which is why v010 is not pixel-identical to v009.
+
+Firstmate's decision after the independent check, 26 Dec 2026, message 182:
+
+> 27-8: I looked at v010 myself. The wrapping reads the same as the approved 27-10, and it answers the owner's note, so do not redraw a crossing or touch the snake: hand-drawn joins there would do more harm. The turtle also stays; its far rear leg is hidden behind the body, the same as in the approved 27-7 and 27-10. Only one fix: recolour the grey elder deva's orange hand to his own grey skin by plain pixels, outline kept, everything else byte-identical. Then a short check of that hand. New version number. I am showing v010 to the owner now beside v009; the hand fix follows in the version that is selected.
+
+This decision accepts the snake and the turtle as they are and orders one repair, the hand recolour. It does not name the asura puller count and orders no repair for it. v010 remains a candidate, not selected or approved, and the observed faults stay on record. The owner's answer is not recorded here.
 
 ## Focused observations
 
@@ -28,12 +34,14 @@ This authorization preceded tries 5–8. It permits those tries (two for (a), tw
 - The turtle has three visible legs; the far rear leg is missing, as in v009.
 - The grey elder deva has one orange hand on a grey arm (about x 1218–1245, y 545–590). v009's elder has the same mismatch.
 
-Outcome needs-fix, pending Firstmate's decision. No new image tries were made.
+Outcome needs-fix. Message 182 followed this check: the snake and the turtle are accepted as they are, and the hand is to be recoloured. No further image tries; one plain-pixel hand recolour to follow.
 
-## Open findings
+## Findings on record
 
-- `D027-S008-v010-SNAKE-TRACE` (needs-fix): Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established.
-- `D027-S008-v010-TURTLE-LEG` (needs-fix): The turtle has three visible legs; the far rear leg is missing, as in v009.
-- `D027-S008-v010-ELDER-HAND` (needs-fix): The grey elder deva has one orange hand on a grey arm (about x 1218–1245, y 545–590). v009's elder has the same mismatch.
-- `D027-S008-v010-ASURA-COUNT` (needs-fix): v009 has five asura pullers and five deva pullers; v010 has four and five, so one asura puller was lost in the repaint.
+The statuses record what was observed. Only `D027-S008-v010-ELDER-HAND` has a repair ordered.
+
+- `D027-S008-v010-SNAKE-TRACE` (needs-fix): Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established. Accepted as it is in message 182; no repair.
+- `D027-S008-v010-TURTLE-LEG` (needs-fix): The turtle has three visible legs; the far rear leg is missing, as in v009. Accepted as it is in message 182, as hidden behind the body; no repair.
+- `D027-S008-v010-ELDER-HAND` (needs-fix): The grey elder deva has one orange hand on a grey arm (about x 1218–1245, y 545–590). v009's elder has the same mismatch. Open repair ordered in message 182: recolour the hand by plain pixels in a new version, then a short check of it.
+- `D027-S008-v010-ASURA-COUNT` (needs-fix): v009 has five asura pullers and five deva pullers; v010 has four and five, so one asura puller was lost in the repaint. Message 182 does not name this count and orders no repair for it.
 - `D027-S008-v010-VISHNU-PRESENCE` (needs-human-review): carried forward from `D027-S008-v009-VISHNU-PRESENCE`. A four-armed Vishnu is shown, but scene contract 8 says no second Vishnu figure, the plan shows his presence only as radiance, and d027-vishnu lists four arms only for S2-S4 and S9. Have the owner confirm or reject this departure on the exact candidate before any approval.
