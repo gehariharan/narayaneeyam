@@ -14,6 +14,8 @@ This table is the only current status. Where a later section differs, the table 
 | S005 | v022 | needs-human-review | Independent review; faint patch edge around the bindi |
 | S006 | v017 | needs-fix | Earlier image, independently reviewed; its record is unchanged |
 | S006 | v020, v021 | needs-human-review | Brahma has five hands; rug glyph-like marks, forehead marks and similar elders unresolved |
+| S006 | v022 | needs-fix | Superseded by v023; cord end unheld, cord ghosting, colour shift outside the arm; the three other v021 issues remain |
+| S006 | v023 | needs-human-review | Four arms by producer count; independent check: done separately by firstmate's checker; result reported to firstmate; rug glyph-like marks, forehead marks and similar elders unresolved |
 | S007 | v014 | needs-human-review | Independent review |
 | S008 | v009 | needs-human-review | Mark resembling a numeral 3 beside the shaven sage's tilak |
 | S009 | v012 | needs-human-review | Independent review |
