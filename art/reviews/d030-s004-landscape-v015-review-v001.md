@@ -10,8 +10,8 @@
 - Foot: Kashyapa, both feet (nails on all visible toes).
 - Tries: 2 of the 2 allowed. Started again from v012, not from the rejected try 1 (v014). The exact settings (`data/nara-nails/work/final_3004_v015.json`, external) regenerate this file byte for byte.
 - Pixel boundary: 574 changed pixels, all inside the masks, within x 1537-1638, y 843-883. Every other pixel is byte-identical to v012. No outline or separation pixel changed (0 locked pixels changed), and no new dark pixel was created.
-- Viewing: normal size, 6x and 10x, and at 3x contrast. Sheet `data/nara-fixes/sheets/toenails-retouch.jpg` (external). Whole-image native inspection and the independent check are pending.
-- Inspection time: 2026-12-26T07:20:00Z.
+- Viewing: normal size, 6x and 10x, and at 3x contrast. Sheet `data/nara-fixes/sheets/toenails-retouch.jpg` (external). The independent check is pending.
+- Inspection time: 2026-12-26T07:06:24Z. This is the time of a re-inspection by the no-mistakes test-phase agent (Claude Code; not the independent check), which matched the source SHA-256 and opened the whole image at native size and the edited foot at 6x and 12x. The producer's own inspection time was not recorded: the earlier value, 07:20:00Z, was later than the commit that added it, so it was withdrawn.
 - Outcome: uncertain (producer only; independent check pending).
 - 32-3 rear foot: deferred to a follow-up task; see the 34-10 v007 report (`art/reviews/d034-s010-landscape-v007-review-v001.md`).
 
@@ -29,7 +29,7 @@
 
 ## Marks that remain
 
-- None seen beyond the skin's own faint diamond pattern.
+- The producer recorded none beyond the skin's own faint diamond pattern. The re-inspection did see two at 6x and 12x: a faint greyish disc on the rear big toe where the nail was, and a lighter patch on the front big toe. Neither is noticeable at normal size. Whether they are acceptable is still to be decided; the independent checker should look at both.
 
 No hand, arm or face was edited; no count is changed by this edit. Earlier findings on v012 outside the toes stay as recorded for that version.
 

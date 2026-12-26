@@ -10,8 +10,8 @@
 - Foot: Kaikeyi, small nails on five toes plus the faint yellowish halo at the toe tips.
 - Tries: 2 of the 2 allowed. Started again from v002, not from the rejected try 1 (v009). The exact settings (`data/nara-nails/work/final_3404_v010.json`, external) regenerate this file byte for byte.
 - Pixel boundary: 145 changed pixels, all inside the masks, within x 42-79, y 897-916. Every other pixel is byte-identical to v002. Nothing at y 917 or below changed, and no pixel in x 61-82, y 915 and below changed, so toe 4's outer edge and the dark ground beyond it are exactly as in v002.
-- Viewing: normal size, 6x, 12x and 20x beside v002. Sheet `data/nara-fixes/sheets/toenails-retouch.jpg` (external). Whole-image native inspection and the independent check are pending.
-- Inspection time: 2026-12-26T07:20:00Z.
+- Viewing: normal size, 6x, 12x and 20x beside v002. Sheet `data/nara-fixes/sheets/toenails-retouch.jpg` (external). The independent check is pending.
+- Inspection time: 2026-12-26T07:06:22Z. This is the time of a re-inspection by the no-mistakes test-phase agent (Claude Code; not the independent check), which matched the source SHA-256 and opened the whole image at native size and the edited foot at 6x and 12x. The producer's own inspection time was not recorded: the earlier value, 07:20:00Z, was later than the commit that added it, so it was withdrawn.
 - Outcome: uncertain (producer only; independent check pending).
 - 32-3 rear foot: deferred to a follow-up task; see the 34-10 v007 report (`art/reviews/d034-s010-landscape-v007-review-v001.md`).
 
@@ -33,6 +33,7 @@
 - The big-toe tip is still see-through, as in v002.
 - The faint olive glow under toe 4 remains, left unchanged by order.
 - Toe 2's tip is slightly dull.
+- Seen in the re-inspection at 6x and 12x: a slightly mottled greyish band across the big toe where the nail was, and a few tiny darker flecks on toe 3. Neither reads as a nail at normal size.
 
 No hand, arm or face was edited; no count is changed by this edit. Earlier findings on v002 outside the toes stay as recorded for that version.
 
