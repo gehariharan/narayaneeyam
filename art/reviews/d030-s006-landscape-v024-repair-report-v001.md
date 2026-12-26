@@ -4,7 +4,7 @@
 - Candidate: `artifacts/d030/s006/landscape/candidate-v024.png`
 - Candidate SHA-256: `9021782c8c36cec8b29819758fd277d238fb577a6eaa2d0a57f2c105c3064646`
 - Comparison sheet: `artifacts/d030/s006/landscape/d030-s006-arms-now-repaired-v2.jpg` (v021 beside v024)
-- Delivery: both files are gitignored and are kept in the pipeline worktree until the authorized task worker copies them to `/home/gehariharan/firstmate-nara/data/nara-fixes/` (`out/d030/s006/` and `sheets/`). They had not been copied when this report was written.
+- Delivery: the authorized task worker copied both files out of the pipeline worktree. The copies are `/home/gehariharan/firstmate-nara/data/nara-fixes/out/d030/s006/candidate-v024.png` and `/home/gehariharan/firstmate-nara/data/nara-fixes/sheets/d030-s006-arms-now-repaired-v2.jpg`; both checksums match the worktree files (sheet SHA-256 `19246c9902fd1ee59beea7fe86e199506a7943c8a90c2e193bc8f9aa89d4515b`).
 - Base: v021, SHA-256 `b7a806d56588586007bd0619b20d1afdcd49f6c729fcaa0666d90d0e1b0d1103`
 - Dimensions: 1672 x 941, same as v021
 - Inspected: 2026-12-26T05:44:06Z, whole image at native size, with the arm, cord and both sages' toes enlarged
@@ -32,6 +32,7 @@ All counts here are producer counts.
 - Sages: the nail marks on the left sage's big and second toes and the right sage's big toe are gone. Each sage has two arms.
 - Vamana: two arms, unchanged v021 pixels. Fingers and toes of all figures were not recounted.
 - Remaining marks: enlarged, the elbow skin is slightly smoother, the elbow outline has a one-pixel step near x 720, y 452, and the cord tone changes slightly at the grip near y 390.
+- Remaining defect: the black outline under the thread hand's palm stops about 3-4 px short of the cord, at about x 796-799, y 390-393, and a small patch of green ground shows through. It was not retouched in this version.
 
 Three v021 findings lie outside the edit and remain unresolved:
 

@@ -33,6 +33,7 @@ All counts here are producer counts.
 - Cord: one hanging loop, both ends held in the one upper hand. The old cord's ghost and the smudge seen in v022 are not present.
 - Vamana and the two sages: two arms each, all unchanged v021 pixels. Fingers and toes were not recounted.
 - Small remaining marks, visible when enlarged: slightly smoother skin at the elbow, a small notch where the redrawn elbow outline meets the forearm outline at about x 719, y 451, and a slight tone change where the redrawn cord meets the grip at about y 390.
+- Remaining defect: the black outline under the thread hand's palm stops about 3-4 px short of the cord, at about x 796-799, y 390-393, and a small patch of green ground shows through. It was not retouched.
 
 The painted nail marks on both sages' toes also remain; v024 removes them. Three v021 findings lie outside the edit and remain unresolved:
 
