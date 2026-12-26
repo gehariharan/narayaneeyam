@@ -156319,7 +156319,7 @@
       "file": "artifacts/d027/s007/landscape/candidate-v011.png",
       "version": "v011",
       "sha256": "cf43bdf3ff460740c9781622add0d8d0be56c0349c5142e15825f3d1a6178fc3",
-      "reviewer": "Claude (Firstmate dry-shell pixel task; producer candidate); independent check pending",
+      "reviewer": "Claude (Firstmate dry-shell pixel task; producer candidate); independent check, step 15 of data/nara-brahma-check/report.md with its sheet data/nara-brahma-check/sheet-27-7-v011.jpg (SHA-256 bb21a82e569343a72c54b581fa0595102987b538df2a222334c0337fe11a29e6), 26 Dec 2026 (relayed by Firstmate, task inbox message 008): PASS (minor)",
       "inspected_at": "2026-12-26T12:55:14Z",
       "method": "individual-native-resolution; image-model band (one try) plus plain-pixel repair candidate",
       "outcome": "needs-human-review",
@@ -156354,6 +156354,10 @@
         {
           "path": "art/reviews/d027-s007-landscape-dry-shell-pixel-repair-v003.md",
           "sha256": "fb210f3f9dd0896de48332696b0c3b4408c254aba590e28754c2c9c50fefaa5a"
+        },
+        {
+          "path": "art/reviews/d027-s007-landscape-dry-shell-pixel-repair-v004.md",
+          "sha256": "6fba6d357c5b27e7601e338f56c9e6fed6a00970bcc882113ec8b6cadba0d06f"
         }
       ],
       "checks": {
@@ -156379,7 +156383,7 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "Producer look at normal size and 3x to 15x on the working file (byte-identical to v011), and the written v011 file at 4x, both ends, at 2026-12-26T12:55:14Z. The rim under the lowest scutes is one rounded band from the neck tip to the tail tip: light under the scutes, darker towards the legs, with v007's own plate grain (two clean lit 12x48 windows of v007 as luminance ratios). The scutes' bottom outline and the leg-top line are each one smooth anti-aliased line; no blur. Neck end: no streaked band, no teeth, no vertical cut; tail end: no stacked stripes or dark squares, the rim narrows into the tail corner. In the changed area 6,051 bluish pixels in v007 became 0; no foam-like pixels. Lit mean of changed pixels (237.2, 141.3, 28.6). Residuals: the rim grain is a mirrored repeat (faint arcs and X shapes about every 47 px), seen from about 4x (finding D027-S007-v011-GRAIN-REPEAT); one orange pixel at (1374, 695); a slightly mottled neck-leg junction at x 480-509 at 15x. Independent check pending. Inherited from v007: Vishnu is outside the Kurma-only cast of the plan and scene contract. Firstmate's orders: message 189 item 2 and task inbox messages 001, 002 (message 196), 004 and 005 of 26 Dec 2026, quoted in the reports."
+          "observations": "Producer look at normal size and 3x to 15x on the working file (byte-identical to v011), and the written v011 file at 4x, both ends, at 2026-12-26T12:55:14Z. The rim under the lowest scutes is one rounded band from the neck tip to the tail tip: light under the scutes, darker towards the legs, with v007's own plate grain (two clean lit 12x48 windows of v007 as luminance ratios). The scutes' bottom outline and the leg-top line are each one smooth anti-aliased line; no blur. Neck end: no streaked band, no teeth, no vertical cut; tail end: no stacked stripes or dark squares, the rim narrows into the tail corner. In the changed area 6,051 bluish pixels in v007 became 0; no foam-like pixels. Lit mean of changed pixels (237.2, 141.3, 28.6). Residuals: the rim grain is a mirrored repeat (faint arcs and X shapes about every 47 px), seen from about 4x (finding D027-S007-v011-GRAIN-REPEAT); one orange pixel at (1374, 695); a slightly mottled neck-leg junction at x 480-509 at 15x. Independent check: PASS (minor), step 15 of data/nara-brahma-check/report.md (26 Dec 2026), with minor notes recorded under D027-S007-v011-DRY-SHELL. Inherited from v007: Vishnu is outside the Kurma-only cast of the plan and scene contract. Firstmate's orders: message 189 item 2 and task inbox messages 001, 002 (message 196), 004 and 005 of 26 Dec 2026, quoted in the reports."
         }
       },
       "findings": [
@@ -156402,34 +156406,34 @@
         {
           "id": "D027-S007-v011-DRY-SHELL",
           "severity": "medium",
-          "confidence": "medium",
-          "status": "uncertain",
-          "observed": "Producer: the rim under the lowest scutes rebuilt as one rounded band with v007's own grain between two smooth anti-aliased outlines, from the neck tip to the tail tip, after the independent check's FAULT on v010 (SHA-256 d6bb4ae55a2c3cbedf8ca21bc027b0e89b4e171bdcff0e399e3a2a995a804a56). Residuals as listed under scene_style_continuity.",
-          "repair": "Independent check: rounded rim at both ends, no stacked strips, steps, cuts or stray dots, outlines smooth and anti-aliased, no blur (task inbox message 004)."
+          "confidence": "high",
+          "status": "pass",
+          "observed": "Independent check PASS (minor) (independent check, step 15 of data/nara-brahma-check/report.md with its sheet data/nara-brahma-check/sheet-27-7-v011.jpg (SHA-256 bb21a82e569343a72c54b581fa0595102987b538df2a222334c0337fe11a29e6), 26 Dec 2026 (relayed by Firstmate, task inbox message 008)): tail fixed, the stacked comb-edged stripes and dark checkerboard gone, one smooth orange rim band with a plain dark outline above and below narrowing to a clean wedge at the tip (6x and 13x); neck fixed, no streak band or stair-steps, the outline curving smoothly and the vertical cut gone; colour lift about +11 R and +9 G over the upper plates, smaller than v010, with no two-tone; 60,703 changed pixels in one cluster at x 385-1390, y 616-755, all in the turtle band, no blue left, everything else equal to the base byte for byte; at normal size one dry shell with a plain rim. Minor notes, all small and seen only at 3x and up: a tiny nub where the upper outline meets the tip outline at about (1373-1377, 694-696), seen only at 13x; 3-4 tiny orange and brown specks at about (482-488, 695-697), at the join with the leg skin (6x and 13x), and a few pixels of speckle at about (435-445, 656); belly stripe stubs at about (733, 740), (835, 742), (810, 743) and (913, 738), where the repaint cuts through the tops of the belly stripes, leaving small dark squares and a pale blocky patch of 4-6 px (also in v010; 27-8 v030 does not have them); the left leg top at about (585-635, 703-713), 430 of 500 pixels changed, a ragged speckled texture a little broken at 6x, but not a stripe or a step. Producer: the rim under the lowest scutes rebuilt as one rounded band with v007's own grain between two smooth anti-aliased outlines, from the neck tip to the tail tip, after the independent check's FAULT on v010 (SHA-256 d6bb4ae55a2c3cbedf8ca21bc027b0e89b4e171bdcff0e399e3a2a995a804a56). Residuals as listed under scene_style_continuity.",
+          "repair": "None required by the check; the owner compares v011 with v007, and v007 stays live until then."
         },
         {
           "id": "D027-S007-v011-GRAIN-REPEAT",
           "severity": "low",
           "confidence": "high",
           "status": "needs-human-review",
-          "observed": "The rim grain is v007's own, but as a mirrored repeat of two 48-px windows, so faint arcs and X shapes repeat about every 47 px along the rim; seen from about 4x, most clearly on the tail side at 6-7x. v011 was the last allowed try, so it was not changed.",
+          "observed": "The rim grain is v007's own, but as a mirrored repeat of two 48-px windows, so faint arcs and X shapes repeat about every 47 px along the rim; seen from about 4x, most clearly on the tail side at 6-7x. v011 was the last allowed try, so it was not changed. The independent check (step 15) does not mention it.",
           "repair": "Independent check and owner to judge whether it is acceptable; a further try would need Firstmate's authorization."
         },
         {
           "id": "D027-S007-v011-RIM-OUTLINE-DEVIATION",
           "severity": "low",
-          "confidence": "medium",
-          "status": "needs-human-review",
-          "observed": "Leg-top line redrawn about 4 px wide (half width 2.0 with a 1.5 px anti-aliased edge, colour (47, 24, 8)). Producer measure (lw2.py; dark run below luminance 50 at the bottom of the changed run, per column over the leg tops, medians): v011 4 px, darkest pixel 29, ink 242 (front leg) and 4 px, 29, 243 (hind leg); 27-8 v030 by the same measure 5 px, 14, 302 and 5 px, 14, 333; v010 5 px, 31-32, 241-254. The checker's own script was not available; this measure gives 5-8 px for 27-10 v015, which the checker measured as 3 px. 6,252 pixels dark in v007 changed within 10 rows above the bottom line (2,209 by more than 40 levels).",
-          "repair": "Independent check to confirm the line matches 27-8 v030 (about 4 px, similar darkness and ink), the condition of Firstmate message 196."
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Independent check (independent check, step 15 of data/nara-brahma-check/report.md with its sheet data/nara-brahma-check/sheet-27-7-v011.jpg (SHA-256 bb21a82e569343a72c54b581fa0595102987b538df2a222334c0337fe11a29e6), 26 Dec 2026 (relayed by Firstmate, task inbox message 008)), same method as step 14: the leg-top rim line is 4 px left (p25-p75 3-4) and 4 px right (4-4), min luminance 47 and 47, ink 123 and 121, against 27-8 v030 4 and 4 px, 37 and 42, ink 132 and 113. Thickness and ink match; slightly lighter, reading as a soft dark brown, not black; the checker accepts it. Leg-top line redrawn about 4 px wide (half width 2.0 with a 1.5 px anti-aliased edge, colour (47, 24, 8)). Producer measure (lw2.py; dark run below luminance 50 at the bottom of the changed run, per column over the leg tops, medians): v011 4 px, darkest pixel 29, ink 242 (front leg) and 4 px, 29, 243 (hind leg); 27-8 v030 by the same measure 5 px, 14, 302 and 5 px, 14, 333; v010 5 px, 31-32, 241-254. The checker's own script was not available; this measure gives 5-8 px for 27-10 v015, which the checker measured as 3 px. 6,252 pixels dark in v007 changed within 10 rows above the bottom line (2,209 by more than 40 levels).",
+          "repair": "None."
         },
         {
           "id": "D027-S007-v011-INDEPENDENT-CHECK",
           "severity": "medium",
           "confidence": "high",
-          "status": "needs-human-review",
-          "observed": "Producer candidate; the producer does not check its own work as final.",
-          "repair": "Independent check of both rim ends, the leg-top line weight and the grain, then the owner compares v011 with v007; v007 stays live until then."
+          "status": "pass",
+          "observed": "Independent check: PASS (minor) (independent check, step 15 of data/nara-brahma-check/report.md with its sheet data/nara-brahma-check/sheet-27-7-v011.jpg (SHA-256 bb21a82e569343a72c54b581fa0595102987b538df2a222334c0337fe11a29e6), 26 Dec 2026 (relayed by Firstmate, task inbox message 008)). The three counts of the step 14 FAULT on v010 are fixed; minor notes are recorded under D027-S007-v011-DRY-SHELL.",
+          "repair": "The owner sees v011 before it is selected; v007 stays live until then."
         }
       ]
     }
