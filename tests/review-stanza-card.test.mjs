@@ -217,13 +217,17 @@ async function projectData(root) {
     }
     chapters.push({ id, title: `Dasakam ${id}`, revision: d, reviewNotice: batch.review_notice || '', rows });
   }
-  return { chapters };
+  const decisionIds = new Set([...validation.results.values()].flatMap(({ label }) => [...label.matchAll(/ per decision ([\w-]+):/g)].map(m => m[1])).filter(id => /stanza/i.test(id)));
+  return { chapters, decisionIds };
 }
 
-test('no page of the project shows the word "stanza" to a visitor; the book calls it a sloka', async () => {
+test('no page of the project shows the word "stanza" to a visitor, except inside a cited decision id', async () => {
   const data = await projectData(new URL('../', import.meta.url));
   const pages = data.chapters;
   assert.ok(pages.length > 0);
+  const citedDecisionIds = [...data.decisionIds].sort();
+  assert.deepEqual(citedDecisionIds, ['d016-orange-stanzas-call', 'd017-orange-stanzas-call']);
+  const withoutCitedIds = text => citedDecisionIds.reduce((rest, id) => rest.replaceAll(`per decision ${id}:`, ''), text);
   for (const live of [true, false]) {
     const base = live ? '/narayaneeyam/' : './';
     const html = [
@@ -231,7 +235,8 @@ test('no page of the project shows the word "stanza" to a visitor; the book call
       ['replies', renderReplies(data, base, live)],
       ...pages.map(chapter => [chapter.title, renderChapter(chapter, chapter.revision, base, live, pages)]),
     ];
-    for (const [name, page] of html) assert.deepEqual(readable(page).match(/.{0,60}stanza.{0,40}/gi), null, `${name} shows "stanza"`);
+    for (const id of citedDecisionIds) assert.ok(html.some(([, page]) => readable(page).includes(`per decision ${id}:`)), `${id} is not shown as recorded`);
+    for (const [name, page] of html) assert.deepEqual(withoutCitedIds(readable(page)).match(/.{0,60}stanza.{0,40}/gi), null, `${name} shows "stanza"`);
   }
 });
 
@@ -240,6 +245,8 @@ test('repository text says sloka on the page, in the case it was written, and le
   assert.equal(visibleText('the next stanza’s photo & nostanza pictures'), 'the next sloka’s photo &amp; nosloka pictures');
   assert.equal(visibleText("stanza's"), 'sloka&#39;s');
   assert.equal(visibleText('stanza_gaps'), 'stanza_gaps');
+  assert.equal(visibleText('stanza-mapped, multi-stanza, stanza-4'), 'sloka-mapped, multi-sloka, sloka-4');
+  assert.equal(visibleText('Stanza 1 per decision d017-orange-stanzas-call: this stanza'), 'Sloka 1 per decision d017-orange-stanzas-call: this sloka');
   assert.equal(visibleText(undefined), '');
 
   const chapter = structuredClone(d1);

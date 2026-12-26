@@ -1,8 +1,9 @@
 export const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Studio records say "stanza"; the owner's word for visitors is "sloka". Repository prose shown on a
-// page goes through this; the records, ids, file paths and the API keep their own wording.
+// page goes through this. A record id quoted in it (dNNN-..., such as d017-orange-stanzas-call) stays
+// verbatim so the record can be found; the data, file paths and the API keep their own wording.
 const SLOKA = { stanza: 'sloka', Stanza: 'Sloka', STANZA: 'SLOKA' };
-export const visibleText = value => escapeHtml(String(value ?? '').replace(/(stanza|Stanza|STANZA)(?=[sS]?\b)/g, word => SLOKA[word]));
+export const visibleText = value => escapeHtml(String(value ?? '').replace(/\bd\d{3}-[\w-]+|(?:stanza|Stanza|STANZA)(?=[sS]?\b)/g, match => SLOKA[match] ?? match));
 export const chapterSlug = id => `d${String(id).padStart(3, '0')}`;
 // A batch marks a reference photo it set aside as showing the wrong scene; the reviewer should not compare against it.
 export const isExcludedReference = item => /excluded from scene derivation|^mismatched context photo/i.test(`${item?.displayLabel || ''}\n${item?.label || ''}`);
