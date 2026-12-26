@@ -11,7 +11,9 @@ This table is the only current status. Where a later section differs, the table 
 | S001 | v007 | needs-human-review | Independent review |
 | S003 | v014 | needs-fix | Wrong river/tent background; 1670x941 instead of 1672x941 |
 | S004 | v012 | needs-human-review | Independent review |
-| S005 | v022 | needs-human-review | Independent review; faint patch edge around the bindi |
+| S004 | v013 | needs-fix | Rejected; see `nara-repair-e-v003.md` |
+| S005 | v022 | needs-human-review | Superseded by v023; independent review; faint patch edge around the bindi |
+| S005 | v023 | pass | Bindi repair only, not a full-picture inspection; see `nara-repair-e-v003.md` |
 | S006 | v017 | needs-fix | Earlier image, independently reviewed; its record is unchanged |
 | S006 | v020, v021 | needs-human-review | Brahma has five hands; rug glyph-like marks, forehead marks and similar elders unresolved |
 | S006 | v022 | needs-fix | Superseded by v023; cord end unheld, cord ghosting, colour shift outside the arm; the three other v021 issues remain |
