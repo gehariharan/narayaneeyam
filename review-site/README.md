@@ -296,10 +296,13 @@ returned only when its dasakam and stanza are the reply's. A fixed image reply
 names the painting the comment was made on (file, version and checksum, built as
 the `previous` derivative) and the new version. The reply then shows the two small,
 side by side, tap to enlarge. An open or answered reply shows no pictures. A fixed
-reply's comment counts toward the card's "Fixed, re-check" like a work-list note,
-until the work list records that the reviewer confirmed it. Nothing here closes,
-approves or changes a reviewer's comment. That stays the reviewer's decision on the
-card.
+reply's comment counts toward the card's "Fixed, re-check" like a work-list note
+only while the painting it was written for is still the one shown, and not once the
+work list records that the reviewer confirmed it. For a text fix that painting is
+`shown`, the version selected when the reply was written. After a new painting the
+card reads "Not reviewed" and the reply stays under its comment. Nothing here
+closes, approves or changes a reviewer's comment. That stays the reviewer's decision
+on the card.
 
 When the reviewer asks again and a later version replaces the fixed one, add
 `after.file` and `after.sha256` to the older reply. It keeps its own two pictures,
@@ -308,10 +311,13 @@ refuses a fixed image reply whose new version is neither the one the card shows 
 pinned this way. The card's before/after button uses the most recent earlier
 painting among the fixes it shows.
 
-`/replies` lists every reply with its comment and state and can be filtered by
-dasakam and state (`?d=25` links straight to a dasakam). Its comments
-come from `GET /api/replies`, a read-only SELECT by the bundled reply ids. Both are
-behind the lock.
+`/replies` lists every reviewer comment (approvals excluded) on the site's slokas,
+with our reply and its state, or "No reply yet", which is not a state of ours. It can
+be filtered by dasakam and state (`?d=25` links straight to a dasakam). The Worker
+finds the comments with no reply when it serves the page, so the counts cover all of
+them; the words come from `GET /api/replies`. Both use one read-only SELECT and are
+behind the lock. The static preview has no database and says that it shows only the
+comments we have replied to.
 
 **Content corrections after a review.** A picture review may pin the dasakam
 content file it was checked against. When the commentary changes later,

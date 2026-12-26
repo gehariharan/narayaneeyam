@@ -33,6 +33,7 @@ export function validateReplies(doc) {
     if (typeof r.reply !== 'string' || r.reply.trim().length < 3 || r.reply.length > 600 || r.reply.includes('\u2014')) throw new Error(`Reply text must be 3 to 600 characters, without an em dash: ${where}`);
     if (r.state === 'fixed' && !['image', 'text'].includes(r.kind)) throw new Error(`A fixed reply says whether the painting or the text changed: ${where}`);
     if (r.state !== 'fixed' && r.kind !== undefined) throw new Error(`Only a fixed reply has a kind: ${where}`);
+    if (r.kind === 'text' ? !VERSION.test(r.shown || '') : r.shown !== undefined) throw new Error(`A text fix's reply, and only that, names the painting version shown when it was written: ${where}`);
     const pictured = r.before !== undefined || r.after !== undefined;
     if (r.kind === 'image') {
       if (!r.before || !VERSION.test(r.before.version || '') || !pinned(r.before)) throw new Error(`A redrawn painting's reply names the earlier painting by file and checksum: ${where}`);
@@ -61,10 +62,12 @@ function isReplaced(r, matte, where) {
 }
 
 // The fix a stanza's card shows: the work list's own (rowFix) plus the fixed replies that are about
-// the painting shown now and that the reviewer has not confirmed. The before/after toggle uses the
-// most recent earlier painting among them.
+// the painting shown now and that the reviewer has not confirmed: an image reply fixed with it, or a
+// text reply written while it was shown. The before/after toggle uses the most recent earlier
+// painting among them.
 export function replyFix(replies, matte, log, workFix, where) {
-  const fixed = replies.filter(r => r.state === 'fixed' && !isReplaced(r, matte, where) && statusOf(log, r.id) !== 'confirmed');
+  const current = r => (r.kind === 'text' ? r.shown === matte.version : !isReplaced(r, matte, where));
+  const fixed = replies.filter(r => r.state === 'fixed' && current(r) && statusOf(log, r.id) !== 'confirmed');
   if (!fixed.length) return workFix;
   const images = fixed.filter(r => r.kind === 'image');
   const previous = [workFix?.previous, ...images.map(r => r.before)].filter(Boolean)

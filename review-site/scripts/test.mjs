@@ -499,10 +499,10 @@ assert.equal(Object.keys(data.assets).length,expectedMedia+earlierKeys.size+awai
  for(const {chapter,row,reply} of bundled){
   const source=replyDoc.replies.find(x=>x.id===reply.id);
   assert.deepEqual([source.daskam,source.stanza,source.state,source.at,source.reply,source.kind],[chapter.id,row.n,reply.state,reply.at,reply.reply,reply.kind]);
-  const matte=row.images.find(i=>i.role==='matte'),replaced=source.kind==='image'&&source.after.version!==matte.version;
+  const matte=row.images.find(i=>i.role==='matte'),replaced=source.kind==='image'&&source.after.version!==matte.version,current=source.kind==='text'?source.shown===matte.version:!replaced;
   const log=await readLog(projectRoot,chapter.id),counted=row.fix?.notes.includes(reply.id)??false;
   if(source.state!=='fixed'||statusOf(log,reply.id)==='confirmed')assert.equal(counted,false);
-  else if(!replaced)assert.equal(counted,true);
+  else if(current)assert.equal(counted,true);
   else assert.equal(counted,rowFix(log,chapter.id,row.n,selectionBatches.find(b=>b.daskam_id===chapter.id).rows.find(r=>r.n===row.n).matte)?.notes.includes(reply.id)??false);
   if(!source.before){assert.equal(reply.before,undefined);continue;}
   assert.equal(reply.after.replaced??false,replaced);

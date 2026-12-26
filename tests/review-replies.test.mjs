@@ -5,7 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
-import { renderChapter, renderIndex, renderReplies, replyDate, stanzaState, REPLY_LABELS } from '../review-site/views.mjs';
+import { renderChapter, renderIndex, renderReplies, replyDate, stanzaState, fixMessage, REPLY_LABELS } from '../review-site/views.mjs';
 import { readReplies, validateReplies, replyFix, replyViews } from '../review-site/replies.mjs';
 import { emptyLog, rowFix } from '../review-site/feedback-log.mjs';
 import { validateSelections } from '../review-site/image-review.mjs';
@@ -68,6 +68,11 @@ test('the replies file is checked: one reply per comment id, a known state, plai
   assert.throws(() => validateReplies(doc([{ ...open, state: 'open' }])), /Only a redrawn painting's reply shows pictures/);
   assert.throws(() => validateReplies(doc([{ ...ok, state: 'open' }])), /Only a fixed reply has a kind/);
   assert.throws(() => validateReplies(doc([{ ...ok, kind: undefined, before: undefined, after: undefined }])), /painting or the text/);
+  const text = { ...open, kind: 'text', shown: 'v002', before: undefined, after: undefined };
+  assert.doesNotThrow(() => validateReplies(doc([text])));
+  assert.throws(() => validateReplies(doc([{ ...text, shown: undefined }])), /version shown/);
+  assert.throws(() => validateReplies(doc([{ ...text, shown: '2' }])), /version shown/);
+  assert.throws(() => validateReplies(doc([{ ...ok, shown: 'v002' }])), /version shown/);
   assert.doesNotThrow(() => validateReplies(doc([{ ...ok, after: { version: 'v002', file: 'artifacts/y.png', sha256: 'b'.repeat(64) } }])));
   assert.throws(() => validateReplies(doc([{ ...ok, after: { version: 'v002', file: 'artifacts/y.png' } }])), /file and checksum/);
   assert.throws(() => validateReplies(doc([{ ...ok, after: { version: 'v002', sha256: 'b'.repeat(64) } }])), /file and checksum/);
@@ -117,7 +122,7 @@ test('the toggle uses the most recent earlier painting among the work list and t
 });
 
 test('a fix the reviewer already confirmed does not come back as "Fixed, re-check"', () => {
-  const text = { id: ID(1), daskam: 1, stanza: 1, state: 'fixed', kind: 'text', at: '2026-12-26', reply: 'Done.' };
+  const text = { id: ID(1), daskam: 1, stanza: 1, state: 'fixed', kind: 'text', shown: 'v002', at: '2026-12-26', reply: 'Done.' };
   const image = imageReply(2, pin('v001', '1'), { version: 'v002' });
   const log = { ...emptyLog(1), entries: [ID(1), ID(2)].flatMap(id => [
     { kind: 'note', id, stanza: 1, status: 'open', at: '2026-12-20T10:00:00.000Z' },
@@ -129,6 +134,37 @@ test('a fix the reviewer already confirmed does not come back as "Fixed, re-chec
   const fix = replyFix([text, image], matte, log, rowFix(log, 1, 1, matte), 'D001 S001');
   assert.equal(fix, null);
   assert.equal(stanzaState(fix, null), 'none');
+});
+
+test('an accepted text fix does not come back when a new painting is selected later, and its reply stays', async () => {
+  const db = await fixtureDb();
+  const reply = { id: ID(2), daskam: 1, stanza: 2, state: 'fixed', kind: 'text', shown: 'v001', at: '2026-12-26', reply: 'Done: the text now reads HIS.' };
+  validateReplies({ schema_version: 1, replies: [reply] });
+  const page = async version => {
+    const shown = painting(2, version);
+    const row = { n: 2, commentary: 'Two', images: [shown], replies: await replyViews([reply], shown, 'D001 S002') };
+    const fix = replyFix([reply], shown, emptyLog(1), rowFix(emptyLog(1), 1, 2, shown), 'D001 S002');
+    return { ...chapter, rows: [fix ? { ...row, fix } : row] };
+  };
+  const stateOf = async shownChapter => {
+    const body = await (await worker.decisions(new Request(`${ORIGIN}/narayaneeyam/api/decisions?daskam=1`), makeEnv(db), { ...dataset, chapters: [shownChapter] })).json();
+    return stanzaState(shownChapter.rows[0].fix, body.decisions.find(d => d.sloka === 2));
+  };
+  const first = await page('v001');
+  assert.equal(await stateOf(first), 'fixed');
+  db.prepare("INSERT INTO feedback(id,created_at,daskam,sloka,target,category,message,reviewer_name,revision,image_versions,status,decision) VALUES(?,?,1,2,'generated','other','','Fixture Reviewer','rev',?,'open','approve')").run(ID(8), '2026-12-27T10:00:00.000Z', JSON.stringify(first.rows[0].images.map(({ role, key, version }) => ({ role, key, version }))));
+  assert.equal(await stateOf(first), 'approve');
+  const next = await page('v002');
+  assert.equal(await stateOf(next), 'none');
+  const html = renderChapter(next, next.revision, '/narayaneeyam/', true, [next]);
+  assert.ok(html.includes(`data-thread="${ID(2)}"`) && html.includes('Done: the text now reads HIS.'));
+});
+
+test('a card points to our reply only when a reply there answers the fix it shows', () => {
+  const fix = { notes: [ID(2)], kind: 'image', version: 'v006' };
+  assert.equal(fixMessage(fix, [ID(1), ID(2)], false), 'Redrawn as v006. See our reply below, then approve or ask again.');
+  assert.equal(fixMessage(fix, [ID(1)], false), 'Redrawn as v006. Toggle before/after, then approve or ask again.');
+  assert.equal(fixMessage({ ...fix, kind: 'text' }, [ID(1)], false), 'Text corrected. Re-read it, then approve or ask again.');
 });
 
 test('the project replies file names each comment once and carries no reviewer words', async () => {
@@ -168,9 +204,9 @@ test('a card shows each comment slot with our reply, its date and state, and sma
   assert.ok(preview.includes('href="./replies.html?d=1"'));
 });
 
-test('the replies page lists every reply, with filters by dasakam and state, and links each to its sloka', () => {
-  const html = renderReplies(dataset, '/narayaneeyam/', true);
-  assert.ok(html.includes('<p class="summary">4 comments · 2 fixed, please check · 1 answered, no change · 1 still open</p>'));
+test('the preview replies page lists every reply, says so, and has filters by dasakam and state, and links each to its sloka', () => {
+  const html = renderReplies(dataset, '/narayaneeyam/', true, []);
+  assert.ok(html.includes('<p class="summary">4 comments · 2 fixed, please check · 1 answered, no change · 1 still open · 0 no reply yet</p>'));
   assert.ok(html.includes('<select name="d"><option value="">All</option><option value="1">1</option></select>'));
   for (const label of ['Fixed, please check (2)', 'Answered, no change (1)', 'Still open (1)']) assert.ok(html.includes(label));
   assert.equal((html.match(/<li class="thread"/g) || []).length, 4);
@@ -179,7 +215,9 @@ test('the replies page lists every reply, with filters by dasakam and state, and
   assert.ok(!html.includes('Fixture:'));
   const preview = renderReplies(dataset, './', false);
   assert.ok(!preview.includes('data-comments') && preview.includes('href="./d001.html#s002"'));
-  assert.ok(renderIndex(dataset, '/narayaneeyam/', true).includes('<a href="/narayaneeyam/replies">Comments and our replies</a> (4)'));
+  assert.ok(preview.includes('4 comments with our reply · ') && preview.includes('This preview shows only the comments we have replied to.'));
+  assert.ok(!preview.includes('No reply yet'));
+  assert.ok(renderIndex(dataset, '/narayaneeyam/', true).includes('<a href="/narayaneeyam/replies">Comments and our replies</a></p>'));
   assert.ok(!renderIndex({ ...dataset, chapters: [{ ...chapter, rows: chapter.rows.map(({ replies, ...row }) => row) }] }).includes('Comments and our replies'));
 });
 
@@ -206,6 +244,34 @@ test('the replies API reads every reply\'s comment by id, checks its dasakam and
   assert.equal(JSON.stringify(db.prepare('SELECT * FROM feedback ORDER BY id').all()), before);
   assert.equal((await worker.replyComments(new Request(`${ORIGIN}/narayaneeyam/api/replies`, { method: 'POST' }), makeEnv(db), dataset)).status, 405);
   assert.equal((await worker.replyComments(new Request(`${ORIGIN}/narayaneeyam/api/replies`, { headers: { 'sec-fetch-site': 'cross-site' } }), makeEnv(db), dataset)).status, 403);
+});
+
+test('the live replies page lists every reviewer comment on a bundled stanza and counts them all', async () => {
+  const db = await fixtureDb();
+  const add = (id, daskam, sloka, decision, message) => db.prepare("INSERT INTO feedback(id,created_at,daskam,sloka,target,category,message,reviewer_name,revision,image_versions,status,decision) VALUES(?,'2026-12-21T10:00:00.000Z',?,?,'generated','other',?,'Fixture Reviewer','rev','[]','open',?)").run(id, daskam, sloka, message, decision);
+  add(ID(5), 1, 3, 'redraw', 'Fixture: <b>not answered</b> yet.');
+  add(ID(6), 1, 1, 'note', 'Fixture: an old note.');
+  add(ID(7), 1, 1, 'approve', '');
+  add(ID(8), 2, 1, 'redraw', 'Fixture: on a dasakam not in the bundle.');
+  const before = JSON.stringify(db.prepare('SELECT * FROM feedback ORDER BY id').all());
+  const cookie = `narayaneeyam_unlock=${await worker.unlockToken('fixture passphrase', Math.floor(Date.now() / 1000) + 3600)}`;
+  const get = (route, env) => worker.default.fetch(new Request(`${ORIGIN}${route}`, { headers: { cookie } }), { NARAYANEEYAM_PASSPHRASE: 'fixture passphrase', ...env });
+  const html = await (await get('/narayaneeyam/replies', makeEnv(db))).text();
+  const listed = [...html.matchAll(/<li class="thread" data-thread="([^"]+)" data-state="([^"]+)"/g)].map(m => [m[1], m[2]]);
+  assert.deepEqual(listed, [[ID(1), 'fixed'], [ID(6), 'none'], [ID(2), 'fixed'], [ID(3), 'open'], [ID(4), 'answered'], [ID(5), 'none']]);
+  assert.ok(html.includes('6 comments · 2 fixed, please check · 1 answered, no change · 1 still open · 2 no reply yet</p>'));
+  assert.ok(html.includes('data-state-filter="none" aria-pressed="false">No reply yet (2)</button>'));
+  const unanswered = html.split(`data-thread="${ID(5)}"`)[1].split('</li>')[0];
+  assert.ok(unanswered.includes('<span class="chip">No reply yet</span>') && !unanswered.includes('Our reply'));
+  assert.ok(!html.includes('Fixture:'), 'the words come from the API');
+  const { comments } = await (await get('/narayaneeyam/api/replies', makeEnv(db))).json();
+  assert.deepEqual(Object.keys(comments).sort(), [ID(1), ID(2), ID(3), ID(5), ID(6)]);
+  assert.equal(comments[ID(5)].note, 'Fixture: <b>not answered</b> yet.');
+  assert.equal(JSON.stringify(db.prepare('SELECT * FROM feedback ORDER BY id').all()), before);
+  const down = await get('/narayaneeyam/replies', { DB: { prepare: () => { throw new Error('unavailable'); } } });
+  assert.equal(down.status, 200);
+  const partial = await down.text();
+  assert.ok(partial.includes('4 comments with our reply · ') && partial.includes('Comments with no reply yet could not be loaded.'));
 });
 
 test('the replies page and its API stay behind the passphrase lock', async () => {

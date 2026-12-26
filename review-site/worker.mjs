@@ -164,20 +164,24 @@ export async function decisions(request,env,dataset=data){
 }
 // A reviewer comment as the replies show it: name, date, decision and words, unchanged.
 const commentView=r=>({id:r.id,sloka:r.sloka,decision:r.decision,reviewer:r.reviewer_name,note:r.message,at:r.created_at});
-// Every bundled reply's comment, for the replies page. Read only, by the reply ids in the bundle;
-// a row is returned only when its dasakam and stanza are the ones the reply is for.
+// Every reviewer comment (not approvals) on a bundled stanza, oldest first, for the replies page.
+// Read only. A comment one of our replies names is included only on that reply's own stanza.
+async function siteComments(env,dataset){
+ const stanzas=new Set(),replied=new Map();
+ for(const chapter of allChapters(dataset))for(const row of chapter.rows){const where=`${chapter.id}/${row.n}`;stanzas.add(where);for(const reply of row.replies||[])replied.set(reply.id,where);}
+ const {results=[]}=await env.DB.prepare("SELECT id,daskam,sloka,decision,message,reviewer_name,created_at FROM feedback WHERE decision IN ('redraw','small-edit','text-issue','note') ORDER BY created_at, rowid").all();
+ const rows=results.filter(r=>{const where=`${r.daskam}/${r.sloka}`;return replied.has(r.id)?replied.get(r.id)===where:stanzas.has(where);});
+ return{rows,unanswered:rows.filter(r=>!replied.has(r.id)).map(r=>({id:r.id,daskam:r.daskam,sloka:r.sloka}))};
+}
 export async function replyComments(request,env,dataset=data){
  if(!['GET','HEAD'].includes(request.method))return json({error:'Method not allowed.'},405);
  if(request.headers.get('sec-fetch-site')==='cross-site')return json({error:'Please load replies from this site.'},403);
- const wanted=new Map();
- for(const chapter of allChapters(dataset))for(const row of chapter.rows)for(const reply of row.replies||[])wanted.set(reply.id,{daskam:chapter.id,sloka:row.n});
- const comments={};
- if(wanted.size){
-  const {results=[]}=await env.DB.prepare('SELECT id,daskam,sloka,decision,message,reviewer_name,created_at FROM feedback WHERE id IN (SELECT value FROM json_each(?))').bind(JSON.stringify([...wanted.keys()])).all();
-  for(const r of results){const where=wanted.get(r.id);if(where&&where.daskam===r.daskam&&where.sloka===r.sloka)comments[r.id]=commentView(r);}
- }
+ const {rows}=await siteComments(env,dataset);
+ const comments=Object.fromEntries(rows.map(r=>[r.id,commentView(r)]));
  return new Response(request.method==='HEAD'?null:JSON.stringify({comments}),{headers:{...headers,'Content-Type':'application/json','Cache-Control':'no-store'}});
 }
+// The replies page still lists our replies when the comments cannot be read.
+async function unansweredComments(env){try{return (await siteComments(env,data)).unanswered;}catch(error){console.error('Unanswered comments unavailable',error?.name);return null;}}
 // Reads a small same-origin JSON object, or returns the error response.
 async function jsonBody(request,limit=2048){
  if(request.headers.get('origin')!==new URL(request.url).origin)return json({error:'Please submit from this site.'},403);
@@ -298,7 +302,7 @@ export default {async fetch(request,env){
  }
  let body;
  if(key==='')body=renderIndex(data,BASE+'/',true,request.method==='HEAD'?null:await indexProgress(env));
- else if(key==='replies'||key==='replies/')body=renderReplies(data,BASE+'/',true);
+ else if(key==='replies'||key==='replies/')body=renderReplies(data,BASE+'/',true,request.method==='HEAD'?null:await unansweredComments(env));
  else{const pages=allChapters(data),chapter=pages.find(c=>key===chapterSlug(c.id)||key===`${chapterSlug(c.id)}/`);if(chapter)body=renderChapter(chapter,chapter.revision,undefined,true,pages);}
  if(!body)return new Response('Not found',{status:404,headers});
  return new Response(request.method==='HEAD'?null:body,{headers:{...headers,'Content-Type':'text/html; charset=utf-8','Cache-Control':'private, no-cache'}});
