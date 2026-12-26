@@ -99,7 +99,10 @@ residuals, the current `art/plans/d079.json` must also be readable and match
 the pinned SHA-256. An unreadable plan stops validation of an otherwise matching
 D079 residual. A checksum mismatch sends the selection through the normal checks.
 Matching exceptions carry a historical label with the decision id and disclosed
-flaw. Final art approval requires separate passing evidence. Run `npm test`,
+flaw. The owner's picture-board approval of 26 Dec 2026 (decision
+`owner-picture-board-approval-20261226`) selects 33 final pictures in D025, D027, D030, D032, D034 and
+D057 this way, each carrying its own latest recorded review outcome as the disclosed flaw; pictures whose
+exact bytes pass review need no entry. It is not art approval. Final art approval requires separate passing evidence. Run `npm test`,
 `npm run art:review:validate`, and (after building)
 `npm run art:review:validate -- --bundle` before publication.
 
@@ -680,7 +683,7 @@ The publication and approval rules above apply to this chapter.
 
 ## Dasakam 27
 
-D027 contains eleven caption-mapped landscape candidates in `art/batches/d027-comparison-v001.json`, linked to the eleven canonical stanzas and the selected lead reference for each. The eighteen supplied photos include alternates and text/UI extras, preserved in intake with their mapping and checksums; photo number is not stanza number. The comparison remains unapproved review material, and publication does not change the approval manifest. Upload only D027's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=27` before any serialized Worker deployment. With D027 added, the union holds 29 chapters, 300 stanza rows, 613 review media inputs and 306 selected generated images.
+D027 contains eleven caption-mapped landscape candidates in `art/batches/d027-comparison-v002.json`, linked to the eleven canonical stanzas and the selected lead reference for each. The eighteen supplied photos include alternates and text/UI extras, preserved in intake with their mapping and checksums; photo number is not stanza number. S001 v009, S005 v008, S007 v007 and S010 v012 are the owner's picture-board selections of 26 Dec 2026, labelled historical with their open review outcomes (`art/reviews/owner-picture-board-approval-20261226.md`). The comparison remains unapproved review material, and publication does not change the approval manifest. Upload only D027's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=27` before any serialized Worker deployment. With D027 added, the union holds 29 chapters, 300 stanza rows, 613 review media inputs and 306 selected generated images.
 
 ## Dasakam 29
 
@@ -701,9 +704,9 @@ images (69 historical, 176 individually inspected).
 
 ## Dasakam 30
 
-D030 contains ten checksum-pinned landscape candidates paired with their mapped reference photos in `art/batches/d030-comparison-v017.json`, which preserves every v013 image selection except S009. Photos 005 and 006 both map to stanza 5; photo 005 depicts the birth rather than stanza 5, photo 007 depicts Bali's later foot-washing welcome rather than stanza 6, and photo 009 depicts the later cosmic stride rather than stanza 8, so canonical Sanskrit controls each scene. Stanza 10 has no supplied photo, and photo 010 stays mapped to stanza 9. S010 was generated from canonical stanza 10 alone under the pinned plan, before caption #10 was located; caption #10, which follows #9 in the raw 010.jpg section, is shown as stanza 10 commentary only and is consistent with the image. S004 v010 retains one short infant neck strand; S006 v015 reduces Brahma's necklace to one fine strand beneath three plain matching crowns. S008 v007 corrects Shukra and the seated elders to sampled deep muted brown skin below R−B 100 while retaining two-armed blue Vamana, the sacrificial hall, horse and altar. S009 v014, a middle-ground revision of v010 under revised plan SHA-256 `a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041`, shows Bali pouring water downward from a vessel onto Vamana's foot and into the basin while his separate wet hand touches his crown, with no upward or airborne stream. S010 v008 shows Vamana's two visible arms and the water path to Bali and Shiva.
+D030 contains ten checksum-pinned landscape candidates paired with their mapped reference photos in `art/batches/d030-comparison-v018.json`, which preserves every v013 image selection except S009 and the S001, S003, S007, S008 and S010 pictures the owner approved on 26 Dec 2026 (`art/reviews/owner-picture-board-approval-20261226.md`). Photos 005 and 006 both map to stanza 5; photo 005 depicts the birth rather than stanza 5, photo 007 depicts Bali's later foot-washing welcome rather than stanza 6, and photo 009 depicts the later cosmic stride rather than stanza 8, so canonical Sanskrit controls each scene. Stanza 10 has no supplied photo, and photo 010 stays mapped to stanza 9. S010 was generated from canonical stanza 10 alone under the pinned plan, before caption #10 was located; caption #10, which follows #9 in the raw 010.jpg section, is shown as stanza 10 commentary only and is consistent with the image. S004 v010 retains one short infant neck strand; S006 v015 reduces Brahma's necklace to one fine strand beneath three plain matching crowns. The replaced S008 v007 corrected Shukra and the seated elders to sampled deep muted brown skin below R−B 100 while retaining two-armed blue Vamana, the sacrificial hall, horse and altar. S009 v014, a middle-ground revision of v010 under revised plan SHA-256 `a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041`, shows Bali pouring water downward from a vessel onto Vamana's foot and into the basin while his separate wet hand touches his crown, with no upward or airborne stream. The replaced S010 v008 showed Vamana's two visible arms and the water path to Bali and Shiva. Of the owner-approved pictures, S010 v009 has an exact-checksum pass; S001 v007, S007 v019 and S008 v009 are needs-human-review; S003 v017 has no checksum-bound record, and `art/reviews/d030-fix-review-v001.md` rejects its background composite for visible seams or fragments.
 
-Independent review k preserved nine passes and the S008 v006 needs-fix for orange skin, and independent review l passed the earlier v013 selections; those reports remain as history. A fresh exact-checksum review under the revised plan (`art/reviews/d030-independent-review-ma-v001.md`, `-mb-v001.md`, `-na-v001.md`) passed S001–S005 and S007–S010 and found S006 v015 needs-fix for its central crown inset and plaque. S009 v014 passed with disclosed Bali face R−B 101, arm R−B 100 and vessel-hand patch R−B 119. Per captain decision `d030-s006-leave-as-is-s009-priority` in `art/reviews/d030-captain-decisions.json`, S006 v015 stays selected under a one-image historical publication exception and is labelled historical, not inspected; whether Brahma should appear in S006 remains an open captain question. The S006 v017 and v019 regeneration attempts (batches v015 and v016) are paused, unselected history. No candidate is approved. Portraits are paused.
+These reviews cover the versions selected before 26 Dec 2026, of which S002 v003, S004 v010, S005 v019, S006 v015 and S009 v014 are still selected. Independent review k preserved nine passes and the S008 v006 needs-fix for orange skin, and independent review l passed the earlier v013 selections; those reports remain as history. A fresh exact-checksum review under the revised plan (`art/reviews/d030-independent-review-ma-v001.md`, `-mb-v001.md`, `-na-v001.md`) passed S001–S005 and S007–S010 and found S006 v015 needs-fix for its central crown inset and plaque. S009 v014 passed with disclosed Bali face R−B 101, arm R−B 100 and vessel-hand patch R−B 119. Per captain decision `d030-s006-leave-as-is-s009-priority` in `art/reviews/d030-captain-decisions.json`, S006 v015 stays selected under a one-image historical publication exception and is labelled historical, not inspected; whether Brahma should appear in S006 remains an open captain question. The S006 v017 and v019 regeneration attempts (batches v015 and v016) are paused, unselected history. No candidate is approved. Portraits are paused.
 
 Upload only D030 WebP review derivatives with `node review-site/scripts/upload.mjs --daskam=30` before any serialized Worker deployment.
 ## Dasakam 33
@@ -733,11 +736,14 @@ D034 contains ten landscape comparison rows mapped from the accepted readiness
 record to the stanza references and supplied captions. Canonical Sanskrit and
 IAST are source-mapped; no English translation was supplied. Exact selected
 versions and source checksums are pinned in
-`art/batches/d034-comparison-v001.json`. Candidates remain unapproved and
-portrait compositions are paused. All ten selected versions carry checksum-bound
-managed visual reviews; the S001, S003, S007, S009 and S010 replacements
+`art/batches/d034-comparison-v002.json`. Candidates remain unapproved and
+portrait compositions are paused. S001, S002, S004, S006, S008 and S010 carry
+passing checksum-bound managed visual reviews; the S001 and S010 replacements
 supersede earlier versions whose reviews found defects, which remain recorded as
-history. Upload only D034's WebP
+history. The owner's picture-board selections of 26 Dec 2026
+(`art/reviews/owner-picture-board-approval-20261226.md`) are labelled
+historical: S003 v005, S005 v002 and S007 v003 are needs-human-review, and S009
+v011 is needs-fix. Upload only D034's WebP
 derivatives with `node review-site/scripts/upload.mjs --daskam=34` before any
 serialized Worker deployment.
 
@@ -928,15 +934,22 @@ D032 contains ten native landscape candidates matched to the accepted stanza map
 and the numbered captions preserved in `intake/D032/photo-captions.txt`. Stanzas
 3 and 10 retain both mapped source photographs; photos 013–014 are preserved as
 documentary extras and are not attributed to a stanza. Selected versions are
-pinned in `art/batches/d032-comparison-v001.json` and `art/plans/d032.json`.
-Fresh producer full-frame and detail inspections of the selected versions are
+pinned in `art/batches/d032-comparison-v002.json` and `art/plans/d032.json`.
+S002 v001 and S003 v004 are unchanged; the other eight are the owner's
+picture-board selections of 26 Dec 2026
+(`art/reviews/owner-picture-board-approval-20261226.md`): S001 v007, S004
+v003, S005 v008, S006 v006, S007 v006, S008 v006, S009 v006 and S010 v015. None
+of those eight has a checksum-bound inspection record, so they are labelled
+historical. `art/reviews/nara-repair-b-interim-v001.md` records open hand faults
+in S008 v006 and S010 v015. The reviews below cover the versions selected before
+that approval. Producer full-frame and detail inspections are
 in `art/reviews/d032-s*-producer-review-v002.md` for S001 v005, S002 v001,
 S003 v004, S004 v002, S005 v004, S006 v004, S007 v004 and S008 v003, and in
 `art/reviews/d032-s009-landscape-v005-producer-review-v001.md` and
 `art/reviews/d032-s010-landscape-v009-producer-review-v001.md` for S009 v005
 and S010 v009. Independent exact-checksum reviews
-`art/reviews/d032-independent-review-f.md`, `-g.md` and `-h.md` pass all ten
-selections against the final plan and contracts; their non-failing observations
+`art/reviews/d032-independent-review-f.md`, `-g.md` and `-h.md` pass those ten
+earlier selections against the final plan and contracts; their non-failing observations
 (the disclosed S003 v004 gold floral patch, S009 v005 Matsya scale and gill band,
 S010 v009 ornament) are recorded in the batch review notice. D032 remains
 unapproved, portraits are paused, and sourced English translations are absent.
@@ -979,7 +992,7 @@ D056 contains ten native landscape comparison candidates in `art/batches/d056-co
 
 ## Dasakam 57
 
-D057 replaces its awaiting-painting card with eleven stanza-mapped landscape comparisons in `art/batches/d057-comparison-v005.json`; selected versions and exact hashes are pinned there, with attempt history in `art/batches/d057-candidate-versions-v005.json`. Fresh independent Review E passed all eleven selected exact checksums against the final frozen plan; the report and per-image records are `art/reviews/d057-independent-review-e-v001.md` and `art/reviews/visual-reviews.json`. Producer measurements and candidate histories remain versioned in `art/batches/` and `art/reviews/`. Photo #4 depicts tug-of-war while S004 uses paired carries within the same playful game episode; photo #6 is ambiguous about the back-carry and S006 follows the verse-led plan. The staged caption file is `intake/D057/photo-captions-2026-11-27.txt`; its #4 and #6 entries agree with the reference map. Photo/stanza mismatches for #2, #6, #7, #10 and #11 remain disclosed. S009’s fist contacts the crown/top of Pralamba’s head, while the Sanskrit-led plan leaves the impact location open; this non-gory choice is disclosed. Canonical Sanskrit and IAST remain separate from the verbatim numbered Facebook captions. Candidates remain unapproved and portraits are paused. Upload only D057 review derivatives after exact-byte release-bundle validation.
+D057 replaces its awaiting-painting card with eleven stanza-mapped landscape comparisons in `art/batches/d057-comparison-v006.json`; selected versions and exact hashes are pinned there. Attempt history up to the earlier v005 batch is in `art/batches/d057-candidate-versions-v005.json`. S001 v007, S002 v004, S004 v005, S007 v004, S009 v004 and S011 v007 are the owner's picture-board selections of 26 Dec 2026 (`art/reviews/owner-picture-board-approval-20261226.md`): S002, S004 and S009 have exact-checksum passes, while S001 (pass with a clearance blocker for a four-toed raised foot), S007 (needs-human-review) and S011 (no record committed) are labelled historical. Independent Review E passed the eleven exact checksums selected before that approval, of which S003, S005, S006, S008 and S010 are still selected, against the final frozen plan; the report and per-image records are `art/reviews/d057-independent-review-e-v001.md` and `art/reviews/visual-reviews.json`. Producer measurements and candidate histories remain versioned in `art/batches/` and `art/reviews/`. Photo #4 depicts tug-of-war while S004 uses paired carries within the same playful game episode; photo #6 is ambiguous about the back-carry and S006 follows the verse-led plan. The staged caption file is `intake/D057/photo-captions-2026-11-27.txt`; its #4 and #6 entries agree with the reference map. Photo/stanza mismatches for #2, #6, #7, #10 and #11 remain disclosed. S009’s fist contacts the crown/top of Pralamba’s head, while the Sanskrit-led plan leaves the impact location open; this non-gory choice is disclosed. Canonical Sanskrit and IAST remain separate from the verbatim numbered Facebook captions. Candidates remain unapproved and portraits are paused. Upload only D057 review derivatives after exact-byte release-bundle validation.
 
 ## Dasakam 50
 
