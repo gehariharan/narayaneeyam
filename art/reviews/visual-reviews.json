@@ -154846,6 +154846,338 @@
           "repair": "Use v015 as the candidate for this toenail retouch, pending the owner. Any later checker should look at these two spots first. The full visual rubric and the owner's approval are still needed before it is selected."
         }
       ]
+    },
+    {
+      "chapter": 32,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d032/s003/landscape/candidate-v011.png",
+      "version": "v011",
+      "sha256": "744d143b1619cf5b507ee7f75ba389998e04038aeba27f5e29f4c5f1caf159fc",
+      "reviewer": "Claude Code (Firstmate toenail retouch task; INTERIM, independent check of 26 December 2026 recorded)",
+      "inspected_at": "2026-12-26T07:46:40Z",
+      "method": "focused-target-crop-only",
+      "outcome": "uncertain",
+      "anatomy_basis": "D032 stanza plan and bound character contracts; only Satyavrata's rear foot toes were edited and checked.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d032.json",
+          "sha256": "6dea2b03d529fb84e5677b5c3ff753d0085eabb1a64d7cc3e288cd423bb7201b"
+        },
+        {
+          "path": "art/bible/characters/d032-scene-contracts.json",
+          "sha256": "bf457ddf32dfa55cb806b9a57f3a4497aec0a5de90ec8f5aa2706677c339c02a"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/hayagriva/character.json",
+          "sha256": "d1cbba2411fc526337381186fb194fa8a33c0adaea3896d47571535142fec0ec"
+        },
+        {
+          "path": "art/bible/characters/matsya/character.json",
+          "sha256": "a9a4c1bb33d50c6ad9f6f58c43e256647e6f4393193e99ae0d4919d485b58ff9"
+        },
+        {
+          "path": "art/bible/characters/saptarishis/character.json",
+          "sha256": "d546da0691ca3da5fe131d593cbc80e8c8c940f188ff2bbb15ae8926cf2be601"
+        },
+        {
+          "path": "art/bible/characters/satyavrata/character.json",
+          "sha256": "b9cbb4b1c11f957ebcd2e62dd0b134d5949773999316e9422cbc661361ef4a61"
+        },
+        {
+          "path": "art/bible/characters/vasuki/character.json",
+          "sha256": "0f35452ba9fd49fd0a0cce002f7830d3da3446a88e10e72d6c1ff04f83706228"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d032-s003-landscape-v011-review-v001.md",
+          "sha256": "6c33cd4819ea4b257f47108269dd4af338849dee15cfb3d62ad16fc2f2695778"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Independent check, 26 December 2026: PASS with minor notes; 5 toes, separations unchanged, hands byte-identical to v010. Producer: Toes only. Outer (first) small toe, about x 787-790, y 827-835: two dark dots, one above the other, gone. Each pixel was copied from the same toe's skin a few pixels up or to the side; the toe's left outline is unchanged. Second toe, about x 793-796, y 837-841: the dark dot and the faint mark above it gone, copied from the same toe a few pixels up. Third toe, about x 800-803, y 842-845: the dark red dot gone, copied from the same toe a few pixels up. Fourth toe, about x 806-810, y 845-848: the dark red dot gone, copied from the same toe a few pixels up and to the side. Big toe, about x 820-826, y 839-845: the nail ring and its light centre gone, copied from the same toe 4-6 px to the left. The toe is now one plain rounded toe. No toe was added or removed; outlines and separations are unchanged from v010."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Independent check, 26 December 2026: PASS with minor notes. Producer: Toe outlines and separations between toes keep their base pixels; only nail marks inside the toes changed (90 pixels, x 787-826, y 827-848). Other limbs were not reviewed."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Independent check, 26 December 2026: PASS with minor notes. Producer: No ghost nail, rim or duplicate toe seen at normal size or 6x. Everything outside the toe masks is byte-identical to v010."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Independent check: at 14x three very faint traces of the old marks: a pale smudge on the outer small toe at about (788,829), a faint \"c\"-shaped trace on the second toe at about (795,838), and a faint warm speck near the tips of the third and fourth toes at about (803-808,843-847); they do not read as nails at normal size or at 6x. It also noted the ankle crescent at about (822-836, 770-784), unchanged from v010 and not counted as a fault. Producer: faint olive specks may still show at 6x near the old dots on the first and second toes. Text and artifacts elsewhere were not checked."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The copied skin keeps the toe's own colour and grain; the owner's rule is that these feet point backwards and should show no nails. The full scene was not checked."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-NAILS-D032-S003-v011-INTERIM",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Independent check: PASS (26 December 2026) with minor notes: at 14x three very faint traces of the old marks: a pale smudge on the outer small toe at about (788,829), a faint \"c\"-shaped trace on the second toe at about (795,838), and a faint warm speck near the tips of the third and fourth toes at about (803-808,843-847); they do not read as nails at normal size or at 6x. The check covered the retouched toes and the hands, not faces, text or the wider scene, so the full rubric is not complete. INTERIM. Plain pixel retouch (no image model). Base: v010 (SHA-256 c51ac99fe435617cdf89a38180935f50b265a76ea5afa7592b5ac393898c9efc), whose rear foot is pixel-identical to v005, the version the owner saw. v010 was built on v007. v007 was a rejected file (54 stray changed pixels outside its hand crop), reused only as the pixel base for the hand redraw ordered by Firstmate's message 181; Firstmate accepted this lineage on 26 December 2026. Repair worker's measurement against v005, the version the owner saw: outside the hand box (x 1113-1254, y 435-581) and the toe box (x 787-826, y 827-848), v007, v010 and v011 each have 0 differing pixels. The 54 stray pixels therefore lie inside the hand box; none remain outside it. Try 1 of 2; the only saved candidate for this foot. All nail marks on Satyavrata's rear foot removed.",
+          "repair": "Use v011 as the final version for the 32-3 rear-foot toenail retouch. The full visual rubric and the owner's approval are still needed before it is selected."
+        }
+      ]
+    },
+    {
+      "chapter": 32,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d032/s003/landscape/candidate-v010.png",
+      "version": "v010",
+      "sha256": "c51ac99fe435617cdf89a38180935f50b265a76ea5afa7592b5ac393898c9efc",
+      "reviewer": "Claude Code (Firstmate toenail retouch task, recording the repair worker's file from its facts file; independent check of 26 December 2026 recorded)",
+      "inspected_at": "2026-12-26T07:51:12Z",
+      "method": "focused-target-crop-only",
+      "outcome": "uncertain",
+      "anatomy_basis": "Satyavrata is an ordinary two-armed man; each hand should show a thumb and four fingers. Only the hands were edited and checked.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d032.json",
+          "sha256": "6dea2b03d529fb84e5677b5c3ff753d0085eabb1a64d7cc3e288cd423bb7201b"
+        },
+        {
+          "path": "art/bible/characters/d032-scene-contracts.json",
+          "sha256": "bf457ddf32dfa55cb806b9a57f3a4497aec0a5de90ec8f5aa2706677c339c02a"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/hayagriva/character.json",
+          "sha256": "d1cbba2411fc526337381186fb194fa8a33c0adaea3896d47571535142fec0ec"
+        },
+        {
+          "path": "art/bible/characters/matsya/character.json",
+          "sha256": "a9a4c1bb33d50c6ad9f6f58c43e256647e6f4393193e99ae0d4919d485b58ff9"
+        },
+        {
+          "path": "art/bible/characters/saptarishis/character.json",
+          "sha256": "d546da0691ca3da5fe131d593cbc80e8c8c940f188ff2bbb15ae8926cf2be601"
+        },
+        {
+          "path": "art/bible/characters/satyavrata/character.json",
+          "sha256": "b9cbb4b1c11f957ebcd2e62dd0b134d5949773999316e9422cbc661361ef4a61"
+        },
+        {
+          "path": "art/bible/characters/vasuki/character.json",
+          "sha256": "0f35452ba9fd49fd0a0cce002f7830d3da3446a88e10e72d6c1ff04f83706228"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-e-tries-after-pr238-v001.md",
+          "sha256": "84c8e3739b58c6e50142b63afc3508d949c9545dae02f70340c3eb4d4d7336af"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Independent check, 26 December 2026: PASS. Both hands have a thumb and 4 separate fingers; the lower hand's missing little finger is fixed, in the same place and open gesture, with the bead bracelet unchanged. Minor note: the upper hand is slightly paler than v005 (unchanged since v007). The rear foot is pixel-identical to v005; its nails were not judged here (removed later in v011)."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Independent check: the change stays round the lower hand. Measured: 5714 changed pixels against v007, x 1130-1250, y 515-579; 4304 inside the requested box, 1410 just outside it at the wrist, above the hand and along the new little finger over the fish's tail fin. Everything outside x 1127-1254, y 512-583 is identical to v007."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Independent check: no leftover old finger outline, ghost or halo at normal size, 6x or 12x; the fish's tail fin under the new fingertip is intact."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Independent check: no seam or colour patch; the water behind the hand is continuous. Minor notes: the upper hand is slightly paler than v005 (unchanged since v007; G +8.5, B +16 in its mean skin colour), so the two hands differ a little in saturation, seen only side by side at 7x; and 1,410 of the 5,714 changed pixels sit just outside the requested box (x 1145-1235, y 520-570), in thin strips at the wrist and outline edge on the left (x 1127-1148, y 531-572, 333 px), above the hand where the old upper outline was (x 1174-1225, y 512-523, 183 px), and along the lower edge where the new little finger's outline sits over the fish's tail fin (x 1150-1254, y 528-583, 894 px). v007 was a rejected file (54 stray changed pixels outside its hand crop), reused only as the pixel base for the hand redraw ordered by Firstmate's message 181; Firstmate accepted this lineage on 26 December 2026. Repair worker's measurement against v005, the version the owner saw: outside the hand box (x 1113-1254, y 435-581) and the toe box (x 787-826, y 827-848), v007, v010 and v011 each have 0 differing pixels. The 54 stray pixels therefore lie inside the hand box; none remain outside it. Text was not checked."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The new outlines match the upper hand's line weight (independent check). Made with the image model (ImageGen output 2 of 2 used for this picture) through a lower-hand mask. The full scene was not checked."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-E-D032-S003-v010",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Independent check: PASS (26 December 2026) with minor notes: the upper hand is slightly paler than v005 (unchanged since v007; G +8.5, B +16 in its mean skin colour), so the two hands differ a little in saturation, seen only side by side at 7x; and 1,410 of the 5,714 changed pixels sit just outside the requested box (x 1145-1235, y 520-570), in thin strips at the wrist and outline edge on the left (x 1127-1148, y 531-572, 333 px), above the hand where the old upper outline was (x 1174-1225, y 512-523, 183 px), and along the lower edge where the new little finger's outline sits over the fish's tail fin (x 1150-1254, y 528-583, 894 px). The check covered both hands; faces, text and the wider scene were not part of it. Base v007; the owner saw v005. v007 was a rejected file (54 stray changed pixels outside its hand crop), reused only as the pixel base for the hand redraw ordered by Firstmate's message 181; Firstmate accepted this lineage on 26 December 2026. Repair worker's measurement against v005, the version the owner saw: outside the hand box (x 1113-1254, y 435-581) and the toe box (x 787-826, y 827-848), v007, v010 and v011 each have 0 differing pixels. The 54 stray pixels therefore lie inside the hand box; none remain outside it. Made by the repair worker under Firstmate message 181 (lower hand to four fingers and a thumb).",
+          "repair": "Use v010 as the hand repair for 32-3; v011 adds the rear-foot nail removal on top of it. The full visual rubric and the owner's approval are still needed before either is selected."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d034/s004/landscape/candidate-v011.png",
+      "version": "v011",
+      "sha256": "44273a8d84268c1b8cf392acb49ec5acd7af44f44c4b3a08ce60dffffd0f40c3",
+      "reviewer": "Claude Code (Firstmate toenail retouch task, recording the repair worker's file from its facts file; independent check of 26 December 2026 recorded)",
+      "inspected_at": "2026-12-26T07:51:12Z",
+      "method": "focused-target-crop-only",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Two adults: Kaikeyi seated on the floor at left, Daśaratha seated on a throne at right. Only Kaikeyi's visible toes were edited and checked.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/dasharatha/character.json",
+          "sha256": "bf6cef81086eb6a39f144e0b1b28ab9fec92c4d014407f9269e0ceee5f89b813"
+        },
+        {
+          "path": "art/bible/characters/kaikeyi/character.json",
+          "sha256": "97d3667a7156c2999b66ed3adfea17f29af550fc674c02d6c0eb9bf24d475313"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-e-tries-after-pr238-v001.md",
+          "sha256": "84c8e3739b58c6e50142b63afc3508d949c9545dae02f70340c3eb4d4d7336af"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "The independent check named this file only and did not judge it. Recorder: 5 toes; the nails are gone, but a soft mask fringe shows round the toe tips at 8x."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "Measured: 515 changed pixels against v002, x 41-84, y 892-919; other limbs were not reviewed."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "Not judged by the independent check."
+        },
+        "text_artifacts": {
+          "status": "needs-fix",
+          "observations": "Facts file: an intermediate that still has soft mask fringe beyond the unfeathered circles. Recorder: a yellow halo patch remains under the fourth toe at 8x. Text was not checked."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Image-model fallback (b) of Firstmate message 180, ImageGen try 1, composited through five soft circular masks (radius 4 px, feather 1 px). The full scene was not checked."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-E-D034-S004-v011",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "needs-fix",
+          "observed": "First composite of the image-model fallback for 34-4 (ImageGen try 1, base v002); the facts file says it still has soft mask fringe beyond the circles. It differs from v012 in 443 pixels. The independent check named it only.",
+          "repair": "Do not select v011. Superseded by v012, composited from the same image-model output with a tighter mask; it is not a separate image-model try."
+        }
+      ]
+    },
+    {
+      "chapter": 34,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d034/s004/landscape/candidate-v012.png",
+      "version": "v012",
+      "sha256": "47ae942b051ee210062aefb086d27787a3b4a0d7fde4afee7c09817cad8ca644",
+      "reviewer": "Claude Code (Firstmate toenail retouch task, recording the repair worker's file from its facts file; independent check of 26 December 2026 recorded)",
+      "inspected_at": "2026-12-26T07:51:12Z",
+      "method": "focused-target-crop-only",
+      "outcome": "uncertain",
+      "anatomy_basis": "Two adults: Kaikeyi seated on the floor at left, Daśaratha seated on a throne at right. Only Kaikeyi's visible toes were edited and checked.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d034.json",
+          "sha256": "9cc7089e6b48d6b5678acef8b6ac2c5c76079aed05c820962bec3e712ec3b4bb"
+        },
+        {
+          "path": "art/bible/characters/dasharatha/character.json",
+          "sha256": "bf6cef81086eb6a39f144e0b1b28ab9fec92c4d014407f9269e0ceee5f89b813"
+        },
+        {
+          "path": "art/bible/characters/kaikeyi/character.json",
+          "sha256": "97d3667a7156c2999b66ed3adfea17f29af550fc674c02d6c0eb9bf24d475313"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/nara-repair-e-tries-after-pr238-v001.md",
+          "sha256": "84c8e3739b58c6e50142b63afc3508d949c9545dae02f70340c3eb4d4d7336af"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Independent check, 26 December 2026: PASS. All five nails are gone; 5 toes, as in v002; the separations and toe-tip outlines are crisp and continuous (redrawn slightly more solid: dark pixels in the toe box 515 to 558), with no stair-stepping."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Measured: 494 changed pixels against v002, x 42-83, y 893-919; 0 outside the mask support; everything else is byte-identical to v002. Other limbs were not reviewed."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces were not reviewed in this focused crop."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "Independent check: no ring, dot or pale patch on any toe at normal size, 6x, 10x or in the contrast view; no seam, blur, smear or patch at the mask edge."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "Independent check: grain continues across the toes; the carpet round the foot is unchanged. Minor notes: two tiny halo remnants: a small yellow-green dab, about 6 x 4 px, at the bottom of the second toe's tip at about (54-59, 914-917), and a tiny yellow fleck, about 3 x 2 px, in the shadow under the third and fourth toes at about (70-74, 918-919); the first toe's outer edge at about (40-45, 900-906) keeps the soft brown shading it had in v002. Text was not checked."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "Image-model fallback (b) of Firstmate message 180: ImageGen try 1 on a 150 x 150 toe crop, pasted back through five circular masks (radius 5.5 px, feather 1 px, clipped). The owner's rule is that this foot shows no nails. The full scene was not checked."
+        }
+      },
+      "findings": [
+        {
+          "id": "NARA-REPAIR-E-D034-S004-v012",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Independent check: PASS (26 December 2026) with minor notes: two tiny halo remnants: a small yellow-green dab, about 6 x 4 px, at the bottom of the second toe's tip at about (54-59, 914-917), and a tiny yellow fleck, about 3 x 2 px, in the shadow under the third and fourth toes at about (70-74, 918-919); the first toe's outer edge at about (40-45, 900-906) keeps the soft brown shading it had in v002. Firstmate accepted v012 for showing to the owner on 26 December 2026. The check covered the toes; faces, text and the wider scene were not part of it. Base v002, the version the owner saw. Supersedes the rejected pixel tries v009 and v010 and the first composite v011.",
+          "repair": "Show v012 to the owner as the 34-4 toenail repair. The full visual rubric and the owner's approval are still needed before it is selected."
+        }
+      ]
     }
   ]
 }
