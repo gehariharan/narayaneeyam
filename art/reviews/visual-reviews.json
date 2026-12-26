@@ -154164,7 +154164,7 @@
       "evidence": [
         {
           "path": "art/reviews/d027-s008-landscape-v010-repair-interim-v001.md",
-          "sha256": "909440bedae1061bdc6fe363199a38c7b1ee20ddb00d602da67ad0d58d3ee3db"
+          "sha256": "e61bf40513f0d70f1ca9972db18fe6952bddfd02c20e68200eaa601ad6a2fde6"
         }
       ],
       "checks": {
@@ -154199,8 +154199,8 @@
           "severity": "medium",
           "confidence": "high",
           "status": "needs-fix",
-          "observed": "Full-scene repaint from approved D027 S010 v012 with v009 visual reference; ImageGen try 7 of 8, candidate, not selected. Independent check (2026-12-26): FAULT. Outcome needs-fix. By Firstmate's decision (message 182), v010 is the candidate shown to the owner beside v009. The snake and the turtle are accepted as they are (the turtle's far rear leg is hidden behind the body, as in the approved 27-7 and 27-10). The only open repair is the grey elder deva's hand recolour, which follows as a new version. The other seven tries are rejected and recorded in the repair report.",
-          "repair": "No further image tries; one plain-pixel hand recolour to follow. Then a short check of that hand. The owner compares v010 with v009 before anything is selected."
+          "observed": "Full-scene repaint from approved D027 S010 v012 with v009 visual reference; ImageGen try 7 of 8, candidate, not selected. Independent check (2026-12-26): FAULT. Outcome needs-fix. By Firstmate's decision (message 182), v010 is the candidate shown to the owner beside v009. The snake and the turtle are accepted as they are (the turtle's far rear leg is hidden behind the body, as in the approved 27-7 and 27-10). The one repair ordered, the grey elder deva's hand recolour, was made in v026 (D027-S008-v026-ELDER-HAND). The other seven tries are rejected and recorded in the repair report.",
+          "repair": "None open on v010: the hand recolour was made in v026 (D027-S008-v026-ELDER-HAND). Nothing is selected."
         },
         {
           "id": "D027-S008-v010-SNAKE-TRACE",
@@ -154241,6 +154241,655 @@
           "status": "needs-human-review",
           "observed": "Carried forward from D027-S008-v009-VISHNU-PRESENCE: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but scene contract 8 says no second Vishnu figure, the plan shows his presence only as radiance, and d027-vishnu lists four arms only for S2-S4 and S9.",
           "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d027/s008/landscape/candidate-v026.png",
+      "version": "v026",
+      "sha256": "2e60164504539b9f2e61b066f06fd109ade94025916154a0ca37009b2a114d6c",
+      "reviewer": "Claude (Firstmate plain-pixel repair task; producer candidate); independent check of 26 December 2026 recorded",
+      "inspected_at": "2026-12-26T07:40:00Z",
+      "method": "individual-native-resolution; plain-pixel repair candidate (version A)",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Contract basis: scene contract 8 allows no second Vishnu figure and the plan shows his presence only as radiance; Vasuki is one serpent; devas and asuras have ordinary anatomy. The candidate shows a four-armed Vishnu.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d027.json",
+          "sha256": "460a75c84f61d3c66a94ad9303ebe2c14787c508ff5702b49177061ba1711002"
+        },
+        {
+          "path": "art/bible/characters/d027/scene-contracts.json",
+          "sha256": "d2783b2dac71cd777a732cfca5d9ea1e1f06729b9468ee90345c0d98efc52fa4"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d027-vasuki/character.json",
+          "sha256": "e4bcf5e23519179a49675f225174c05a4bd46f855532b5d688708444fea1999c"
+        },
+        {
+          "path": "art/bible/characters/d027-devas/character.json",
+          "sha256": "a63dfeb65ac3d191de56a9cabf0c4c347ba3755195c13b243fdd1473b0e9dba9"
+        },
+        {
+          "path": "art/bible/characters/d027-asuras/character.json",
+          "sha256": "1ef89cb356260859fa31ec5b8ba58beae4f670a0ec50f47020df6b7f9d99135b"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d027-s008-landscape-v026-v027-pixel-repair-v001.md",
+          "sha256": "bbeeabe803284b5668b06171fb8fc53c1c584cd2a5be6ab4f2b4a8c59ef59118"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Version A: v010 with only the grey elder deva's orange hand recoloured to his own grey skin by plain pixels. 725 pixels changed, all inside the hand (x 1210–1244, y 563–595); every other pixel byte-identical to v010. Outline, finger lines, bangles and snake unchanged; producer sees no orange left and no grey on the snake. Independent check, 26 December 2026: the hand PASSES, with minor notes. Carried from v010: the turtle's far rear leg is hidden (accepted, message 182); Vishnu has four arms; v010 has four asura pullers and five deva pullers."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established. The asuras grip the head-side body and the devas the tail-side body."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces not reviewed individually."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No obvious duplicate Vishnu; one snake head and one tail are visible, but the trace between them is not established. Close crowd duplication/fusion check remains."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No lettering apparent in overview; detailed artifact check remains."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Byte-identical to v010 outside the hand, so v010's scene findings carry forward unchanged (snake accepted as it is in message 182). The recoloured hand takes its grey from his own right forearm and other hand, keeping each pixel's shading. Firstmate's orders: messages 182 and 184 of 26 Dec 2026, quoted in the report."
+        }
+      },
+      "findings": [
+        {
+          "id": "D027-S008-v026-ELDER-HAND",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "pass",
+          "observed": "Independent check, 26 December 2026: PASS, with minor notes: grey in its own shape, no orange fringe, no grey on the snake, no hard edge. Minor note: a fine crosshatch texture that the smooth arm does not have, seen at 6x and 8x, not at normal size. Producer: the grey elder deva's hand now has his own grey skin, shading and outline kept, no orange left at its left side, top or wrist, no grey on the snake, no hard edge.",
+          "repair": "None ordered."
+        },
+        {
+          "id": "D027-S008-v026-SNAKE-TRACE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-SNAKE-TRACE; this area is byte-identical to v010. Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established.",
+          "repair": "None: Firstmate accepted the snake as it is (message 182); do not redraw a crossing or touch the snake."
+        },
+        {
+          "id": "D027-S008-v026-TURTLE-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-TURTLE-LEG; this area is byte-identical to v010. The turtle has three visible legs; the far rear leg is missing, as in v009.",
+          "repair": "None: Firstmate accepted the turtle as it is (message 182); its far rear leg is hidden behind the body, as in the approved 27-7 and 27-10."
+        },
+        {
+          "id": "D027-S008-v026-ASURA-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-ASURA-COUNT; this area is byte-identical to v010. v009 has five asura pullers and five deva pullers; v010 has four and five, so one asura puller was lost in the repaint.",
+          "repair": "None ordered: message 182 does not name this count and orders only the hand recolour."
+        },
+        {
+          "id": "D027-S008-v026-VISHNU-PRESENCE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Carried forward from D027-S008-v010-VISHNU-PRESENCE; this area is byte-identical to v010. Carried forward from D027-S008-v009-VISHNU-PRESENCE: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but scene contract 8 says no second Vishnu figure, the plan shows his presence only as radiance, and d027-vishnu lists four arms only for S2-S4 and S9.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d027/s008/landscape/candidate-v027.png",
+      "version": "v027",
+      "sha256": "c9bb0d7644d4b50c017ac732733fc7ce98997dc44b8d021b0fcb9d701bc8b052",
+      "reviewer": "Claude (Firstmate plain-pixel repair task; rejected try); pipeline review and independent check of 26 December 2026 recorded",
+      "inspected_at": "2026-12-26T07:45:00Z",
+      "method": "individual-native-resolution; plain-pixel repair try (version B try 1, rejected)",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Contract basis: scene contract 8 allows no second Vishnu figure and the plan shows his presence only as radiance; Vasuki is one serpent; devas and asuras have ordinary anatomy. The candidate shows a four-armed Vishnu.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d027.json",
+          "sha256": "460a75c84f61d3c66a94ad9303ebe2c14787c508ff5702b49177061ba1711002"
+        },
+        {
+          "path": "art/bible/characters/d027/scene-contracts.json",
+          "sha256": "d2783b2dac71cd777a732cfca5d9ea1e1f06729b9468ee90345c0d98efc52fa4"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d027-vasuki/character.json",
+          "sha256": "e4bcf5e23519179a49675f225174c05a4bd46f855532b5d688708444fea1999c"
+        },
+        {
+          "path": "art/bible/characters/d027-devas/character.json",
+          "sha256": "a63dfeb65ac3d191de56a9cabf0c4c347ba3755195c13b243fdd1473b0e9dba9"
+        },
+        {
+          "path": "art/bible/characters/d027-asuras/character.json",
+          "sha256": "1ef89cb356260859fa31ec5b8ba58beae4f670a0ec50f47020df6b7f9d99135b"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d027-s008-landscape-v026-v027-pixel-repair-v001.md",
+          "sha256": "bbeeabe803284b5668b06171fb8fc53c1c584cd2a5be6ab4f2b4a8c59ef59118"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Version B, made from A (v026): the hand area (x 1195–1260, y 545–600) equals A exactly. A's neck, front leg, hind leg and tail, with their outlines, are unchanged (0 of 6,971 such pixels inside the band changed). The independent check of 26 December 2026 passed this hand in A. Carried from v010: the turtle's far rear leg is hidden (accepted, message 182); Vishnu has four arms; four asura and five deva pullers."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established. The asuras grip the head-side body and the devas the tail-side body."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces not reviewed individually."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No obvious duplicate Vishnu; one snake head and one tail are visible, but the trace between them is not established. Close crowd duplication/fusion check remains."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No lettering apparent in overview; detailed artifact check remains."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "REJECTED. Pipeline review: the left cloned patch (about x 521–550, y 768–787) cuts the scute's rings off along a jagged diagonal; at the right (about x 1160–1178, y 779–788) the rings stop at a horizontal cut, and the 14-pixel column repeat leaves steps at x 1154/1155 and 1168/1169. Independent check, 26 December 2026: FAULT. Left end: a pale stepped foam wedge with a staircase edge at about (518–548, 767–782), and the neck outline ends in a small wedge at (545–555, 790–800). Right end: a jagged stair-stepped edge with foam bits at about (1165–1210, 777–805), a ragged step at (1085–1125, 795–797) where the new rim meets the leg outline, and rim scutes that end against the legs with a hard cut and no outline. Colour: the new scute band (x 560–1150, y 765–812) has mean RGB (206.0, 102.4, 3.7) against the upper plates' (181.9, 109.0, 14.0), so it is redder and more saturated. The water band itself is gone and the shell reads as one shape. 41,274 pixels changed against A, all in x 521–1214, y 756–828; everything outside that box is pixel for pixel as in A. Firstmate's orders: messages 182 and 184 of 26 Dec 2026, quoted in the report."
+        }
+      },
+      "findings": [
+        {
+          "id": "D027-S008-v027-DRY-SHELL",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "REJECTED. Pipeline review: the left cloned patch (about x 521–550, y 768–787) cuts the scute's rings off along a jagged diagonal; at the right (about x 1160–1178, y 779–788) the rings stop at a horizontal cut, and the 14-pixel column repeat leaves steps at x 1154/1155 and 1168/1169. Independent check, 26 December 2026: FAULT. Left end: a pale stepped foam wedge with a staircase edge at about (518–548, 767–782), and the neck outline ends in a small wedge at (545–555, 790–800). Right end: a jagged stair-stepped edge with foam bits at about (1165–1210, 777–805), a ragged step at (1085–1125, 795–797) where the new rim meets the leg outline, and rim scutes that end against the legs with a hard cut and no outline. Colour: the new scute band (x 560–1150, y 765–812) has mean RGB (206.0, 102.4, 3.7) against the upper plates' (181.9, 109.0, 14.0), so it is redder and more saturated.",
+          "repair": "Do not use v027. Superseded by v030 (B try 4)."
+        },
+        {
+          "id": "D027-S008-v027-HAND",
+          "severity": "low",
+          "confidence": "high",
+          "status": "pass",
+          "observed": "B's hand area equals A exactly, so B carries A's hand result (D027-S008-v026-ELDER-HAND).",
+          "repair": "None: A's hand passed the independent check of 26 December 2026."
+        },
+        {
+          "id": "D027-S008-v027-SNAKE-TRACE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-SNAKE-TRACE; this area is byte-identical to v010. Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established.",
+          "repair": "None: Firstmate accepted the snake as it is (message 182); do not redraw a crossing or touch the snake."
+        },
+        {
+          "id": "D027-S008-v027-TURTLE-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-TURTLE-LEG; this area is byte-identical to v010. The turtle has three visible legs; the far rear leg is missing, as in v009.",
+          "repair": "None: Firstmate accepted the turtle as it is (message 182); its far rear leg is hidden behind the body, as in the approved 27-7 and 27-10."
+        },
+        {
+          "id": "D027-S008-v027-ASURA-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-ASURA-COUNT; this area is byte-identical to v010. v009 has five asura pullers and five deva pullers; v010 has four and five, so one asura puller was lost in the repaint.",
+          "repair": "None ordered: message 182 does not name this count and orders only the hand recolour."
+        },
+        {
+          "id": "D027-S008-v027-VISHNU-PRESENCE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Carried forward from D027-S008-v010-VISHNU-PRESENCE; this area is byte-identical to v010. Carried forward from D027-S008-v009-VISHNU-PRESENCE: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but scene contract 8 says no second Vishnu figure, the plan shows his presence only as radiance, and d027-vishnu lists four arms only for S2-S4 and S9.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d027/s008/landscape/candidate-v028.png",
+      "version": "v028",
+      "sha256": "0fba074643b4142df4605864d4948429d2abfb7adfd5f7ce4687565ccdb73d8d",
+      "reviewer": "Claude (Firstmate plain-pixel repair task; rejected try); pipeline review of 26 December 2026 recorded",
+      "inspected_at": "2026-12-26T07:59:27Z",
+      "method": "individual-native-resolution; plain-pixel repair try (version B try 2, rejected)",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Contract basis: scene contract 8 allows no second Vishnu figure and the plan shows his presence only as radiance; Vasuki is one serpent; devas and asuras have ordinary anatomy. The candidate shows a four-armed Vishnu.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d027.json",
+          "sha256": "460a75c84f61d3c66a94ad9303ebe2c14787c508ff5702b49177061ba1711002"
+        },
+        {
+          "path": "art/bible/characters/d027/scene-contracts.json",
+          "sha256": "d2783b2dac71cd777a732cfca5d9ea1e1f06729b9468ee90345c0d98efc52fa4"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d027-vasuki/character.json",
+          "sha256": "e4bcf5e23519179a49675f225174c05a4bd46f855532b5d688708444fea1999c"
+        },
+        {
+          "path": "art/bible/characters/d027-devas/character.json",
+          "sha256": "a63dfeb65ac3d191de56a9cabf0c4c347ba3755195c13b243fdd1473b0e9dba9"
+        },
+        {
+          "path": "art/bible/characters/d027-asuras/character.json",
+          "sha256": "1ef89cb356260859fa31ec5b8ba58beae4f670a0ec50f47020df6b7f9d99135b"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d027-s008-landscape-v026-v027-pixel-repair-v001.md",
+          "sha256": "bbeeabe803284b5668b06171fb8fc53c1c584cd2a5be6ab4f2b4a8c59ef59118"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Version B try 2, made from A (v026): the hand area (x 1195–1260, y 545–600) equals A exactly, and A's hand passed the independent check of 26 December 2026. Inside the outlines of the front leg, hind leg and tail 0 pixels changed; on the neck only pixels of its dark outline changed. Recorded deviation from 'pixel for pixel as in A', accepted by Firstmate on 26 December 2026: 328 dark outline-fringe pixels changed. Carried from v010: the turtle's far rear leg is hidden (accepted, message 182); Vishnu has four arms; four asura and five deva pullers."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established. The asuras grip the head-side body and the devas the tail-side body."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces not reviewed individually."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No obvious duplicate Vishnu; one snake head and one tail are visible, but the trace between them is not established. Close crowd duplication/fusion check remains."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No lettering apparent in overview; detailed artifact check remains."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "REJECTED for a two-tone in the lower scutes. Pipeline review, 26 December 2026: each lower scute turns from A's orange to olive-gold across y 757–773, visible at 2x across the whole row. Lit pixels of the central scute (x 790–880): at y 770, A (239, 137, 10) and v028 (212, 141, 18); at y 760, A (217, 112, 5) and v028 (216, 112, 3). The colour target, the upper plates' mean, wrongly included their olive frames and black outlines. The water band is gone and both redrawn ends are clean: no cut, repeat or foam fleck seen at 2x, 6x and 15x. 40,815 pixels changed against A, all in x 501–1190, y 756–828. Firstmate's orders: messages 182 and 184 of 26 Dec 2026, quoted in the report."
+        }
+      },
+      "findings": [
+        {
+          "id": "D027-S008-v028-DRY-SHELL",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "REJECTED. Pipeline review, 26 December 2026: each lower scute turns from A's orange to olive-gold across y 757–773, visible at 2x across the whole row. Lit pixels of the central scute (x 790–880): at y 770, A (239, 137, 10) and v028 (212, 141, 18); at y 760, A (217, 112, 5) and v028 (216, 112, 3). The colour target, the upper plates' mean, wrongly included their olive frames and black outlines. The redrawn ends are clean and are kept in v029.",
+          "repair": "Do not use v028. Superseded by v030 (B try 4); v029, which recoloured only the lower scutes, was also rejected."
+        },
+        {
+          "id": "D027-S008-v028-OUTLINE-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "328 dark outline pixels of the turtle differ from A, against 'pixel for pixel as in A' (message 184): neck 48 (x 506–536, y 762–785), front leg 142 (main cluster x 560–653, y 797–819), hind leg 129 (main cluster x 1066–1110, y 795–801) and tail 9 (x 1169–1190, y 804–807). 81 change by more than 40 levels, up to 179. They were mixed with the foam and shadow of the removed water band and had to be redrawn for the shell to meet the outlines cleanly. The interiors are unchanged.",
+          "repair": "None: Firstmate accepted this deviation in the decision on review round 2, 26 December 2026."
+        },
+        {
+          "id": "D027-S008-v028-HAND",
+          "severity": "low",
+          "confidence": "high",
+          "status": "pass",
+          "observed": "B's hand area equals A exactly, so B carries A's hand result (D027-S008-v026-ELDER-HAND).",
+          "repair": "None: A's hand passed the independent check of 26 December 2026."
+        },
+        {
+          "id": "D027-S008-v028-SNAKE-TRACE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-SNAKE-TRACE; this area is byte-identical to v010. Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established.",
+          "repair": "None: Firstmate accepted the snake as it is (message 182); do not redraw a crossing or touch the snake."
+        },
+        {
+          "id": "D027-S008-v028-TURTLE-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-TURTLE-LEG. The leg interiors are unchanged from v010, only outline-fringe pixels changed, and the visible leg count is the same: the turtle has three visible legs; the far rear leg is missing, as in v009.",
+          "repair": "None: Firstmate accepted the turtle as it is (message 182); its far rear leg is hidden behind the body, as in the approved 27-7 and 27-10."
+        },
+        {
+          "id": "D027-S008-v028-ASURA-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-ASURA-COUNT; this area is byte-identical to v010. v009 has five asura pullers and five deva pullers; v010 has four and five, so one asura puller was lost in the repaint.",
+          "repair": "None ordered: message 182 does not name this count and orders only the hand recolour."
+        },
+        {
+          "id": "D027-S008-v028-VISHNU-PRESENCE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Carried forward from D027-S008-v010-VISHNU-PRESENCE; this area is byte-identical to v010. Carried forward from D027-S008-v009-VISHNU-PRESENCE: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but scene contract 8 says no second Vishnu figure, the plan shows his presence only as radiance, and d027-vishnu lists four arms only for S2-S4 and S9.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d027/s008/landscape/candidate-v029.png",
+      "version": "v029",
+      "sha256": "2ea89c83c831edc7be4ecb49cfd4f3cee315cc5dc365fd1d87926b57a384ee24",
+      "reviewer": "Claude (Firstmate plain-pixel repair task; rejected try); pipeline review of 26 December 2026 recorded",
+      "inspected_at": "2026-12-26T08:05:46Z",
+      "method": "individual-native-resolution; plain-pixel repair try (version B try 3, rejected)",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Contract basis: scene contract 8 allows no second Vishnu figure and the plan shows his presence only as radiance; Vasuki is one serpent; devas and asuras have ordinary anatomy. The candidate shows a four-armed Vishnu.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d027.json",
+          "sha256": "460a75c84f61d3c66a94ad9303ebe2c14787c508ff5702b49177061ba1711002"
+        },
+        {
+          "path": "art/bible/characters/d027/scene-contracts.json",
+          "sha256": "d2783b2dac71cd777a732cfca5d9ea1e1f06729b9468ee90345c0d98efc52fa4"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d027-vasuki/character.json",
+          "sha256": "e4bcf5e23519179a49675f225174c05a4bd46f855532b5d688708444fea1999c"
+        },
+        {
+          "path": "art/bible/characters/d027-devas/character.json",
+          "sha256": "a63dfeb65ac3d191de56a9cabf0c4c347ba3755195c13b243fdd1473b0e9dba9"
+        },
+        {
+          "path": "art/bible/characters/d027-asuras/character.json",
+          "sha256": "1ef89cb356260859fa31ec5b8ba58beae4f670a0ec50f47020df6b7f9d99135b"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d027-s008-landscape-v026-v027-pixel-repair-v001.md",
+          "sha256": "bbeeabe803284b5668b06171fb8fc53c1c584cd2a5be6ab4f2b4a8c59ef59118"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Version B try 3, made from v028, which was made from A (v026): the hand area (x 1195–1260, y 545–600) equals A exactly, and A's hand passed the independent check of 26 December 2026. Inside the outlines of the front leg, hind leg and tail 0 pixels changed; on the neck only pixels of its dark outline changed. Recorded deviation from 'pixel for pixel as in A', accepted by Firstmate on 26 December 2026: 328 dark outline-fringe pixels changed, the same pixels and values as in v028. Carried from v010: the turtle's far rear leg is hidden (accepted, message 182); Vishnu has four arms; four asura and five deva pullers."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established. The asuras grip the head-side body and the devas the tail-side body."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces not reviewed individually."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No obvious duplicate Vishnu; one snake head and one tail are visible, but the trace between them is not established. Close crowd duplication/fusion check remains."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No lettering apparent in overview; detailed artifact check remains."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "REJECTED for v028's olive-gold left on the rim and belly. Pipeline review, 26 December 2026, at 2x and 6x: the rim over both legs and at the tail corner (about x 555–660 and x 1060–1188, y 785–806) is golden-olive against orange scutes; lit rim pixels at x 1160 are about (182, 106, 12), against (204, 94, 1) in v027. The belly stripes between the neck and the front leg (x 535–565, y 810–825) were A's own dry pixels, and at y 813 their mean went from (168, 92, 16) in A to (117, 69, 13), visibly olive and darker. The seven lower scutes match A's own orange, and the ends are clean as in v028. 31,245 pixels changed against v028, all in x 503–1174, y 758–824; 40,805 against A, all in x 501–1190, y 756–828. Firstmate's orders: messages 182 and 184 of 26 Dec 2026, quoted in the report."
+        }
+      },
+      "findings": [
+        {
+          "id": "D027-S008-v029-DRY-SHELL",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "REJECTED. Pipeline review, 26 December 2026, at 2x and 6x: the rim over both legs and at the tail corner (about x 555–660 and x 1060–1188, y 785–806) is golden-olive against orange scutes; lit rim pixels at x 1160 are about (182, 106, 12), against (204, 94, 1) in v027. The belly stripes between the neck and the front leg (x 535–565, y 810–825) were A's own dry pixels, and at y 813 their mean went from (168, 92, 16) in A to (117, 69, 13), visibly olive and darker. The scutes and ends are right and are kept in v030.",
+          "repair": "Do not use v029. Superseded by v030 (B try 4), which undoes v028's colour step outside the scutes."
+        },
+        {
+          "id": "D027-S008-v029-OUTLINE-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Inherited from v028, same pixels and values. 328 dark outline pixels of the turtle differ from A, against 'pixel for pixel as in A' (message 184): neck 48 (x 506–536, y 762–785), front leg 142 (main cluster x 560–653, y 797–819), hind leg 129 (main cluster x 1066–1110, y 795–801) and tail 9 (x 1169–1190, y 804–807). 81 change by more than 40 levels, up to 179. They were mixed with the foam and shadow of the removed water band and had to be redrawn for the shell to meet the outlines cleanly. The interiors are unchanged.",
+          "repair": "None: Firstmate accepted this deviation in the decision on review round 2, 26 December 2026."
+        },
+        {
+          "id": "D027-S008-v029-HAND",
+          "severity": "low",
+          "confidence": "high",
+          "status": "pass",
+          "observed": "B's hand area equals A exactly, so B carries A's hand result (D027-S008-v026-ELDER-HAND).",
+          "repair": "None: A's hand passed the independent check of 26 December 2026."
+        },
+        {
+          "id": "D027-S008-v029-SNAKE-TRACE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-SNAKE-TRACE; this area is byte-identical to v010. Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established.",
+          "repair": "None: Firstmate accepted the snake as it is (message 182); do not redraw a crossing or touch the snake."
+        },
+        {
+          "id": "D027-S008-v029-TURTLE-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-TURTLE-LEG. The leg interiors are unchanged from v010, only outline-fringe pixels changed, and the visible leg count is the same: the turtle has three visible legs; the far rear leg is missing, as in v009.",
+          "repair": "None: Firstmate accepted the turtle as it is (message 182); its far rear leg is hidden behind the body, as in the approved 27-7 and 27-10."
+        },
+        {
+          "id": "D027-S008-v029-ASURA-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-ASURA-COUNT; this area is byte-identical to v010. v009 has five asura pullers and five deva pullers; v010 has four and five, so one asura puller was lost in the repaint.",
+          "repair": "None ordered: message 182 does not name this count and orders only the hand recolour."
+        },
+        {
+          "id": "D027-S008-v029-VISHNU-PRESENCE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Carried forward from D027-S008-v010-VISHNU-PRESENCE; this area is byte-identical to v010. Carried forward from D027-S008-v009-VISHNU-PRESENCE: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but scene contract 8 says no second Vishnu figure, the plan shows his presence only as radiance, and d027-vishnu lists four arms only for S2-S4 and S9.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d027/s008/landscape/candidate-v030.png",
+      "version": "v030",
+      "sha256": "98b0be285accba65a4933a4b7bc82372ba77c2d876af86a48b21f853bca52dcd",
+      "reviewer": "Claude (Firstmate plain-pixel repair task; producer candidate); independent check pending",
+      "inspected_at": "2026-12-26T08:10:58Z",
+      "method": "individual-native-resolution; plain-pixel repair candidate (version B try 4)",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Contract basis: scene contract 8 allows no second Vishnu figure and the plan shows his presence only as radiance; Vasuki is one serpent; devas and asuras have ordinary anatomy. The candidate shows a four-armed Vishnu.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d027.json",
+          "sha256": "460a75c84f61d3c66a94ad9303ebe2c14787c508ff5702b49177061ba1711002"
+        },
+        {
+          "path": "art/bible/characters/d027/scene-contracts.json",
+          "sha256": "d2783b2dac71cd777a732cfca5d9ea1e1f06729b9468ee90345c0d98efc52fa4"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d027-vasuki/character.json",
+          "sha256": "e4bcf5e23519179a49675f225174c05a4bd46f855532b5d688708444fea1999c"
+        },
+        {
+          "path": "art/bible/characters/d027-devas/character.json",
+          "sha256": "a63dfeb65ac3d191de56a9cabf0c4c347ba3755195c13b243fdd1473b0e9dba9"
+        },
+        {
+          "path": "art/bible/characters/d027-asuras/character.json",
+          "sha256": "1ef89cb356260859fa31ec5b8ba58beae4f670a0ec50f47020df6b7f9d99135b"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d027-s008-landscape-v026-v027-pixel-repair-v001.md",
+          "sha256": "bbeeabe803284b5668b06171fb8fc53c1c584cd2a5be6ab4f2b4a8c59ef59118"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Version B try 4, made from v029, which goes back through v028 to A (v026): the hand area (x 1195–1260, y 545–600) equals A exactly, and A's hand passed the independent check of 26 December 2026. Inside the outlines of the front leg, hind leg and tail 0 pixels changed; on the neck only pixels of its dark outline changed. Recorded deviation from 'pixel for pixel as in A', accepted by Firstmate on 26 December 2026: 328 dark outline-fringe pixels changed, the same pixels as in v028 and v029; 77 of them take the rim's restored orange. Independent check of v030 pending. Carried from v010: the turtle's far rear leg is hidden (accepted, message 182); Vishnu has four arms; four asura and five deva pullers."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established. The asuras grip the head-side body and the devas the tail-side body."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces not reviewed individually."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No obvious duplicate Vishnu; one snake head and one tail are visible, but the trace between them is not established. Close crowd duplication/fusion check remains."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No lettering apparent in overview; detailed artifact check remains."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "v029 with v028's colour step undone everywhere outside the seven scutes, and A's own belly stripes back between the neck and the front leg. The scutes, ends and outlines are exactly v029's. 4,218 pixels changed against v029, all in x 531–1190, y 780–828; 40,291 against A, all in x 501–1190, y 756–828. Belly stripes at y 813, x 535–565: mean (167.4, 91.3, 16.7), equal to A. Rim at x 1160, y 798–803: mean (204.0, 96.5, 0.8), against (201.3, 93.5, 1.3) in v027 and (179.5, 106.3, 12.7) in v029. Seen at 2x and 6x: the rim and scutes read as one orange shell, no olive-gold left on the rim or between the neck and the front leg, no step, cut or foam fleck. In the changed shell area 0 foam-like pixels and 1 bluish pixel (in A's dark neck outline) remain. Residuals: the rim is a slightly deeper orange than the scutes; the neck tip looks blunt; a faint navy tint remains inside A's neck outline at about (540–550, 787–790). Independent check pending. Firstmate's orders: messages 182 and 184 of 26 Dec 2026, quoted in the report."
+        }
+      },
+      "findings": [
+        {
+          "id": "D027-S008-v030-DRY-SHELL",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Producer: one dry shell across the turtle, no foam-like pixel left on it, both ends as redrawn in v028, and the scutes, rim and belly in the turtle's own colours. Residuals as listed under scene_style_continuity.",
+          "repair": "Independent check: no leftover foam, no seam, shell reads as one, colours as in A (message 184)."
+        },
+        {
+          "id": "D027-S008-v030-OUTLINE-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Inherited from v028: the count is unchanged and the pixels are the same, but 77 on the rim side of the outlines take the rim's restored orange. 328 dark outline pixels of the turtle differ from A, against 'pixel for pixel as in A' (message 184): neck 48 (x 506–536, y 762–785), front leg 142 (main cluster x 560–653, y 797–819), hind leg 129 (main cluster x 1066–1110, y 795–801) and tail 9 (x 1169–1190, y 804–807). 82 change by more than 40 levels, up to 205. They were mixed with the foam and shadow of the removed water band and had to be redrawn for the shell to meet the outlines cleanly. The interiors are unchanged.",
+          "repair": "None: Firstmate accepted this deviation in the decision on review round 2, 26 December 2026."
+        },
+        {
+          "id": "D027-S008-v030-HAND",
+          "severity": "low",
+          "confidence": "high",
+          "status": "pass",
+          "observed": "B's hand area equals A exactly, so B carries A's hand result (D027-S008-v026-ELDER-HAND).",
+          "repair": "None: A's hand passed the independent check of 26 December 2026."
+        },
+        {
+          "id": "D027-S008-v030-SNAKE-TRACE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-SNAKE-TRACE; this area is byte-identical to v010. Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established.",
+          "repair": "None: Firstmate accepted the snake as it is (message 182); do not redraw a crossing or touch the snake."
+        },
+        {
+          "id": "D027-S008-v030-TURTLE-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-TURTLE-LEG. The leg interiors are unchanged from v010, only outline-fringe pixels changed, and the visible leg count is the same: the turtle has three visible legs; the far rear leg is missing, as in v009.",
+          "repair": "None: Firstmate accepted the turtle as it is (message 182); its far rear leg is hidden behind the body, as in the approved 27-7 and 27-10."
+        },
+        {
+          "id": "D027-S008-v030-ASURA-COUNT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-fix",
+          "observed": "Carried forward from D027-S008-v010-ASURA-COUNT; this area is byte-identical to v010. v009 has five asura pullers and five deva pullers; v010 has four and five, so one asura puller was lost in the repaint.",
+          "repair": "None ordered: message 182 does not name this count and orders only the hand recolour."
+        },
+        {
+          "id": "D027-S008-v030-VISHNU-PRESENCE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Carried forward from D027-S008-v010-VISHNU-PRESENCE; this area is byte-identical to v010. Carried forward from D027-S008-v009-VISHNU-PRESENCE: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but scene contract 8 says no second Vishnu figure, the plan shows his presence only as radiance, and d027-vishnu lists four arms only for S2-S4 and S9.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D027-S008-v030-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Producer candidate; the producer does not check its own work as final.",
+          "repair": "Independent check of the turtle ends, foam, seams and colour, then the owner compares A and v030."
         }
       ]
     },

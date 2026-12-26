@@ -1,6 +1,6 @@
 # D027 S008 v009 snake repair attempts
 
-- Status: 8 ImageGen outputs in total; 7 rejected (tries 1–6 and 8); try 7 is v010, candidate, not selected. Independent check (2026-12-26): FAULT. Outcome needs-fix. By Firstmate's decision (message 182), v010 is the candidate shown to the owner beside v009. The snake and the turtle are accepted as they are (the turtle's far rear leg is hidden behind the body, as in the approved 27-7 and 27-10). The only open repair is the grey elder deva's hand recolour, which follows as a new version.
+- Status: 8 ImageGen outputs in total; 7 rejected (tries 1–6 and 8); try 7 is v010, candidate, not selected. Independent check (2026-12-26): FAULT. Outcome needs-fix. By Firstmate's decision (message 182), v010 is the candidate shown to the owner beside v009. The snake and the turtle are accepted as they are (the turtle's far rear leg is hidden behind the body, as in the approved 27-7 and 27-10). The one repair ordered, the grey elder deva's hand recolour, was made in v026; see `d027-s008-landscape-v026-v027-pixel-repair-v001.md`.
 - Base: external `candidate-v009.png`, SHA-256 `0f89280d672392a8e1cb08b1f10e645e79f25793ececc554a593ca9488bee18c`.
 - Tool: Codex native ImageGen, eight calls total. Tries 1–4 each used a crop of v009 plus an approved D027 S010 v012 wrapping reference. No paid key or image API.
 - Goal in tries 1–4: replace only the loose S with close, level, stacked Vasuki coils that pass behind the mountain edges, retaining v009’s cream/ochre snake colors.
@@ -27,7 +27,7 @@ Firstmate's decision after the independent check, 26 Dec 2026, message 182:
 
 > 27-8: I looked at v010 myself. The wrapping reads the same as the approved 27-10, and it answers the owner's note, so do not redraw a crossing or touch the snake: hand-drawn joins there would do more harm. The turtle also stays; its far rear leg is hidden behind the body, the same as in the approved 27-7 and 27-10. Only one fix: recolour the grey elder deva's orange hand to his own grey skin by plain pixels, outline kept, everything else byte-identical. Then a short check of that hand. New version number. I am showing v010 to the owner now beside v009; the hand fix follows in the version that is selected.
 
-This decision accepts the snake and the turtle as they are and orders one repair, the hand recolour. It does not name the asura puller count and orders no repair for it. v010 remains a candidate, not selected or approved, and the observed faults stay on record. The owner's answer is not recorded here.
+This decision accepts the snake and the turtle as they are and orders one repair, the hand recolour. It does not name the asura puller count and orders no repair for it. v010 remains a candidate, not selected or approved, and the observed faults stay on record. The owner's later note on v010 is in `d027-s008-landscape-v026-v027-pixel-repair-v001.md` (message 184).
 
 ## Tries 5–8
 
@@ -36,4 +36,4 @@ This decision accepts the snake and the turtle as they are and orders one repair
 7. `/home/gehariharan/.codex/generated_images/01a2b0ee-5d51-7d33-a0f3-5bdf32351b5c/exec-01ee5be8-a571-4944-a5fd-19c0f3f2e603.png` — (c), full-scene repaint from approved D027 S010 v012 with v009 as reference; energy rays, no rain, dark cloud or poison smoke. Two separate stacked level rings lie on the mountain, with no crossover between them. The head-side body (about x 670, y 580) and the tail-side body (about x 940, y 580) both tuck under the lower ring on the front face of the mountain; neither passes around an edge. A head-to-tail trace is not established. v010 (SHA-256 `ddb00b74bfdbc8a4c9e2cf83bce7afdb895b9127b7085f6867b6da146f7f954d`): candidate, not selected; needs-fix after the independent check.
 8. `/home/gehariharan/.codex/generated_images/01a2b0ee-5d51-7d33-a0f3-5bdf32351b5c/exec-dc48832d-2d0a-42d5-a0dd-0dc55f796afa.png` — (c), full-scene repaint; the serpent returned to a loose S. Rejected.
 
-No further image tries; one plain-pixel hand recolour to follow. No selection, approval or publication was made.
+The hand recolour was made in v026; see `d027-s008-landscape-v026-v027-pixel-repair-v001.md`. No selection, approval or publication was made.
