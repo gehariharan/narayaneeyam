@@ -1,17 +1,19 @@
-# D027 S008 v026 (A), v027 (B try 1, REJECTED) and v028 (B try 2) plain-pixel repairs
+# D027 S008 v026 (A), v027 (B try 1, REJECTED), v028 (B try 2, REJECTED) and v029 (B try 3) plain-pixel repairs
 
 - Status: nothing here is selected or approved.
   - A = v026: the independent check of the hand passed (26 Dec 2026), with minor notes.
   - B try 1 = v027: REJECTED. The independent check and the pipeline review both failed its two shell ends.
-  - B try 2 = v028: producer candidate that replaces v027. Independent check: pending. The producer does not check its own work as final.
-- Method: plain pixel work only, with no image model. Python with PIL and numpy; no blur. v026 and v027 use no resampling; v028 resamples part of the band to fit the rim to A's legs, as described below.
-- Candidates (1672×941 RGB; v026 and v027 are external files in `data/nara-fixes/out/d027/s008/`):
+  - B try 2 = v028: REJECTED. Its two ends are clean, but its lower scutes turn from A's orange to olive-gold (two-tone).
+  - B try 3, the last = v029: producer candidate, v028 with only its lower scutes recoloured. Independent check: pending. The producer does not check its own work as final.
+- Method: plain pixel work only, with no image model. Python with PIL and numpy; no blur. v026 and v027 use no resampling; v028 resamples part of the band to fit the rim to A's legs, as described below, and v029 keeps that geometry.
+- Candidates (1672×941 RGB, external files in `data/nara-fixes/out/d027/s008/`):
   - A = `candidate-v026.png`, SHA-256 `2e60164504539b9f2e61b066f06fd109ade94025916154a0ca37009b2a114d6c`, made from v010.
   - B try 1 (rejected) = `candidate-v027.png`, SHA-256 `c9bb0d7644d4b50c017ac732733fc7ce98997dc44b8d021b0fcb9d701bc8b052`, made from A (v026) and v016.
-  - B try 2 = `artifacts/d027/s008/landscape/candidate-v028.png`, SHA-256 `0fba074643b4142df4605864d4948429d2abfb7adfd5f7ce4687565ccdb73d8d`, made from A (v026) and v016. It was written to this git-ignored path in the pipeline worktree, because the review phase may not write outside it. It still has to be copied to the external folder with the others.
+  - B try 2 (rejected) = `candidate-v028.png`, SHA-256 `0fba074643b4142df4605864d4948429d2abfb7adfd5f7ce4687565ccdb73d8d`, made from A (v026) and v016. Script: `data/nara-27-8-pixel/make_b-v028.py`, SHA-256 `9e36e1c4af99b0c0a5ac2f97c8e43818f23f36111756810ae3c0bc574568fd29`.
+  - B try 3 = `candidate-v029.png`, SHA-256 `2ea89c83c831edc7be4ecb49cfd4f3cee315cc5dc365fd1d87926b57a384ee24`, made from v028. Script: `data/nara-27-8-pixel/make_b-v029.py`, SHA-256 `66a212174328a64b718a7d4b06d8301619e36ccabd5657bf778b51058f1608c3`. Both were made in the pipeline worktree; the pipeline driver copies them to these external paths and checks the hashes.
 - Bases: v010 SHA-256 `ddb00b74bfdbc8a4c9e2cf83bce7afdb895b9127b7085f6867b6da146f7f954d`; v016 SHA-256 `4c77ad5dac248094c411527986871f81f675f4aba07bd47aff19b8eba86afae8`.
-- Comparison sheet (external): `data/nara-fixes/sheets/d027-s008-A-B.jpg`, SHA-256 `a779f30d644d714fe81e52192ab5b03774e81874e37d895c9eaf3d89fcf48d65`. It shows v010, A and B whole, the hand at 6x, and both turtle ends at 4x. Its B is the rejected v027; v028 has no sheet yet.
-- Finished candidates: one for A and two for B (limit three each). Intermediate working files were not finished candidates and were not given version numbers.
+- Comparison sheet (external): `data/nara-fixes/sheets/d027-s008-A-B.jpg`, SHA-256 `a779f30d644d714fe81e52192ab5b03774e81874e37d895c9eaf3d89fcf48d65`. It shows v010, A and B whole, the hand at 6x, and both turtle ends at 4x. Its B is the rejected v027; v029 has no sheet yet.
+- Finished candidates: one for A and three for B (limit three each), so B has no try left. Intermediate working files were not finished candidates and were not given version numbers.
 
 ## Authorization
 
@@ -75,7 +77,7 @@ Independent check, 26 Dec 2026 (`data/nara-brahma-check/report.md`, step 12): FA
 - Shell colour: the new scute band (x 560–1150, y 765–812) has mean RGB (206.0, 102.4, 3.7) against the upper plates' (181.9, 109.0, 14.0), so it is redder and more saturated.
 - Good: the water band is gone and the shell reads as one shape; the fault is the finish of the two ends.
 
-## B try 2 = v028: both ends redrawn
+## B try 2 = v028: both ends redrawn (REJECTED for colour)
 
 Built again from A, not from v027. v016's dry shell is used inside its band; the ends, the leg tops and the colour are new:
 
@@ -89,7 +91,7 @@ Measured against A (v026):
 - 40,815 pixels changed, all in x 501–1190, y 756–828. 215 lie outside v016's band: the foam-tinted edge left of x 521, and x 1189–1190 on the back edge.
 - No pixel changed outside that box, so the snake, mountain, pullers, crowds, Bhagwan, the turtle's face and the sky are pixel for pixel as in A.
 - The hand area (x 1195–1260, y 545–600) has 0 changed pixels.
-- Inside the outlines of the front leg (12,061 px), hind leg (12,591 px) and tail (4,021 px), 0 pixels changed. On the neck, only pixels of its dark outline changed. In all, 328 dark pixels (luminance under 50) that v027 had kept as outline changed: the outer fringe of the neck, leg and tail outlines, where A's outline ran into the old water or its shadow.
+- Inside the outlines of the front leg (12,061 px), hind leg (12,591 px) and tail (4,021 px), 0 pixels changed. On the neck, only pixels of its dark outline changed. The outline fringe did change; see the recorded deviation below.
 
 | Measure | A | v027 | v028 |
 |---|---|---|---|
@@ -106,8 +108,45 @@ The right-end value in v028 is the drawn black back edge itself, which is nearly
 Producer look at normal size, 2x, 6x and 15x:
 
 - No cut, repeat or stair-stepped patch was seen at either end, and no foam or cream fleck on the shell. The rings meet the neck outline, and the rim runs unbroken over both legs to the tail end.
-- The lower scutes and rim now look more golden and a little darker than the orange just above y 757, as a soft change over about 16 rows inside each scute. This follows from matching the plates' mean, which includes their olive frames.
+- The lower scutes turn from A's orange to olive-gold; see "Why v028 is rejected".
 - At 12x and 15x, the body stripes beside the legs, just under the rim, are slightly more olive than A's; the neck tip looks blunt; and a faint navy tint remains inside A's own neck outline at about (540–550, 787–790).
+
+### Recorded deviation from "pixel for pixel as in A": 328 outline pixels
+
+Message 184 asks for the turtle's head, legs and tail to stay pixel for pixel as in A. v028 departs from that in 328 dark outline pixels (luminance under 50 in A) that v027 had kept; 81 of them change by more than 40 levels, up to 179. v029 has the same 328 pixels with the same values.
+
+- Where: neck outline, 48 pixels (x 506–536, y 762–785); front leg outline, 142 (main cluster x 560–653, y 797–819); hind leg outline, 129 (main cluster x 1066–1110, y 795–801); tail outline and the line above it, 9 (x 1169–1190, y 804–807).
+- Why: these pixels were mixed with the foam and shadow of the removed water band, and had to be redrawn for the shell to meet the outlines cleanly.
+- Unchanged: the interiors of the neck, both legs and the tail, and the number of visible legs.
+- Firstmate accepted this deviation in the decision on review round 2, 26 Dec 2026.
+
+### Why v028 is rejected
+
+The colour target, the upper plates' mean (182, 109, 14), was wrong: that box includes the plates' olive frames and black outlines. Matching it turned each lower scute from A's orange to olive-gold across y 757–773. The pipeline review saw the two-tone at 2x across the whole row. The scutes no longer matched A's own scute tops.
+
+## B try 3 = v029: v028 with its lower scutes in A's orange
+
+Made from v028 by Firstmate's decision on review round 2 (26 Dec 2026): keep v028's ends and outlines exactly, and recolour only the lower scutes to A's own lower-scute orange.
+
+- Pixels: inside the seven lower scutes, v028's colour step is undone, which gives back v016's own shading. Then green and blue are corrected by smooth factors that depend only on the row, fitted so that the lit pixels follow A's lit scute pixels (fitted on y 758–782, held level below). No blur and no resampling.
+- Changed against v028: 31,245 pixels, all in x 503–1174, y 758–824, and none outside v028's changed area. No outline pixel (luminance under 50 in v028) changed. The rim, the belly, both ends' drawn lines, the neck, the legs and the tail are exactly v028's.
+- Changed against A: 40,805 pixels, all in x 501–1190, y 756–828. The hand area (x 1195–1260, y 545–600) has 0 changed pixels. The 328-pixel outline deviation above is inherited.
+- In the changed shell area there are 0 foam-like pixels and 1 bluish pixel, the same one as in v028.
+
+Lit-pixel colour, mean RGB. For the single rows, lit means luminance over 80 with the warm scute hue; for the row ranges, red > 200, green > 100 and blue < 60:
+
+| Where | A | v027 | v028 | v029 |
+|---|---|---|---|---|
+| Central scute, x 790–880, y 760 | (217, 112, 5) | (218, 111, 2) | (216, 112, 3) | (218, 112, 6) |
+| Central scute, x 790–880, y 770 | (239, 137, 10) | (239, 136, 5) | (212, 141, 18) | (239, 142, 12) |
+| All scutes, x 560–1150, y 757–775 | (249, 151, 13) | (250, 146, 7) | (232, 152, 16) | (250, 151, 12) |
+| All scutes, x 560–1150, y 776–815 | mostly water | (243, 124, 3) | (216, 133, 16) | (241, 136, 10) |
+
+Producer look at 2x and 10x:
+
+- The scutes read as one orange from top to bottom, with no olive-gold turn, and match A's scute tops beside them.
+- The ends look as in v028: no cut, repeat, foam or cream fleck.
+- Residuals: the narrow rim over the legs and at the tail end keeps v028's golden brown, so it is now a little more golden than the scutes above it. The belly stripes beside the legs are slightly more olive than A's, the neck tip looks blunt, and a faint navy tint remains inside A's own neck outline at about (540–550, 787–790), all as in v028.
 
 ## Earlier tries v011–v025 (rejected)
 
@@ -131,11 +170,11 @@ These tries are by another worker. The facts below are quoted from its inventory
 | v024 | `3ed4c0f89bc1d3a1df73dad3af154cfb1327c5accf8d933b5cb21b82f0703153` | v010 | plain pixels | A hand | hand recolor had a visible hard boundary and left orange skin at the wrist |
 | v025 | `7674d6924281519e7bd132aeef4820b3bd6f75dbedcbd2e43057ed25725b559f` | v010 | plain pixels | A hand | hand recolor had a visible hard boundary and left orange skin at the wrist |
 
-v016 is rejected as a finished picture. Its band pixels are the base of both B tries by Firstmate's order.
+v016 is rejected as a finished picture. Its band pixels are the base of all B tries by Firstmate's order.
 
 ## Findings on record
 
-Carried forward unchanged from v010 into v026, v027 and v028, because those areas are byte-identical to v010:
+Carried forward from v010 into v026, v027, v028 and v029. The snake, asura and Vishnu areas are byte-identical to v010 in all four. The turtle's legs are too in v026 and v027; in v028 and v029 the leg interiors are unchanged, only outline-fringe pixels changed, and the visible leg count is the same:
 
 - `SNAKE-TRACE` and `TURTLE-LEG`: accepted as they are in message 182; no repair.
 - `ASURA-COUNT`: no repair ordered.
@@ -144,7 +183,9 @@ Carried forward unchanged from v010 into v026, v027 and v028, because those area
 New on these versions:
 
 - `D027-S008-v026-ELDER-HAND` (pass): the independent check passed the hand, with the minor texture note above.
-- `D027-S008-v027-DRY-SHELL` (needs-fix): rejected for its two ends and its colour. Do not use v027; v028 replaces it.
-- `D027-S008-v027-HAND` and `D027-S008-v028-HAND` (pass): the hand area of each equals A exactly, so each carries A's hand result.
-- `D027-S008-v028-DRY-SHELL` (uncertain): producer reports both ends redrawn without a visible cut, no foam on the shell, and the band's mean colour matched.
-- `D027-S008-v028-INDEPENDENT-CHECK` (needs-human-review): the independent check of v028's ends, foam, seams and colour is still to come.
+- `D027-S008-v027-DRY-SHELL` (needs-fix): rejected for its two ends and its colour. Do not use v027; v029 replaces it.
+- `D027-S008-v027-HAND`, `D027-S008-v028-HAND` and `D027-S008-v029-HAND` (pass): the hand area of each equals A exactly, so each carries A's hand result.
+- `D027-S008-v028-DRY-SHELL` (needs-fix): rejected for the two-tone in its lower scutes. Do not use v028; v029 replaces it.
+- `D027-S008-v028-OUTLINE-DEVIATION` and `D027-S008-v029-OUTLINE-DEVIATION` (resolved): 328 outline-fringe pixels differ from A; accepted by Firstmate.
+- `D027-S008-v029-DRY-SHELL` (uncertain): producer reports one dry shell, clean ends as in v028, and lower scutes in A's orange.
+- `D027-S008-v029-INDEPENDENT-CHECK` (needs-human-review): the independent check of v029's ends, foam, seams and colour is still to come.
