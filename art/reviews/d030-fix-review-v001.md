@@ -16,7 +16,8 @@ This table is the only current status. Where a later section differs, the table 
 | S006 | v020, v021 | needs-human-review | Brahma has five hands; rug glyph-like marks, forehead marks and similar elders unresolved |
 | S006 | v022 | needs-fix | Superseded by v023; cord end unheld, cord ghosting, colour shift outside the arm; the three other v021 issues remain |
 | S006 | v023 | needs-fix | Superseded by v024; painted nail marks on both sages' toes; the three other v021 issues remain |
-| S006 | v024 | needs-human-review | Four arms by producer count; independent check: done separately by firstmate's checker; result reported to firstmate; small gap in the palm outline beside the cord; rug glyph-like marks, forehead marks and similar elders unresolved |
+| S006 | v024 | needs-human-review | Four arms by producer count; independent check: done separately by firstmate's checker; result reported to firstmate; toe edit is outside the order, owner to choose v024 or v025; small gap in the palm outline beside the cord; rug glyph-like marks, forehead marks and similar elders unresolved |
+| S006 | v025 | needs-human-review | v024 with v021's toe pixels restored, so only the arm and cord area differs from v021; not yet copied to the delivery folder; independent check of this version not recorded; nail marks on both sages' toes, small gap in the palm outline, rug glyph-like marks, forehead marks and similar elders unresolved |
 | S007 | v014 | needs-human-review | Independent review |
 | S008 | v009 | needs-human-review | Mark resembling a numeral 3 beside the shaven sage's tilak |
 | S009 | v012 | needs-human-review | Independent review |

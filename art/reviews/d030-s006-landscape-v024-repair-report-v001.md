@@ -9,6 +9,7 @@
 - Dimensions: 1672 x 941, same as v021
 - Inspected: 2026-12-26T05:44:06Z, whole image at native size, with the arm, cord and both sages' toes enlarged
 - Outcome: needs-human-review
+- Scope: the order kept everything except the fifth arm and the thread pixel for pixel unchanged. The toe edit below is outside that order and has no recorded owner approval. v025 is the same picture with v021's toe pixels restored; the owner decides between them.
 
 ## Method
 
