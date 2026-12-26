@@ -152318,10 +152318,10 @@
       "file": "artifacts/d030/s005/landscape/candidate-v023.png",
       "version": "v023",
       "sha256": "3876872256b5ab52fe3ab9035b3ec7dbdba8270e806188c081d8e3a315919dcd",
-      "reviewer": "Codex (Firstmate repair E; interim, independent check pending)",
+      "reviewer": "Independent check relayed by Firstmate, 26 December 2026 (bindi repair only); producer Codex, repair E",
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
-      "outcome": "needs-human-review",
+      "outcome": "pass",
       "anatomy_basis": "D030 character contracts govern scene anatomy: Vamana is two-armed except the four-armed Vishnu infant in stanza 4; Brahma has four arms and four heads in stanza 6; Shiva is the contracted two-armed ascetic in stanza 10; ordinary humans retain ordinary anatomy. This is the expected scene anatomy, not a finding; the focused crop check does not clear the rest of the image.",
       "contracts": [
         {
@@ -152376,7 +152376,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
@@ -152389,8 +152389,8 @@
           "observations": "Attachments and proportions were not reviewed in this focused crop."
         },
         "faces": {
-          "status": "needs-human-review",
-          "observations": "Only Aditi's bindi was reviewed. The old mark measures at (415, 171) and was recoloured in place from original v019. The new RGB value was not recorded, so the match to v022's maroon is unconfirmed."
+          "status": "pass",
+          "observations": "Only Aditi's bindi was reviewed. It is back in its original v019 place, centred on (415, 171), in dark maroon, and the v022 dot is gone. An exact RGB match to v022 is not claimed."
         },
         "duplication_fusion": {
           "status": "uncertain",
@@ -152402,19 +152402,10 @@
         },
         "scene_style_continuity": {
           "status": "uncertain",
-          "observations": "The producer's full-image comparison with original v019 found 15 changed pixels, all within x=414..416, y=169..173. The scene itself was not reviewed."
+          "observations": "The independent comparison with original v019 found exactly 15 changed pixels, at x=414..416, y=169..173, and an identical whole-picture mean RGB. The scene itself was not reviewed."
         }
       },
-      "findings": [
-        {
-          "id": "NARA-REPAIR-E-D030-S005-v023",
-          "severity": "medium",
-          "confidence": "high",
-          "status": "needs-human-review",
-          "observed": "Bindi recoloured in place at the original v019 position. The colour match to v022's maroon, RGB (70,12,13), was not measured in the record.",
-          "repair": "Independent visual check pending, including a measured colour comparison with v022."
-        }
-      ]
+      "findings": []
     },
     {
       "chapter": 32,
@@ -152469,13 +152460,13 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "The independent check found three fingers and a thumb on the lower hand; one finger is missing. Feet were not reviewed."
+          "observations": "The independent check of v008 found three fingers and a thumb on the lower hand; one finger is missing. Feet were not reviewed."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -152490,8 +152481,8 @@
           "observations": "Duplicate or fused figures were not reviewed in this focused crop."
         },
         "text_artifacts": {
-          "status": "uncertain",
-          "observations": "The recorded SHA-256 is the same as v007, which was rejected for stray changed pixels, so the claim that only the hands changed is withdrawn. Text was not checked."
+          "status": "needs-fix",
+          "observations": "The producer comparison of the byte-identical v007 found 54 stray changed pixels outside the hand crop. Text was not checked."
         },
         "scene_style_continuity": {
           "status": "uncertain",
@@ -152508,12 +152499,12 @@
           "repair": "Correct the lower hand to four fingers and a thumb in a new version, as authorized by Firstmate message 181 (26 December 2026). Do not select v008."
         },
         {
-          "id": "NARA-REPAIR-E-D032-S003-v008-HASH-CONFLICT",
+          "id": "NARA-REPAIR-E-D032-S003-v008-DUPLICATE",
           "severity": "medium",
           "confidence": "high",
-          "status": "uncertain",
-          "observed": "v007 and v008 are recorded with the same SHA-256 although their pixel-difference results contradict each other. Either one hash is wrong or the files are identical.",
-          "repair": "Hash both source files again and repeat the comparison with v005."
+          "status": "needs-fix",
+          "observed": "v008 is byte-identical to v007. v008 is a duplicate of v007 and does not count as a separate try; the missing finger and the 54 stray pixels apply to both.",
+          "repair": "Do not select either file. Make the hand correction in a new version."
         }
       ]
     },
@@ -152570,7 +152561,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
@@ -152663,7 +152654,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
@@ -152756,7 +152747,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
@@ -152849,7 +152840,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
@@ -152954,7 +152945,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
@@ -153047,7 +153038,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
@@ -153094,7 +153085,7 @@
       "file": "artifacts/d032/s003/landscape/candidate-v007.png",
       "version": "v007",
       "sha256": "1bf14a55c6bab364d8ed00965fdc4e788c8e3d9f5e1ae614da7fe65f04648116",
-      "reviewer": "Codex (Firstmate repair E; interim, independent check pending)",
+      "reviewer": "Codex (Firstmate repair E; producer review, independent check of the byte-identical v008 found a lower-hand defect)",
       "inspected_at": "2026-12-26T06:05:13Z",
       "method": "focused-target-crop-only",
       "outcome": "needs-fix",
@@ -153140,13 +153131,13 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "A finger count was not recorded for this version. Its recorded SHA-256 is the same as v008, whose lower hand is missing a finger."
+          "status": "needs-fix",
+          "observations": "The independent check of v008 found three fingers and a thumb on the lower hand; one finger is missing. v007 is byte-identical, so the same defect applies. Feet were not reviewed."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -153179,12 +153170,12 @@
           "repair": "Do not select or reuse this version; retain it as a rejected repair record."
         },
         {
-          "id": "NARA-REPAIR-E-D032-S003-v007-HASH-CONFLICT",
+          "id": "NARA-REPAIR-E-D032-S003-v007-DUPLICATE",
           "severity": "medium",
           "confidence": "high",
-          "status": "uncertain",
-          "observed": "v007 and v008 are recorded with the same SHA-256 although their pixel-difference results contradict each other. Either one hash is wrong or the files are identical.",
-          "repair": "Hash both source files again and repeat the comparison with v005."
+          "status": "needs-fix",
+          "observed": "v007 is byte-identical to v008. v008 is a duplicate of v007 and does not count as a separate try; the missing finger and the 54 stray pixels apply to both.",
+          "repair": "Do not select either file. Make the hand correction in a new version."
         }
       ]
     },
@@ -153229,7 +153220,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
@@ -153314,7 +153305,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
@@ -153399,7 +153390,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
@@ -153476,7 +153467,7 @@
       "evidence": [
         {
           "path": "art/reviews/nara-repair-e-v003.md",
-          "sha256": "169c5965ecf3d5f4c62698bf3697cbde1a45499c9b0e77596104a02bd84a9135"
+          "sha256": "b39fe448e8633ee81d9fcaff4ed8bc400a7233e38b75f8969ce3f00f11f67d6c"
         }
       ],
       "checks": {
