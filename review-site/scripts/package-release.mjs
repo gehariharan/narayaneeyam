@@ -17,7 +17,7 @@ if (status.trim()) throw new Error('Commit the review source before packaging it
 await validateBundle(root, source);
 await validateAwaiting(root, source);
 const data = JSON.parse(await fs.readFile(path.join(source, 'data.json'), 'utf8'));
-const files = ['data.json', 'asset-provenance.json', 'index.html'];
+const files = ['data.json', 'asset-provenance.json', 'index.html', 'replies.html'];
 for (const chapter of [...data.chapters, ...(data.awaiting || [])]) files.push(`d${String(chapter.id).padStart(3, '0')}.html`);
 for (const [key, item] of Object.entries(data.assets)) {
   if (!/^media\/[a-z0-9-]+\.webp$/.test(key)) throw new Error(`Invalid media key: ${key}`);

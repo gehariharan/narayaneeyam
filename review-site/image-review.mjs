@@ -12,6 +12,77 @@ const slot = image => `${image.chapter}/${image.sloka}/${image.role}/${image.ver
 const historical = 'Historical review material — not cleared for final publication.';
 const unauditedLabel = `${historical} Unreviewed: no commissioned visual audit covers this exact version.`;
 const firstSentence = text => String(text || '').split(/(?<=\.)\s/)[0];
+// Commentary-only wording corrections recorded after a review pinned a content file.
+// A pinned content binding stays valid only when the recorded earlier commentary, put
+// back into the current file, rebuilds the reviewed bytes exactly.
+export const contentCorrectionRecord = 'art/reviews/book-wording-on-site-20261226.json';
+export async function contentBindingMatches(root, binding, current) {
+  if (current === binding.sha256) return true;
+  if (!/^content\/daskams\/d\d{3}\.json$/.test(binding.path)) return false;
+  let record;
+  try { record = JSON.parse(await fs.readFile(localPath(root, contentCorrectionRecord), 'utf8')); } catch { return false; }
+  const entry = (record.files || []).find(item => item.path === binding.path && item.before_sha256 === binding.sha256 && item.after_sha256 === current);
+  if (!entry || entry.field !== 'commentary_en' || !Array.isArray(entry.stanzas) || !entry.stanzas.length) return false;
+  const content = JSON.parse(await fs.readFile(localPath(root, binding.path), 'utf8'));
+  for (const item of entry.stanzas) {
+    const stanza = content.stanzas?.find(s => s.n === item.n);
+    if (!stanza || typeof item.before !== 'string' || stanza.commentary_en === item.before) return false;
+    stanza.commentary_en = item.before;
+  }
+  return sha256(JSON.stringify(content, null, 2) + '\n') === binding.sha256;
+}
+// The owner approved these exact pictures as final book pictures on 26 Dec 2026: the 33 in
+// art/reviews/owner-picture-board-approval-20261226.md and the nine in
+// art/reviews/owner-final-nine-approval-20261226.md. On the site card their label reads
+// "Approved by the owner". The review wording it replaces stays in the validation result as
+// reviewLabel, and each picture's batch candidate status (under Studio details) still names its
+// latest recorded review and any open fault. Only the selected painting at exactly this version and checksum is covered.
+export const ownerApprovedLabel = 'Approved by the owner';
+export const ownerApprovedPictures = [
+  { chapter: 25, sloka: 5, version: 'v005', sha256: 'faae8d886352823bb521585a50cd7f59f239d441fd5c1beada383049acbb3ad0', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 25, sloka: 6, version: 'v016', sha256: '7dd80258088c6e7739a62b6b1b15c07ed8fe312d5dfba4b637a766794fe614aa', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 25, sloka: 7, version: 'v010', sha256: '8e032098a3f33a90f6ddd58d17fa17e16f50c2fe03cd13ae0c110e03818846d5', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 25, sloka: 8, version: 'v015', sha256: '60eadcd8ac895c6a8dd8e943998909ed6e39992035a67ba2e47a82b8ebf7e422', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 25, sloka: 9, version: 'v006', sha256: '13d6fab4900850bb4be841cc1590845a860ab2ee7c4fd3216a7850c0580af1c7', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 25, sloka: 10, version: 'v011', sha256: '7439a4bc26d57866b751971a193aa1d68ec3b67f2cdac6e701e7355abd0d9f78', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 27, sloka: 1, version: 'v009', sha256: '253e7fb6176af15907fa6497955810de298b81ca70672e34ac6f15772692198e', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 27, sloka: 5, version: 'v008', sha256: '77f6c72b6438973448259cedda903ee081e4e36648abeea9977a8cfc0c2360dd', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 27, sloka: 7, version: 'v007', sha256: '01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 27, sloka: 10, version: 'v012', sha256: '77a01a2c1aaa290e4a8eedb388faa2931ba7a0a0a213a7304ff8d0d6f1d9255a', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 30, sloka: 1, version: 'v007', sha256: 'bfaf147d4e989da1387a8b3be26fb5169556d53b068784b9891b8fd17919b5a3', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 30, sloka: 3, version: 'v017', sha256: '09177ecd29a9ef0e561488cda004c4deb020f51343cefebe262876436639f622', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 30, sloka: 7, version: 'v019', sha256: 'bb310f8a1a4c982cdd4a5aa55dabec4d90763f884ed806dc1951e37922428933', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 30, sloka: 8, version: 'v009', sha256: 'f7ec0534170ddf7647cc5d327f07d9475f567c32a17fca76cd85ee8ace40aeae', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 30, sloka: 10, version: 'v009', sha256: '0c2900d056300fb7c1888d931bc075b7e7fb6e2c3d35c5fc82ce96cb35a359e5', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 32, sloka: 1, version: 'v007', sha256: 'f8236761109366a0815963a2817dfe87e98d5e853a4c42430f518a565db20b72', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 32, sloka: 4, version: 'v003', sha256: '0b42de7e37df1605573d12347a0f0bd84004579143a9f1e64b6de0e6eb0c466a', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 32, sloka: 5, version: 'v008', sha256: '133ae5e3edc543164557b16c3fff2cf2c6f51e4b853559fe391caa4b02e73c4c', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 32, sloka: 6, version: 'v006', sha256: 'a77dfdf74ebe41eb98df20435aaf4b997f5d64f630712021c2883435d8c983ef', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 32, sloka: 7, version: 'v006', sha256: 'b42c77c592625efdd7e58f2d2f436ab45a086b28aa6130e89c58e4c69f9f8cc7', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 32, sloka: 8, version: 'v006', sha256: '5dd78b94458de5a3bdc8f8c648d3c7ab578be9d525a1172995eb74671cc5e08d', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 32, sloka: 9, version: 'v006', sha256: 'f74252f7110b4df97e095dfde526568775c1bb9c07f609c113714a6dbac9c4c2', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 32, sloka: 10, version: 'v015', sha256: '6238919329259b4f91d4348852437a490c7413d203dd2972010fb8a179b8ba1c', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 34, sloka: 3, version: 'v005', sha256: 'fd64298c26002283003ab520c26977fd5ca4997442b547591d7861cc992430f2', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 34, sloka: 5, version: 'v002', sha256: '92ea7a3876608c330ef3d288b13559d3814a34f5da0e9b087819603374b728fb', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 34, sloka: 7, version: 'v003', sha256: 'b9e33a932a58afe1b6a074ad65f711109065f4344a3f6cbe8c776983e5d61315', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 34, sloka: 9, version: 'v011', sha256: 'd38b02ec12d0da23b5a0778f18b073e5cfc61b3e2a3acfa7f6512241535be447', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 57, sloka: 1, version: 'v007', sha256: 'bd8bbf206dbf7360717fc77c6f6f1d1fa468283f63557c5d9f765652c5ea3b1c', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 57, sloka: 2, version: 'v004', sha256: 'd779be69dd7e90599e356bd6ba0e27181e99d8dfa7aec531b4ae61c2140c7d8c', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 57, sloka: 4, version: 'v005', sha256: '2e62c4a44850f83faa67763cb29458680674b66ea59e324e0be7d62a256b5d0f', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 57, sloka: 7, version: 'v004', sha256: 'ef5f843be569c8e03687b3eba1705dce2b4969d25f95396c1241a9f711263118', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 57, sloka: 9, version: 'v004', sha256: '6491b9a7318f801f25e583810ac9133fb9ed3971a2b60f48ea07c7e71088afe0', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 57, sloka: 11, version: 'v007', sha256: '386526778683a5ea11c529d985190db795ec9049dca15c45219b0e1e89cd88f3', record: 'owner-picture-board-approval-20261226' },
+  { chapter: 27, sloka: 8, version: 'v030', sha256: '98b0be285accba65a4933a4b7bc82372ba77c2d876af86a48b21f853bca52dcd', record: 'owner-final-nine-approval-20261226' },
+  { chapter: 30, sloka: 4, version: 'v015', sha256: 'e3e44c85cff0a553009f3d444705287cb81651a7975406ee4f04413da2b7b235', record: 'owner-final-nine-approval-20261226' },
+  { chapter: 30, sloka: 5, version: 'v023', sha256: '3876872256b5ab52fe3ab9035b3ec7dbdba8270e806188c081d8e3a315919dcd', record: 'owner-final-nine-approval-20261226' },
+  { chapter: 30, sloka: 6, version: 'v024', sha256: '9021782c8c36cec8b29819758fd277d238fb577a6eaa2d0a57f2c105c3064646', record: 'owner-final-nine-approval-20261226' },
+  { chapter: 32, sloka: 2, version: 'v008', sha256: '15e4dbcc7854fa2d510f7167f66a01fc162a8184db9275106593d400de022099', record: 'owner-final-nine-approval-20261226' },
+  { chapter: 32, sloka: 3, version: 'v011', sha256: '744d143b1619cf5b507ee7f75ba389998e04038aeba27f5e29f4c5f1caf159fc', record: 'owner-final-nine-approval-20261226' },
+  { chapter: 34, sloka: 4, version: 'v012', sha256: '47ae942b051ee210062aefb086d27787a3b4a0d7fde4afee7c09817cad8ca644', record: 'owner-final-nine-approval-20261226' },
+  { chapter: 34, sloka: 10, version: 'v004', sha256: 'cf8658dbc2bc5602197394b08937c9a2df725da9210f6aa524239b70a04028f1', record: 'owner-final-nine-approval-20261226' },
+  { chapter: 36, sloka: 10, version: 'v007', sha256: 'b889c79c29216d99a23c730f030e3281ba26f92673830ad742845af194acc067', record: 'owner-final-nine-approval-20261226' }
+];
+const ownerApproval = image => image.role === 'matte' && ownerApprovedPictures.find(item => item.chapter === image.chapter && item.sloka === image.sloka && item.version === image.version && item.sha256 === image.sha256);
 const livePublicationExceptions = [{
   selectionFile: 'd030-comparison-v018.json',
   plan_sha256: 'a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041',
@@ -452,7 +523,7 @@ async function validateImages(root, images, { final = false, publicationExceptio
     }
     const contractPaths = new Set();
     for (const binding of review.contracts) {
-      if (contractPaths.has(binding.path) || !hash(binding.sha256) || sha256(await fs.readFile(localPath(root, binding.path))) !== binding.sha256) throw new Error(`Missing or stale contract ${binding.path}: ${where}`);
+      if (contractPaths.has(binding.path) || !hash(binding.sha256) || !(await contentBindingMatches(root, binding, sha256(await fs.readFile(localPath(root, binding.path)))))) throw new Error(`Missing or stale contract ${binding.path}: ${where}`);
       contractPaths.add(binding.path);
     }
     // A plan may bind a chapter-scoped contract that covers several scene characters.
@@ -478,6 +549,7 @@ async function validateImages(root, images, { final = false, publicationExceptio
     }
     results.set(key, { status: 'inspected', label: inspectedLabel });
   }
+  for (const image of images) if (ownerApproval(image)) { const before = results.get(identity(image)); results.set(identity(image), { ...before, label: ownerApprovedLabel, reviewLabel: before.label }); }
   return { images, results };
 }
 export function reviewFor(validation, image) { return validation.results.get(identity(image)); }

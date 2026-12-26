@@ -1,5 +1,5 @@
 import data from '../artifacts/review-site/data.json';
-import {renderIndex, renderChapter, chapterSlug, stanzaState, allChapters} from './views.mjs';
+import {renderIndex, renderChapter, renderReplies, chapterSlug, stanzaState, allChapters} from './views.mjs';
 const BASE='/narayaneeyam';
 const headers={'X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin','X-Frame-Options':'DENY','X-Robots-Tag':'noindex, nofollow','Content-Security-Policy':"default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'"};
 const json=(body,status=200)=>Response.json(body,{status,headers:{...headers,'Cache-Control':'no-store'}});
@@ -156,9 +156,32 @@ export async function decisions(request,env,dataset=data){
  const view=r=>({id:r.id,sloka:r.sloka,decision:r.decision,reviewer:r.reviewer_name,note:r.message,at:r.created_at,status:r.status,legacy:r.decision==='note'});
  const byId=new Map(state.results.map(r=>[r.id,r])),fixes={};
  for(const row of chapter.rows)if(row.fix)fixes[row.n]=row.fix.notes.map(id=>byId.get(id)).filter(Boolean).reverse().map(r=>{const{status,legacy,...note}=view(r);return note;});
- const body={daskam:chapter.id,revision:chapter.revision,decisions:[...state.latest.values()].map(view).sort((a,b)=>a.sloka-b.sloka),fixes,approved:state.approved,total:state.total,allApproved:!!state.snapshot,signoff:state.signoff,confirmation:state.confirmation};
+ // The reviewer comments our replies answer, exactly as stored, each only on its own stanza.
+ const comments={};
+ for(const row of chapter.rows)for(const reply of row.replies||[]){const r=byId.get(reply.id);if(r&&r.sloka===row.n)comments[reply.id]=commentView(r);}
+ const body={daskam:chapter.id,revision:chapter.revision,decisions:[...state.latest.values()].map(view).sort((a,b)=>a.sloka-b.sloka),fixes,comments,approved:state.approved,total:state.total,allApproved:!!state.snapshot,signoff:state.signoff,confirmation:state.confirmation};
  return new Response(request.method==='HEAD'?null:JSON.stringify(body),{headers:{...headers,'Content-Type':'application/json','Cache-Control':'no-store'}});
 }
+// A reviewer comment as the replies show it: name, date, decision and words, unchanged.
+const commentView=r=>({id:r.id,sloka:r.sloka,decision:r.decision,reviewer:r.reviewer_name,note:r.message,at:r.created_at});
+// Every reviewer comment (not approvals) on a bundled stanza, oldest first, for the replies page.
+// Read only. A comment one of our replies names is included only on that reply's own stanza.
+async function siteComments(env,dataset){
+ const stanzas=new Set(),replied=new Map();
+ for(const chapter of allChapters(dataset))for(const row of chapter.rows){const where=`${chapter.id}/${row.n}`;stanzas.add(where);for(const reply of row.replies||[])replied.set(reply.id,where);}
+ const {results=[]}=await env.DB.prepare("SELECT id,daskam,sloka,decision,message,reviewer_name,created_at FROM feedback WHERE decision IN ('redraw','small-edit','text-issue','note') ORDER BY created_at, rowid").all();
+ const rows=results.filter(r=>{const where=`${r.daskam}/${r.sloka}`;return replied.has(r.id)?replied.get(r.id)===where:stanzas.has(where);});
+ return{rows,unanswered:rows.filter(r=>!replied.has(r.id)).map(r=>({id:r.id,daskam:r.daskam,sloka:r.sloka}))};
+}
+export async function replyComments(request,env,dataset=data){
+ if(!['GET','HEAD'].includes(request.method))return json({error:'Method not allowed.'},405);
+ if(request.headers.get('sec-fetch-site')==='cross-site')return json({error:'Please load replies from this site.'},403);
+ const {rows}=await siteComments(env,dataset);
+ const comments=Object.fromEntries(rows.map(r=>[r.id,commentView(r)]));
+ return new Response(request.method==='HEAD'?null:JSON.stringify({comments}),{headers:{...headers,'Content-Type':'application/json','Cache-Control':'no-store'}});
+}
+// The replies page still lists our replies when the comments cannot be read.
+async function unansweredComments(env){try{return (await siteComments(env,data)).unanswered;}catch(error){console.error('Unanswered comments unavailable',error?.name);return null;}}
 // Reads a small same-origin JSON object, or returns the error response.
 async function jsonBody(request,limit=2048){
  if(request.headers.get('origin')!==new URL(request.url).origin)return json({error:'Please submit from this site.'},403);
@@ -262,6 +285,7 @@ export default {async fetch(request,env){
  }
  if(p===BASE+'/api/feedback')return request.method==='POST'?await feedback(request,env):json({error:'Method not allowed.'},405);
  if(p===BASE+'/api/decisions')return await decisions(request,env);
+ if(p===BASE+'/api/replies')return await replyComments(request,env);
  if(p===BASE+'/api/signoff')return request.method==='POST'?await signoff(request,env):json({error:'Method not allowed.'},405);
  if(p===BASE+'/api/confirm')return request.method==='POST'?await confirm(request,env):json({error:'Method not allowed.'},405);
  if(p===BASE+'/api/captain-key')return request.method==='POST'?await captainKey(request,env):json({error:'Method not allowed.'},405);
@@ -278,6 +302,7 @@ export default {async fetch(request,env){
  }
  let body;
  if(key==='')body=renderIndex(data,BASE+'/',true,request.method==='HEAD'?null:await indexProgress(env));
+ else if(key==='replies'||key==='replies/')body=renderReplies(data,BASE+'/',true,request.method==='HEAD'?null:await unansweredComments(env));
  else{const pages=allChapters(data),chapter=pages.find(c=>key===chapterSlug(c.id)||key===`${chapterSlug(c.id)}/`);if(chapter)body=renderChapter(chapter,chapter.revision,undefined,true,pages);}
  if(!body)return new Response('Not found',{status:404,headers});
  return new Response(request.method==='HEAD'?null:body,{headers:{...headers,'Content-Type':'text/html; charset=utf-8','Cache-Control':'private, no-cache'}});
