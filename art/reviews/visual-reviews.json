@@ -152122,6 +152122,99 @@
           "repair": "Independent close review before any selection or approval."
         }
       ]
+    },
+    {
+      "chapter": 30,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d030/s006/landscape/candidate-v022.png",
+      "version": "v022",
+      "sha256": "ecaa1b30692ee4aa7cf33fa6933e5e1ca5e24a4627e64a6fae261caa237c0d04",
+      "reviewer": "Codex producer",
+      "inspected_at": "2026-12-26T05:30:00Z",
+      "method": "individual native image and 3x close crop; ImageGen repair blended with soft mask",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "D030 scene-specific anatomy in bound plan; Brahma requires four arms. Producer review is not the independent final count.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d030.json",
+          "sha256": "a09c8cfeea11a0e75df67ee527b8d5c08fa7da5e9600c57e73708e94a58f6041"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d031-vamana/character.json",
+          "sha256": "31d403fb50b382cb2cd58a19ef71953f2440f6092c80f69a42beac79575ed229"
+        },
+        {
+          "path": "art/bible/characters/d030-aditi/character.json",
+          "sha256": "94c8ed8be0a948ad2b58b754f06fe0f48ed06c9b39c8a75908b676cdb2cdc92a"
+        },
+        {
+          "path": "art/bible/characters/d030-kashyapa/character.json",
+          "sha256": "3a4bfe53bece23fc17b2a86fde28ce6e0923c61940b657f240fad89b556d281f"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d030-s006-landscape-v022-repair-report-v001.md",
+          "sha256": "4716b980ede06930699337c18ac66859f33753ae6aa165f100a3c74153872c2a"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Producer sees Brahma book, water pot, lotus and one thread arm (four arms suggested); independent arm, hand, finger and foot count remains required. Vamana and each sage show two arms; exact digits and feet were not independently recounted here."
+        },
+        "attachment_proportions": {
+          "status": "needs-human-review",
+          "observations": "Lower fifth forearm/hand is absent. The remaining cord strand emerges from behind the thread arm; independent check should confirm attachment and natural loop."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Faces are outside the repair mask and visually unchanged; no close face review was done for this repair."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No new figure or limb is apparent in the edit crop; whole-scene identity/fusion review was not repeated."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No text or watermark appears in the edited area. Previously noted rug glyph-like marks remain outside the edit and unresolved."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "Warm palette and mural outlines remain in the edit. Cord/forearm occlusion and soft-mask boundary need independent review."
+        }
+      },
+      "findings": [
+        {
+          "id": "D030-S006-v022-INDEPENDENT-ANATOMY",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Producer inspection suggests Brahma has four arms after removing the lower thread hand and forearm; this is not an independent count and finger/foot counts were not repeated.",
+          "repair": "Independent exact-checksum hand and foot review required before selection or approval."
+        },
+        {
+          "id": "D030-S006-v022-CORD-ATTACHMENT",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "The left strand emerges from behind the remaining thread arm; continuity is plausible by occlusion but needs a close independent check.",
+          "repair": "Confirm the single-hand loop and edit boundaries in an independent 3x close review."
+        }
+      ]
     }
   ]
 }
