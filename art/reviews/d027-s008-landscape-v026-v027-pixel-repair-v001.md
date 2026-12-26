@@ -1,0 +1,100 @@
+# D027 S008 v026 (A) and v027 (B) plain-pixel repairs (PRODUCER CANDIDATES)
+
+- Status: two producer candidates for the owner to compare, not selected, not approved. Independent check: pending. The producer does not check its own work as final.
+- Method: plain pixel work only, with no image model. Python with PIL and numpy; no resampling or blur of any output pixel.
+- Candidates (external files, 1672×941 RGB, in `data/nara-fixes/out/d027/s008/`):
+  - A = `candidate-v026.png`, SHA-256 `2e60164504539b9f2e61b066f06fd109ade94025916154a0ca37009b2a114d6c`, made from v010.
+  - B = `candidate-v027.png`, SHA-256 `c9bb0d7644d4b50c017ac732733fc7ce98997dc44b8d021b0fcb9d701bc8b052`, made from A (v026) and v016.
+- Bases: v010 SHA-256 `ddb00b74bfdbc8a4c9e2cf83bce7afdb895b9127b7085f6867b6da146f7f954d`; v016 SHA-256 `4c77ad5dac248094c411527986871f81f675f4aba07bd47aff19b8eba86afae8`.
+- Comparison sheet (external): `data/nara-fixes/sheets/d027-s008-A-B.jpg`, SHA-256 `a779f30d644d714fe81e52192ab5b03774e81874e37d895c9eaf3d89fcf48d65`. It shows v010, A and B whole, the hand at 6x, and both turtle ends at 4x.
+- Finished candidates: one each for A and B (limit three each). Intermediate working files were not finished candidates and were not given version numbers.
+
+## Authorization
+
+Firstmate's decision on 27-8, 26 Dec 2026, message 182:
+
+> 27-8: I looked at v010 myself. The wrapping reads the same as the approved 27-10, and it answers the owner's note, so do not redraw a crossing or touch the snake: hand-drawn joins there would do more harm. The turtle also stays; its far rear leg is hidden behind the body, the same as in the approved 27-7 and 27-10. Only one fix: recolour the grey elder deva's orange hand to his own grey skin by plain pixels, outline kept, everything else byte-identical. Then a short check of that hand. New version number. I am showing v010 to the owner now beside v009; the hand fix follows in the version that is selected.
+
+Firstmate, 26 Dec 2026, message 184, relaying the owner:
+
+> 27-8, owner's note on v010, verbatim: "Can uou try a version with water like not on the turtle? Rest looks ok so keep the new version as is for comparison".
+> So two versions, for him to compare:
+> A = v010 with only the grey deva's hand recoloured, as already ordered. Nothing else.
+> B = made from A: remove the band of water that runs across the turtle's body, between the patterned shell and the plain lower rim (about x 520-1190, y 755-830 of 1672x941). Show the shell and its lower rim joined as one clean, dry shell in the turtle's own style and colour. The sea stays around and in front of the feet and behind the turtle, as now. Snake, mountain, pullers, crowds, Bhagwan, turtle's head, legs and tail, and the sky stay pixel for pixel as in A.
+> ... Do not change 27-7 and 27-10 (they have the same water band and are approved); I will ask him about those only if he picks B.
+
+27-7 and 27-10 are not changed.
+
+## A = v026: grey elder deva's hand
+
+- Region: the hand's skin inside its black outline, found by a flood fill from inside the hand over pixels lighter than the outline (luminance > 60). The region closes on the outline: the same box (x 1211–1243, y 564–595) comes out at thresholds 60–120. A one-pixel ring of outline pixels touching the skin is included so that its warm anti-aliased fringe is recoloured too.
+- Recolour: each pixel is modelled as the dark outline colour mixed with a full skin colour, with the mix weight read from the red channel (the orange skin's red is about 252 throughout). The skin's lightness is matched by quantile into the grey range of his own right forearm and his other grey hand, and the pixel is rebuilt with the same mix weight. So each pixel keeps its own shading and its outline share. There is no blur and no blob mask. Pixels that are almost pure outline (weight < 0.06) are left exactly as they were.
+- Measured against v010: 725 pixels changed, all in x 1210–1244, y 563–595 and all inside the hand region. Every other pixel is byte-identical to v010. Of the changed pixels, 75 are dark outline pixels (v010 luminance < 60) whose orange anti-aliasing became grey; their luminance changed by at most 15.7 levels, so the outline stays dark. The finger lines, both gold bangles and the snake scales the hand grips are not changed.
+- Producer look at normal size, 6x and 12x: no orange is left on the hand, including its left side, top and wrist. No grey lies on the snake or the bangles. There is no hard recolour edge, and the hand keeps its own shape and finger lines and reads as his own hand.
+- Faults of the earlier tries v011–v025 (round grey blob, orange fringe at left side, top and wrist, hard edges, grey on the snake) were checked for and not seen.
+
+## B = v027: dry shell across the turtle
+
+Built from A. Inside v016's pasted band (x 521–1188, y 756–828), v016's pixels are used: the dry shell with its full lower row of scutes and the plain lower rim. A's own turtle parts there stay A, each as its interior plus its black outline, found by flood fill on A: the neck (head side), the front leg, the hind leg and the tail. Then both ends of the band were rebuilt by hand-masked pixel work:
+
+- Left end (neck side): v016 left a soft pink-white streak where the cream rim stripe along the neck met the shell. Rows 768–787 above A's neck outline are cloned from A's own clean stripe 12 rows upstream, shifted along the outline, up to the solid core of v016's scute outline. The cream stripe now runs crisp along the neck and ends in a point between the neck outline and the scute outline. In the join of neck, scute and rim (x 533–556, y 786–802), bluish water pixels and light specks walled in by outline (9 pixels) take the colour of the outline next to them.
+- Right end (tail side): v016 left a smeared strip of water and foam. A's shell back-edge line was fitted on A's rows 745–774 (x = 1.2122·y + 229.24, residual under 1.3 px). For rows 779–805 it is continued, with its cream highlight, by cloning A's own clean edge rows (24 rows up and 29 px left for rows up to 802, 43 up and 52 left below), down to A's tail outline. Right of the highlight, the sea is A's own pixels in place, so the waves meet the shell edge crisply. Inside the corner, v016's rim stripes are continued to the edge line by repeating v016's own 14-pixel run of columns x 1141–1154. That run was chosen because its next column matches its first (mean RGB difference 7.5 over rows 788–805), so the repeat has no jog.
+- Leg tops: where a kept leg outline is cut out of A's wider dark band shadow, its one-pixel edge is a 50/50 mix of the two images' own pixels (118 pixels), with no blur.
+
+Measured against A (v026):
+
+- 41,274 pixels changed, all in rows 756–828 and columns 521–1214: 39,722 from v016, 1,425 cloned, and 127 mixed join or edge pixels.
+- 282 of them lie outside v016's band, all at x 1189–1214, y 785–805: the shell's back edge and highlight, continued over the old band's water.
+- None of the 6,971 pixels of A's neck, legs and tail inside the band changed.
+- No pixel changed outside x 521–1214, y 756–828. So the snake, mountain, pullers, crowds, Bhagwan, the turtle's head, legs and tail, and the sky are pixel for pixel as in A.
+- The hand area (x 1195–1260, y 545–600) of B equals A exactly.
+
+Leftover water inside the shell (from v016's band to the back-edge line), counted as bluish pixels (blue > red + 15) and as foam-like pixels (all channels > 170, chroma < 90): A has 6,166 bluish and 2,399 foam-like pixels there, B has 0 and 0.
+
+Colour: in the shell's row just above the old band (x 600–1100, y 740–762), mean orange is RGB (223, 118, 8) in A and (223, 117, 7) in B. The new lower scute row in B (y 765–795) is RGB (239, 125, 3), with the same hue as A's scutes (30.9° against 30.7°). It is slightly lighter and more saturated, because it is a whole scute where A's was shaded beside the water. At whole-picture size the middle of B's shell reads a little deeper orange than A's. This is v016's colour, kept as v016 drew it.
+
+Producer look at normal size, 2x, 4x and 6x to 12x:
+
+- The shell and lower rim read as one dry shell.
+- Neither end shows a soft band, blur, smear, ghost foam or seam.
+- The neck, legs and tail outlines continue into the shell and rim.
+- Small residuals: at the hind leg's top the scute outline and the leg outline merge into one thick black line over about 20 px. At 11x, the cream stripe's tip at the left end has a near-vertical right side over about 4 px.
+
+## Earlier tries v011–v025 (rejected)
+
+These tries are by another worker. The facts below are quoted from its inventory `/home/gehariharan/firstmate-nara/data/nara-repair-f/tries-v011-v025.md` (26 Dec 2026). Each SHA-256 was re-checked against its file in `data/nara-fixes/out/d027/s008/` and matches.
+
+| Version | SHA-256 | Base | Method | Aim | Why rejected |
+|---|---|---|---|---|---|
+| v011 | `e315b881f905d2c1acd9b16d7dbbaf5a7e24656582798c47165e66cd8013dd54` | v010 | plain pixels | A hand | near-twin of v012 with a round grey blob and orange hand pixels remaining |
+| v012 | `c4c66f140b9e98dec532b59901b2041a1e9f6fd7a1bead38a09203571884b9fe` | v010 | plain pixels | A hand | independent check: round grey blob, orange fringe on the hand, and grey spill onto the snake |
+| v013 | `fd46c6d1ae23cf2714a149f60f33bab7e2ffe4339bb21e22f5f9af85bdaf7683` | v012 | ImageGen-assisted turtle-band composite | B turtle band | hard/visible patch seams at the turtle-band edges |
+| v014 | `355c19a0d4f6879cafbdb779741311cacef82fedbbd083a150ce9cb6ab0f91ee` | v010 | plain pixels | A hand | hand mask/recolor incomplete and left orange fringe; superseded by v015 |
+| v015 | `911619e99643adf2e0eff749feca3363f0a7d1e09633cb28b2570757012bc279` | v010 | plain pixels | A hand | independent check: orange fringe on the hand's left side, top, and wrist |
+| v016 | `4c77ad5dac248094c411527986871f81f675f4aba07bd47aff19b8eba86afae8` | v015 | ImageGen try 4 plus pixel composite | B turtle band | blurred band and white streak at the left join, and smeared water/foam at the right join |
+| v017 | `cda5a1eaaf94b0d3877fe6683be9bcd6564230e1a7949133dc442d8f0820f461` | v015 | ImageGen try 4 plus pixel composite | B turtle band | ghosting and soft/blurred joins at the turtle-band edges |
+| v018 | `c44928295862ec9b6930ebaa798388023e8785287aff84a5c4d67b2fdf5eca65` | v015 | plain pixels | A hand | orange fringe remained and the recolor still missed parts of the hand |
+| v019 | `cbab6082cc9cd3ad153d243955e4bbe930d7f4c9624071aff0fefa051a67ec58` | v015 | plain pixels | A hand | orange fringe remained and the recolor still missed parts of the hand |
+| v020 | `073323147cb97f0088b7f3c353b7571ff960446970eff3e2d44534376dec5c1b` | v015 | plain pixels | A hand | orange fringe remained and the recolor still missed parts of the hand |
+| v021 | `ca964efafe9a968152847e96eb8fbd1ac3c5b00634d074d1f8f6cef787e603dc` | v015 | plain pixels | A hand | the small recolor pass did not remove the orange fringe |
+| v022 | `fddf473cdbc2988639064c9c3bce4e385c4289f9c33cc83070ec3e54ef9bf0e5` | v015 | plain pixels | A hand | orange fringe remained at the hand edge/wrist |
+| v023 | `032c84035327cc41e5cb091650521f7f01414b17f518fa314bebaeb8e292b5cc` | v015 | plain pixels | A hand | orange fringe remained at the hand edge/wrist |
+| v024 | `3ed4c0f89bc1d3a1df73dad3af154cfb1327c5accf8d933b5cb21b82f0703153` | v010 | plain pixels | A hand | hand recolor had a visible hard boundary and left orange skin at the wrist |
+| v025 | `7674d6924281519e7bd132aeef4820b3bd6f75dbedcbd2e43057ed25725b559f` | v010 | plain pixels | A hand | hand recolor had a visible hard boundary and left orange skin at the wrist |
+
+v016 is rejected as a finished picture. Its band pixels are the base of B by Firstmate's order, with both failing ends rebuilt.
+
+## Findings on record
+
+Carried forward unchanged from v010 into both v026 and v027, because those areas are byte-identical to v010:
+
+- `SNAKE-TRACE` and `TURTLE-LEG`: accepted as they are in message 182; no repair.
+- `ASURA-COUNT`: no repair ordered.
+- `VISHNU-PRESENCE`: needs the owner's review.
+
+New on these versions:
+
+- `D027-S008-v026-ELDER-HAND` (uncertain): producer reports the hand recoloured with no orange left. Independent check pending.
+- `D027-S008-v027-DRY-SHELL` (uncertain): producer reports one clean dry shell with no water or foam left, crisp ends and colours as above. Independent check pending.
+- `D027-S008-v027-HAND` (uncertain): B's hand area equals A exactly, so B carries A's hand result.
+- `D027-S008-v026-v027-INDEPENDENT-CHECK` (needs-human-review): the independent check of the hand (A) and the turtle ends, foam, seam and colour (B) is still to come.
