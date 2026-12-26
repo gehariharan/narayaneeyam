@@ -9,7 +9,8 @@
 - Dimensions: 1672 x 941, same as v021
 - Inspected: 2026-12-26T05:44:06Z, whole image at native size, with the arm, cord and both sages' toes enlarged
 - Outcome: needs-human-review
-- Scope: the order kept everything except the fifth arm and the thread pixel for pixel unchanged. The toe edit below is outside that order and has no recorded owner approval. v025 is the same picture with v021's toe pixels restored; the owner decides between them.
+- Scope: the first order covered only the fifth arm and the thread. Firstmate's later written order (inbox message 004; `/home/gehariharan/firstmate-nara/data/nara-fixes/review-24-answers-32-10-nails.md`) also asks for the nail marks on the two sages to be removed in the same new version, so the toe edit below is authorized.
+- Selection: v024 is the intended delivered version. v025, which restores the nail marks, is not selected or delivered.
 
 ## Method
 
@@ -20,7 +21,7 @@ Local pixel work on v021. No image model was used for v024 or v023; v022 used tw
 
 ## Measured change from v021
 
-14,347 pixels differ from v021 (overall box x 17-1658, y 389-859): 14,293 in the arm and cord area (x 620-821, y 389-559), 35 on the left sage's toes (x 17-26, y 836-846) and 19 on the right sage's big toe (x 1655-1658, y 854-859). Every other pixel is identical to v021.
+14,347 pixels differ from v021 (overall box x 17-1658, y 389-859): 14,293 in the arm and cord area (x 620-821, y 389-559), 35 on the left sage's toes (x 17-26, y 836-846) and 19 on the right sage's big toe (x 1655-1658, y 854-859). Both toe areas are covered by the later order. Every other pixel is identical to v021.
 
 Inside the arm and cord area, short stretches of outline were rebuilt where the removed arm met the shawl edge and where the old cord crossed the parasol edge. The rest of the shawl and parasol, and the torso, water pot, pot hand and dhoti, are v021 pixels.
 
@@ -45,4 +46,4 @@ Three v021 findings lie outside the edit and remain unresolved:
 
 independent check: done separately by firstmate's checker; result reported to firstmate
 
-The separate checker owns Brahma counts for the other book pictures. This report makes no claim about those pictures. v024 is not approved or selected.
+The separate checker owns Brahma counts for the other book pictures. This report makes no claim about those pictures. v024 is the intended delivery for owner review; it is not approved as art or selected for the book.
