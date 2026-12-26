@@ -153355,10 +153355,10 @@
       "file": "artifacts/d034/s004/landscape/candidate-v010.png",
       "version": "v010",
       "sha256": "3340ab4ce7e38a0b9b49ca74cb536bc75e3c2c00f70b971e2f98acfcf08b633f",
-      "reviewer": "Claude Code (Firstmate toenail retouch task; INTERIM, independent check pending); re-inspected by the no-mistakes test-phase agent",
-      "inspected_at": "2026-12-26T07:06:22Z",
+      "reviewer": "Claude Code (Firstmate toenail retouch task; INTERIM, independent check of 26 December 2026 recorded); re-inspected by the no-mistakes test-phase agent",
+      "inspected_at": "2026-12-26T07:14:24Z",
       "method": "focused-target-crop-only",
-      "outcome": "uncertain",
+      "outcome": "needs-fix",
       "anatomy_basis": "D034 stanza plan and bound character contracts; only Kaikeyi's visible foot toes were edited and checked.",
       "contracts": [
         {
@@ -153381,13 +153381,13 @@
       "evidence": [
         {
           "path": "art/reviews/d034-s004-landscape-v010-review-v001.md",
-          "sha256": "355e046c11a87b4b9ef682a12b1b87b0bd1a0e8ea13f0452d0b7da091deb456d"
+          "sha256": "05478ea05d19a2f582b34cd3acd51190a36261c57a16996cb6b943f0d02f1068"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Toes only. Big toe: the light nail oval and its rim are gone; the tip stays faded and see-through, as in v002. Toe 2: nail gone; the tip is slightly duller than the middle of the toe. Toes 3, 4 and 5: nails and rims gone; the separations end exactly as in v002. Halo: the yellowish band at the bottom of toes 2-3 (16 pixels, x 54-63, y 914-916) had only its yellow tint changed, to the toe-edge colour fitted on clean edges of the same foot. Each pixel keeps its exact lightness and its own colour grain, so no edge moved or softened. Under toes 4-5 the pixels inside the toes were not yellow by measurement and were left alone. The olive glow below toe 4's outline was left unchanged. No toe was added or removed."
+          "status": "needs-fix",
+          "observations": "Independent check, 26 December 2026: FAIL: \"only the first toe changed, and the nail rings on toes 2-5 and the yellow halo remain\". Producer: Toes only. Big toe: the light nail oval and its rim are gone; the tip stays faded and see-through, as in v002. Toe 2: nail gone; the tip is slightly duller than the middle of the toe. Toes 3, 4 and 5: nails and rims gone; the separations end exactly as in v002. Halo: the yellowish band at the bottom of toes 2-3 (16 pixels, x 54-63, y 914-916) had only its yellow tint changed, to the toe-edge colour fitted on clean edges of the same foot. Each pixel keeps its exact lightness and its own colour grain, so no edge moved or softened. Under toes 4-5 the pixels inside the toes were not yellow by measurement and were left alone. The olive glow below toe 4's outline was left unchanged. No toe was added or removed."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -153398,12 +153398,12 @@
           "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "No ghost nail, ring or duplicate toe seen at normal size, 6x, 12x or 20x. Everything outside the masks is byte-identical to v002."
+          "status": "needs-fix",
+          "observations": "Independent check, 26 December 2026: FAIL: \"only the first toe changed, and the nail rings on toes 2-5 and the yellow halo remain\". Producer: No ghost nail, ring or duplicate toe seen at normal size, 6x, 12x or 20x. Everything outside the masks is byte-identical to v002."
         },
         "text_artifacts": {
-          "status": "uncertain",
-          "observations": "No dark patch or blur seen in the edited toes. The big-toe tip is still see-through and the olive glow under toe 4 remains, both as in v002; toe 2's tip is slightly dull. Re-inspection at 6x and 12x: a slightly mottled greyish band across the big toe where the nail was, and a few tiny darker flecks on toe 3. Text and artifacts elsewhere were not checked."
+          "status": "needs-fix",
+          "observations": "Independent check, 26 December 2026: FAIL: \"only the first toe changed, and the nail rings on toes 2-5 and the yellow halo remain\". Test-step observation: a mottled grey-brown band across the big toe where the nail was, and small dark flecks on toe 3. Producer: the big-toe tip is still see-through and the olive glow under toe 4 remains, both as in v002; toe 2's tip is slightly dull. Text and artifacts elsewhere were not checked."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
@@ -153412,12 +153412,12 @@
       },
       "findings": [
         {
-          "id": "NARA-NAILS-D034-S004-v010-INTERIM",
-          "severity": "low",
-          "confidence": "medium",
-          "status": "uncertain",
-          "observed": "INTERIM. Plain pixel retouch, no image model (PIL, numpy and scipy only). Base: v002 (SHA-256 903eea469f6942af1b0206b6dd8d6a497983d1f0924f12ffeeec4c7a912c1a7c), the version the owner saw. Try 2 of 2, started again from v002. Nail marks on five toes removed, and the yellow tint of the halo band at the bottom of toes 2-3 corrected. The halo clean-up was ordered: firstmate's order of 26 December 2026, relaying the owner's \"same issue here in toe in this position nails will not be visible\": \"Remove the nails on her foot by the same plain pixel work as 34-10 and 36-10, and clean the faint yellowish halo at the toe tips in the same version. Everything else unchanged.\" Remaining marks: The big-toe tip is still see-through, as in v002. The faint olive glow under toe 4 remains, left unchanged by order. Toe 2's tip is slightly dull. A slightly mottled greyish band across the big toe and a few tiny darker flecks on toe 3 are visible at 6x and 12x.",
-          "repair": "Independent checker to inspect the exact candidate at normal size and 6x: nail shapes, toe-tip outlines and separations, and the halo area."
+          "id": "NARA-NAILS-D034-S004-v010-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "REJECTED. Independent check, 26 December 2026: FAIL: \"only the first toe changed, and the nail rings on toes 2-5 and the yellow halo remain\". Test-step observation: a mottled grey-brown band across the big toe where the nail was, and small dark flecks on toe 3. Plain pixel retouch, no image model (PIL, numpy and scipy only). Base: v002 (SHA-256 903eea469f6942af1b0206b6dd8d6a497983d1f0924f12ffeeec4c7a912c1a7c), the version the owner saw. Try 2 of 2, started again from v002. The producer's edit was meant to remove the nail marks on five toes and correct the yellow tint of the halo band at the bottom of toes 2-3. The halo clean-up was ordered: firstmate's order of 26 December 2026, relaying the owner's \"same issue here in toe in this position nails will not be visible\": \"Remove the nails on her foot by the same plain pixel work as 34-10 and 36-10, and clean the faint yellowish halo at the toe tips in the same version. Everything else unchanged.\" Other remaining marks: the big-toe tip is still see-through and the faint olive glow under toe 4 remains, both as in v002; toe 2's tip is slightly dull.",
+          "repair": "Do not use v010. Both pixel tries (v009, v010) are used, so this foot was not repaired by pixels. Superseded by d034/s004 v012. A different worker made v012 under firstmate's fallback (b): the image model on a toe crop, pasted back through a tight mask. v012 passed the independent check, and its own records follow separately."
         }
       ]
     },
@@ -153428,8 +153428,8 @@
       "file": "artifacts/d030/s004/landscape/candidate-v015.png",
       "version": "v015",
       "sha256": "e3e44c85cff0a553009f3d444705287cb81651a7975406ee4f04413da2b7b235",
-      "reviewer": "Claude Code (Firstmate toenail retouch task; INTERIM, independent check pending); re-inspected by the no-mistakes test-phase agent",
-      "inspected_at": "2026-12-26T07:06:24Z",
+      "reviewer": "Claude Code (Firstmate toenail retouch task; INTERIM, independent check of 26 December 2026 recorded); re-inspected by the no-mistakes test-phase agent",
+      "inspected_at": "2026-12-26T07:14:24Z",
       "method": "focused-target-crop-only",
       "outcome": "uncertain",
       "anatomy_basis": "D030 stanza plan and bound character contracts; only Kashyapa's toes were edited and checked.",
@@ -153486,29 +153486,29 @@
       "evidence": [
         {
           "path": "art/reviews/d030-s004-landscape-v015-review-v001.md",
-          "sha256": "aca35d531d7f85f0fa535f5afa3d1515293a9009b3f6eab6c366857c2197d93d"
+          "sha256": "0d102919f4a545b960b322af9642f0102e841a642a3afe614ca17511ba3cf062"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Toes only. Front foot big toe: nail ring gone, copied 15 px left and 12 px up. The tip is a little lighter in the middle, as the base skin there is. Rear foot big toe: nail ring gone, copied 12 px left and 10 px up. Small toes (front foot toes 2-5; rear foot toes 2-3): pixel-identical to v014's small-toe result, which passed the independent check. No toe was added or removed."
+          "status": "pass",
+          "observations": "Independent check, 26 December 2026: PASS for the retouched toes, noting only a very faint oval on a big toe. Producer: Toes only. Front foot big toe: nail ring gone, copied 15 px left and 12 px up. The tip is a little lighter in the middle, as the base skin there is. Rear foot big toe: nail ring gone, copied 12 px left and 10 px up. Small toes (front foot toes 2-5; rear foot toes 2-3): pixel-identical to v014's small-toe result, which passed the independent check. No toe was added or removed."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "574 changed pixels, all inside the masks, within x 1537-1638, y 843-883. Every other pixel is byte-identical to v012. No outline or separation pixel changed (0 locked pixels changed), and no new dark pixel was created. Other limbs were not reviewed."
+          "status": "pass",
+          "observations": "Independent check, 26 December 2026: PASS for the retouched toes, noting only a very faint oval on a big toe. Producer: 574 changed pixels, all inside the masks, within x 1537-1638, y 843-883. Every other pixel is byte-identical to v012. No outline or separation pixel changed (0 locked pixels changed), and no new dark pixel was created. Other limbs were not reviewed."
         },
         "faces": {
           "status": "uncertain",
           "observations": "Faces were not reviewed in this focused crop."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "No ring arc, ghost nail or duplicate toe seen at normal size, 6x, 10x or 3x contrast. Ghost-ring measurement: where the ring was is now within 1.5 lightness units of the rest of the patch on the rear big toe and within 3.0 on the front big toe. In v014 the rear ring was 5.0 units darker than the rest of the patch, which was the ghost the checker saw. Everything outside the masks is byte-identical to v012."
+          "status": "pass",
+          "observations": "Independent check, 26 December 2026: PASS for the retouched toes, noting only a very faint oval on a big toe. Producer: No ring arc, ghost nail or duplicate toe seen at normal size, 6x, 10x or 3x contrast. Ghost-ring measurement: where the ring was is now within 1.5 lightness units of the rest of the patch on the rear big toe and within 3.0 on the front big toe. In v014 the rear ring was 5.0 units darker than the rest of the patch, which was the ghost the checker saw. Everything outside the masks is byte-identical to v012."
         },
         "text_artifacts": {
           "status": "uncertain",
-          "observations": "No ring arc or dark dot seen in the edited toes, but re-inspection at 6x and 12x shows a faint greyish disc on the rear big toe where the nail was and a lighter patch on the front big toe. Text and artifacts elsewhere were not checked."
+          "observations": "Two spots remain where the nails were, visible at 6x but not noticeable at normal size: the pale oval on the front big toe, about 2.8 delta-E against the adjoining skin, and the faint greyish disc on the rear big toe, about 1.8 delta-E. Any later checker should look at these two spots first. Text and artifacts elsewhere were not checked."
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
@@ -153521,8 +153521,8 @@
           "severity": "low",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "INTERIM. Plain pixel retouch, no image model (PIL, numpy and scipy only). Base: v012 (SHA-256 c1f514ee4f31fa0b37615f1f4d72a7170c8b24b0f6c9c795414392ca49c9b620), the version the owner saw. Try 2 of 2, started again from v012. All nail marks on both feet removed, with larger big-toe masks to clear the ghost ring that failed v014. Ghost-ring measurement: where the ring was is now within 1.5 lightness units of the rest of the patch on the rear big toe and within 3.0 on the front big toe. In v014 the rear ring was 5.0 units darker than the rest of the patch, which was the ghost the checker saw. Remaining marks: a faint greyish disc on the rear big toe where the nail was and a lighter patch on the front big toe, both visible at 6x and 12x but not noticeable at normal size. Whether they are acceptable is still to be decided.",
-          "repair": "Independent checker to inspect the exact candidate at normal size and 6x: both big toes for any ghost ring, the rear greyish disc and the front lighter patch, and all nail shapes, patches, toe outlines and separations."
+          "observed": "Independent check: PASS (26 December 2026), noting only a very faint oval on a big toe. The check covered the retouched toes, not faces, text or the wider scene, so the full rubric is not complete. INTERIM. Plain pixel retouch, no image model (PIL, numpy and scipy only). Base: v012 (SHA-256 c1f514ee4f31fa0b37615f1f4d72a7170c8b24b0f6c9c795414392ca49c9b620), the version the owner saw. Try 2 of 2, started again from v012. All nail marks on both feet removed, with larger big-toe masks to clear the ghost ring that failed v014. Ghost-ring measurement: where the ring was is now within 1.5 lightness units of the rest of the patch on the rear big toe and within 3.0 on the front big toe. In v014 the rear ring was 5.0 units darker than the rest of the patch, which was the ghost the checker saw. Two spots remain: the pale oval on the front big toe, about 2.8 delta-E against the adjoining skin, and the faint greyish disc on the rear big toe, about 1.8 delta-E. Firstmate has been told of both and may still send this foot to the fallback.",
+          "repair": "Use v015 as the candidate for this toenail retouch, pending the owner. Any later checker should look at these two spots first. The full visual rubric and the owner's approval are still needed before it is selected."
         }
       ]
     }
