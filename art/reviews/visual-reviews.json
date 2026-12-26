@@ -152168,13 +152168,13 @@
       "evidence": [
         {
           "path": "art/reviews/d027-s008-landscape-v010-repair-interim-v001.md",
-          "sha256": "0355326057bcd2a936e20916dcfdae96fd0dc6e2830b257ef2d16f2b20ca1f5d"
+          "sha256": "addf6f58874bbc7801afad1a893c2bba6183bd3a70beb44a7516ff66c61f6090"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Vishnu has four attached arms and four visible hands. Six asura and seven deva pullers are visible; grouped grips overlap, so individual fingers and all feet were not verified."
+          "status": "needs-human-review",
+          "observations": "Vishnu has four attached arms and four visible hands, which his contract does not list for this stanza. Four asura and five deva pullers are visible; grouped grips overlap, so individual fingers and all feet were not verified."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -152194,7 +152194,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "Try 7/8 selected. Golden energy rays present; rain, dark cloud and poison smoke removed. Warm orange/cream Vasuki has stacked level turns around the mountain and links head-side asuras to tail-side devas. Whole scene is repainted under authorized Step C; not pixel-identical to v009. Try 8 returned to a loose S and was rejected."
+          "observations": "Try 7 of 8 is the producer candidate, not selected. Golden energy rays present; rain, dark cloud and poison smoke removed. Orange/cream Vasuki has stacked level turns around the mountain and links head-side asuras to tail-side devas. Whole scene is repainted under step (c) of Firstmate's decision of 26 Dec 2026, message 181, quoted in the evidence report; no pixel identity or colour match with v009 is claimed. The Vishnu figure departs from scene contract 8 and the plan. Try 8 returned to a loose S and was rejected."
         }
       },
       "findings": [
@@ -152203,8 +152203,16 @@
           "severity": "medium",
           "confidence": "medium",
           "status": "uncertain",
-          "observed": "Producer interim. Full-scene repaint from approved D027 S010 v012 with v009 visual reference; ImageGen try 7 of 8. The snake trace reads from left head through stacked mountain wraps to right tail. Exact edge-overlap and figure counts remain for independent check. All earlier tries and Step A attempts are rejected and recorded in the repair report.",
-          "repair": "Independent checker to trace the snake head-to-tail and count arms, hands, fingers, feet; inspect scene continuity and compare with v009."
+          "observed": "Producer interim. Full-scene repaint from approved D027 S010 v012 with v009 visual reference; ImageGen try 7 of 8. The snake trace reads from left head through stacked mountain wraps to right tail. Exact edge-overlap and figure counts remain for independent check. The other seven tries are rejected and recorded in the repair report. Not selected; independent check and owner comparison beside v009 pending.",
+          "repair": "Independent checker to trace the snake head-to-tail and count arms, hands, fingers, feet; inspect scene continuity, and compare with v009 including snake colour."
+        },
+        {
+          "id": "D027-S008-v010-VISHNU-PRESENCE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Carried forward from D027-S008-v009-VISHNU-PRESENCE: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but scene contract 8 says no second Vishnu figure, the plan shows his presence only as radiance, and d027-vishnu lists four arms only for S2-S4 and S9.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
         }
       ]
     }
