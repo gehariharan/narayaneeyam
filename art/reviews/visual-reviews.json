@@ -155827,6 +155827,236 @@
           "repair": "Show v012 to the owner as the 34-4 toenail repair. The full visual rubric and the owner's approval are still needed before it is selected."
         }
       ]
+    },
+    {
+      "chapter": 27,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d027/s007/landscape/candidate-v009.png",
+      "version": "v009",
+      "sha256": "61ea3309a2f291c554042e44515f380e9d0e7ab2e341a5f2ac6d4187c644ce5d",
+      "reviewer": "Claude (Firstmate dry-shell pixel task; producer candidate); independent check pending",
+      "inspected_at": "2026-12-26T11:47:37Z",
+      "method": "individual-native-resolution; image-model band (one try) plus plain-pixel repair candidate",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "Contract basis: the plan cast is Kurma only and scene contract 7 names only Kurma; the candidate shows a four-armed Vishnu, inherited from v007. This producer record covers the turtle's shell band edited from v007 (x 391-1368, y 622-748); the rest of the picture is byte-identical to v007.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d027.json",
+          "sha256": "460a75c84f61d3c66a94ad9303ebe2c14787c508ff5702b49177061ba1711002"
+        },
+        {
+          "path": "art/bible/characters/d027/scene-contracts.json",
+          "sha256": "d2783b2dac71cd777a732cfca5d9ea1e1f06729b9468ee90345c0d98efc52fa4"
+        },
+        {
+          "path": "art/bible/characters/d027-kurma/character.json",
+          "sha256": "0e88aac21ec005cc069c7f0e7a467bfbf64d8e795978c20ea47ae0ea14a525b6"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d027-s007-s010-landscape-dry-shell-pixel-repair-v001.md",
+          "sha256": "ee43645b819e375b4a176d4cb344d6a3d80b6cb0e4dc1d31740d672cdfee53ec"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Made from v007 and the image-model try 1. Nothing changed above y 620, so Vishnu's hand repaired in v007 is unchanged. The neck below its outline line, the front leg, belly and hind leg below the dark line under the old water, and the tail and body (x > 1268, y > 697) have 0 changed pixels. Within 10 rows above the shell's bottom line, 6,208 pixels that were dark in v007 (luminance < 75) changed (1,519 by more than 40 levels): the old dark line under the water, now the rim and its bottom outline (finding D027-S007-v009-RIM-OUTLINE-DEVIATION). The number of visible legs is unchanged. Inherited from v007: Vishnu has four arms, which his contract does not list for this stanza."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The shell meets the neck outline at the front and ends at a back edge continued from v007's own line at the tail; the head, legs and tail keep their v007 pixels and attachments. Not otherwise rechecked."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Outside the edited area; not rechecked."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No doubled outline or repeated plate seen in the shell at 2x and 6x. The rest of the picture was not rechecked."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No lettering in the edited area; the rest of the picture was not rechecked."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Producer look at normal size, 2x and 6x: the water band across the shell is gone, and the lower plates and rim read as one dry shell with the upper plates. Neck end: the two front plates close with their own rings and the rim narrows to the neck tip; no foam or cut. Tail end: the last plate's rings follow the back edge down to its bottom line, the rim stripes run straight to the back edge, and the sea outside is crisp. In the changed area 6,042 bluish pixels in v007 became 1 (a dark grey-blue outline pixel from the try at (478, 671)); no foam-like pixels in either. Colour: the try-derived pixels' lit mean (R>200, G>95, B<70) is (240.8, 146.9, 31.2), equal to v007's upper plates just above the old water. Residuals: the tail-end rim is straighter and smoother than the try's rim left of x 1244; the lower middle of the last plate is plain orange; the new part of the back edge is more upright than the line above it; small stair steps on the rim stripes along the neck at 6x. Independent check pending. Inherited from v007: Vishnu is outside the Kurma-only cast of the plan and scene contract. Firstmate's order: message 189 of 26 Dec 2026, item 2, quoted in the report."
+        }
+      },
+      "findings": [
+        {
+          "id": "D027-S007-v009-VISHNU-PRESENCE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Carried forward from D027-S007-v007-VISHNU-PRESENCE, outside the edited area: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but the plan cast is Kurma only, scene contract 7 names only Kurma, and d027-vishnu lists four arms only for S2-S4 and S9.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D027-S007-v009-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Carried forward from D027-S007-v007-LIMITS, outside the edited area: Faces, fingers, toes and proportions were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
+        },
+        {
+          "id": "D027-S007-v009-DRY-SHELL",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Producer: one dry shell across the turtle, both ends closed with the shell's own rings and rim, no foam left on it, and the shell in its own upper plates' colour. v008 (SHA-256 d3f0c578971a4e78481986c86e6be36ca508a149423d40f61e753a34e2b92fe1) was rejected by the producer for a repeated tooth pattern in its tail-end rim. Residuals as listed under scene_style_continuity.",
+          "repair": "Independent check: no leftover water or foam, no seam at either end, the shell reads as one, colour as in its own upper plates (message 189)."
+        },
+        {
+          "id": "D027-S007-v009-RIM-OUTLINE-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Against \"everything else pixel for pixel unchanged\": 6,208 pixels that were dark in v007 (luminance < 75), within 10 rows above the shell's bottom line, changed (1,519 by more than 40 levels). This is the dark line under the old water at the leg tops, redrawn as the rim and its bottom outline. Nothing below that line changed; the legs' lit pixels and the visible leg count are unchanged.",
+          "repair": "Firstmate to accept or refuse this deviation, as for the 328-pixel outline deviation of 27-8 B."
+        },
+        {
+          "id": "D027-S007-v009-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Producer candidate; the producer does not check its own work as final.",
+          "repair": "Independent check of both shell ends, foam, seams and colour, then the owner compares v009 with v007; v007 stays live until then."
+        }
+      ]
+    },
+    {
+      "chapter": 27,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d027/s010/landscape/candidate-v014.png",
+      "version": "v014",
+      "sha256": "94bbb41463a42c85ce66ddb826074b9567f01299cd4cc66d5006bf5a756006c2",
+      "reviewer": "Claude (Firstmate dry-shell pixel task; producer candidate); independent check pending",
+      "inspected_at": "2026-12-26T11:47:37Z",
+      "method": "individual-native-resolution; image-model band (one try) plus plain-pixel repair candidate",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "Contract basis: scene contract 10 allows no Vishnu figure and the plan cast omits him; Vasuki is one serpent; devas and asuras have ordinary anatomy. The candidate shows a central four-armed Vishnu, inherited from v012. This producer record covers the turtle's shell band edited from v012 (x 502-1196, y 757-827); the rest of the picture is byte-identical to v012.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d027.json",
+          "sha256": "460a75c84f61d3c66a94ad9303ebe2c14787c508ff5702b49177061ba1711002"
+        },
+        {
+          "path": "art/bible/characters/d027/scene-contracts.json",
+          "sha256": "d2783b2dac71cd777a732cfca5d9ea1e1f06729b9468ee90345c0d98efc52fa4"
+        },
+        {
+          "path": "art/bible/characters/d027-vasuki/character.json",
+          "sha256": "e4bcf5e23519179a49675f225174c05a4bd46f855532b5d688708444fea1999c"
+        },
+        {
+          "path": "art/bible/characters/d027-devas/character.json",
+          "sha256": "a63dfeb65ac3d191de56a9cabf0c4c347ba3755195c13b243fdd1473b0e9dba9"
+        },
+        {
+          "path": "art/bible/characters/d027-asuras/character.json",
+          "sha256": "1ef89cb356260859fa31ec5b8ba58beae4f670a0ec50f47020df6b7f9d99135b"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/d027-kurma/character.json",
+          "sha256": "0e88aac21ec005cc069c7f0e7a467bfbf64d8e795978c20ea47ae0ea14a525b6"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d027-s007-s010-landscape-dry-shell-pixel-repair-v001.md",
+          "sha256": "ee43645b819e375b4a176d4cb344d6a3d80b6cb0e4dc1d31740d672cdfee53ec"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Made from v012 and the image-model try 1. All 29,162 changed pixels lie in x 502-1196, y 757-827, the water band across the turtle; the pullers and their feet, the snake, Vishnu, the mountain and the sky are byte-identical to v012. Turtle parts flood-filled from v012: neck interior 0 changed, tail 0 (with its outline), hind leg interior 30, front leg interior 526; with their outlines, neck 26, front leg 1,283, hind leg 355. Every one of these was dark in v012 (luminance < 75): the dark strip under the old water, where the rim's bottom outline now lies (finding D027-S010-v014-RIM-OUTLINE-DEVIATION). The number of visible legs is unchanged. Inherited from v012: Vishnu has four arms, which his contract does not list for this stanza; deva and asura limbs, fingers and toes were not counted."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The shell meets the kept neck outline at the front and the try's back edge and corner at the tail; the head, legs and tail keep their v012 attachments. Not otherwise rechecked."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "Outside the edited area; not rechecked."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "No doubled outline or repeated plate seen in the shell at 2x and 6x. Vasuki is one continuous serpent (unchanged). Repeated or fused figures in the groups were not checked."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, signature, logo or watermark is visible; the edited band adds none."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "Producer look at normal size, 2x and 6x: the water band across the shell is gone, and the shell and its rim read as one dry shell. Neck end: the plates meet the neck outline with no foam or cut. Tail end: the try's back edge and corner sit against crisp v012 sea. In the changed area 5,591 bluish and 649 foam-like pixels in v012 became 0 and 0. Colour: the new pixels' lit mean (R>200, G>95, B<70) is (244.4, 143.3, 20.4) against (243.9, 142.4, 20.0) for v012's upper plates just above the old water. Residuals: small stair steps along the neck outline at 6x; a slightly uneven rim bottom at about x 600-650. Independent check pending. Inherited from v012: the central Vishnu departs from scene contract 10 and the plan. Firstmate's order: message 189 of 26 Dec 2026, item 2, quoted in the report."
+        }
+      },
+      "findings": [
+        {
+          "id": "D027-S010-v014-VISHNU-PRESENCE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Carried forward from D027-S010-v012-VISHNU-PRESENCE, outside the edited area: A four-armed Vishnu is shown. The reviewer's note asks for Bhagwan's image, but scene contract 10 says no Vishnu figure, the plan cast omits him, and d027-vishnu lists four arms only for S2-S4 and S9.",
+          "repair": "Have the owner confirm or reject this departure on the exact candidate before any approval."
+        },
+        {
+          "id": "D027-S010-v014-LIMITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Carried forward from D027-S010-v012-LIMITS, outside the edited area: Deva and asura anatomy, all faces, attachments and proportions were not recorded.",
+          "repair": "Reopen the exact candidate at native resolution and record the missing counts and observations before any clearance."
+        },
+        {
+          "id": "D027-S010-v014-DRY-SHELL",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Producer: one dry shell across the turtle, clean ends, no water or foam left on it, and the shell in its own upper plates' colour. v013 (SHA-256 1d77b163281f12d3679b86dfd0477034d377398c0f9122c652561a3a1e742940) was rejected by the producer: 199 pixels inside the neck changed. Residuals as listed under scene_style_continuity.",
+          "repair": "Independent check: no leftover water or foam, no seam at either end, the shell reads as one, colour as in its own upper plates (message 189)."
+        },
+        {
+          "id": "D027-S010-v014-RIM-OUTLINE-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Against \"everything else pixel for pixel unchanged\": 1,664 pixels of the turtle's parts that were dark in v012 (luminance < 75) changed: front leg 1,283 (x 552-766, y 790-825; 526 of them in its flood interior's dark strip), hind leg 355 (x 1045-1115, y 795-811) and neck outline 26 (x 552-557, y 792-798). This is the dark line under the old water at the leg tops, redrawn as the rim's bottom outline. The neck and tail interiors, the legs' lit pixels and the visible leg count are unchanged.",
+          "repair": "Firstmate to accept or refuse this deviation, as for the 328-pixel outline deviation of 27-8 B."
+        },
+        {
+          "id": "D027-S010-v014-INDEPENDENT-CHECK",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "Producer candidate; the producer does not check its own work as final.",
+          "repair": "Independent check of both shell ends, foam, seams and colour, then the owner compares v014 with v012; v012 stays live until then."
+        }
+      ]
     }
   ]
 }
