@@ -303,8 +303,8 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(labels.every(text => text.includes('not cleared for final publication') || text.includes('not art approval')));
   const historicalLabels = [...validation.results.values()].filter(item => item.status === 'historical');
   assert.ok(historicalLabels.every(item => item.label.includes('not cleared for final publication')));
-  assert.equal(historicalLabels.length, 337);
-  assert.equal(labels.length - historicalLabels.length, 705);
+  assert.equal(historicalLabels.length, 344);
+  assert.equal(labels.length - historicalLabels.length, 698);
   const d093 = selectedImages(batches).filter(image => image.chapter === 93).map(image => ({ image, review: reviewFor(validation, image) }));
   assert.equal(d093.length, 10);
   assert.deepEqual(d093.filter(item => item.review.status === 'historical').map(item => item.image.sloka), [3, 6, 7, 9, 10]);
@@ -363,9 +363,9 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(d031.every(item => item.status === 'inspected' && item.label.includes('not art approval')));
   const d034 = selectedImages(batches).filter(image => image.chapter === 34).map(image => reviewFor(validation, image));
   assert.equal(d034.length, 10);
-  // 26 Dec 2026 owner approval: S003, S005, S007 and S009 are exact-checksum residual labels; the rest stay inspected.
-  assert.deepEqual(selectedImages(batches).filter(image => image.chapter === 34).filter(image => reviewFor(validation, image).status === 'historical').map(image => image.sloka), [3, 5, 7, 9]);
-  assert.ok(d034.every(item => item.label.includes('not art approval') || item.label.includes('owner-picture-board-approval-20261226')));
+  // 26 Dec 2026 owner approvals: S003, S005, S007 and S009 (picture board) and S004 and S010 (final nine) are exact-checksum residual labels; the rest stay inspected.
+  assert.deepEqual(selectedImages(batches).filter(image => image.chapter === 34).filter(image => reviewFor(validation, image).status === 'historical').map(image => image.sloka), [3, 4, 5, 7, 9, 10]);
+  assert.ok(d034.every(item => item.label.includes('not art approval') || item.label.includes('owner-picture-board-approval-20261226') || item.label.includes('owner-final-nine-approval-20261226')));
   const d040 = selectedImages(batches).filter(image => image.chapter === 40).map(image => reviewFor(validation, image));
   assert.equal(d040.length, 10);
   assert.ok(d040.every(item => item.status === 'inspected' && item.label.includes('not art approval')));
@@ -383,10 +383,15 @@ test('repository historical labels match the preserved audits', async () => {
   assert.ok(d044.every(item => item.status === 'inspected' && item.label.includes('not art approval')));
 });
 
-test('D030 publication exception is limited to the exact live S006 selection and never clears approval', async t => {
+test('D030 publication exception is limited to the exact S006 selection of batch v018 and never clears approval', async t => {
   const root = fileURLToPath(new URL('..', import.meta.url));
   const batches = await loadSelections(root);
-  const batch = batches.find(item => item.selectionFile === 'd030-comparison-v018.json');
+  // The owner's final-nine approval of 26 Dec 2026 replaces S006 v015 in batch v019, so the exception no longer applies live.
+  assert.ok(!batches.some(item => item.selectionFile === 'd030-comparison-v018.json'));
+  const live = batches.find(item => item.selectionFile === 'd030-comparison-v019.json');
+  assert.ok(live && !live.publication_exceptions);
+  assert.equal(selectedImages([live]).find(item => item.sloka === 6 && item.role === 'matte').version, 'v024');
+  const batch = { ...JSON.parse(await fs.readFile(path.join(root, 'art/batches/d030-comparison-v018.json'), 'utf8')), selectionFile: 'd030-comparison-v018.json' };
   assert.ok(batch);
   const image = selectedImages([batch]).find(item => item.chapter === 30 && item.sloka === 6 && item.role === 'matte');
   const state = reviewFor(await validateSelections(root, [batch]), image);
@@ -615,7 +620,7 @@ test('D030 S009 revision pins the middle-ground gesture to its updated plan with
   const root = fileURLToPath(new URL('..', import.meta.url));
   const batches = await loadSelections(root);
   const prior = JSON.parse(await fs.readFile(path.join(root, 'art/batches/d030-comparison-v013.json'), 'utf8'));
-  const current = batches.find(item => item.selectionFile === 'd030-comparison-v018.json');
+  const current = batches.find(item => item.selectionFile === 'd030-comparison-v019.json');
   const planBytes = await fs.readFile(path.join(root, 'art/plans/d030.json'));
   const plan = JSON.parse(planBytes);
   const reviewFile = JSON.parse(await fs.readFile(path.join(root, 'art/reviews/visual-reviews.json'), 'utf8'));
@@ -630,9 +635,10 @@ test('D030 S009 revision pins the middle-ground gesture to its updated plan with
   assert.equal(current.rows[8].matte.file, 'artifacts/d030/s009/landscape/candidate-v014.png');
   assert.equal(current.rows[8].matte.version, 'v014');
   assert.match(current.rows[8].candidate_status, /vessel-hand patch.*R−B 119/);
-  assert.equal(current.publication_exceptions.length, 1);
-  // Rows replaced by the owner's 26 Dec 2026 picture-board approval; every other row is unchanged from v013.
-  const ownerApproved = new Map([[1, 'v007'], [3, 'v017'], [7, 'v019'], [8, 'v009'], [10, 'v009']]);
+  // S006 v015 is replaced, so the S006 publication exception of batch v018 is gone.
+  assert.equal(current.publication_exceptions, undefined);
+  // Rows replaced by the owner's 26 Dec 2026 picture-board and final-nine approvals; every other row is unchanged from v013.
+  const ownerApproved = new Map([[1, 'v007'], [3, 'v017'], [4, 'v015'], [5, 'v023'], [6, 'v024'], [7, 'v019'], [8, 'v009'], [10, 'v009']]);
   for (const [n, version] of ownerApproved) assert.equal(current.rows.find(item => item.n === n).matte.version, version);
   for (const row of current.rows.filter(item => item.n !== 9 && !ownerApproved.has(item.n))) {
     const before = prior.rows.find(item => item.n === row.n);
@@ -650,7 +656,7 @@ test('D030 S009 revision pins the middle-ground gesture to its updated plan with
   assert.equal(active[0].art_approval, false);
   assert.equal(captainDecisions.decisions[0].status, 'superseded');
   assert.equal(captainDecisions.decisions[0].superseded_by_decision, active[0].id);
-  const residualLabelled = new Set([1, 3, 7, 8]);
+  const residualLabelled = new Set([1, 3, 4, 5, 6, 7, 8]);
   for (const row of current.rows.filter(item => !residualLabelled.has(item.n))) {
     const review = reviewFile.reviews.find(item => item.chapter === 30 && item.sloka === row.n && item.file === row.matte.file && item.version === row.matte.version && item.sha256 === row.matte.sha256);
     assert.ok(review, `fresh exact-checksum review for S${String(row.n).padStart(3, '0')}`);
@@ -1250,11 +1256,71 @@ test('owner picture-board approval of 26 Dec 2026 selects the 33 final book pict
     const image = images.find(item => item.chapter === chapter && item.sloka === sloka && item.role === 'matte');
     for (const fault of faults) assert.match(reviewFor(validation, image).label, fault);
   }
-  // The nine pictures not yet approved keep their earlier selections.
-  for (const [chapter, sloka, version] of [[30, 4, 'v010'], [30, 5, 'v019'], [30, 6, 'v015'], [32, 2, 'v001'], [32, 3, 'v004'], [34, 4, 'v001'], [34, 10, 'v002'], [36, 10, 'v002'], [27, 8, 'v005']]) {
+  // The nine pictures this approval left open are not among the 33; the owner's final-nine approval selects them (next test).
+  for (const [chapter, sloka] of [[30, 4], [30, 5], [30, 6], [32, 2], [32, 3], [34, 4], [34, 10], [36, 10], [27, 8]]) {
+    assert.ok(images.some(item => item.chapter === chapter && item.sloka === sloka && item.role === 'matte'), `${chapter}-${sloka}`);
+    assert.ok(!approved.some(item => item[0] === chapter && item[1] === sloka));
+  }
+});
+
+test('owner final-nine approval of 26 Dec 2026 selects the last nine book pictures with exact checksums and honest review labels', async () => {
+  const root = fileURLToPath(new URL('..', import.meta.url));
+  const batches = await loadSelections(root);
+  const validation = await validateSelections(root, batches);
+  const images = selectedImages(batches);
+  const { reviews } = JSON.parse(await fs.readFile(path.join(root, 'art/reviews/visual-reviews.json'), 'utf8'));
+  const chosen = [
+    [27, 8, 'v030', '98b0be285accba65a4933a4b7bc82372ba77c2d876af86a48b21f853bca52dcd', 'pass-rubric-open'],
+    [30, 4, 'v015', 'e3e44c85cff0a553009f3d444705287cb81651a7975406ee4f04413da2b7b235', 'uncertain'],
+    [30, 5, 'v023', '3876872256b5ab52fe3ab9035b3ec7dbdba8270e806188c081d8e3a315919dcd', 'pass-focused'],
+    [30, 6, 'v024', '9021782c8c36cec8b29819758fd277d238fb577a6eaa2d0a57f2c105c3064646', 'needs-human-review'],
+    [32, 2, 'v008', '15e4dbcc7854fa2d510f7167f66a01fc162a8184db9275106593d400de022099', 'uncertain'],
+    [32, 3, 'v011', '744d143b1619cf5b507ee7f75ba389998e04038aeba27f5e29f4c5f1caf159fc', 'uncertain'],
+    [34, 4, 'v012', '47ae942b051ee210062aefb086d27787a3b4a0d7fde4afee7c09817cad8ca644', 'uncertain'],
+    [34, 10, 'v004', 'cf8658dbc2bc5602197394b08937c9a2df725da9210f6aa524239b70a04028f1', 'uncertain'],
+    [36, 10, 'v007', 'b889c79c29216d99a23c730f030e3281ba26f92673830ad742845af194acc067', 'pass']
+  ];
+  for (const [chapter, sloka, version, sha, state] of chosen) {
     const image = images.find(item => item.chapter === chapter && item.sloka === sloka && item.role === 'matte');
     assert.ok(image, `${chapter}-${sloka}`);
     assert.equal(image.version, version);
-    assert.ok(!approved.some(item => item[0] === chapter && item[1] === sloka));
+    assert.equal(image.sha256, sha);
+    assert.equal(image.file, `artifacts/d${String(chapter).padStart(3, '0')}/s${String(sloka).padStart(3, '0')}/landscape/candidate-${version}.png`);
+    const record = reviews.find(item => item.chapter === chapter && item.sloka === sloka && item.role === 'matte' && item.sha256 === sha);
+    assert.ok(record, `review record for ${chapter}-${sloka}`);
+    assert.equal(record.outcome, state.startsWith('pass') ? 'pass' : state);
+    const result = reviewFor(validation, image);
+    if (state === 'pass') {
+      assert.equal(result.status, 'inspected');
+    } else {
+      assert.equal(result.status, 'historical');
+      assert.match(result.label, /Captain-accepted residual per decision owner-final-nine-approval-20261226: /);
+      assert.ok(result.label.includes('not cleared for final publication'));
+    }
   }
+  // 30-5 v023 passed only a focused check of the repaired area, which the label discloses.
+  assert.match(reviewFor(validation, images.find(item => item.chapter === 30 && item.sloka === 5 && item.role === 'matte')).label, /focused check of the repaired area only/);
+  // 27-8 v030 has no open finding: the owner's pick or the independent Step 13 check resolved each one.
+  const v030 = reviews.find(item => item.chapter === 27 && item.sloka === 8 && item.version === 'v030');
+  assert.equal(v030.findings.find(item => item.id === 'D027-S008-v030-VISHNU-PRESENCE').status, 'resolved');
+  assert.match(v030.findings.find(item => item.id === 'D027-S008-v030-VISHNU-PRESENCE').repair, /'Use B'/);
+  const label278 = reviewFor(validation, images.find(item => item.chapter === 27 && item.sloka === 8 && item.role === 'matte')).label;
+  for (const [id, basis] of [['SNAKE-TRACE', /'Use B'/], ['TURTLE-LEG', /'Use B'/], ['ASURA-COUNT', /'Use B'/], ['DRY-SHELL', /Step 13.*PASS \(with minor notes\)/], ['INDEPENDENT-CHECK', /Step 13.*PASS \(with minor notes\)/]]) {
+    const finding = v030.findings.find(item => item.id === `D027-S008-v030-${id}`);
+    assert.equal(finding.status, 'resolved', id);
+    assert.match(finding.repair, basis, id);
+  }
+  assert.ok(v030.findings.every(item => ['resolved', 'pass'].includes(item.status)));
+  // The label reports the pass and names no finding as open, but discloses that the full rubric was not re-done.
+  assert.doesNotMatch(label278, /D027-S008-v030-|needs-fix|unresolved/);
+  assert.match(label278, /review outcome is now pass/);
+  assert.match(label278, /rubric checks remain as recorded and were not re-done/);
+  assert.notEqual(v030.checks.attachment_proportions.status, 'pass');
+  // The later toenail retouches 34-10 v007 and 36-10 v009 passed the independent check but were not chosen.
+  for (const [chapter, sloka, version] of [[34, 10, 'v007'], [36, 10, 'v009']]) {
+    assert.ok(reviews.some(item => item.chapter === chapter && item.sloka === sloka && item.version === version));
+    assert.ok(!images.some(item => item.chapter === chapter && item.sloka === sloka && item.version === version));
+  }
+  // 27-7 and 27-10 keep the picture-board selections.
+  for (const [sloka, version] of [[7, 'v007'], [10, 'v012']]) assert.equal(images.find(item => item.chapter === 27 && item.sloka === sloka && item.role === 'matte').version, version);
 });

@@ -8,7 +8,7 @@ This is an owner selection of comparison pictures. It is not art approval: `art/
 
 Selection files: `d025-comparison-v005.json`, `d027-comparison-v002.json`, `d030-comparison-v018.json`, `d032-comparison-v002.json`, `d034-comparison-v002.json`, `d057-comparison-v006.json`. Earlier batch files are kept as they were. Native dimensions are recorded in each batch row; SHA-256 values were computed from the final files under `data/nara-fixes/out/` on 26 Dec 2026.
 
-Not yet approved and left exactly as selected before: 30-4, 30-5, 30-6, 32-2, 32-3, 34-4, 34-10, 36-10 and 27-8.
+Not covered by this approval, which left them exactly as selected before: 30-4, 30-5, 30-6, 32-2, 32-3, 34-4, 34-10, 36-10 and 27-8. The owner chose these later the same day; see `art/reviews/owner-final-nine-approval-20261226.md`.
 
 | Dasakam | Sloka | Selected | Replaces | SHA-256 | Latest recorded review of these bytes |
 |---|---|---|---|---|---|
