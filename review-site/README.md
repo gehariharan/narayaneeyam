@@ -19,8 +19,8 @@ already attached; Actions uploads review WebPs to R2, applies pending D1 migrati
 this fails) and deploys a Worker version without changing those routes. Before
 deploying the Worker, the workflow uploads review media from the checksum-pinned
 review-only release bundle (see "Delta media uploads" below). Actions then verifies anonymously,
-without the passphrase, that the live index, every chapter page, a media path,
-feedback, reviewer decisions, sign-off, captain confirmation and the captain key all return the locked 401 response (`review-site/scripts/verify-live-pages.mjs`).
+without the passphrase, that the live index, the replies page, every chapter page, a media path,
+feedback, reviewer decisions, comment replies, sign-off, captain confirmation and the captain key all return the locked 401 response (`review-site/scripts/verify-live-pages.mjs`).
 Page content is checked before deployment by `review-site/scripts/test.mjs`. Raw intake, masters, candidates, prompts, and
 feedback exports must never be included in that bundle.
 
@@ -151,11 +151,11 @@ It does not expose raw intake folders, provenance files or generated masters.
 
 ## Passphrase lock
 
-Every request under `/narayaneeyam` (index, chapter pages, `/media/*` images,
-`HEAD` requests, `POST /api/feedback`, `GET /api/decisions`, `POST /api/signoff`,
+Every request under `/narayaneeyam` (index, chapter pages, `/replies`, `/media/*` images,
+`HEAD` requests, `POST /api/feedback`, `GET /api/decisions`, `GET /api/replies`, `POST /api/signoff`,
 `POST /api/confirm` and `POST /api/captain-key`) requires one shared
 passphrase. Locked visitors get a small passphrase page (HTTP 401, `Cache-Control: no-store`,
-`noindex`); images, feedback, decisions, sign-off and confirmation return an empty 401. The passphrase form posts to
+`noindex`); images, feedback, decisions, replies, sign-off and confirmation return an empty 401. The passphrase form posts to
 `/narayaneeyam/unlock`, which accepts same-origin requests only, rate-limits
 attempts per IP through the `FEEDBACK_LIMIT` binding (key `unlock:<ip>`) and
 compares SHA-256 digests in constant time. A correct passphrase sets an
@@ -186,8 +186,8 @@ validation, prepared SQL statements, a honeypot and a 60/minute per-IP edge rate
 limit through the `DECISION_LIMIT` binding, so one-click Approve works through a
 whole Dasakam. Unlock attempts keep their own 10/minute limit. IP addresses are used transiently for the rate limiter, not saved in D1.
 The rate limiter is regional, not a global hard quota. There is no
-browser administration panel; the only listing is the latest decision per stanza
-described below. Feedback, like every other
+browser administration panel; the only listings are the latest decision per stanza
+and the comments with our replies (`/replies`), both described below. Feedback, like every other
 route, requires the passphrase unlock described above.
 
 Each Dasakam has its own revision, a hash of that chapter's bundled data. A
@@ -281,8 +281,8 @@ painting answers an open note, its card shows "Fixed, re-check" with a "Show bef
 toggle between the earlier painting the note was about (built from the note's exact
 file and checksum, as `media/dNNN-sNNN-previous-vNNN-*.webp`) and the new one. A
 text-only fix shows "Fixed, re-check" without a new painting. The reviewer then
-approves, or asks again with a new note. The data bundle carries only note ids; the
-note text is read behind the lock from D1.
+approves, or asks again with a new note. The data bundle carries a note's id, never its
+text, which is read behind the lock from D1.
 
 **Replies under comments.** `art/feedback/replies.json` holds the studio's reply to
 each reviewer comment, matched by the comment's D1 id: the dasakam and stanza, the
@@ -291,7 +291,8 @@ date, our reply in one or two plain sentences, and a state. The states are
 no change", with the reason) and `open` ("Still open"). The file keeps no reviewer
 name or comment text. On the live card the comment is read by id from D1
 (`GET /api/decisions` returns it under `comments`), shown exactly as stored with its
-name and date, and our reply follows it, marked "Our reply". A comment row is
+name and date, and our reply follows it, marked "Our reply". These threads sit
+below the card's decision buttons. A comment row is
 returned only when its dasakam and stanza are the reply's. A fixed image reply
 names the painting the comment was made on (file, version and checksum, built as
 the `previous` derivative) and the new version. The reply then shows the two small,
@@ -311,7 +312,7 @@ refuses a fixed image reply whose new version is neither the one the card shows 
 pinned this way. The card's before/after button uses the most recent earlier
 painting among the fixes it shows.
 
-`/replies` lists every reviewer comment (approvals excluded) on the site's slokas,
+`/replies`, linked from the front page and from each card with replies, lists every reviewer comment (approvals excluded) on the site's slokas,
 with our reply and its state, or "No reply yet", which is not a state of ours. It can
 be filtered by dasakam and state (`?d=25` links straight to a dasakam). The Worker
 finds the comments with no reply when it serves the page, so the counts cover all of
