@@ -1,7 +1,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import { renderChapter, renderIndex, isExcludedReference } from '../review-site/views.mjs';
+import { renderChapter, renderIndex, renderReplies, isExcludedReference, visibleText } from '../review-site/views.mjs';
+import { loadSelections } from '../review-site/selections.mjs';
+import { validateSelections, reviewFor } from '../review-site/image-review.mjs';
+import { readReplies, repliesFor, replyViews } from '../review-site/replies.mjs';
+import { reviewTitle } from '../review-site/titles.mjs';
 
 // Two small chapters stand in for the ignored release bundle.
 const image = (role, n, extra = {}) => ({ role, label: role, version: role === 'reference' ? 'source' : 'v002', key: `media/d001-s00${n}-${role}-${extra.tag || 'a'}.webp`, ...extra });
@@ -182,12 +186,72 @@ test('a chapter without its own revision accepts no feedback', async () => {
   assert.equal(env.writes.length, 0);
 });
 
-test('no built page shows the word "stanza" to a visitor; the book calls it a sloka', () => {
-  const dataset = { chapters: [d1, d2], awaiting: undefined };
-  const pages = [renderChapter(d1), renderChapter(d1, undefined, '/narayaneeyam/', true, [d1, d2]), renderIndex(dataset, './', false), renderIndex(dataset, './', true)];
-  for (const html of pages) {
-    assert.ok(html.includes('<span class="label">Sloka</span>') || html.includes('slokas'));
-    // The client script's own function and variable names (stanzaState, byStanza) are code, not text.
-    assert.doesNotMatch(html.replace(/stanzaState|byStanza/g, ''), /stanza/i, 'a built page must not show the word "stanza"');
+// What a visitor can read or hear: the text between tags, the spoken or hovered attributes, and the
+// client script's messages. The script's own names (stanzaState, byStanza) are code, not text.
+function readable(html) {
+  const script = html.match(/<script>([\s\S]*?)<\/script>/)[1].replace(/stanzaState|byStanza/g, '');
+  const markup = html.replace(/<(style|script)>[\s\S]*?<\/\1>/g, '');
+  const attributes = [...markup.matchAll(/ (?:alt|title|aria-label|placeholder|data-show-before|data-show-after)="([^"]*)"/g)].map(m => m[1]);
+  return [markup.replace(/<[^>]*>/g, '\n'), ...attributes, script].join('\n');
+}
+
+// The site's chapters from the project's own selections, content, plans and replies. The pictures
+// are not in the repository, so each media key is a stand-in.
+async function projectData(root) {
+  const json = async file => JSON.parse(await fs.readFile(new URL(file, root), 'utf8'));
+  const dir = root.pathname;
+  const batches = await loadSelections(dir);
+  const validation = await validateSelections(dir, batches);
+  const replyDoc = await readReplies(dir);
+  const chapters = [];
+  for (const batch of batches) {
+    const id = batch.daskam_id, d = `d${String(id).padStart(3, '0')}`;
+    const content = await json(`content/daskams/${d}.json`), plan = await json(`art/plans/${d}.json`);
+    const rows = [];
+    for (const row of batch.rows) {
+      const stanza = content.stanzas.find(x => x.n === row.n);
+      const picture = (role, item) => ({ role, label: item.label || role, displayLabel: item.displayLabel || (role === 'alternate' ? item.label : undefined), version: item.version, key: 'media/stand-in.webp', inspectionLabel: role === 'reference' ? undefined : reviewFor(validation, { ...item, chapter: id, sloka: row.n, role })?.label });
+      const images = [...(row.references || [row.reference]).map(item => picture('reference', item)), picture('matte', row.matte), ...(row.alternates || []).map(item => picture('alternate', item))];
+      const replies = await replyViews(repliesFor(replyDoc, id, row.n), { key: 'media/stand-in.webp', version: row.matte.version }, `${d} S${row.n}`, async item => ({ key: 'media/stand-in.webp', version: item.version }));
+      rows.push({ n: row.n, title: row.title || reviewTitle(stanza, plan.stanzas.find(x => x.n === row.n).alt), candidateStatus: row.candidate_status, commentary: stanza.commentary_en || '', commentarySource: stanza.commentary_source, sanskrit: stanza.sanskrit || '', transliteration: stanza.stanza_roman || '', images, replies });
+    }
+    chapters.push({ id, title: `Dasakam ${id}`, revision: d, reviewNotice: batch.review_notice || '', rows });
   }
+  return { chapters };
+}
+
+test('no page of the project shows the word "stanza" to a visitor; the book calls it a sloka', async () => {
+  const data = await projectData(new URL('../', import.meta.url));
+  const pages = data.chapters;
+  assert.ok(pages.length > 0);
+  for (const live of [true, false]) {
+    const base = live ? '/narayaneeyam/' : './';
+    const html = [
+      ['index', renderIndex(data, base, live)],
+      ['replies', renderReplies(data, base, live)],
+      ...pages.map(chapter => [chapter.title, renderChapter(chapter, chapter.revision, base, live, pages)]),
+    ];
+    for (const [name, page] of html) assert.deepEqual(readable(page).match(/.{0,60}stanza.{0,40}/gi), null, `${name} shows "stanza"`);
+  }
+});
+
+test('repository text says sloka on the page, in the case it was written, and leaves identifiers alone', () => {
+  assert.equal(visibleText('A stanza, Stanza 2, STANZA; stanzas, Stanzas, STANZAS'), 'A sloka, Sloka 2, SLOKA; slokas, Slokas, SLOKAS');
+  assert.equal(visibleText('the next stanza’s photo & nostanza pictures'), 'the next sloka’s photo &amp; nosloka pictures');
+  assert.equal(visibleText("stanza's"), 'sloka&#39;s');
+  assert.equal(visibleText('stanza_gaps'), 'stanza_gaps');
+  assert.equal(visibleText(undefined), '');
+
+  const chapter = structuredClone(d1);
+  chapter.reviewNotice = 'Stanzas 1 and 2 are mapped.';
+  const [row] = chapter.rows;
+  Object.assign(row, {
+    title: reviewTitle({}, 'Dasakam 21 stanza 1: canonical form and worship'), candidateStatus: 'Held for this stanza.', commentary: 'This stanza praises Him.',
+    commentarySource: 'content/stanza/one.txt', replies: [{ id: 'stanza-reply', state: 'open', at: '2026-12-26', reply: 'The stanza stays open.' }],
+  });
+  row.images[0].displayLabel = 'Also shows next stanza’s Vishnudutas';
+  row.images[1].inspectionLabel = 'Inspected against the stanza';
+  const html = renderChapter(chapter);
+  for (const shown of ['<h2>Sloka 001 · Dasakam 21 sloka 1: canonical form and worship', 'Slokas 1 and 2 are mapped.', 'Held for this sloka.', 'This sloka praises Him.', 'The sloka stays open.', 'Also shows next sloka’s Vishnudutas', 'Inspected against the sloka']) assert.ok(html.includes(shown), `missing ${shown}`);
+  assert.ok(html.includes('data-thread="stanza-reply"') && html.includes('<code>content/stanza/one.txt</code>'));
 });

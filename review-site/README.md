@@ -229,7 +229,7 @@ confirmed. Like
 `/api/decisions`, each stanza counts only its latest decision on the painting shown
 now; decisions on an earlier version, legacy notes, and a Redraw, Small edit or
 Text issue closed on the current painting leave it undecided. A legend
-and a line such as "51 of 100 dasakams have paintings · 49 awaiting painting · 120 of 526 stanzas
+and a line such as "51 of 100 dasakams have paintings · 49 awaiting painting · 120 of 526 slokas
 reviewed" (the awaiting count appears only when there are any)
 sit above the tiles. If the database cannot be read, the tiles still link every
 chapter and the page says progress is unavailable. The static preview `index.html`
