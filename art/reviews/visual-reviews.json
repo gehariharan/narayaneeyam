@@ -150896,7 +150896,62 @@
         }
       ],
       "tool": "Plain pixel edit (no image model); sky texture from the same picture, original edges copied from v008. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher.",
-      "retention": "Firstmate's final choice for D053 S006 is v041, and work on this picture stops (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). The far-right jackal shows no tail; this stays as a known fault. The later v042 is rejected, see d053-s006-v042-pixel-repair-review-v001.md. The independent checker did not check v041 on its own and recommended v008. v008 was Firstmate's earlier accepted candidate; the review site still selects v005, and nothing is replaced until the owner decides."
+      "retention": "Firstmate's final choice for D053 S006 is v041, and work on this picture stops (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). The far-right jackal shows no tail; this stays as a known fault. The later v042 is rejected, see d053-s006-v042-pixel-repair-review-v001.md. The independent checker did not check v041 on its own and recommended v008. v008 was Firstmate's earlier accepted candidate; the review site still selects v005, and nothing is replaced until the owner decides.",
+      "supplemental_inspections": [
+        {
+          "chapter": 53,
+          "sloka": 6,
+          "role": "matte",
+          "file": "artifacts/d053/s006/landscape/candidate-v041.png",
+          "version": "v041",
+          "sha256": "985b72bd59f09e82f39bb666c70d0d6a7486d170ab62d0aab1886d7b87db21cc",
+          "reviewer": "Producer follow-up (Firstmate-managed task)",
+          "inspected_at": "2026-12-27T08:54:00Z",
+          "method": "two-authorized-raw-output-anatomy-counts; six-times visual inspection",
+          "outcome": "needs-fix",
+          "anatomy_basis": "Each jackal must show one complete head, four legs and one tail.",
+          "contracts": [],
+          "evidence": [
+            {
+              "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
+              "sha256": "6b482fb323dcb6ce4ff9e3f22ab56bd6d6e46075211e25823287b50fd2d21569"
+            }
+          ],
+          "checks": {
+            "limbs_hands_feet": {
+              "status": "needs-fix",
+              "observations": "Try 1 has five heads and tails but not four separately readable legs on every jackal. Try 2 has four clear legs on jackals 1–4 and only three on jackal 5. No candidate or after-check was made."
+            },
+            "attachment_proportions": {
+              "status": "uncertain",
+              "observations": "The raw attempts were stopped after the anatomy count; attachment was not independently checked."
+            },
+            "faces": {
+              "status": "uncertain",
+              "observations": "The attempts were counted for heads, but face quality was not checked."
+            },
+            "duplication_fusion": {
+              "status": "uncertain",
+              "observations": "No duplication/fusion check was recorded."
+            },
+            "text_artifacts": {
+              "status": "uncertain",
+              "observations": "No text-artifact check was recorded."
+            },
+            "scene_style_continuity": {
+              "status": "uncertain",
+              "observations": "No scene/style check was recorded."
+            }
+          },
+          "findings": [
+            {
+              "category": "incomplete-jackal-anatomy",
+              "status": "needs-fix",
+              "description": "Both additional raw outputs failed the six-times anatomy count. No candidate was made; v041 remains unchanged with existing faults labelled."
+            }
+          ]
+        }
+      ]
     },
     {
       "chapter": 28,
@@ -157751,6 +157806,59 @@
               "description": "A back-left Krishna hand is smeared, with a lavender gap beside it. Present v006 stays beside this candidate for the owner to choose."
             }
           ]
+        },
+        {
+          "chapter": 52,
+          "sloka": 3,
+          "role": "matte",
+          "file": "artifacts/d052/s003/landscape/candidate-v013.png",
+          "version": "v013",
+          "sha256": "5cf78bf114f2d260c9401d9cb3367a7e308f6748067df460657c3347ea6031e0",
+          "reviewer": "Independent recounter (Firstmate-relayed)",
+          "inspected_at": "2026-12-27T08:54:00Z",
+          "method": "independent-native-resolution; focused foot recount; Firstmate-relayed result",
+          "outcome": "needs-fix",
+          "anatomy_basis": "Independent recount by figure and foot, covering visible toe rows and front/top-facing nail placement.",
+          "contracts": [],
+          "evidence": [
+            {
+              "path": "art/reviews/d052-d054-followup-independent-check-v001.md",
+              "sha256": "a6cd06ed682a768bbefb6f8c40fa82c3fce457a16eb7606d0b4f8f658ffe8393"
+            }
+          ],
+          "checks": {
+            "limbs_hands_feet": {
+              "status": "needs-fix",
+              "observations": "Eleven feet show four toes: b1, b6, b11, Krishna C back and front, b13, b14, Krishna D back and front, and b16 back and front. The prepared v014 hand retouch was not saved."
+            },
+            "attachment_proportions": {
+              "status": "uncertain",
+              "observations": "The recount did not report a limb-attachment inspection."
+            },
+            "faces": {
+              "status": "uncertain",
+              "observations": "The recount did not report a face inspection."
+            },
+            "duplication_fusion": {
+              "status": "uncertain",
+              "observations": "The recount did not report a duplication or fusion inspection."
+            },
+            "text_artifacts": {
+              "status": "uncertain",
+              "observations": "The recount did not report a text-artifact inspection."
+            },
+            "scene_style_continuity": {
+              "status": "uncertain",
+              "observations": "The recount did not report a scene or style inspection."
+            }
+          },
+          "findings": [
+            {
+              "category": "toe_count",
+              "status": "needs-fix",
+              "description": "Eleven feet have four toes. The prepared hand retouch was refused at save and is not a candidate; no v014 result is recorded."
+            }
+          ]
         }
       ]
     },
@@ -160274,6 +160382,538 @@
       ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
       "tool": "Local pixel retouch"
+    },
+    {
+      "chapter": 54,
+      "sloka": 6,
+      "role": "matte",
+      "file": "artifacts/d054/s006/landscape/candidate-v017.png",
+      "version": "v017",
+      "sha256": "67a33550422b50cdefed4e00a020112757e96aad6ef164b8d287e4f05a17f3c7",
+      "reviewer": "Producer inspection (Firstmate-managed follow-up)",
+      "inspected_at": "2026-12-27T08:53:00Z",
+      "method": "pixel-retouch-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d054.json",
+          "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/d054-cattle/character.json",
+          "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
+          "sha256": "6b482fb323dcb6ce4ff9e3f22ab56bd6d6e46075211e25823287b50fd2d21569"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Krishna has four dividing lines and five toes on the fixed foot; his other visible foot and the three boys’ feet also show five toes. Hands count correctly. The cows each have one head, four legs and one tail; one leg is occluded."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The visible heads, shoulders, hips and limb joins are connected."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size and enlarged view."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused body was observed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo or watermark was observed."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+        }
+      },
+      "findings": [],
+      "supplemental_inspections": [
+        {
+          "chapter": 54,
+          "sloka": 6,
+          "role": "matte",
+          "file": "artifacts/d054/s006/landscape/candidate-v017.png",
+          "version": "v017",
+          "sha256": "67a33550422b50cdefed4e00a020112757e96aad6ef164b8d287e4f05a17f3c7",
+          "reviewer": "Independent recounter (Firstmate-relayed)",
+          "inspected_at": "2026-12-27T08:53:00Z",
+          "method": "independent-native-resolution; focused anatomy recount; Firstmate-relayed result",
+          "outcome": "pass",
+          "anatomy_basis": "Independent recount covered depicted figures, limbs, hands, feet, toes and toenail placement.",
+          "contracts": [],
+          "evidence": [
+            {
+              "path": "art/reviews/d052-d054-followup-independent-check-v001.md",
+              "sha256": "a6cd06ed682a768bbefb6f8c40fa82c3fce457a16eb7606d0b4f8f658ffe8393"
+            }
+          ],
+          "checks": {
+            "limbs_hands_feet": {
+              "status": "pass",
+              "observations": "Krishna has four dividing lines and five toes on the fixed foot; his other visible foot and the three boys’ feet also show five toes. Hands count correctly. The cows each have one head, four legs and one tail; one leg is occluded."
+            },
+            "attachment_proportions": {
+              "status": "pass",
+              "observations": "No attachment fault was reported in the recount."
+            },
+            "faces": {
+              "status": "uncertain",
+              "observations": "The recount did not report a face inspection."
+            },
+            "duplication_fusion": {
+              "status": "uncertain",
+              "observations": "The recount did not report a duplication or fusion inspection."
+            },
+            "text_artifacts": {
+              "status": "uncertain",
+              "observations": "The recount did not report a text-artifact inspection."
+            },
+            "scene_style_continuity": {
+              "status": "uncertain",
+              "observations": "The recount did not report a scene or style inspection."
+            }
+          },
+          "findings": []
+        }
+      ]
+    },
+    {
+      "chapter": 54,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d054/s007/landscape/candidate-v021.png",
+      "version": "v021",
+      "sha256": "6232e15f3374b4a92094d77a79cd292a95c322c3b65b66c2f0e9f3bf0d6639d7",
+      "reviewer": "Producer inspection (Firstmate-managed follow-up)",
+      "inspected_at": "2026-12-27T08:53:00Z",
+      "method": "pixel-retouch-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d054.json",
+          "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/d054-cattle/character.json",
+          "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
+          "sha256": "6b482fb323dcb6ce4ff9e3f22ab56bd6d6e46075211e25823287b50fd2d21569"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Krishna’s fixed foot has five toes with nails. All eight feet show five toes or are side views with the remainder hidden. Visible hands count correctly; background cows each have four legs."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The visible heads, shoulders, hips and limb joins are connected. The added leg is attached and outlined at viewing size; a faint stray arc and soft join remain near the dhoti hem at high magnification."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size and enlarged view."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused body was observed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo or watermark was observed."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+        }
+      },
+      "findings": [],
+      "supplemental_inspections": [
+        {
+          "chapter": 54,
+          "sloka": 7,
+          "role": "matte",
+          "file": "artifacts/d054/s007/landscape/candidate-v021.png",
+          "version": "v021",
+          "sha256": "6232e15f3374b4a92094d77a79cd292a95c322c3b65b66c2f0e9f3bf0d6639d7",
+          "reviewer": "Independent recounter (Firstmate-relayed)",
+          "inspected_at": "2026-12-27T08:53:00Z",
+          "method": "independent-native-resolution; focused anatomy recount; Firstmate-relayed result",
+          "outcome": "pass",
+          "anatomy_basis": "Independent recount covered depicted figures, limbs, hands, feet, toes and toenail placement.",
+          "contracts": [],
+          "evidence": [
+            {
+              "path": "art/reviews/d052-d054-followup-independent-check-v001.md",
+              "sha256": "a6cd06ed682a768bbefb6f8c40fa82c3fce457a16eb7606d0b4f8f658ffe8393"
+            }
+          ],
+          "checks": {
+            "limbs_hands_feet": {
+              "status": "pass",
+              "observations": "Krishna’s fixed foot has five toes with nails. All eight feet show five toes or are side views with the remainder hidden. Visible hands count correctly; background cows each have four legs."
+            },
+            "attachment_proportions": {
+              "status": "pass",
+              "observations": "No attachment fault was reported in the recount."
+            },
+            "faces": {
+              "status": "uncertain",
+              "observations": "The recount did not report a face inspection."
+            },
+            "duplication_fusion": {
+              "status": "uncertain",
+              "observations": "The recount did not report a duplication or fusion inspection."
+            },
+            "text_artifacts": {
+              "status": "uncertain",
+              "observations": "The recount did not report a text-artifact inspection."
+            },
+            "scene_style_continuity": {
+              "status": "uncertain",
+              "observations": "The recount did not report a scene or style inspection."
+            }
+          },
+          "findings": []
+        }
+      ]
+    },
+    {
+      "chapter": 54,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d054/s009/landscape/candidate-v012.png",
+      "version": "v012",
+      "sha256": "d0a14fc777351bc07608816270cf245570c7ece7a82fa1978f59b19f48b8436f",
+      "reviewer": "Producer inspection (Firstmate-managed follow-up)",
+      "inspected_at": "2026-12-27T08:53:00Z",
+      "method": "pixel-retouch-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d054.json",
+          "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/d054-cattle/character.json",
+          "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
+          "sha256": "6b482fb323dcb6ce4ff9e3f22ab56bd6d6e46075211e25823287b50fd2d21569"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "All three fixed sole-view feet show four dividing lines and five toes, with no toenails. Krishna’s visible foot and hands count correctly; the cow and calf are intact."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The visible heads, shoulders, hips and limb joins are connected."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size and enlarged view."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused body was observed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo or watermark was observed."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+        }
+      },
+      "findings": [],
+      "supplemental_inspections": [
+        {
+          "chapter": 54,
+          "sloka": 9,
+          "role": "matte",
+          "file": "artifacts/d054/s009/landscape/candidate-v012.png",
+          "version": "v012",
+          "sha256": "d0a14fc777351bc07608816270cf245570c7ece7a82fa1978f59b19f48b8436f",
+          "reviewer": "Independent recounter (Firstmate-relayed)",
+          "inspected_at": "2026-12-27T08:53:00Z",
+          "method": "independent-native-resolution; focused anatomy recount; Firstmate-relayed result",
+          "outcome": "pass",
+          "anatomy_basis": "Independent recount covered depicted figures, limbs, hands, feet, toes and toenail placement.",
+          "contracts": [],
+          "evidence": [
+            {
+              "path": "art/reviews/d052-d054-followup-independent-check-v001.md",
+              "sha256": "a6cd06ed682a768bbefb6f8c40fa82c3fce457a16eb7606d0b4f8f658ffe8393"
+            }
+          ],
+          "checks": {
+            "limbs_hands_feet": {
+              "status": "pass",
+              "observations": "All three fixed sole-view feet show four dividing lines and five toes, with no toenails. Krishna’s visible foot and hands count correctly; the cow and calf are intact."
+            },
+            "attachment_proportions": {
+              "status": "pass",
+              "observations": "No attachment fault was reported in the recount."
+            },
+            "faces": {
+              "status": "uncertain",
+              "observations": "The recount did not report a face inspection."
+            },
+            "duplication_fusion": {
+              "status": "uncertain",
+              "observations": "The recount did not report a duplication or fusion inspection."
+            },
+            "text_artifacts": {
+              "status": "uncertain",
+              "observations": "The recount did not report a text-artifact inspection."
+            },
+            "scene_style_continuity": {
+              "status": "uncertain",
+              "observations": "The recount did not report a scene or style inspection."
+            }
+          },
+          "findings": []
+        }
+      ]
+    },
+    {
+      "chapter": 54,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d054/s010/landscape/candidate-v019.png",
+      "version": "v019",
+      "sha256": "0748a2f2eb29974acfd0782cc09f31510f4af084e06761ce5ed58574313a0683",
+      "reviewer": "Producer inspection (Firstmate-managed follow-up)",
+      "inspected_at": "2026-12-27T08:53:00Z",
+      "method": "pixel-retouch-native-resolution",
+      "outcome": "pass",
+      "anatomy_basis": "Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies. art/plans/d054.json is pinned as the contract this candidate departs from by removing Bhattathiri, not as support.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/plans/d054.json",
+          "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
+          "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
+        },
+        {
+          "path": "art/bible/characters/gopas/character.json",
+          "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
+        },
+        {
+          "path": "art/bible/characters/d054-cattle/character.json",
+          "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
+        },
+        {
+          "path": "art/bible/characters/bhattathiri/character.json",
+          "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
+          "sha256": "6b482fb323dcb6ce4ff9e3f22ab56bd6d6e46075211e25823287b50fd2d21569"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Each of the three fixed top-facing feet shows five toes with nails. Krishna’s feet and hands and visible gopa hands count correctly; the cow and calf are intact. The standing man’s feet are hidden."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size and enlarged view."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused body was observed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo or watermark was observed."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "Bhattathiri is removed, departing from art/plans/d054.json, as our reading of an unclear reviewer note; the owner question stays open. The palette differs from the warm base and approaches D054 S009."
+        }
+      },
+      "findings": [],
+      "supplemental_inspections": [
+        {
+          "chapter": 54,
+          "sloka": 10,
+          "role": "matte",
+          "file": "artifacts/d054/s010/landscape/candidate-v019.png",
+          "version": "v019",
+          "sha256": "0748a2f2eb29974acfd0782cc09f31510f4af084e06761ce5ed58574313a0683",
+          "reviewer": "Independent recounter (Firstmate-relayed)",
+          "inspected_at": "2026-12-27T08:53:00Z",
+          "method": "independent-native-resolution; focused anatomy recount; Firstmate-relayed result",
+          "outcome": "pass",
+          "anatomy_basis": "Independent recount covered depicted figures, limbs, hands, feet, toes and toenail placement.",
+          "contracts": [],
+          "evidence": [
+            {
+              "path": "art/reviews/d052-d054-followup-independent-check-v001.md",
+              "sha256": "a6cd06ed682a768bbefb6f8c40fa82c3fce457a16eb7606d0b4f8f658ffe8393"
+            }
+          ],
+          "checks": {
+            "limbs_hands_feet": {
+              "status": "pass",
+              "observations": "Each of the three fixed top-facing feet shows five toes with nails. Krishna’s feet and hands and visible gopa hands count correctly; the cow and calf are intact. The standing man’s feet are hidden."
+            },
+            "attachment_proportions": {
+              "status": "pass",
+              "observations": "No attachment fault was reported in the recount."
+            },
+            "faces": {
+              "status": "uncertain",
+              "observations": "The recount did not report a face inspection."
+            },
+            "duplication_fusion": {
+              "status": "uncertain",
+              "observations": "The recount did not report a duplication or fusion inspection."
+            },
+            "text_artifacts": {
+              "status": "uncertain",
+              "observations": "The recount did not report a text-artifact inspection."
+            },
+            "scene_style_continuity": {
+              "status": "uncertain",
+              "observations": "The recount did not report a scene or style inspection."
+            }
+          },
+          "findings": []
+        }
+      ]
     }
   ]
 }
