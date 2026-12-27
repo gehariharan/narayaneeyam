@@ -23,3 +23,7 @@ The hashes were checked against the retained board candidate files. The board's 
 ## D052 S003 remains open
 
 The owner-saved v014 and hand-retouched v015 are offered beside v006 for the owner's choice. Neither is selected. Their exact candidate records and independent check/recount results are in `art/reviews/d052-s003-v014-v015-owner-choice-review-v001.md`.
+
+## D052 S008 remains open
+
+The owner's earlier choice was “Use v011.” In the same round he left this note on v009: “needs bew drawing the crown of narayana in this posture, thumb feet all needs some new work.” Candidate v012 follows up on that note: v011's crown is rebuilt at a new angle, the lower foot's fourth toe is redrawn and small hand marks are cleaned. No thumb was redrawn. It is offered as “Keep v011 / Use v012.” Neither version is newly selected. The exact candidate record and carry-over check evidence are in `art/reviews/d052-s008-v012-owner-choice-review-v001.md`.
