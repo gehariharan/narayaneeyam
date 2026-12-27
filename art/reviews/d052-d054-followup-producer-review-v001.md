@@ -9,6 +9,10 @@
 - Independent recounter (`/home/gehariharan/firstmate-nara/data/nara-vol4-recount-c/report.md`): opened each of the four candidates individually and judged it from its own pixels at native size (1672 x 941), figure by figure, with crops at 3x to 16x.
 - Independent checker (`/home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md`, step 55): opened a copy of each candidate beside its base version and inspected every changed place at 5x to 8x, including 6x. That step does not record a separate native-size pass. Its result for all four is PASS (minor): thinner toe lines in S006 v017, one partly dotted line in S007 v021, one tiny dark speck in S009 v012 and one slightly doubled line in S010 v019.
 
+No producer inspection of these four versions is recorded. The ledger names the independent recount and the independent check as reviewers.
+
+Only the toe areas listed below changed (`/home/gehariharan/firstmate-nara/data/nara-vol4-pixel/report.md`, section 15; `/home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md`, step 55). The hands, feet and toes were counted again in the recount. The attachment, face, duplication, text and scene/style checks were not made again: they carry over from the passed checks of each base version, because those parts of the picture are unchanged. The one exception is S010 scene/style, which was `needs-human-review` on v013 and stays so on v019.
+
 The base versions S006 v016, S007 v020, S009 v011 and S010 v013 have the four-toed feet described below. Their ledger records are now `needs-fix`.
 
 ## D054 S006 v017, from v016
