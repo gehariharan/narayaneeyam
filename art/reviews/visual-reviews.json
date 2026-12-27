@@ -163490,6 +163490,270 @@
         }
       ],
       "notes": "Plain pixel repair from v020. The lower-lip residue is resolved by v021 and independently passes; the faint mark near (1161,824), which reads as original scale detail, and the older darker-red lining block are disclosed. Two darker-red mouth-floor patches, present since v018, are minor open owner notes. The v020 path tone edge and calves plan departure remain open. No art is selected."
+    },
+    {
+      "chapter": 52,
+      "sloka": 3,
+      "role": "matte",
+      "reviewer": "Independent reviewer (individual not named; Firstmate-relayed)",
+      "inspected_at": "2026-12-27",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "D052 S003 scene and declared character contracts; owner choice between v006 and these candidates remains open.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d052.json",
+          "sha256": "0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/vraja-boys/character.json",
+          "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/vraja-cattle/character.json",
+          "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d052-s003-v014-v015-owner-choice-review-v001.md",
+          "sha256": "3f836afc7d22175608de83589a42f591e68680dfdeefd6e38318903540c4c403"
+        }
+      ],
+      "version": "v014",
+      "file": "artifacts/d052/s003/landscape/candidate-v014.png",
+      "sha256": "ec42886e549a809b3ecc07dde301cae1e0598e2a303575907b7c97a9319b3f3d",
+      "tool": "Plain pixel retouch: eleven feet, 4,231 pixels in eleven clusters; no image-model output.",
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Independent check PASS. Sixteen people and heads, seven calves; all eleven retouched feet show five toes. K1 back-left Krishna’s left hand remains smeared and is addressed in v015."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Only eleven local foot regions changed; changed-pixel boxes are recorded in the linked report. No colour changed outside those regions."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "No face area changed in either retouch; the earlier native-resolution face observations carry over."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "The full picture retains four Krishna manifestations, twelve gopas and seven calves. The scene follows the sloka with Krishna returning to Vraja among the gopas and calves; no accidental duplicate, fused body, extra limb or missing leg was reported. The disclosed difference from art/plans/d052.json remains for owner choice."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, border, signature, logo or watermark was observed; the retouches do not touch those areas."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The scene follows the sloka but differs from art/plans/d052.json’s singular-Krishna composition. Both candidates remain offered beside v006; neither is selected."
+        }
+      },
+      "findings": [
+        {
+          "id": "D052-S003-V014-TOE-COUNT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Eleven feet had four toes in v013. Each of the eleven retouched feet now shows five toes.",
+          "repair": "Resolved by the v014 plain-pixel retouch."
+        },
+        {
+          "id": "D052-S003-V014-HAND-SMEAR",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "K1 back-left Krishna’s left hand remains smeared in v014.",
+          "repair": "See the hand retouch and independent check in v015."
+        },
+        {
+          "id": "D052-S003-V014-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The candidate shows four Krishna manifestations where art/plans/d052.json asks for one singular Krishna. The multiplication follows the sloka.",
+          "repair": "Owner choice between v006 and the offered candidates remains open."
+        }
+      ],
+      "producer_observation": "Owner-saved v014, reported byte-identical to the refused scratch file. Against v013, 4,231 changed pixels form eleven clusters at the eleven retouched feet; no other part changed.",
+      "notes": "Carry-over independent check and recount evidence. Owner choice remains open; no book/site selection and no art approval."
+    },
+    {
+      "chapter": 52,
+      "sloka": 3,
+      "role": "matte",
+      "reviewer": "Independent reviewer (individual not named; Firstmate-relayed)",
+      "inspected_at": "2026-12-27",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "D052 S003 scene and declared character contracts; owner choice between v006 and these candidates remains open.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d052.json",
+          "sha256": "0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/vraja-boys/character.json",
+          "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/vraja-cattle/character.json",
+          "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d052-s003-v014-v015-owner-choice-review-v001.md",
+          "sha256": "3f836afc7d22175608de83589a42f591e68680dfdeefd6e38318903540c4c403"
+        }
+      ],
+      "version": "v015",
+      "file": "artifacts/d052/s003/landscape/candidate-v015.png",
+      "sha256": "b7dd00157df90582026ff2be8018a39dcf4127bf625cd58b29c37c794d88afcb",
+      "tool": "Plain pixel retouch: K1 left hand and adjacent gap, 876 pixels in (314,293)-(361,321); no image-model output.",
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Independent check PASS and recount CLEAN with minor marks. The retouched hand has one raised thumb and four fingers. The eleven repaired feet remain five-toed."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Only the K1 left-hand and adjacent gap region changed; no colour changed elsewhere."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "No face area changed in either retouch; the earlier native-resolution face observations carry over."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "The full picture retains four Krishna manifestations, twelve gopas and seven calves. The scene follows the sloka with Krishna returning to Vraja among the gopas and calves; no accidental duplicate, fused body, extra limb or missing leg was reported. The disclosed difference from art/plans/d052.json remains for owner choice."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, border, signature, logo or watermark was observed; the retouches do not touch those areas."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "The scene follows the sloka but differs from art/plans/d052.json’s singular-Krishna composition. Both candidates remain offered beside v006; neither is selected."
+        }
+      },
+      "findings": [
+        {
+          "id": "D052-S003-V015-TOE-COUNT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "The eleven v013 feet that showed four toes are five-toed in v014 and unchanged in v015.",
+          "repair": "Resolved by the v014 plain-pixel retouch."
+        },
+        {
+          "id": "D052-S003-V015-HAND-SMEAR",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "K1 back-left Krishna’s left hand was smeared in v014. v015 redraws it as a raised thumb and four distinct fingers.",
+          "repair": "Resolved by the v015 plain-pixel retouch."
+        },
+        {
+          "id": "D052-S003-V015-RETTOUCH-MINOR-MARKS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A short outline stub at the wrist, a flat dark olive-grey gap fill with a faint dotted edge, and a small pale smudge are visible only at 7×–12×.",
+          "repair": "Disclosed for the owner’s comparison; no further repair is recorded."
+        },
+        {
+          "id": "D052-S003-V015-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "needs-human-review",
+          "observed": "The candidate shows four Krishna manifestations where art/plans/d052.json asks for one singular Krishna. The multiplication follows the sloka.",
+          "repair": "Owner choice between v006 and the offered candidates remains open."
+        }
+      ],
+      "producer_observation": "Against v014, 876 pixels changed in one cluster at (314,293)-(361,321), covering K1’s left hand and adjacent gap. No other part changed.",
+      "notes": "Carry-over independent check and recount evidence. Owner choice remains open; no book/site selection and no art approval."
     }
   ]
 }

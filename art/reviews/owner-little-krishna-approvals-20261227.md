@@ -17,3 +17,7 @@ For 053-6, the owner chose “Use v044” over v041. A later redraw note attache
 These are owner approvals of the pictured candidates only. They do not grant art approval, clear or replace any visual-review result, change an approval manifest, select pictures for the book or site, or change either selection.
 
 The hashes were checked against the retained board candidate files. The board's recorded answers and the superseded 053-6 note are preserved in `/home/gehariharan/firstmate-nara/data/nara-vol4-board/report.md`.
+
+## D052 S003 remains open
+
+The owner-saved v014 and hand-retouched v015 are offered beside v006 for the owner's choice. Neither is selected. Their exact candidate records and independent check/recount results are in `art/reviews/d052-s003-v014-v015-owner-choice-review-v001.md`.
