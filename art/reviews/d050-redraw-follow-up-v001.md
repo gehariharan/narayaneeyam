@@ -58,6 +58,7 @@ S001 v040–v046 are retouch-worker versions from the v035 candidate; v040–v04
 
 The checker report is `/home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md`.
 The checker inspected native 1672 × 941 candidates and relevant close views.
+Every version in these check results was opened individually at native size by the checker or the relevant recounter.
 The entries below preserve the checker's separate outcome, including later recounter disagreements.
 
 | Stanza | Version | Checker result | Finding or closure |
