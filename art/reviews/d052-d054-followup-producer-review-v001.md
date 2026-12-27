@@ -1,6 +1,6 @@
 # D052 and D054 follow-up producer record v001
 
-**Review type:** follow-up record of four locally retouched D054 candidates, the later D052 S003 recount fault, and the stopped D053 S006 attempts.
+**Review type:** follow-up record of four locally retouched D054 candidates, the later D052 S003 recount fault, and the two extra D053 S006 image-model tries with the pixel-made v043 and v044 that followed.
 **Date:** 2026-12-27, UTC.
 **Scope:** this records candidate history and checks only. No picture is selected, no approval manifest is changed, and nothing is deployed.
 
@@ -8,6 +8,8 @@
 
 - Independent recounter (`/home/gehariharan/firstmate-nara/data/nara-vol4-recount-c/report.md`): opened each of the four candidates individually and judged it from its own pixels at native size (1672 x 941), figure by figure, with crops at 3x to 16x.
 - Independent checker (`/home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md`, step 55): opened a copy of each candidate beside its base version and inspected every changed place at 5x to 8x, including 6x. That step does not record a separate native-size pass. Its result for all four is PASS (minor): thinner toe lines in S006 v017, one partly dotted line in S007 v021, one tiny dark speck in S009 v012 and one slightly doubled line in S010 v019.
+
+The reports do not log a clock time for each picture. `inspected_at` in the ledger is the write time of the last recount crop for that picture: 08:28Z to 08:34Z for the D054 recounts, 06:47Z for the D052 S003 recount, 08:59Z for D053 S006 v043 and 09:09Z for v044.
 
 No producer inspection of these four versions is recorded. The ledger names the independent recount and the independent check as reviewers.
 
@@ -58,14 +60,24 @@ Independent recount: **CLEAN**. All three changed feet show five toes. Krishna's
 Candidate: `artifacts/d052/s003/landscape/candidate-v013.png`  
 SHA-256: `5cf78bf114f2d260c9401d9cb3367a7e308f6748067df460657c3347ea6031e0`.
 
-A later independent recount found **11 four-toed feet** in v013: b1, b6, b11, Krishna C's two feet, b13, b14, Krishna D's two feet, and b16's two feet (recount tiles A-K). This contradicts the earlier count statement that visible front/top-facing feet showed five toes. The v013 candidate now has an open toe-count fault.
+A later independent recount (`/home/gehariharan/firstmate-nara/data/nara-vol4-recount-b/report.md`, section “52-3 v013”) found **11 four-toed feet** in v013: b1, b6, b11, Krishna C's two feet, b13, b14, Krishna D's two feet, and b16's two feet (recount tiles A-K). This contradicts the earlier count statement that visible front/top-facing feet showed five toes. The v013 candidate now has an open toe-count fault.
 
 A hand retouch was prepared in scratch space to add one toe to each of the 11 feet, but the permission check refused saving it as v014. No v014 candidate or sheet was written, and no replacement is recorded. The unsaved scratch work is not a candidate. The fix remains pending a decision.
 
-## D053 S006 stopped follow-up
+## D053 S006 extra tries, v043 and v044
 
-No candidate was made from the two extra Codex ImageGen outputs. Six outputs had already been recorded (v006, v008, v020-v023); the owner then authorized two more with “Yeah try it” on 2026-12-27. Total recorded outputs: **eight**. The two new outputs are not clean: try 1 has five heads and five tails, but the legs are not all separately readable; try 2 has five heads and five tails, four distinct legs on jackals 1-4, and only three clearly readable legs on jackal 5. Both fail the six-times anatomy count. No independent check is claimed for either raw output. v041 remains unchanged with its existing faults labelled; neither raw output was saved as a candidate.
+Six image-model outputs had already been recorded (v006, v008, v020-v023); the owner then authorized two more with “Yeah try it” on 2026-12-27. Total recorded outputs: **eight**. Both new outputs failed the six-times anatomy count as whole images: try 1 has five heads and five tails, but the legs are not all separately readable; try 2 has five heads and five tails, four distinct legs on jackals 1-4, and only three clearly readable legs on jackal 5. Neither whole image is a candidate, and no independent check is claimed for either. Their checksums and numbered boxes are kept in the external task hand-over under `data/nara-vol4-d052-54/tries/`.
 
-The two raw output checksums and numbered boxes are kept in the external task hand-over under `data/nara-vol4-d052-54/tries/`. They are not project candidates.
+Parts of them were used later. Try 1 jackal 2 and try 2 jackal 4, together with v041's own complete jackal, are the sources of the jackals in v043, and v044 was made from v043. Both are plain pixel work with zero new image-model outputs (`/home/gehariharan/firstmate-nara/data/nara-vol4-pixel/report.md`, sections 19 and 20).
+
+| Version | File | SHA-256 | Changed pixels |
+|---|---|---|---|
+| v043, from v041 | `artifacts/d053/s006/landscape/candidate-v043.png` | `246255b7f62e8d0ee8d3bda66feaa3a884978e1ff19ddf26c543f423077b3e3b` | 91,021 in `(291,80)-(1440,378)` |
+| v044, from v043 | `artifacts/d053/s006/landscape/candidate-v044.png` | `93eaf8cb56c1b2f76710692a2a2dfa317a56401dfc55028fcb467f64d52924a4` | 42,375 in `(310,80)-(1424,375)` |
+
+- **v043:** independent recount **CLEAN**; independent check **FAULT** (`/home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md`, step 62). Jackals 1 and 5, and less clearly 2 and 4, read as copies of the same animal, and jackals 1 and 5 have a fuzzy outline.
+- **v044:** independent recount **CLEAN**; independent check **PASS** (step 63). Jackals 1, 4 and 5 were reworked, no two jackals share a pose and angle, and the outlines match.
+
+v041 stays the retained version, unchanged, with its existing faults labelled. v044 is beside it on the owner's board as a choice (`/home/gehariharan/firstmate-nara/data/nara-vol4-board/report.md`, message 039). Both new records are `needs-human-review`.
 
 No art was selected for the book or site. No master or approval manifest was changed.
