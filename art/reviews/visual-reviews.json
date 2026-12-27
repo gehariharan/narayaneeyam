@@ -157597,13 +157597,17 @@
       "sha256": "5cf78bf114f2d260c9401d9cb3367a7e308f6748067df460657c3347ea6031e0",
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
-      "method": "individual-native-resolution; focused detail inspection; one full repaint",
+      "method": "individual-native-resolution",
       "outcome": "needs-human-review",
       "anatomy_basis": "Sloka 52-3 (“bahudhā”): Krishna becomes many, so four Krishna manifestations are deliberate, each with two arms. art/plans/d052.json is pinned as the contract this candidate departs from, not as support.",
       "contracts": [
         {
           "path": "art/bible/series.json",
           "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
         },
         {
           "path": "art/plans/d052.json",
@@ -157614,18 +157618,46 @@
           "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
         },
         {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
           "path": "art/bible/characters/vraja-boys/character.json",
           "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
         },
         {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
           "path": "art/bible/characters/vraja-cattle/character.json",
           "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
         }
       ],
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
+          "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
         }
       ],
       "checks": {
@@ -157731,8 +157763,8 @@
       "sha256": "078717e9c9ae2fdd102bafe0d744bfe45df22583faeb89c618d91f03248b8b9e",
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
-      "method": "individual-native-resolution; focused detail inspection; one cropped local image-model output",
-      "outcome": "pass",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
         {
@@ -157742,6 +157774,18 @@
         {
           "path": "art/plans/d054.json",
           "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
@@ -157763,12 +157807,12 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
+          "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
+          "status": "needs-human-review",
           "observations": "Four people and heads, eight arms and hands, and eight legs and feet. The chest hand has a thumb and four fingers. The open hand remains unchanged and has four palm-side fingertip marks."
         },
         "attachment_proportions": {
@@ -157848,7 +157892,7 @@
           "findings": [
             {
               "category": "hand_marks",
-              "status": "needs-human-review",
+              "status": "pass",
               "description": "The outstretched hand was unchanged and retained four palm-side fingertip marks; the corrected chest hand has a soft index seam."
             }
           ]
@@ -157864,7 +157908,7 @@
       "sha256": "ad223ba67ca1f90908e7e317603a3859908955b2a418f5f47e15d8ba36a990f1",
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
-      "method": "individual-native-resolution; focused detail inspection; no new image-model output; four pixel edits",
+      "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
@@ -157875,6 +157919,18 @@
         {
           "path": "art/plans/d054.json",
           "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
@@ -157896,7 +157952,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
+          "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
         }
       ],
       "checks": {
@@ -157997,7 +158053,7 @@
       "sha256": "f41b553e665c6dd38e92f3845acf0782b816cb7159f43425ca17b4852133cd3c",
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
-      "method": "individual-native-resolution; focused detail inspection; no new image-model output; 36 local pixel edits",
+      "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
@@ -158008,6 +158064,18 @@
         {
           "path": "art/plans/d054.json",
           "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
@@ -158029,7 +158097,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
+          "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
         }
       ],
       "checks": {
@@ -158075,7 +158143,7 @@
       "sha256": "96ffd59446bafc75723614446eec9bd469837756596ab7ad47cf9899c59710e5",
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
-      "method": "individual-native-resolution; focused detail inspection; no new image-model output; local pixel retouch",
+      "method": "individual-native-resolution",
       "outcome": "pass",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
@@ -158086,6 +158154,18 @@
         {
           "path": "art/plans/d054.json",
           "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
@@ -158107,17 +158187,17 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
+          "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Four people and heads, eight arms and hands, and eight legs and feet. Both Krishna hands have a thumb and four fingers. The four palm-side fingertip highlights are gone."
+          "observations": "Four people and heads, eight arms and hands, and eight legs and feet. Both Krishna hands have a thumb and four fingers. The four palm-side fingertip highlights are gone. A slight little-finger outline irregularity is visible only at 10x and does not affect the hand count."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+          "observations": "The visible heads, shoulders, hips and limb joins are connected."
         },
         "faces": {
           "status": "pass",
@@ -158136,13 +158216,7 @@
           "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
         }
       },
-      "findings": [
-        {
-          "category": "little_finger_outline",
-          "status": "pass",
-          "description": "A slight little-finger outline irregularity is visible only at 10x and does not affect the hand count."
-        }
-      ],
+      "findings": [],
       "supplemental_inspections": [
         {
           "chapter": 54,
@@ -158208,7 +158282,7 @@
       "sha256": "ca57e7dd93167ef3a571df5267d37e22725e15088feb679c017f850f932f6f34",
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
-      "method": "individual-native-resolution; focused detail inspection; two local image-model outputs",
+      "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
@@ -158219,6 +158293,18 @@
         {
           "path": "art/plans/d054.json",
           "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
@@ -158240,7 +158326,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
+          "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
         }
       ],
       "checks": {
@@ -158341,7 +158427,7 @@
       "sha256": "31495b451ce689cd62b004d2e7a7e7f7a01452a88982fde93ac92d2d0d617e4d",
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
-      "method": "individual-native-resolution; focused detail inspection; three cumulative local image-model outputs",
+      "method": "individual-native-resolution",
       "outcome": "pass",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
@@ -158352,6 +158438,18 @@
         {
           "path": "art/plans/d054.json",
           "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
@@ -158373,17 +158471,17 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
+          "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Counts and visible digits are recorded in the producer inspection; obscured limbs are identified rather than inferred as visible."
+          "observations": "Four people and heads, eight arms and hands, and eight attached legs and feet. The added foot has five top-facing toes."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+          "observations": "The visible heads, shoulders, hips and limb joins are connected. The added leg is attached and outlined at viewing size; a faint stray arc and soft join remain near the dhoti hem at high magnification."
         },
         "faces": {
           "status": "pass",
@@ -158402,13 +158500,7 @@
           "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
         }
       },
-      "findings": [
-        {
-          "category": "leg_join_residue",
-          "status": "pass",
-          "description": "A faint stray arc and soft join remain at high magnification; the leg is attached and outlined at viewing size."
-        }
-      ],
+      "findings": [],
       "supplemental_inspections": [
         {
           "chapter": 54,
@@ -158474,7 +158566,7 @@
       "sha256": "f5f000347c2ac98c65119116686a028280591a2b83dc10cd2a62631da5462b4c",
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
-      "method": "individual-native-resolution; focused detail inspection; one full repaint",
+      "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
@@ -158485,6 +158577,18 @@
         {
           "path": "art/plans/d054.json",
           "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
@@ -158506,7 +158610,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
+          "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
         }
       ],
       "checks": {
@@ -158607,7 +158711,7 @@
       "sha256": "7b252f0c7dfa1ff35ccd67c0bf321fde232fdeaf8a20b33dd830f680452ffae2",
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
-      "method": "individual-native-resolution; focused detail inspection; no new image-model output; four pixel edits",
+      "method": "individual-native-resolution",
       "outcome": "pass",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
@@ -158618,6 +158722,18 @@
         {
           "path": "art/plans/d054.json",
           "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
@@ -158639,17 +158755,17 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
+          "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Counts and visible digits are recorded in the producer inspection; obscured limbs are identified rather than inferred as visible."
+          "observations": "Four people and heads, eight arms and hands, and eight legs and feet. The nail highlight on the sole-view toe is gone; a faint rim shade remains at high magnification and does not read as a nail."
         },
         "attachment_proportions": {
           "status": "pass",
-          "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+          "observations": "The visible heads, shoulders, hips and limb joins are connected."
         },
         "faces": {
           "status": "pass",
@@ -158668,13 +158784,7 @@
           "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
         }
       },
-      "findings": [
-        {
-          "category": "toe_rim_shade",
-          "status": "pass",
-          "description": "A faint toe rim shade remains at high magnification and does not read as a nail."
-        }
-      ],
+      "findings": [],
       "supplemental_inspections": [
         {
           "chapter": 54,
@@ -158740,7 +158850,7 @@
       "sha256": "70d3a2f6d53a306d174abb782ec5a880eda576d5192c873359c09aa79eb2b1b8",
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
-      "method": "individual-native-resolution; focused detail inspection; one full repaint",
+      "method": "individual-native-resolution",
       "outcome": "needs-human-review",
       "anatomy_basis": "Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies. art/plans/d054.json is pinned as the contract this candidate departs from by removing Bhattathiri, not as support.",
       "contracts": [
@@ -158751,6 +158861,18 @@
         {
           "path": "art/plans/d054.json",
           "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
+        },
+        {
+          "path": "art/bible/characters/d054-saubhari/character.json",
+          "sha256": "be064191b42755329932b785aca466b18479b53a0c0646ac01c64faa68b5bb8e"
+        },
+        {
+          "path": "art/bible/characters/d054-kaliya/character.json",
+          "sha256": "825f0dfc8758c79f6f1bb4a71e51bd78a6a2987cea15899f276c997442896d9f"
+        },
+        {
+          "path": "art/bible/characters/garuda/character.json",
+          "sha256": "574f6ce4c4488129b475bf6967dd8e0219e16bb213a27212f4fd35d446755035"
         },
         {
           "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
@@ -158772,7 +158894,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
+          "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
         }
       ],
       "checks": {
