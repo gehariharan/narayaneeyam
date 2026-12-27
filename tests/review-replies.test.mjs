@@ -314,11 +314,13 @@ test('a recorded commentary-only correction keeps a review bound to the content 
   } finally { await fs.rm(root, { recursive: true, force: true }); }
 });
 
-test('the D034 reviews stay bound to its content through the recorded book wording', async () => {
+test('the D034, D053 and D056 reviews stay bound to their content through the recorded commentary corrections', async () => {
   const root = new URL('..', import.meta.url).pathname;
   const record = JSON.parse(await fs.readFile(path.join(root, 'art/reviews/book-wording-on-site-20261226.json'), 'utf8'));
-  assert.deepEqual(record.files.map(f => f.path), ['content/daskams/d034.json']);
-  const current = createHash('sha256').update(await fs.readFile(path.join(root, 'content/daskams/d034.json'))).digest('hex');
-  assert.equal(record.files[0].after_sha256, current);
+  assert.deepEqual(record.files.map(f => f.path), ['content/daskams/d034.json', 'content/daskams/d053.json', 'content/daskams/d056.json']);
+  for (const file of record.files) {
+    const current = createHash('sha256').update(await fs.readFile(path.join(root, file.path))).digest('hex');
+    assert.equal(file.after_sha256, current);
+  }
   await assert.doesNotReject(validateSelections(root, await loadSelections(root)));
 });
