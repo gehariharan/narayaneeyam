@@ -156445,7 +156445,7 @@
       "version": "v028",
       "sha256": "63769425345d5d4db68b351794358b1a1d7018801c6b07832650254841b4d14f",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -156478,13 +156478,13 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Before (v027): 5 people (Krishna, 4 boys), 5 heads. 10 arms drawn. 8 hands visible: Krishna 2, boy 1 has 2, boy 2 has 2, boys 3 and 4 have 1 each; the other hand of boys 3 and 4 is hidden behind the calf. Fingers: Krishna's flute hand 4, thumb hidden; crook hand 4 and thumb; boy 1's two fists 4 each, thumbs hidden; boy 2's hands 4 and thumb each; boy 3's open hand 4 and thumb; boy 4's hand 5 digits. 10 legs, 10 feet: Krishna 5 and 5 toes; each boy's front foot 5; rear feet of boys 1 and 2 show 5 crowded toes, rear feet of boys 3 and 4 show 4 clearly, the fifth not separable. After (v028): 5 people, 5 heads, 10 arms, the same 8 visible hands and 2 hidden hands, with the same finger counts as v027. 10 legs, 10 feet: Krishna 5 and 5 toes; boy 1 rear 5, front 4 full toe lobes with two nail marks on one lobe (fourth and fifth toes run together); boy 2 rear 4 visible beside the calf's hoof, front 5; boy 3 rear 5, front 5; boy 4 rear 5, front 5. 3 calves, 3 heads; 4 legs each, the right calf's fourth partly hidden behind boy 4. Checker step 16: 5 people, Krishna 5 and 5 toes, boys' feet 4-5 toes."
+          "status": "needs-fix",
+          "observations": "Before (v027): 5 people (Krishna, 4 boys), 5 heads. 10 arms drawn. 8 hands visible: Krishna 2, boy 1 has 2, boy 2 has 2, boys 3 and 4 have 1 each; the other hand of boys 3 and 4 is hidden behind the calf. Fingers: Krishna's flute hand 4, thumb hidden; crook hand 4 and thumb; boy 1's two fists 4 each, thumbs hidden; boy 2's hands 4 and thumb each; boy 3's open hand 4 and thumb; boy 4's hand 5 digits. 10 legs, 10 feet: Krishna 5 and 5 toes; each boy's front foot 5; rear feet of boys 1 and 2 show 5 crowded toes, rear feet of boys 3 and 4 show 4 clearly, the fifth not separable. After (v028): 5 people, 5 heads, 10 arms, the same 8 visible hands and 2 hidden hands, with the same finger counts as v027. 10 legs, 10 feet: Krishna 5 and 5 toes; boy 1 rear 5, front 4 full toe lobes with two nail marks on one lobe (fourth and fifth toes run together); boy 2 rear 4 visible beside the calf's hoof, front 5; boy 3 rear 4 toes with nails, plus a small nail-less nub at the outer edge beside the calf's hoof that does not read as a fifth toe, front 5; boy 4 rear 5, front 5. 3 calves, 3 heads; 4 legs each, the right calf's fourth partly hidden behind boy 4. Checker step 16: 5 people, Krishna 5 and 5 toes, boys' feet 4-5 toes."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -156503,8 +156503,8 @@
           "observations": "No readable text, caption, signature, logo, watermark or border."
         },
         "scene_style_continuity": {
-          "status": "pass with disclosed deviation",
-          "observations": "Flat matte mural rendering and scene continuity inspected at native size. Disclosed deviation from art/plans/d050.json: Balarama is absent although the plan and sloka 50-1 require Him. The horn named by the sloka is also absent; the plan itself excludes it, and the sloka wins. Sloka not fully shown; a further try is planned."
+          "status": "needs-fix",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size. Disclosed deviation from art/plans/d050.json: Balarama is absent although the plan and sloka 50-1 require Him. The horn named by the sloka is also absent; the plan itself excludes it, and the sloka wins. Sloka not fully shown; a further try is planned. Human skin is over the bound limit: Boys' skin R-B is about 165-180 in sampled patches (review measured about 166-173), against about 120-125 in base v027. Checker step 16 gave a lower averaged colour (143, 82, 45), R-B 98, and accepted the tone; this measurement disagrees. art/bible/series-amendment-v001.json says anything above about 140 needs a redraw."
         }
       },
       "findings": [
@@ -156525,12 +156525,36 @@
           "repair": "After this record merges, make one more try with Balarama identifiable and Krishna carrying horn, flute and staff, then send it to the independent checker. Three image-model outputs remain."
         },
         {
-          "id": "D050-S001-v028-BOY-TOES",
+          "id": "D050-S001-v028-BOY1-FRONT-TOES",
           "severity": "low",
           "confidence": "medium",
           "status": "open",
-          "observed": "Boy 1's front foot shows four full toe lobes, one with two nail marks; boy 2's rear foot shows four toes beside the calf's hoof. Checker step 16 recorded 4-5 toes on the boys' feet.",
-          "repair": "Check five separate toes on these feet in the planned further try."
+          "observed": "Boy 1's front foot shows four full toe lobes, one with two nail marks. Checker step 16 recorded 4-5 toes on the boys' feet.",
+          "repair": "In the planned further try, count every foot: five toes, or toes properly hidden."
+        },
+        {
+          "id": "D050-S001-v028-BOY2-REAR-TOES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The tall boy in the blue dhoti (boy 2) shows four toes on his back foot, near (448,822), beside the calf's hoof. Confirmed by a second Firstmate count.",
+          "repair": "Include in the planned S001 further try. Count every foot: five toes, or toes properly hidden."
+        },
+        {
+          "id": "D050-S001-v028-BOY3-REAR-TOES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The green-sash boy (boy 3) shows four toes on his back foot, near (1140,794). A small nail-less nub at the outer edge does not read as a fifth toe. The earlier re-count of five was wrong; found by a second Firstmate count.",
+          "repair": "Include in the planned S001 further try. Count every foot: five toes, or toes properly hidden."
+        },
+        {
+          "id": "D050-S001-v028-SKIN-TONE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boys' skin R-B is about 165-180 in sampled patches (review measured about 166-173), against about 120-125 in base v027. Checker step 16 gave a lower averaged colour (143, 82, 45), R-B 98, and accepted the tone; this measurement disagrees. art/bible/series-amendment-v001.json says anything above about 140 needs a redraw.",
+          "repair": "Include in the planned S001 further try: bring all human skin within the bound limit, matching the warm brown of the accepted D050 set (slokas 2, 4, 6 and 8), then send it to the independent checker."
         }
       ],
       "producer_observation": "Five people and three calves; one full repaint. Independent exact-version check: step 16 of /home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md. First recorded at 2026-12-27T06:09:51Z by: Codex producer; independent checker result relayed by Firstmate. The counts, check statuses, outcome and open findings are from the re-inspection named in reviewer and inspected_at."
@@ -156543,7 +156567,7 @@
       "version": "v011",
       "sha256": "3f6179d5cb93d7048dddfa12e23bd7f0d12227c5de99cfd106c1577a588b7e0d",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "uncertain",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -156572,7 +156596,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
@@ -156621,7 +156645,7 @@
       "version": "v012",
       "sha256": "b196d44382814912b1893869e3001f1ec8ed9543e7faf1c983173e299bf55547",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -156650,7 +156674,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
@@ -156699,7 +156723,7 @@
       "version": "v013",
       "sha256": "6965ef2526ab48f1351d1bdb306af2ab8e5241434fa9562ebe6787c7785351d7",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "pass",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -156728,7 +156752,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
@@ -156768,7 +156792,7 @@
       "version": "v026",
       "sha256": "2e5d855c315d69b98f1340c881d35eb4a7a4d7c07f097aee1d83a331d112e81e",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -156797,7 +156821,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
@@ -156823,7 +156847,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Calf lies dead rather than lifted or rearing; five boys and five calves were added, changing the base scene."
+          "observations": "Calf lies dead rather than lifted or rearing; five boys and five calves were added, changing the base scene. Human skin is over the bound limit: The added boys' skin R-B is about 189-193 in sampled patches (review measured about 191-194). art/bible/series-amendment-v001.json says anything above about 140 needs a redraw."
         }
       },
       "findings": [
@@ -156842,6 +156866,14 @@
           "status": "resolved",
           "observed": "Re-count found three toes on boy 3's visible foot and four on one of boy 4's feet; checker step 21 had called the anatomy clean.",
           "repair": "Superseded: v028 does not contain the added boys."
+        },
+        {
+          "id": "D050-S005-v026-SKIN-TONE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The added boys' skin R-B is about 189-193 in sampled patches (review measured about 191-194). art/bible/series-amendment-v001.json says anything above about 140 needs a redraw.",
+          "repair": "v026 is rejected and must not be reused. v028 does not contain the added boys."
         }
       ],
       "producer_observation": "Full repaint, one image-model output; rejected for scene drift. Independent exact-version check: step 21 of /home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md. First recorded at 2026-12-27T06:09:51Z by: Codex producer; independent checker result relayed by Firstmate. The counts, check statuses, outcome and open findings are from the re-inspection named in reviewer and inspected_at."
@@ -156854,7 +156886,7 @@
       "version": "v027",
       "sha256": "288c0af7460239d5435121fea7b58912e6838f5786a69513a7ade06902350cd5",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -156883,7 +156915,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
@@ -156932,7 +156964,7 @@
       "version": "v028",
       "sha256": "6de30c8a8820a0bf042c256a56c54ba4647c91f6288c8e4506f8dc6dc59026a8",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "pass with disclosed deviation",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -156961,7 +156993,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
@@ -157018,7 +157050,7 @@
       "version": "v022",
       "sha256": "30aa27c8828a171bf853c49c0f88a529e9ee67aca0abb73501d48a5bba030533",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -157051,7 +157083,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
@@ -157077,7 +157109,7 @@
         },
         "scene_style_continuity": {
           "status": "pass with disclosed deviation",
-          "observations": "Flat matte mural rendering and scene continuity inspected at native size. Disclosed deviation from art/plans/d050.json: the beak is open, following the note's \"more monstrous\" direction; the plan requires it closed."
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size. Disclosed deviation from art/plans/d050.json: the beak is open, following the note's \"more monstrous\" direction; the plan requires it closed. Boys' skin R-B is about 137-141 in sampled patches (review measured about 131-141), against about 114-116 in base v021. This is at the limit of about 140 in art/bible/series-amendment-v001.json."
         }
       },
       "findings": [
@@ -157112,6 +157144,14 @@
           "status": "open",
           "observed": "Boy 2's open hand behind Krishna has four digits in all. No fifth digit is drawn and nothing covers the thumb side. Checker step 17 recorded four fingers and a thumb; this re-count disagrees.",
           "repair": "Localized correction planned after this record merges: give the hand one thumb and four fingers, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S007-v022-MINOR-SKIN-AT-LIMIT",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boys' skin R-B is about 137-141 in sampled patches (review measured about 131-141), against about 114-116 in base v021. This is at the limit of about 140 in art/bible/series-amendment-v001.json.",
+          "repair": "Do not let the planned localized correction raise it further; the independent checker is to re-measure."
         }
       ],
       "producer_observation": "One full repaint, one image-model output. Independent exact-version check: step 17 of /home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md. First recorded at 2026-12-27T06:09:51Z by: Codex producer; independent checker result relayed by Firstmate. The counts, check statuses, outcome and open findings are from the re-inspection named in reviewer and inspected_at."
@@ -157124,7 +157164,7 @@
       "version": "v019",
       "sha256": "04948d4a28912a04f117731c033c348538b6bac6deef9f17a1b4f253a2a3187f",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -157153,33 +157193,33 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Before (v018): 1 person (Krishna), 1 head, 2 arms, 2 hands with 4 fingers and thumb each; 2 legs, 2 feet, 5 toes each; 1 small fallen crane in the distance. After (v019): 12 people, 12 heads: Krishna, 5 boys (not six as first recorded), 3 people at the house and 3 tiny background figures. Krishna: 2 arms, 2 hands; near hand 4 fingers with thumb hidden, far hand 4 fingers and thumb; 2 legs, front foot 5 toes, rear foot 4. Boys' visible hands: boy 1 has 2, boy 2 has 1, boy 3 has 2, boy 4 has 1, boy 5 has 2; the other hands of boys 2 and 4 are hidden. Holding hands show 4 fingers, thumbs partly hidden; the hanging hands of boys 1 and 3 each show a thumb and 3 fingers, and a fourth finger is not visible; boy 5's near hand shows 4 fingers and a thumb, and his far hand 4 fingers with the thumb hidden behind the near hand. Boys' toes: boy 1 front 5, rear 4; boy 2 rear 5, front 4 visible with the rest hidden behind boy 3; boy 3 front 5, rear 5; boy 4 has 4 on the one visible foot; boy 5 rear 4, front toes hidden behind Krishna. House group: 2 hands each; small digits are partly hidden and their toes, like the background figures' hands and feet, are too small to count reliably. Cattle: 6 (3 at left, cow and calf at right, 1 distant), 1 head each. Checker step 19: Krishna, 5 boys, 3 villagers and 3 background figures; Krishna 5 and 5 toes and boys 4-5; 4 fingers and thumb on hands where the checker could see them. This re-count differs on Krishna's rear foot and on the hanging hands of boys 1 and 3."
+          "observations": "Before (v018): 1 person (Krishna), 1 head, 2 arms, 2 hands with 4 fingers and thumb each; 2 legs, 2 feet, 5 toes each; 1 small fallen crane in the distance. After (v019): 12 people, 12 heads: Krishna, 5 boys (not six as first recorded), 3 people at the house and 3 tiny background figures. Krishna: 2 arms, 2 hands; near hand 4 fingers with thumb hidden, far hand 4 fingers and thumb; 2 legs, front foot 5 toes, rear foot 4. Boys' visible hands: boy 1 has 2, boy 2 has 1, boy 3 has 2, boy 4 has 1, boy 5 has 2; the other hands of boys 2 and 4 are hidden. Holding hands show 4 fingers, thumbs partly hidden; the hanging hands of boys 1 and 3 each show a thumb and 3 fingers, and a fourth finger is not visible; boy 5's near hand shows 4 fingers and a thumb, and his far hand 4 fingers with the thumb hidden behind the near hand. Boys' toes: boy 1 front 5, rear 4; boy 2 rear 5, front 4 visible with the rest hidden behind boy 3; boy 3 front 5, rear 5; boy 4 has 4 on the one visible foot; boy 5 rear 4, front toes hidden behind Krishna. House group: 2 hands each; small digits are partly hidden and their toes, like the background figures' hands and feet, are too small to count reliably. Cattle: 6 with heads (3 at left, cow and calf at right, 1 distant), 1 head each, plus one stray cream leg with a hoof behind boy 5's shawl that belongs to no visible animal. Checker step 19: Krishna, 5 boys, 3 villagers and 3 background figures; Krishna 5 and 5 toes and boys 4-5; 4 fingers and thumb on hands where the checker could see them. This re-count differs on Krishna's rear foot and on the hanging hands of boys 1 and 3."
         },
         "attachment_proportions": {
-          "status": "pass",
-          "observations": "Visible limbs remain attached and proportions are coherent."
+          "status": "needs-fix",
+          "observations": "A stray cream calf or cow leg with a hoof hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head. Other visible limbs remain attached and proportions are coherent."
         },
         "faces": {
           "status": "pass",
           "observations": "Visible faces are coherent at native size."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+          "status": "needs-fix",
+          "observations": "One extra animal leg is present: A stray cream calf or cow leg with a hoof hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head. Other people and animals are distinct."
         },
         "text_artifacts": {
-          "status": "pass",
-          "observations": "No readable text, caption, signature, logo, watermark or border."
+          "status": "needs-fix",
+          "observations": "The gold hem of Krishna's orange shawl (about x1062-1130, y540-650) carries letter-like marks that resemble Devanagari characters. No other readable text, caption, signature, logo, watermark or border was seen."
         },
         "scene_style_continuity": {
-          "status": "pass with disclosed deviation",
-          "observations": "Twelve people after the repaint: Krishna, five cowherd boys, three people at the house and three background figures; cows and calves are present. Independent step 19 notes Devas are represented only by petals and no boy is marked as Balarama. Disclosed deviation from art/plans/d050.json: companions and cattle were added following the note to add cowherd boys; the house group and background figures were also added; the defeated crane is not shown."
+          "status": "needs-fix",
+          "observations": "Twelve people after the repaint: Krishna, five cowherd boys, three people at the house and three background figures; cows and calves are present. Independent step 19 notes Devas are represented only by petals and no boy is marked as Balarama. Disclosed deviation from art/plans/d050.json: companions and cattle were added following the note to add cowherd boys; the house group and background figures were also added; the defeated crane is not shown. Human skin is over the bound limit: Skin R-B is about 189-201 in sampled patches on boys 1, 2 and 3 and about 182 on the elder at the house (review measured about 189-202), and it reads orange. Checker step 19 gave a lower averaged colour (171, 94, 50), R-B 121, and accepted the palette; this measurement disagrees. art/bible/series-amendment-v001.json says anything above about 140 needs a redraw."
         }
       },
       "findings": [
@@ -157214,6 +157254,30 @@
           "status": "uncertain",
           "observed": "The hanging hands of boys 1 and 3 each show a thumb and three fingers. The fourth finger is not visible and may be hidden by the side view. Checker step 19 recorded four fingers and a thumb where the hands could be seen.",
           "repair": "Localized correction planned after this record merges: include these hands, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v019-STRAY-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A stray cream calf or cow leg with a hoof hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head. Checker step 19 does not mention it.",
+          "repair": "Localized correction planned after this record merges: remove the leg and restore the background, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v019-LETTERLIKE-HEM",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "The gold hem of Krishna's orange shawl (about x1062-1130, y540-650) carries letter-like marks that resemble Devanagari characters. Checker step 19 recorded no lettering; this re-inspection disagrees.",
+          "repair": "Localized correction planned after this record merges: replace the marks with a plain or floral hem, then an independent check."
+        },
+        {
+          "id": "D050-S009-v019-SKIN-TONE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Skin R-B is about 189-201 in sampled patches on boys 1, 2 and 3 and about 182 on the elder at the house (review measured about 189-202), and it reads orange. Checker step 19 gave a lower averaged colour (171, 94, 50), R-B 121, and accepted the palette; this measurement disagrees. art/bible/series-amendment-v001.json says anything above about 140 needs a redraw.",
+          "repair": "Localized correction planned after this record merges: bring all human skin within the bound limit as part of the pixel retouch for the toes, then an independent check."
         }
       ],
       "producer_observation": "One full repaint, one image-model output. Independent exact-version check: step 19 of /home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md. First recorded at 2026-12-27T06:09:51Z by: Codex producer; independent checker result relayed by Firstmate. The counts, check statuses, outcome and open findings are from the re-inspection named in reviewer and inspected_at."
@@ -157226,7 +157290,7 @@
       "version": "v017",
       "sha256": "77dcdc6d5dc10080b72220fcc247f62abf15e80861a89cf31177853d4a2eb60b",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -157255,7 +157319,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
@@ -157280,8 +157344,8 @@
           "observations": "No readable text, caption, signature, logo, watermark or border."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+          "status": "needs-fix",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size. Foot skin is over the bound limit: The redrawn Gopika feet measure R-B about 156-159, against about 137-143 for the same feet in base v016 and about 137 on an untouched arm. art/bible/series-amendment-v001.json says anything above about 140 needs a redraw."
         }
       },
       "findings": [
@@ -157307,7 +157371,15 @@
           "confidence": "high",
           "status": "open",
           "observed": "Independent step 27. Minor notes: nails are drawn on side-view toes, which conflicts with the nail rule and was already so in the base; the redrawn feet are darker and redder than the untouched skin.",
-          "repair": "Minor notes retained. This version is superseded by v019; checker step 44 passed its nail rule and skin match."
+          "repair": "Minor notes retained. This version is superseded by v019; checker step 44 passed its nail rule and skin match, but the measured foot skin is still over the limit (see D050-S010-v017-FOOT-SKIN-TONE)."
+        },
+        {
+          "id": "D050-S010-v017-FOOT-SKIN-TONE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The redrawn Gopika feet measure R-B about 156-159, against about 137-143 for the same feet in base v016 and about 137 on an untouched arm. art/bible/series-amendment-v001.json says anything above about 140 needs a redraw.",
+          "repair": "Localized correction planned after this record merges: on v019, bring the foot skin back to the untouched skin tone, then an independent check."
         }
       ],
       "producer_observation": "Localized edit with anklets; one image-model output. Close crops were also inspected. Independent exact-version check: step 27 of /home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md. First recorded at 2026-12-27T06:09:51Z by: Codex producer; independent checker result relayed by Firstmate. The counts, check statuses, outcome and open findings are from the re-inspection named in reviewer and inspected_at."
@@ -157320,7 +157392,7 @@
       "version": "v018",
       "sha256": "98e340d87abb31a29e4cf94bf3f93ba91dff506ff5fa1452f6ede81c2dda2bfc",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -157349,7 +157421,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
@@ -157374,8 +157446,8 @@
           "observations": "No readable text, caption, signature, logo, watermark or border."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+          "status": "needs-fix",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size. Foot skin is over the bound limit: The redrawn Gopika feet measure R-B about 159-162, against about 137-143 for the same feet in base v016 and about 137 on an untouched arm. art/bible/series-amendment-v001.json says anything above about 140 needs a redraw."
         }
       },
       "findings": [
@@ -157401,7 +157473,15 @@
           "confidence": "high",
           "status": "open",
           "observed": "Independent step 39. Minor notes: nails are drawn on side-view toes, which conflicts with the nail rule and was already so in the base; the redrawn feet are darker and redder than the untouched skin.",
-          "repair": "Minor notes retained. This version is superseded by v019; checker step 44 passed its nail rule and skin match."
+          "repair": "Minor notes retained. This version is superseded by v019; checker step 44 passed its nail rule and skin match, but the measured foot skin is still over the limit (see D050-S010-v018-FOOT-SKIN-TONE)."
+        },
+        {
+          "id": "D050-S010-v018-FOOT-SKIN-TONE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The redrawn Gopika feet measure R-B about 159-162, against about 137-143 for the same feet in base v016 and about 137 on an untouched arm. art/bible/series-amendment-v001.json says anything above about 140 needs a redraw.",
+          "repair": "Localized correction planned after this record merges: on v019, bring the foot skin back to the untouched skin tone, then an independent check."
         }
       ],
       "producer_observation": "Second localized crop edit and blend; two image-model outputs total. Close crops were also inspected. Independent exact-version check: step 39 of /home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md. First recorded at 2026-12-27T06:09:51Z by: Codex producer; independent checker result relayed by Firstmate. The counts, check statuses, outcome and open findings are from the re-inspection named in reviewer and inspected_at."
@@ -157414,7 +157494,7 @@
       "version": "v019",
       "sha256": "9bab4cde31fdfad59909da15f06a40c7e729bb02867453be3cd8ee67ab94ed43",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:32:46Z",
+      "inspected_at": "2026-12-27T06:42:18Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -157443,7 +157523,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "588f9711b6972b43b4bc36b26fa07f9cb0462adb60a5cf1d83d83d0b0924861e"
+          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
         }
       ],
       "checks": {
@@ -157468,8 +157548,8 @@
           "observations": "No readable text, caption, signature, logo, watermark or border."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+          "status": "needs-fix",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size. Foot skin is over the bound limit: The redrawn Gopika feet measure R-B about 159-162, against about 137-143 for the same feet in base v016 and about 137 on an untouched arm. art/bible/series-amendment-v001.json says anything above about 140 needs a redraw. Checker step 44 passed the skin match; this measurement disagrees."
         }
       },
       "findings": [
@@ -157488,6 +157568,14 @@
           "status": "open",
           "observed": "Krishna's far flute hand shows six digits: three curled fingers, two raised fingers and a thumb. It is unchanged from base v016 and is not mentioned in checker steps 27, 39 or 44.",
           "repair": "Localized correction planned after this record merges: remove the extra finger, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S010-v019-FOOT-SKIN-TONE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The redrawn Gopika feet measure R-B about 159-162, against about 137-143 for the same feet in base v016 and about 137 on an untouched arm. art/bible/series-amendment-v001.json says anything above about 140 needs a redraw. Checker step 44 passed the skin match; this measurement disagrees.",
+          "repair": "Localized correction planned after this record merges: bring the foot skin back to the untouched skin tone, then an independent check."
         }
       ],
       "producer_observation": "Pixel retouch from v018 by another worker; no image-model output. Independent exact-version check: step 44 of /home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md. First recorded at 2026-12-27T06:09:51Z by: Pixel-retouch producer; independent checker result relayed by Firstmate. The counts, check statuses, outcome and open findings are from the re-inspection named in reviewer and inspected_at."
