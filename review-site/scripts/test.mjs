@@ -542,10 +542,10 @@ const d27=data.chapters.find(c=>c.id===27);
 assert.ok(d27);assert.deepEqual(d27.rows.map(r=>r.n),[1,2,3,4,5,6,7,8,9,10,11]);
 assert.ok(d27.reviewNotice.toLowerCase().includes('unapproved'));
 const content27=JSON.parse(await fs.readFile(new URL('../../content/daskams/d027.json',import.meta.url)));
-const selected27=JSON.parse(await fs.readFile(new URL('../../art/batches/d027-comparison-v003.json',import.meta.url)));
+const selected27=JSON.parse(await fs.readFile(new URL('../../art/batches/d027-comparison-v004.json',import.meta.url)));
 assert.equal(selected27.rows.length,11);assert.equal(selected27.review_status,'needs-review');
 for(const row of d27.rows){assert.equal(row.commentary,content27.stanzas.find(s=>s.n===row.n).commentary_en);assert.deepEqual(row.images.map(i=>i.role),['reference','matte']);}
-const matte278=d27.rows.find(r=>r.n===8).images.find(i=>i.role==='matte');assert.equal(matte278.version,'v030');assert.equal(matte278.inspectionStatus,'historical');assert.equal(matte278.inspectionLabel,OWNER);const status278=d27.rows.find(r=>r.n===8).candidateStatus;assert.ok(status278.includes('owner-final-nine-approval-20261226'));assert.match(status278,/review outcome is now pass/);
+const matte278=d27.rows.find(r=>r.n===8).images.find(i=>i.role==='matte');assert.equal(matte278.version,'v030');assert.equal(matte278.inspectionStatus,'historical');assert.equal(matte278.inspectionLabel,OWNER);const status278=d27.rows.find(r=>r.n===8).candidateStatus;assert.ok(status278.includes('owner-final-nine-approval-20261226'));assert.match(status278,/review outcome is now pass/);for(const [n,v] of [[7,'v011'],[10,'v015']]){const m=d27.rows.find(r=>r.n===n).images.find(i=>i.role==='matte');assert.equal(m.version,v);assert.equal(m.inspectionLabel,OWNER);assert.ok(d27.rows.find(r=>r.n===n).candidateStatus.includes('owner-tortoise-pictures-20261227'));}
 assert.equal((await feedback(req({...good,daskam:27,sloka:11}),env)).status,201);
 assert.equal((await feedback(req({...good,daskam:27,sloka:12}),env)).status,400);
 const d37=data.chapters.find(c=>c.id===37);
