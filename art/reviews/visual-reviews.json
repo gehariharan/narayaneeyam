@@ -156436,6 +156436,941 @@
           "repair": "The owner sees v011 before it is selected; v007 stays live until then."
         }
       ]
+    },
+    {
+      "chapter": 50,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d050/s001/landscape/candidate-v028.png",
+      "version": "v028",
+      "sha256": "63769425345d5d4db68b351794358b1a1d7018801c6b07832650254841b4d14f",
+      "reviewer": "Codex producer; independent checker result relayed by Firstmate",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "individual-native-resolution plus independent exact-version check",
+      "outcome": "pass",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Counts and visible anatomy inspected by eye; see the version-specific observations below."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S001-v028-MINOR-OMISSIONS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "pass",
+          "observed": "The palette and flat mural rendering pass. Krishna has no necklace; horn, bees, adult cows and Balarama are absent; a second bell is visible.",
+          "repair": "No repair ordered; Firstmate leaves owner judgment for the board."
+        }
+      ],
+      "producer_observation": "Five people and three calves; one full repaint."
+    },
+    {
+      "chapter": 50,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d050/s003/landscape/candidate-v011.png",
+      "version": "v011",
+      "sha256": "3f6179d5cb93d7048dddfa12e23bd7f0d12227c5de99cfd106c1577a588b7e0d",
+      "reviewer": "Codex producer",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "producer native-resolution inspection",
+      "outcome": "uncertain",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d050-vatsasura/character.json",
+          "sha256": "e71775bf42e95156f8338b2f1e31b76a690d1e0be944f35922202a75b3ff61d7"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Byte-identical to v010; five toes were visible on each foot. No distinct edit was made and this duplicate was not independently checked."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S003-v011-DUPLICATE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Candidate is byte-identical to base v010; it is not a distinct correction.",
+          "repair": "Superseded by v012 and v013."
+        }
+      ],
+      "producer_observation": "Accidental no-op copy; 0 image-model outputs for this duplicate."
+    },
+    {
+      "chapter": 50,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d050/s003/landscape/candidate-v012.png",
+      "version": "v012",
+      "sha256": "b196d44382814912b1893869e3001f1ec8ed9543e7faf1c983173e299bf55547",
+      "reviewer": "Codex producer; independent checker result relayed by Firstmate",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "producer native-resolution and close-crop inspection plus independent check",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d050-vatsasura/character.json",
+          "sha256": "e71775bf42e95156f8338b2f1e31b76a690d1e0be944f35922202a75b3ff61d7"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Krishna front foot has six toes; the other foot has five."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S003-v012-SIXTH-TOE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Independent check at report step 26 found six toes on Krishna’s front foot.",
+          "repair": "v013 removes the sixth toe; independent check step 37 passed."
+        }
+      ],
+      "producer_observation": "Localized crop edit; the sixth toe was introduced. Two image-model outputs total on S003."
+    },
+    {
+      "chapter": 50,
+      "sloka": 3,
+      "role": "matte",
+      "file": "artifacts/d050/s003/landscape/candidate-v013.png",
+      "version": "v013",
+      "sha256": "6965ef2526ab48f1351d1bdb306af2ab8e5241434fa9562ebe6787c7785351d7",
+      "reviewer": "Codex producer; independent checker result relayed by Firstmate",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "individual-native-resolution plus close-crop and independent exact-version check",
+      "outcome": "pass",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d050-vatsasura/character.json",
+          "sha256": "e71775bf42e95156f8338b2f1e31b76a690d1e0be944f35922202a75b3ff61d7"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Counts and visible anatomy inspected by eye; see the version-specific observations below."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+        }
+      },
+      "findings": [],
+      "producer_observation": "Front and rear feet each have five toes. A small local pixel correction removes the sixth toe from v012. Independent step 37 passed."
+    },
+    {
+      "chapter": 50,
+      "sloka": 5,
+      "role": "matte",
+      "file": "artifacts/d050/s005/landscape/candidate-v026.png",
+      "version": "v026",
+      "sha256": "2e5d855c315d69b98f1340c881d35eb4a7a4d7c07f097aee1d83a331d112e81e",
+      "reviewer": "Codex producer; independent checker result relayed by Firstmate",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "producer native-resolution plus independent exact-version check",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d050-vatsasura/character.json",
+          "sha256": "e71775bf42e95156f8338b2f1e31b76a690d1e0be944f35922202a75b3ff61d7"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Counts and visible anatomy inspected by eye; see the version-specific observations below."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Additional people and calves were introduced by the repaint."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Calf lies dead rather than lifted or rearing; five boys and five calves were added, changing the base scene."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S005-v026-SCENE-DRIFT",
+          "severity": "high",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Independent step 21 found the demon calf lying dead and the scene expanded with five boys and five calves. Anatomy was clean.",
+          "repair": "v028 preserves the base figures and redraws only Vatsasura in an airborne fall."
+        }
+      ],
+      "producer_observation": "Full repaint, one image-model output; rejected for scene drift."
+    },
+    {
+      "chapter": 50,
+      "sloka": 5,
+      "role": "matte",
+      "file": "artifacts/d050/s005/landscape/candidate-v027.png",
+      "version": "v027",
+      "sha256": "288c0af7460239d5435121fea7b58912e6838f5786a69513a7ade06902350cd5",
+      "reviewer": "Codex producer",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "producer native-resolution and close-crop inspection",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d050-vatsasura/character.json",
+          "sha256": "e71775bf42e95156f8338b2f1e31b76a690d1e0be944f35922202a75b3ff61d7"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "The localized composite left the old reclining calf visible beneath the new calf, duplicating a head and legs."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "Old and new calf forms overlap."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S005-v027-DUPLICATE-CALF",
+          "severity": "high",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Producer inspection found remnants of the base calf under the new airborne calf. This version was not sent for independent check.",
+          "repair": "v028 composites over the union of old and new calf silhouettes."
+        }
+      ],
+      "producer_observation": "Localized composite, no independent check; retained as a failed producer try. Two image-model outputs total on S005."
+    },
+    {
+      "chapter": 50,
+      "sloka": 5,
+      "role": "matte",
+      "file": "artifacts/d050/s005/landscape/candidate-v028.png",
+      "version": "v028",
+      "sha256": "6de30c8a8820a0bf042c256a56c54ba4647c91f6288c8e4506f8dc6dc59026a8",
+      "reviewer": "Codex producer; independent checker result relayed by Firstmate",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "individual-native-resolution plus close-crop and independent exact-version check",
+      "outcome": "pass",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d050-vatsasura/character.json",
+          "sha256": "e71775bf42e95156f8338b2f1e31b76a690d1e0be944f35922202a75b3ff61d7"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Counts and visible anatomy inspected by eye; see the version-specific observations below."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S005-v028-MINOR-POSE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "pass",
+          "observed": "Independent step 31 passed the kept scene and calf anatomy. Calf reads as thrown rather than rearing; it remains gentle and wears a garland.",
+          "repair": "No repair ordered; minor note retained."
+        }
+      ],
+      "producer_observation": "One Krishna and one Vatsasura; the calf has one head, four legs and one tail. Airborne in the fall moment. Two image-model outputs total."
+    },
+    {
+      "chapter": 50,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d050/s007/landscape/candidate-v022.png",
+      "version": "v022",
+      "sha256": "30aa27c8828a171bf853c49c0f88a529e9ee67aca0abb73501d48a5bba030533",
+      "reviewer": "Codex producer; independent checker result relayed by Firstmate",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "individual-native-resolution plus independent exact-version check",
+      "outcome": "pass",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d050-bakasura/character.json",
+          "sha256": "71d51fcaea9a8a81733ce533e21a42e52daac5f8eb5dab1007def5950178bd42"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Four people. Bakasura has one head, one beak, two wings and two legs. Independent check notes three toes on one crane foot and four on the other."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S007-v022-MINOR-FRAME-TOES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "pass",
+          "observed": "Independent step 17 passed with minor notes: right wing tip meets the top edge; crane feet show three toes on one and four on the other; Krishna and boys were repainted.",
+          "repair": "No repair ordered; minor notes retained."
+        }
+      ],
+      "producer_observation": "One full repaint, one image-model output."
+    },
+    {
+      "chapter": 50,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d050/s009/landscape/candidate-v019.png",
+      "version": "v019",
+      "sha256": "04948d4a28912a04f117731c033c348538b6bac6deef9f17a1b4f253a2a3187f",
+      "reviewer": "Codex producer; independent checker result relayed by Firstmate",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "individual-native-resolution plus independent exact-version check",
+      "outcome": "pass",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Counts and visible anatomy inspected by eye; see the version-specific observations below."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Seven people after the repaint: Krishna and six cowherd boys; cows and calves are present. Independent step 19 notes Devas are represented only by petals and no boy is marked as Balarama."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S009-v019-MINOR-OMISSIONS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "pass",
+          "observed": "Independent step 19 passed with minor notes: Devas are not drawn (only petals), and no boy is marked as Balarama.",
+          "repair": "No repair ordered; minor notes retained."
+        }
+      ],
+      "producer_observation": "One full repaint, one image-model output."
+    },
+    {
+      "chapter": 50,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d050/s010/landscape/candidate-v017.png",
+      "version": "v017",
+      "sha256": "77dcdc6d5dc10080b72220fcc247f62abf15e80861a89cf31177853d4a2eb60b",
+      "reviewer": "Codex producer; independent checker result relayed by Firstmate",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "producer native-resolution and close-crop inspection plus independent check",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Three of five visible Gopika feet show only three or four toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S010-v017-TOE-COUNTS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Independent step 27 found three of five visible feet had fewer than five toes. Anklets and localized-change scope passed.",
+          "repair": "v019 has five toes on all visible feet and passed recheck."
+        }
+      ],
+      "producer_observation": "Localized edit with anklets; one image-model output."
+    },
+    {
+      "chapter": 50,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d050/s010/landscape/candidate-v018.png",
+      "version": "v018",
+      "sha256": "98e340d87abb31a29e4cf94bf3f93ba91dff506ff5fa1452f6ede81c2dda2bfc",
+      "reviewer": "Codex producer; independent checker result relayed by Firstmate",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "producer native-resolution and close-crop inspection plus independent check",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Two of five visible Gopika feet show four toes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S010-v018-TOE-COUNTS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Independent step 39 found two of five visible feet had four toes.",
+          "repair": "v019 adds the fifth toe to each and passed recheck."
+        }
+      ],
+      "producer_observation": "Second localized crop edit and blend; two image-model outputs total."
+    },
+    {
+      "chapter": 50,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d050/s010/landscape/candidate-v019.png",
+      "version": "v019",
+      "sha256": "9bab4cde31fdfad59909da15f06a40c7e729bb02867453be3cd8ee67ab94ed43",
+      "reviewer": "Pixel-retouch producer; independent checker result relayed by Firstmate",
+      "inspected_at": "2026-12-27T06:09:51Z",
+      "method": "pixel retouch plus independent exact-version check",
+      "outcome": "pass",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-round-v001.md",
+          "sha256": "16c80293dabbfbc1898a77fba1b5ec417823e99010b00ccf7f86f84210d8091d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Independent step 44 counted five toes on all five Gopika feet and both visible Krishna feet; nail rule passes."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Visible limbs remain attached and proportions are coherent."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Visible faces are coherent at native size."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No readable text, caption, signature, logo, watermark or border."
+        },
+        "scene_style_continuity": {
+          "status": "pass",
+          "observations": "Flat matte mural rendering and scene continuity inspected at native size."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S010-v019-MINOR-RETOUCH",
+          "severity": "low",
+          "confidence": "high",
+          "status": "pass",
+          "observed": "Independent step 44 passed all visible foot counts and the nail rule. Minor: small kink in Krishna’s added rear-foot toe outline and one rear anklet set slightly higher.",
+          "repair": "No repair ordered; minor notes retained."
+        }
+      ],
+      "producer_observation": "Pixel retouch from v018 by another worker; no image-model output."
     }
   ]
 }
