@@ -100,14 +100,17 @@ the pinned SHA-256. An unreadable plan stops validation of an otherwise matching
 D079 residual. A checksum mismatch sends the selection through the normal checks.
 Matching exceptions carry a historical label with the decision id and disclosed
 flaw. The owner's picture-board approval of 26 Dec 2026 (decision
-`owner-picture-board-approval-20261226`) selects 33 final pictures in D025, D027, D030, D032, D034 and
-D057 this way, each carrying its own latest recorded review outcome as the disclosed flaw; pictures whose
+`owner-picture-board-approval-20261226`) selected 33 final pictures in D025, D027, D030, D032, D034 and
+D057 this way, 31 of them still selected, each carrying its own latest recorded review outcome as the disclosed flaw; pictures whose
 exact bytes pass review need no entry. It is not art approval. The owner's final-nine approval of the same day
 (decision `owner-final-nine-approval-20261226`, `art/reviews/owner-final-nine-approval-20261226.md`) selects the nine
 pictures that approval left open (27-8, 30-4, 30-5, 30-6, 32-2, 32-3, 34-4, 34-10 and 36-10) the same way; only 36-10
-v007 needs no entry, because it has a full pass on its exact bytes, from a producer review rather than an independent one. On the card these 42 pictures read "Approved by the
+v007 needs no entry, because it has a full pass on its exact bytes, from a producer review rather than an independent one. The owner's
+tortoise-picture selection of 27 Dec 2026 (decision `owner-tortoise-pictures-20261227`,
+`art/reviews/owner-tortoise-pictures-20261227.md`) selects 27-7 v011 and 27-10 v015 the same way, in place of the
+picture-board approval's 27-7 v007 and 27-10 v012. On the card these 42 pictures read "Approved by the
 owner", but only the selected painting at its exact approved version and checksum
-(`ownerApprovedPictures` in `image-review.mjs`, kept equal to the two records' tables by a test). Each one's
+(`ownerApprovedPictures` in `image-review.mjs`, kept equal to the three records' tables by a test). Each one's
 latest recorded review and any open fault stay in its batch candidate status, shown under Studio details.
 Every other picture keeps its label. Final art approval requires separate passing evidence. Run `npm test`,
 `npm run art:review:validate`, and (after building)
@@ -737,7 +740,7 @@ The publication and approval rules above apply to this chapter.
 
 ## Dasakam 27
 
-D027 contains eleven caption-mapped landscape candidates in `art/batches/d027-comparison-v003.json`, linked to the eleven canonical stanzas and the selected lead reference for each. The eighteen supplied photos include alternates and text/UI extras, preserved in intake with their mapping and checksums; photo number is not stanza number. S001 v009, S005 v008, S007 v007 and S010 v012 are the owner's picture-board selections of 26 Dec 2026, labelled historical with their open review outcomes (`art/reviews/owner-picture-board-approval-20261226.md`). S008 v030 (version B) is the owner's final-nine selection of the same day (`art/reviews/owner-final-nine-approval-20261226.md`), labelled historical. Its exact-checksum review outcome is now pass: the owner's pick accepted the four-armed Vishnu, the snake trace, the turtle's hidden far rear leg and the four-versus-five puller count, and the independent Step 13 check passed the shell, with minor notes (a faint comb of dark ticks on the neck outline at 15x and a slightly blunt tip on the last scute at the tail end). The full native-resolution rubric checks remain as recorded and were not re-done, so the picture stays labelled historical and is not cleared for final publication. The comparison remains unapproved review material, and publication does not change the approval manifest. Upload only D027's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=27` before any serialized Worker deployment. With D027 added, the union holds 29 chapters, 300 stanza rows, 613 review media inputs and 306 selected generated images.
+D027 contains eleven caption-mapped landscape candidates in `art/batches/d027-comparison-v004.json`, linked to the eleven canonical stanzas and the selected lead reference for each. The eighteen supplied photos include alternates and text/UI extras, preserved in intake with their mapping and checksums; photo number is not stanza number. S001 v009 and S005 v008 are the owner's picture-board selections of 26 Dec 2026, labelled historical with their open review outcomes (`art/reviews/owner-picture-board-approval-20261226.md`). S007 v011 and S010 v015, the new tortoise pictures, are the owner's selection of 27 Dec 2026 ("for tortoisep ictures use new"), also labelled historical with their open review outcomes (`art/reviews/owner-tortoise-pictures-20261227.md`). S008 v030 (version B) is the owner's final-nine selection of 26 Dec 2026 (`art/reviews/owner-final-nine-approval-20261226.md`), labelled historical. Its exact-checksum review outcome is now pass: the owner's pick accepted the four-armed Vishnu, the snake trace, the turtle's hidden far rear leg and the four-versus-five puller count, and the independent Step 13 check passed the shell, with minor notes (a faint comb of dark ticks on the neck outline at 15x and a slightly blunt tip on the last scute at the tail end). The full native-resolution rubric checks remain as recorded and were not re-done, so the picture stays labelled historical and is not cleared for final publication. The comparison remains unapproved review material, and publication does not change the approval manifest. Upload only D027's WebP derivatives with `node review-site/scripts/upload.mjs --daskam=27` before any serialized Worker deployment. With D027 added, the union holds 29 chapters, 300 stanza rows, 613 review media inputs and 306 selected generated images.
 
 ## Dasakam 29
 

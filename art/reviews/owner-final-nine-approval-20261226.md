@@ -12,11 +12,11 @@ One review record was changed, the 27-8 v030 record, on firstmate's instructions
 
 The record's exact-checksum review outcome is now pass: the owner's pick accepted the four-armed Vishnu, the snake trace, the turtle's hidden far rear leg and the four-versus-five puller count, and the independent Step 13 check passed the shell, with minor notes (a faint comb of dark ticks on the neck outline at 15x and a slightly blunt tip on the last scute at the tail end). The full native-resolution rubric checks remain as recorded and were not re-done, so the picture stays labelled historical and is not cleared for final publication. No new inspection was made, and no other review record was touched.
 
-Selection files: `d027-comparison-v003.json`, `d030-comparison-v019.json`, `d032-comparison-v003.json`, `d034-comparison-v003.json`, `d036-comparison-v002.json`. Earlier batch files are kept as they were. Native dimensions are recorded in each batch row. The SHA-256 values below were computed on 26 Dec 2026 from the final files under `data/nara-fixes/out/` (34-10 and 36-10 from `d034/s010/` and `d036/s010/`). Each value matches its record in `art/reviews/visual-reviews.json`.
+Selection files: `d027-comparison-v003.json` (superseded for 27-7 and 27-10 by `d027-comparison-v004.json`), `d030-comparison-v019.json`, `d032-comparison-v003.json`, `d034-comparison-v003.json`, `d036-comparison-v002.json`. Earlier batch files are kept as they were. Native dimensions are recorded in each batch row. The SHA-256 values below were computed on 26 Dec 2026 from the final files under `data/nara-fixes/out/` (34-10 and 36-10 from `d034/s010/` and `d036/s010/`). Each value matches its record in `art/reviews/visual-reviews.json`.
 
 D030 S006 v015 was selected under the one-image publication exception of captain decision `d030-s006-leave-as-is-s009-priority` (`art/reviews/d030-captain-decisions.json`). The owner's choice of v024 replaces it, so batch v019 carries no publication exception. The exception stays bound to batch v018 only.
 
-Unchanged: every other picture, including 27-7 v007 and 27-10 v012.
+Unchanged by this approval: every other picture. (27-7 and 27-10 were changed later, on 27 Dec 2026: `art/reviews/owner-tortoise-pictures-20261227.md`.)
 
 | Dasakam | Sloka | Selected | Replaces | SHA-256 | Latest recorded review of these bytes |
 |---|---|---|---|---|---|

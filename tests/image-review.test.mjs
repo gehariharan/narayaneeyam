@@ -1191,7 +1191,7 @@ test('D082 comparison bundle discloses the eight exact captain-accepted residual
   await assert.rejects(validateBundle(f.root, f.directory), /Missing\/stale bundled review label: 82\/1\/matte\/v006/);
 });
 
-test('owner picture-board approval of 26 Dec 2026 selects the 33 final book pictures with exact checksums and honest review labels', async () => {
+test('owner picture-board approval of 26 Dec 2026 selects the 31 still-selected final book pictures with exact checksums and honest review labels', async () => {
   const root = fileURLToPath(new URL('..', import.meta.url));
   const batches = await loadSelections(root);
   const validation = await validateSelections(root, batches);
@@ -1205,8 +1205,6 @@ test('owner picture-board approval of 26 Dec 2026 selects the 33 final book pict
   [25, 10, 'v011', '7439a4bc26d57866b751971a193aa1d68ec3b67f2cdac6e701e7355abd0d9f78', 'no-record'],
   [27, 1, 'v009', '253e7fb6176af15907fa6497955810de298b81ca70672e34ac6f15772692198e', 'uncertain'],
   [27, 5, 'v008', '77f6c72b6438973448259cedda903ee081e4e36648abeea9977a8cfc0c2360dd', 'uncertain'],
-  [27, 7, 'v007', '01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9', 'needs-human-review'],
-  [27, 10, 'v012', '77a01a2c1aaa290e4a8eedb388faa2931ba7a0a0a213a7304ff8d0d6f1d9255a', 'needs-human-review'],
   [30, 1, 'v007', 'bfaf147d4e989da1387a8b3be26fb5169556d53b068784b9891b8fd17919b5a3', 'needs-human-review'],
   [30, 3, 'v017', '09177ecd29a9ef0e561488cda004c4deb020f51343cefebe262876436639f622', 'no-record'],
   [30, 7, 'v019', 'bb310f8a1a4c982cdd4a5aa55dabec4d90763f884ed806dc1951e37922428933', 'needs-human-review'],
@@ -1231,7 +1229,7 @@ test('owner picture-board approval of 26 Dec 2026 selects the 33 final book pict
   [57, 9, 'v004', '6491b9a7318f801f25e583810ac9133fb9ed3971a2b60f48ea07c7e71088afe0', 'pass'],
   [57, 11, 'v007', '386526778683a5ea11c529d985190db795ec9049dca15c45219b0e1e89cd88f3', 'no-record']
   ];
-  assert.equal(approved.length, 33);
+  assert.equal(approved.length, 31);
   for (const [chapter, sloka, version, sha, state] of approved) {
     const image = images.find(item => item.chapter === chapter && item.sloka === sloka && item.role === 'matte');
     assert.ok(image, `${chapter}-${sloka}`);
@@ -1257,7 +1255,7 @@ test('owner picture-board approval of 26 Dec 2026 selects the 33 final book pict
     const image = images.find(item => item.chapter === chapter && item.sloka === sloka && item.role === 'matte');
     for (const fault of faults) assert.match(reviewFor(validation, image).reviewLabel, fault);
   }
-  // The nine pictures this approval left open are not among the 33; the owner's final-nine approval selects them (next test).
+  // The nine pictures this approval left open are not among the 31 still-selected pictures; the owner's final-nine approval selects them (next test).
   for (const [chapter, sloka] of [[30, 4], [30, 5], [30, 6], [32, 2], [32, 3], [34, 4], [34, 10], [36, 10], [27, 8]]) {
     assert.ok(images.some(item => item.chapter === chapter && item.sloka === sloka && item.role === 'matte'), `${chapter}-${sloka}`);
     assert.ok(!approved.some(item => item[0] === chapter && item[1] === sloka));
@@ -1323,15 +1321,45 @@ test('owner final-nine approval of 26 Dec 2026 selects the last nine book pictur
     assert.ok(reviews.some(item => item.chapter === chapter && item.sloka === sloka && item.version === version));
     assert.ok(!images.some(item => item.chapter === chapter && item.sloka === sloka && item.version === version));
   }
-  // 27-7 and 27-10 keep the picture-board selections.
-  for (const [sloka, version] of [[7, 'v007'], [10, 'v012']]) assert.equal(images.find(item => item.chapter === 27 && item.sloka === sloka && item.role === 'matte').version, version);
+  // 27-7 and 27-10 were changed by the owner's tortoise selection of 27 Dec 2026 (next tests).
+  for (const [sloka, version] of [[7, 'v011'], [10, 'v015']]) assert.equal(images.find(item => item.chapter === 27 && item.sloka === sloka && item.role === 'matte').version, version);
+});
+
+test('owner tortoise selection of 27 Dec 2026 replaces 27-7 v007 and 27-10 v012 with v011 and v015, with exact checksums and honest review labels', async () => {
+  const root = fileURLToPath(new URL('..', import.meta.url));
+  const batches = await loadSelections(root);
+  const validation = await validateSelections(root, batches);
+  const images = selectedImages(batches);
+  const { reviews } = JSON.parse(await fs.readFile(path.join(root, 'art/reviews/visual-reviews.json'), 'utf8'));
+  const chosen = [
+    [7, 'v011', 'cf43bdf3ff460740c9781622add0d8d0be56c0349c5142e15825f3d1a6178fc3', ['D027-S007-v011-VISHNU-PRESENCE', 'D027-S007-v011-LIMITS', 'D027-S007-v011-GRAIN-REPEAT']],
+    [10, 'v015', '5334f636a1172268828af3cbe6fd07482196211729bb84079ffe3bff5b4f30b8', ['D027-S010-v015-VISHNU-PRESENCE', 'D027-S010-v015-LIMITS']]
+  ];
+  for (const [sloka, version, sha, open] of chosen) {
+    const image = images.find(item => item.chapter === 27 && item.sloka === sloka && item.role === 'matte');
+    assert.equal(image.version, version);
+    assert.equal(image.sha256, sha);
+    assert.equal(image.file, `artifacts/d027/s${String(sloka).padStart(3, '0')}/landscape/candidate-${version}.png`);
+    const record = reviews.find(item => item.chapter === 27 && item.sloka === sloka && item.role === 'matte' && item.sha256 === sha);
+    assert.ok(record, `review record for 27-${sloka}`);
+    assert.equal(record.outcome, 'needs-human-review');
+    const result = reviewFor(validation, image);
+    assert.equal(result.label, ownerApprovedLabel);
+    assert.equal(result.status, 'historical');
+    assert.match(result.reviewLabel, /Captain-accepted residual per decision owner-tortoise-pictures-20261227: /);
+    for (const id of open) assert.ok(result.reviewLabel.includes(id), id);
+    assert.ok(result.reviewLabel.includes('not cleared for final publication'));
+    assert.match(batches.find(batch => batch.daskam_id === 27).rows.find(row => row.n === sloka).candidate_status, /owner-tortoise-pictures-20261227/);
+  }
+  // The replaced pictures are no longer selected and no longer carry the owner label.
+  for (const [sloka, version] of [[7, 'v007'], [10, 'v012']]) assert.ok(!images.some(item => item.chapter === 27 && item.sloka === sloka && item.version === version));
 });
 
 test('the 42 owner-approved pictures, and only they, read "Approved by the owner" at their exact approved checksum', async () => {
   const root = fileURLToPath(new URL('..', import.meta.url));
-  // The list in code is exactly the two approval records' tables.
+  // The list in code is exactly the three approval records' tables.
   const fromRecords = [];
-  for (const record of ['owner-picture-board-approval-20261226', 'owner-final-nine-approval-20261226']) {
+  for (const record of ['owner-picture-board-approval-20261226', 'owner-final-nine-approval-20261226', 'owner-tortoise-pictures-20261227']) {
     const text = await fs.readFile(path.join(root, `art/reviews/${record}.md`), 'utf8');
     for (const m of text.matchAll(/^\| (\d{3}) \| (\d+) \| (v\d{3})[^|]*\| [^|]*\| `([a-f0-9]{64})` \|/gm)) fromRecords.push({ chapter: Number(m[1]), sloka: Number(m[2]), version: m[3], sha256: m[4], record });
   }

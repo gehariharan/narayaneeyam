@@ -2,13 +2,15 @@
 
 Decision id: `owner-picture-board-approval-20261226`.
 
-The owner finished reviewing the picture board on 26 Dec 2026 and said: "reviewed all other than your redrawing this is good". This approves the 33 final book pictures below as the selected pictures for their stanzas. For 30-9 (D030 stanza 9) the owner chose "use HIM": the divine pronouns in its commentary are capitalised (see `content/sources/d030/provenance.json`).
+The owner finished reviewing the picture board on 26 Dec 2026 and said: "reviewed all other than your redrawing this is good". This approved 33 final book pictures as the selected pictures for their stanzas; 31 are still selected and listed below (two, 27-7 and 27-10, were replaced on 27 Dec 2026, see the note under this paragraph). For 30-9 (D030 stanza 9) the owner chose "use HIM": the divine pronouns in its commentary are capitalised (see `content/sources/d030/provenance.json`).
 
 This is an owner selection of comparison pictures. It is not art approval: `art/approved/` is unchanged, no master was written, and no review record was edited or upgraded. Each picture keeps its own latest recorded review state, shown in the last column. Where a committed report names an open fault for a selected version without a checksum-bound record, that column names the fault and the report. Where that state is not a clean pass, the selection is carried by an exact-checksum entry in `captainAcceptedResiduals` (`review-site/image-review.mjs`), bound to the file, version, SHA-256 and the batch plan hash, and the published label discloses the open review outcome. Four pictures (30-10, 57-2, 57-4, 57-9) have a clean pass on the exact bytes and need no entry.
 
 Selection files: `d025-comparison-v005.json`, `d027-comparison-v002.json`, `d030-comparison-v018.json`, `d032-comparison-v002.json`, `d034-comparison-v002.json`, `d057-comparison-v006.json`. Earlier batch files are kept as they were. Native dimensions are recorded in each batch row; SHA-256 values were computed from the final files under `data/nara-fixes/out/` on 26 Dec 2026.
 
 Not covered by this approval, which left them exactly as selected before: 30-4, 30-5, 30-6, 32-2, 32-3, 34-4, 34-10, 36-10 and 27-8. The owner chose these later the same day; see `art/reviews/owner-final-nine-approval-20261226.md`.
+
+Changed on 27 Dec 2026: the owner chose the new tortoise pictures, 27-7 v011 and 27-10 v015 (`art/reviews/owner-tortoise-pictures-20261227.md`), in place of 27-7 v007 (SHA-256 `01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9`) and 27-10 v012 (SHA-256 `77a01a2c1aaa290e4a8eedb388faa2931ba7a0a0a213a7304ff8d0d6f1d9255a`), which this approval had selected. Their two rows were removed from the table below, so it lists only the 31 pictures of this approval that are still selected. Selection file `d027-comparison-v002.json` is kept as it was.
 
 | Dasakam | Sloka | Selected | Replaces | SHA-256 | Latest recorded review of these bytes |
 |---|---|---|---|---|---|
@@ -20,8 +22,6 @@ Not covered by this approval, which left them exactly as selected before: 30-4, 
 | 025 | 10 | v011 | v008 | `7439a4bc26d57866b751971a193aa1d68ec3b67f2cdac6e701e7355abd0d9f78` | no record committed |
 | 027 | 1 | v009 | v005 | `253e7fb6176af15907fa6497955810de298b81ca70672e34ac6f15772692198e` | uncertain |
 | 027 | 5 | v008 | v005 | `77f6c72b6438973448259cedda903ee081e4e36648abeea9977a8cfc0c2360dd` | uncertain |
-| 027 | 7 | v007 | v003 | `01cdafddd25a1cd2c747c9da588ca4184cfb9645da5fc8bfc61b9e660e360ef9` | needs-human-review |
-| 027 | 10 | v012 | v008 | `77a01a2c1aaa290e4a8eedb388faa2931ba7a0a0a213a7304ff8d0d6f1d9255a` | needs-human-review |
 | 030 | 1 | v007 | v005 | `bfaf147d4e989da1387a8b3be26fb5169556d53b068784b9891b8fd17919b5a3` | needs-human-review |
 | 030 | 3 | v017 | v010 | `09177ecd29a9ef0e561488cda004c4deb020f51343cefebe262876436639f622` | no record committed; known open fault in d030-fix-review-v001.md: background-composite attempts v016-v018 are rejected for conspicuous seams or background fragments at mask edges; that report names the version without a checksum |
 | 030 | 7 | v019 | v012 | `bb310f8a1a4c982cdd4a5aa55dabec4d90763f884ed806dc1951e37922428933` | needs-human-review |
