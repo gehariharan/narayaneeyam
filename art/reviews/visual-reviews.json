@@ -163770,6 +163770,166 @@
       ],
       "producer_observation": "Against v014, 876 pixels changed in one cluster at (314,293)-(361,321), covering K1’s left hand and adjacent gap. No other part changed.",
       "notes": "Carry-over independent check and recount evidence. Owner choice remains open; no book/site selection and no art approval."
+    },
+    {
+      "chapter": 52,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d052/s008/landscape/candidate-v012.png",
+      "version": "v012",
+      "sha256": "abced500653c220ee1f176dfc9740c7b8eccaa9d6073e9e6721331677380e907",
+      "reviewer": "Independent reviewer (individual not named; Firstmate-relayed)",
+      "inspected_at": "2026-12-27",
+      "method": "individual-native-resolution",
+      "outcome": "uncertain",
+      "anatomy_basis": "Narayana has four arms; Brahma has four arms and four heads, three of them visible from the front; Lakshmi and the sages have two arms. The serpent has seven heads on one body.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d052.json",
+          "sha256": "0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/vraja-boys/character.json",
+          "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        },
+        {
+          "path": "art/bible/characters/vraja-cattle/character.json",
+          "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
+        },
+        {
+          "path": "art/bible/characters/d027-vishnu/character.json",
+          "sha256": "65205c3f838ba8af093f79cda39978a8b0de3d0cdbc8a0a9aa2510491906bd24"
+        },
+        {
+          "path": "art/bible/characters/adishesha/character.json",
+          "sha256": "d5c14279a218432cf99035e86436523e156167af06563c7890a3ae5954f5790c"
+        },
+        {
+          "path": "art/bible/characters/lakshmi/character.json",
+          "sha256": "541fc9d30aed43e142a7bd195b994710bd91d834df484a6b9e4eba2f7c74ef8c"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d052-s008-v012-owner-choice-review-v001.md",
+          "sha256": "88d1310fca4d916c19484f89b0f27ff87d78733bc4dd0b5f4901f5c468c45106"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Independent check PASS and recount CLEAN. Six people: Narayana and Brahma each have four arms; Lakshmi and each of three sages have two. The divine hands read correctly. Both Narayana feet show five toes; the lower foot fourth toe now shows fully below Lakshmi’s hand."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The 26° kireeta follows the backward head lean, follows the brow and rests in the hair. Its side flap covers the upper half of the left ear."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "No face changed from v011; the earlier individual review carries over."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "The six people and the seven-headed serpent remain distinct and attached; no fusion or extra figure was reported."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "No readable lettering, border, signature, logo or watermark was found. Letter-like bracelet/anklet shapes from v009 remain but no readable words were found."
+        },
+        "scene_style_continuity": {
+          "status": "uncertain",
+          "observations": "The crown follows the leaning head and matches the intended posture. The left edge is heavier and jagged, its flap covers the upper half of the left ear, and a very faint darker smudge remains on the raised index at 7×. The v009 sky shadow right of the wrist is unchanged."
+        }
+      },
+      "findings": [
+        {
+          "id": "D052-S008-V012-LOWER-FOOT-TOE",
+          "severity": "high",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "The lower foot’s fourth toe was only a faint, too-small tip in v011. v012 redraws it as a clear fifth toe under Lakshmi’s hand.",
+          "repair": "Resolved by the v012 plain-pixel retouch."
+        },
+        {
+          "id": "D052-S008-V012-GRIP-DIGITS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Digit counts on the object grips and sages’ joined palms were uncertain in v011. The v012 check records each visible hand and its digits.",
+          "repair": "Resolved by the independent v012 hand check."
+        },
+        {
+          "id": "D052-S008-V012-MACE-SCRATCH",
+          "severity": "low",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "The grey zigzag scratch across the mace hand in v011 is removed.",
+          "repair": "Resolved by the v012 plain-pixel retouch."
+        },
+        {
+          "id": "D052-S008-V012-MACE-DOT",
+          "severity": "low",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "The dark dot on the mace-hand index tip in v011 is removed.",
+          "repair": "Resolved by the v012 plain-pixel retouch."
+        },
+        {
+          "id": "D052-S008-V012-CHAKRA-SPECK",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The pale index speck is removed; a very faint darker smudge remains at 7×. The faint sky shadow right of the wrist is unchanged.",
+          "repair": "Disclosed for the owner’s comparison; no further repair is recorded."
+        },
+        {
+          "id": "D052-S008-V012-ORNAMENT",
+          "severity": "low",
+          "confidence": "low",
+          "status": "uncertain",
+          "observed": "The v009 bracelet/anklet ornament still has letter-like shapes when enlarged, but no readable words.",
+          "repair": "Owner to judge whether the ornament needs repainting."
+        },
+        {
+          "id": "D052-S008-V012-CROWN-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The crown left outline is heavier and jagged; the flap covers the upper half of the left ear.",
+          "repair": "Disclosed for the owner’s comparison; no further repair is recorded."
+        }
+      ],
+      "tool": "Plain pixel retouch from v011: crown angle adjustment, chakra speck, mace-hand scratch and dot, and lower-foot toe; no image-model output.",
+      "producer_observation": "14,342 changed pixels in five regions: crown/hair 14,068 in (198,269)-(363,447); chakra speck 14 in (499,396)-(527,424); mace scratch 127 in (638,600)-(698,642); mace fingertip dot 22 in (645,648)-(675,679); lower-foot toe 111 in (1059,708)-(1096,743). Everything else is identical to v011.",
+      "notes": "Independent check PASS with minor notes; recount CLEAN with a minor crown-outline mark. Owner note answered. Offered beside v011 as Keep v011 / Use v012; neither is selected."
     }
   ]
 }
