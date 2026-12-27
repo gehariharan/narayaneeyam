@@ -161208,7 +161208,7 @@
       "version": "v022",
       "sha256": "24f8cb2864fc0253ec8b8e49209dc5ed047b3e61c95a2b8db584867492844508",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:12:15Z",
+      "inspected_at": "2026-12-27T11:17:45Z",
       "method": "individual-native-resolution",
       "outcome": "needs-human-review",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161253,7 +161253,7 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "c8f811e31794aba0f3ec0cf34527652ad46c8d5c2509fb7555d3f725f572745e"
+          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
         }
       ],
       "checks": {
@@ -161279,7 +161279,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-human-review",
-          "observations": "Krishna himself was replaced, not only the footprints and path. In v009 he faces the viewer; in v022 he walks away seen from behind, with his face in profile and new feet. Firstmate instructed this because the reviewer note about Krishna's walkway covers Krishna's walk, not only the prints. Set brightness and palette measurements are recorded in the linked review report."
+          "observations": "Krishna himself was replaced, not only the footprints and path. In v009 he faces the viewer; in v022 he walks away seen from behind, with his face in profile and new feet. Firstmate instructed this because the reviewer note about Krishna's walkway covers Krishna's walk, not only the prints. A tiny black speck sits alone on the path near (1044,475). Set brightness and palette measurements are recorded in the linked review report."
         }
       },
       "findings": [
@@ -161290,6 +161290,14 @@
           "status": "needs-human-review",
           "observed": "Krishna himself was replaced, not only the footprints and path. In v009 he faces the viewer; in v022 he walks away seen from behind, with his face in profile and new feet. Firstmate instructed this because the reviewer note about Krishna's walkway covers Krishna's walk, not only the prints.",
           "repair": "Owner to accept or reject the replaced Krishna on the card."
+        },
+        {
+          "id": "D051-S002-v022-STRAY-SPECK",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A tiny black speck sits alone on the path near (1044,475).",
+          "repair": "Clean the speck to plain path colour. Localized pixel correction planned after this record merges, then an independent checker re-check."
         }
       ],
       "tool": "4 Codex native ImageGen model output(s); local pixel retouching recorded in the producer report where used.",
@@ -161303,93 +161311,7 @@
       "version": "v009",
       "sha256": "e712edc508593f6ca42b35028b825863c1c9c1a1723ee28533061363bb1ac834",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:12:15Z",
-      "method": "individual-native-resolution",
-      "outcome": "pass",
-      "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
-      "contracts": [
-        {
-          "path": "art/bible/series.json",
-          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-        },
-        {
-          "path": "art/bible/series-amendment-v001.json",
-          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
-        },
-        {
-          "path": "art/plans/d051.json",
-          "sha256": "da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca"
-        },
-        {
-          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
-          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
-        },
-        {
-          "path": "art/bible/characters/d046-cowherd-boys/character.json",
-          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
-        },
-        {
-          "path": "art/bible/characters/d051-aghasura/character.json",
-          "sha256": "82803d614431d3ee0abba43124e81f4ed030fc3b0881a55847339a33eb8b9f0f"
-        },
-        {
-          "path": "art/bible/characters/sages/character.json",
-          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
-        },
-        {
-          "path": "art/bible/characters/devas/character.json",
-          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
-        },
-        {
-          "path": "art/bible/characters/brahma/character.json",
-          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
-        }
-      ],
-      "evidence": [
-        {
-          "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "c8f811e31794aba0f3ec0cf34527652ad46c8d5c2509fb7555d3f725f572745e"
-        }
-      ],
-      "checks": {
-        "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Krishna, four boys and two calves. Repaired boy front foot shows five toes. Hands and other feet count correctly; calf legs are paired."
-        },
-        "attachment_proportions": {
-          "status": "pass",
-          "observations": "The independent review found no detached or fused limbs; tiny or occluded digits are described in the recount."
-        },
-        "faces": {
-          "status": "pass",
-          "observations": "Resolved faces and the scene-specific divine faces were counted; no malformed resolved face was found."
-        },
-        "duplication_fusion": {
-          "status": "pass",
-          "observations": "No accidental duplicate or fused figures were reported; recurring Krishna and planned divine forms remain intentional."
-        },
-        "text_artifacts": {
-          "status": "pass",
-          "observations": "No lettering, border, signature, logo or watermark was reported."
-        },
-        "scene_style_continuity": {
-          "status": "pass",
-          "observations": "The plan scene and D051 mural continuity were checked. Set brightness and palette measurements are recorded in the linked review report."
-        }
-      },
-      "findings": [],
-      "tool": "1 Codex native ImageGen model output(s); local pixel retouching recorded in the producer report where used.",
-      "producer_observation": "First recorded at 2026-12-27T10:48:11Z as pass by: Independent reviewer (Firstmate check). The outcome, counts and findings are from the re-inspection named in reviewer and inspected_at."
-    },
-    {
-      "chapter": 51,
-      "sloka": 4,
-      "role": "matte",
-      "file": "artifacts/d051/s004/landscape/candidate-v019.png",
-      "version": "v019",
-      "sha256": "4299de0d4362c2b09658e3e7617464a9b9eb3d45c69b6b8850effb86681df63a",
-      "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:12:15Z",
+      "inspected_at": "2026-12-27T11:17:45Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161434,7 +161356,102 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "c8f811e31794aba0f3ec0cf34527652ad46c8d5c2509fb7555d3f725f572745e"
+          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Krishna, four boys and two calves. Repaired boy front foot shows five toes. Hands and other feet count correctly; calf legs are paired."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The independent review found no detached or fused limbs; tiny or occluded digits are described in the recount."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Resolved faces and the scene-specific divine faces were counted; no malformed resolved face was found."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused figures were reported; recurring Krishna and planned divine forms remain intentional."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, border, signature, logo or watermark was reported."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "The green-dhoti boy's rear lower leg near (191-244,759-826) is still bright orange. Its median R-B is about 151, above the limit of about 140 in series-amendment-v001.json; his other leg measures 129. Set brightness and palette measurements are recorded in the linked review report."
+        }
+      },
+      "findings": [
+        {
+          "id": "D051-S003-v009-SKIN-REMNANT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The green-dhoti boy's rear lower leg near (191-244,759-826) is still bright orange. Its median R-B is about 151, above the limit of about 140 in series-amendment-v001.json; his other leg measures 129.",
+          "repair": "Match the leg to his other leg. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        }
+      ],
+      "tool": "1 Codex native ImageGen model output(s); local pixel retouching recorded in the producer report where used.",
+      "producer_observation": "First recorded at 2026-12-27T10:48:11Z as pass by: Independent reviewer (Firstmate check). The outcome, counts and findings are from the re-inspection named in reviewer and inspected_at."
+    },
+    {
+      "chapter": 51,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d051/s004/landscape/candidate-v019.png",
+      "version": "v019",
+      "sha256": "4299de0d4362c2b09658e3e7617464a9b9eb3d45c69b6b8850effb86681df63a",
+      "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T11:17:45Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d051.json",
+          "sha256": "da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d051-aghasura/character.json",
+          "sha256": "82803d614431d3ee0abba43124e81f4ed030fc3b0881a55847339a33eb8b9f0f"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d051-vol4-redraw-set-v001.md",
+          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
         }
       ],
       "checks": {
@@ -161460,7 +161477,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "A hard-edged brown, skin-coloured patch sits on the python's pink mouth lining near (980,525), between the first two boys. Speckled brown and grey recolour residue remains on the python's cream lip scales near (1480-1545,565-645). Set brightness and palette measurements are recorded in the linked review report."
+          "observations": "A hard-edged brown, skin-coloured patch sits on the python's pink mouth lining near (980,525), between the first two boys. Speckled brown and grey recolour residue remains on the python's cream lip scales near (1480-1545,565-645), and again on the lower lip near (1150-1240,795-830). The plan's composition shows boys and calves at the threshold entering the mouth. Only boys enter; both calves stand outside behind Krishna. Set brightness and palette measurements are recorded in the linked review report."
         }
       },
       "findings": [
@@ -161477,8 +161494,16 @@
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Speckled brown and grey recolour residue remains on the python's cream lip scales near (1480-1545,565-645).",
+          "observed": "Speckled brown and grey recolour residue remains on the python's cream lip scales near (1480-1545,565-645), and again on the lower lip near (1150-1240,795-830).",
           "repair": "Clean the scales to their plain cream colour. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S004-v019-PLAN-DEVIATION-CALVES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan's composition shows boys and calves at the threshold entering the mouth. Only boys enter; both calves stand outside behind Krishna.",
+          "repair": "Owner to judge the disclosed deviation before and after."
         }
       ],
       "tool": "1 Codex native ImageGen model output(s); local pixel retouching recorded in the producer report where used.",
@@ -161492,7 +161517,7 @@
       "version": "v011",
       "sha256": "71fdae09d258a8e70089fa07dda1d09d496a39b811bc354af861fe6f06816d57",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:12:15Z",
+      "inspected_at": "2026-12-27T11:17:45Z",
       "method": "individual-native-resolution",
       "outcome": "needs-human-review",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161537,7 +161562,7 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "c8f811e31794aba0f3ec0cf34527652ad46c8d5c2509fb7555d3f725f572745e"
+          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
         }
       ],
       "checks": {
@@ -161587,102 +161612,7 @@
       "version": "v023",
       "sha256": "395e91c5c035d5737c3c88f4cdf3cbc57761731ec83a68e9ae79de80acaa2325",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:12:15Z",
-      "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
-      "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
-      "contracts": [
-        {
-          "path": "art/bible/series.json",
-          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-        },
-        {
-          "path": "art/bible/series-amendment-v001.json",
-          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
-        },
-        {
-          "path": "art/plans/d051.json",
-          "sha256": "da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca"
-        },
-        {
-          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
-          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
-        },
-        {
-          "path": "art/bible/characters/d046-cowherd-boys/character.json",
-          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
-        },
-        {
-          "path": "art/bible/characters/d051-aghasura/character.json",
-          "sha256": "82803d614431d3ee0abba43124e81f4ed030fc3b0881a55847339a33eb8b9f0f"
-        },
-        {
-          "path": "art/bible/characters/sages/character.json",
-          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
-        },
-        {
-          "path": "art/bible/characters/devas/character.json",
-          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
-        },
-        {
-          "path": "art/bible/characters/brahma/character.json",
-          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
-        }
-      ],
-      "evidence": [
-        {
-          "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "c8f811e31794aba0f3ec0cf34527652ad46c8d5c2509fb7555d3f725f572745e"
-        }
-      ],
-      "checks": {
-        "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Krishna, four boys, two calves and one python. Three repaired feet show five toes; other feet/hands count correctly with occlusions."
-        },
-        "attachment_proportions": {
-          "status": "pass",
-          "observations": "The independent review found no detached or fused limbs; tiny or occluded digits are described in the recount."
-        },
-        "faces": {
-          "status": "pass",
-          "observations": "Resolved faces and the scene-specific divine faces were counted; no malformed resolved face was found."
-        },
-        "duplication_fusion": {
-          "status": "pass",
-          "observations": "No accidental duplicate or fused figures were reported; recurring Krishna and planned divine forms remain intentional."
-        },
-        "text_artifacts": {
-          "status": "pass",
-          "observations": "No lettering, border, signature, logo or watermark was reported."
-        },
-        "scene_style_continuity": {
-          "status": "needs-human-review",
-          "observations": "Krishna's forehead has a few tiny pale dots near (503,269). They do not form the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead. Set brightness and palette measurements are recorded in the linked review report."
-        }
-      },
-      "findings": [
-        {
-          "id": "D051-S006-v023-FOREHEAD-MARK",
-          "severity": "low",
-          "confidence": "medium",
-          "status": "open",
-          "observed": "Krishna's forehead has a few tiny pale dots near (503,269). They do not form the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead.",
-          "repair": "Owner to judge whether to keep or clear the mark."
-        }
-      ],
-      "tool": "1 Codex native ImageGen model output(s); local pixel retouching recorded in the producer report where used.",
-      "producer_observation": "First recorded at 2026-12-27T10:48:11Z as pass by: Independent reviewer (Firstmate check). The outcome, counts and findings are from the re-inspection named in reviewer and inspected_at."
-    },
-    {
-      "chapter": 51,
-      "sloka": 7,
-      "role": "matte",
-      "file": "artifacts/d051/s007/landscape/candidate-v020.png",
-      "version": "v020",
-      "sha256": "d7b02496617339234317948579d738c4e63ae3b5a38812318171949ab771e189",
-      "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:12:15Z",
+      "inspected_at": "2026-12-27T11:17:45Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161727,7 +161657,110 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "c8f811e31794aba0f3ec0cf34527652ad46c8d5c2509fb7555d3f725f572745e"
+          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Krishna, four boys, two calves and one python. Three repaired feet show five toes; other feet/hands count correctly with occlusions."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The independent review found no detached or fused limbs; tiny or occluded digits are described in the recount."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "Resolved faces and the scene-specific divine faces were counted; no malformed resolved face was found."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No accidental duplicate or fused figures were reported; recurring Krishna and planned divine forms remain intentional."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, border, signature, logo or watermark was reported."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Three lower legs are still bright orange, above the limit of about 140 in series-amendment-v001.json: both legs of the first cream-dhoti boy near (848-935,770-860) and (980-1065,790-865), median R-B about 154-155, and the front leg of the red-dhoti boy near (1328-1405,785-857), about 152-154. The other boys' legs measure 129-134. Krishna's forehead has a few tiny pale dots near (503,269). They do not form the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead. Set brightness and palette measurements are recorded in the linked review report."
+        }
+      },
+      "findings": [
+        {
+          "id": "D051-S006-v023-SKIN-REMNANT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Three lower legs are still bright orange, above the limit of about 140 in series-amendment-v001.json: both legs of the first cream-dhoti boy near (848-935,770-860) and (980-1065,790-865), median R-B about 154-155, and the front leg of the red-dhoti boy near (1328-1405,785-857), about 152-154. The other boys' legs measure 129-134.",
+          "repair": "Match these legs to the surrounding brown skin. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S006-v023-FOREHEAD-MARK",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Krishna's forehead has a few tiny pale dots near (503,269). They do not form the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead.",
+          "repair": "Owner to judge whether to keep or clear the mark."
+        }
+      ],
+      "tool": "1 Codex native ImageGen model output(s); local pixel retouching recorded in the producer report where used.",
+      "producer_observation": "First recorded at 2026-12-27T10:48:11Z as pass by: Independent reviewer (Firstmate check). The outcome, counts and findings are from the re-inspection named in reviewer and inspected_at."
+    },
+    {
+      "chapter": 51,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d051/s007/landscape/candidate-v020.png",
+      "version": "v020",
+      "sha256": "d7b02496617339234317948579d738c4e63ae3b5a38812318171949ab771e189",
+      "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T11:17:45Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d051.json",
+          "sha256": "da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d051-aghasura/character.json",
+          "sha256": "82803d614431d3ee0abba43124e81f4ed030fc3b0881a55847339a33eb8b9f0f"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d051-vol4-redraw-set-v001.md",
+          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
         }
       ],
       "checks": {
@@ -161753,7 +161786,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "A flat yellow strip is painted over the robe of the sage behind the green-dhoti boy near (265-305,665-775). Krishna has no gold headband; the feather sits directly in his hair. The D051 plan and character-v002.json call for one low gold band with an upright peacock feather. Strong light rays spread from the dead python. The plan forbids beams and rays and asks for the light to merge into Krishna without visible rays; the picture follows the reviewer note's bright rising light. Krishna's forehead has a tiny pale stroke near (832,442). It is not the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead. Set brightness and palette measurements are recorded in the linked review report."
+          "observations": "A flat yellow strip is painted over the robe of the sage behind the green-dhoti boy near (265-305,665-775). Krishna has no gold headband; the feather sits directly in his hair. The D051 plan and character-v002.json call for one low gold band with an upright peacock feather. Strong light rays spread from the dead python. The plan forbids beams and rays and asks for the light to merge into Krishna without visible rays; the picture follows the reviewer note's bright rising light. Krishna's forehead has a tiny pale stroke near (832,442). It is not the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead. The plan's composition has Krishna standing alone beneath a soft open sky, with gods dancing and singing above. The picture adds four boys, three sages, two cows, Brahma and the split python, and the gods shower flowers. The reviewer note covers the python, Brahma, the sages and the flowers, but not the boys or cows. Set brightness and palette measurements are recorded in the linked review report."
         }
       },
       "findings": [
@@ -161788,6 +161821,14 @@
           "status": "open",
           "observed": "Krishna's forehead has a tiny pale stroke near (832,442). It is not the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead.",
           "repair": "Owner to judge whether to keep or clear the mark."
+        },
+        {
+          "id": "D051-S007-v020-PLAN-DEVIATION-NOT-ALONE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan's composition has Krishna standing alone beneath a soft open sky, with gods dancing and singing above. The picture adds four boys, three sages, two cows, Brahma and the split python, and the gods shower flowers. The reviewer note covers the python, Brahma, the sages and the flowers, but not the boys or cows.",
+          "repair": "Owner to judge the disclosed deviation before and after."
         }
       ],
       "tool": "4 Codex native ImageGen model output(s); local pixel retouching recorded in the producer report where used.",
@@ -161801,7 +161842,7 @@
       "version": "v011",
       "sha256": "9370124dca8658c2a8fce95cf404aa15cb0470d569f92ccea8af685cb50db1c5",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:12:15Z",
+      "inspected_at": "2026-12-27T11:17:45Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161846,13 +161887,13 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "c8f811e31794aba0f3ec0cf34527652ad46c8d5c2509fb7555d3f725f572745e"
+          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Fourteen figures: Krishna, Balarama (the fair boy), four boys on the left, three on the right, four cloud figures and four-faced Brahma; about 22 cattle/calves. Visible feet show five toes or are covered by dhotis; visible hands show thumb plus four fingers or hold food."
+          "status": "needs-human-review",
+          "observations": "Fourteen figures: Krishna, Balarama (the fair boy), four boys on the left, three on the right, four cloud figures and Brahma with four visible faces and three visible hands (four arms required); about 22 cattle/calves. Visible feet show five toes or are covered by dhotis; visible hands show thumb plus four fingers or hold food."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -161872,7 +161913,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Orange patches with hard edges against the brown skin remain on the red-dhoti boy's lower hand near (1470-1500,805-830). Balarama is shown: he is the fair boy in the blue shawl seated beside Krishna. The plan says not to include Balarama; the picture follows the reviewer note, which asks for him. All four of Brahma's faces are visible from the front. His character contract asks for three visible faces in a front view, with the fourth hidden behind. Set brightness and palette measurements are recorded in the linked review report."
+          "observations": "Orange patches with hard edges against the brown skin remain on several boys, above the limit of about 140 in series-amendment-v001.json. Red-dhoti boy on the right: lower hand near (1470-1500,805-830), median R-B about 173, raised fingers and thumb near (1483-1521,650-685), about 166-179, and small spots on his toes near (1383-1420,850-880). Yellow-dhoti boy: foot near (520-575,664-692), about 167, and an arm sliver near (488-500,588-606), about 171. Boy resting his chin on his hands: fingers near (406-438,662-690), about 146. Faint blue-grey recolour smudges remain along the cream dhoti folds: the blue-turban boy near (1300-1440,700-810), Balarama near (930-1000,660-700) and the front-left boy near (130-240,740-800). A loose yellow mark also sits on the red-dhoti boy's arm beside his bangle near (1523-1537,717-730). Balarama is shown: he is the fair boy in the blue shawl seated beside Krishna. The plan says not to include Balarama; the picture follows the reviewer note, which asks for him. All four of Brahma's faces are visible from the front. His character contract asks for three visible faces in a front view, with the fourth hidden behind. Set brightness and palette measurements are recorded in the linked review report."
         }
       },
       "findings": [
@@ -161881,8 +161922,16 @@
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Orange patches with hard edges against the brown skin remain on the red-dhoti boy's lower hand near (1470-1500,805-830).",
-          "repair": "Match the hand to the surrounding brown skin. Localized pixel correction planned after this record merges, then an independent checker re-check."
+          "observed": "Orange patches with hard edges against the brown skin remain on several boys, above the limit of about 140 in series-amendment-v001.json. Red-dhoti boy on the right: lower hand near (1470-1500,805-830), median R-B about 173, raised fingers and thumb near (1483-1521,650-685), about 166-179, and small spots on his toes near (1383-1420,850-880). Yellow-dhoti boy: foot near (520-575,664-692), about 167, and an arm sliver near (488-500,588-606), about 171. Boy resting his chin on his hands: fingers near (406-438,662-690), about 146.",
+          "repair": "Match these areas to the surrounding brown skin. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S008-v011-DHOTI-SMUDGES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Faint blue-grey recolour smudges remain along the cream dhoti folds: the blue-turban boy near (1300-1440,700-810), Balarama near (930-1000,660-700) and the front-left boy near (130-240,740-800). A loose yellow mark also sits on the red-dhoti boy's arm beside his bangle near (1523-1537,717-730).",
+          "repair": "Clean the smudges and the loose mark. Localized pixel correction planned after this record merges, then an independent checker re-check."
         },
         {
           "id": "D051-S008-v011-PLAN-DEVIATION-BALARAMA",
@@ -161899,6 +161948,14 @@
           "status": "open",
           "observed": "All four of Brahma's faces are visible from the front. His character contract asks for three visible faces in a front view, with the fourth hidden behind.",
           "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D051-S008-v011-BRAHMA-ARMS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Three of Brahma's hands are visible: one holds the lotus and two are joined in prayer. His character contract requires four distinct, visibly attached arms and hands.",
+          "repair": "Owner to judge the disclosed deviation before and after."
         }
       ],
       "tool": "2 Codex native ImageGen model output(s); local pixel retouching recorded in the producer report where used.",
@@ -161912,7 +161969,7 @@
       "version": "v009",
       "sha256": "60f63a9a20af1c0d1d2a5d6d2d8dae0099e3811fad52e9dd9d1d4605df44fa25",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:12:15Z",
+      "inspected_at": "2026-12-27T11:17:45Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161957,13 +162014,13 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "c8f811e31794aba0f3ec0cf34527652ad46c8d5c2509fb7555d3f725f572745e"
+          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Eleven figures: Krishna, five boys, Brahma, Shiva and three other cloud figures. Brahma has three visible faces; Shiva one. Four repaired feet show five toes; the green-dhoti boy's front foot shows three. A slightly doubled thin toe line remains on one Krishna foot, minor."
+          "observations": "Eleven figures: Krishna, five boys, Brahma, Shiva and three other cloud figures. Brahma has three visible faces and two visible arms (four required); Shiva one face and two arms. Four repaired feet show five toes; the green-dhoti boy's front foot shows three. A slightly doubled thin toe line remains on one Krishna foot, minor."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -161982,8 +162039,8 @@
           "observations": "No lettering, border, signature, logo or watermark was reported."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "The plan scene and D051 mural continuity were checked. Set brightness and palette measurements are recorded in the linked review report."
+          "status": "needs-human-review",
+          "observations": "A grey-white Shiva with a trident is among the cloud figures. The plan does not name him and no Shiva contract is bound. Brahma is also outside the plan's cast for this scene, but the reviewer note asks for him. Grey smudges with uneven edges remain on the white cow at the left near (145-290,360-450). Set brightness and palette measurements are recorded in the linked review report."
         }
       },
       "findings": [
@@ -161994,6 +162051,30 @@
           "status": "open",
           "observed": "The green-dhoti boy in front has two visible feet. The front one near (450-510,860-910) has two dividing lines and shows three toes; the other shows five.",
           "repair": "Repair the front foot to five toes. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S009-v009-BRAHMA-ARMS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only two of Brahma's arms are visible, both in prayer. His character contract requires four distinct, visibly attached arms and hands.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D051-S009-v009-PLAN-DEVIATION-SHIVA",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A grey-white Shiva with a trident is among the cloud figures. The plan does not name him and no Shiva contract is bound. Brahma is also outside the plan's cast for this scene, but the reviewer note asks for him.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D051-S009-v009-COW-SMUDGES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Grey smudges with uneven edges remain on the white cow at the left near (145-290,360-450).",
+          "repair": "Owner to judge whether to clean the smudges."
         }
       ],
       "tool": "1 Codex native ImageGen model output(s); local pixel retouching recorded in the producer report where used.",
@@ -162007,9 +162088,9 @@
       "version": "v017",
       "sha256": "7133bcc9182ef217268c0178ca711861e42cc0c229fa85bd5ec734437edf6384",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:12:15Z",
+      "inspected_at": "2026-12-27T11:17:45Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
+      "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
       "contracts": [
         {
@@ -162052,7 +162133,7 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "c8f811e31794aba0f3ec0cf34527652ad46c8d5c2509fb7555d3f725f572745e"
+          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
         }
       ],
       "checks": {
@@ -162077,17 +162158,33 @@
           "observations": "No lettering, border, signature, logo or watermark was reported."
         },
         "scene_style_continuity": {
-          "status": "needs-human-review",
-          "observations": "The far-left cloud figure has blue skin. The plan's devas contract gives the witnesses warm brown skin, and the plan does not name a blue-skinned deity here. Set brightness and palette measurements are recorded in the linked review report."
+          "status": "needs-fix",
+          "observations": "Orange patches with hard edges against the brown palm remain on the fingers of the yellow-shawl boy near (565-615,505-538) and of the boy being fed near (912-945,575-630). Sampled finger areas measure a median R-B of about 153-171, above the limit of about 140 in series-amendment-v001.json. The far-left cloud figure has blue skin. The plan's devas contract gives the witnesses warm brown skin, and the plan does not name a blue-skinned deity here. Brahma is shown on a lotus above the meal. The plan's cast for this scene names only Krishna, the boys and the devas. Set brightness and palette measurements are recorded in the linked review report."
         }
       },
       "findings": [
+        {
+          "id": "D051-S010-v017-FINGER-PATCHES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Orange patches with hard edges against the brown palm remain on the fingers of the yellow-shawl boy near (565-615,505-538) and of the boy being fed near (912-945,575-630). Sampled finger areas measure a median R-B of about 153-171, above the limit of about 140 in series-amendment-v001.json.",
+          "repair": "Match the fingers to the surrounding brown skin. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
         {
           "id": "D051-S010-v017-PLAN-DEVIATION-BLUE-DEVA",
           "severity": "low",
           "confidence": "high",
           "status": "open",
           "observed": "The far-left cloud figure has blue skin. The plan's devas contract gives the witnesses warm brown skin, and the plan does not name a blue-skinned deity here.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D051-S010-v017-PLAN-DEVIATION-BRAHMA",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Brahma is shown on a lotus above the meal. The plan's cast for this scene names only Krishna, the boys and the devas.",
           "repair": "Owner to judge the disclosed deviation before and after."
         }
       ],
