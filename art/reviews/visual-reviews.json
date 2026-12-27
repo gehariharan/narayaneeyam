@@ -161208,7 +161208,7 @@
       "version": "v022",
       "sha256": "24f8cb2864fc0253ec8b8e49209dc5ed047b3e61c95a2b8db584867492844508",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:17:45Z",
+      "inspected_at": "2026-12-27T11:22:34Z",
       "method": "individual-native-resolution",
       "outcome": "needs-human-review",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161253,7 +161253,7 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
+          "sha256": "14633549a4e706ecc29b56a24abdb6d3b505f55b8e1a9b62aba1919b7e07d549"
         }
       ],
       "checks": {
@@ -161311,7 +161311,7 @@
       "version": "v009",
       "sha256": "e712edc508593f6ca42b35028b825863c1c9c1a1723ee28533061363bb1ac834",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:17:45Z",
+      "inspected_at": "2026-12-27T11:22:34Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161356,13 +161356,13 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
+          "sha256": "14633549a4e706ecc29b56a24abdb6d3b505f55b8e1a9b62aba1919b7e07d549"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Krishna, four boys and two calves. Repaired boy front foot shows five toes. Hands and other feet count correctly; calf legs are paired."
+          "observations": "Krishna, four boys and two calves. Repaired boy front foot shows five toes. Hands count correctly; some side-view feet show about three toes with the rest hidden; calf legs are paired."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -161382,7 +161382,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "The green-dhoti boy's rear lower leg near (191-244,759-826) is still bright orange. Its median R-B is about 151, above the limit of about 140 in series-amendment-v001.json; his other leg measures 129. Set brightness and palette measurements are recorded in the linked review report."
+          "observations": "The green-dhoti boy's rear lower leg near (191-244,759-826) is still bright orange. Its median R-B is about 151, above the limit of about 140 in series-amendment-v001.json; his other leg measures 129. The path beside Krishna is darker than the rest, with a visible tone edge near (685-700,740-800). Later colour passes brightened the scene but left an area around Krishna unchanged. Brightness against v004 steps from about 1.00x to 1.15x. Set brightness and palette measurements are recorded in the linked review report."
         }
       },
       "findings": [
@@ -161393,6 +161393,14 @@
           "status": "open",
           "observed": "The green-dhoti boy's rear lower leg near (191-244,759-826) is still bright orange. Its median R-B is about 151, above the limit of about 140 in series-amendment-v001.json; his other leg measures 129.",
           "repair": "Match the leg to his other leg. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S003-v009-TONE-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The path beside Krishna is darker than the rest, with a visible tone edge near (685-700,740-800). Later colour passes brightened the scene but left an area around Krishna unchanged. Brightness against v004 steps from about 1.00x to 1.15x.",
+          "repair": "Blend the tone across the edge. Localized pixel correction planned after this record merges, then an independent checker re-check."
         }
       ],
       "tool": "1 Codex native ImageGen model output(s); local pixel retouching recorded in the producer report where used.",
@@ -161406,7 +161414,7 @@
       "version": "v019",
       "sha256": "4299de0d4362c2b09658e3e7617464a9b9eb3d45c69b6b8850effb86681df63a",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:17:45Z",
+      "inspected_at": "2026-12-27T11:22:34Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161451,7 +161459,7 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
+          "sha256": "14633549a4e706ecc29b56a24abdb6d3b505f55b8e1a9b62aba1919b7e07d549"
         }
       ],
       "checks": {
@@ -161477,7 +161485,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "A hard-edged brown, skin-coloured patch sits on the python's pink mouth lining near (980,525), between the first two boys. Speckled brown and grey recolour residue remains on the python's cream lip scales near (1480-1545,565-645), and again on the lower lip near (1150-1240,795-830). The plan's composition shows boys and calves at the threshold entering the mouth. Only boys enter; both calves stand outside behind Krishna. Set brightness and palette measurements are recorded in the linked review report."
+          "observations": "A hard-edged brown, skin-coloured patch sits on the python's pink mouth lining near (980,525), between the first two boys. Speckled brown and grey recolour residue remains on the python's cream lip scales near (1480-1545,565-645), and again on the lower lip near (1150-1240,795-830). The path beside Krishna is darker than the rest, with a visible tone edge near (630-660,780-850). Later colour passes brightened the scene but left an area around Krishna unchanged. Brightness against v015 steps from about 1.01x to 1.18x. The plan's composition shows boys and calves at the threshold entering the mouth. Only boys enter; both calves stand outside behind Krishna. Set brightness and palette measurements are recorded in the linked review report."
         }
       },
       "findings": [
@@ -161496,6 +161504,14 @@
           "status": "open",
           "observed": "Speckled brown and grey recolour residue remains on the python's cream lip scales near (1480-1545,565-645), and again on the lower lip near (1150-1240,795-830).",
           "repair": "Clean the scales to their plain cream colour. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S004-v019-TONE-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The path beside Krishna is darker than the rest, with a visible tone edge near (630-660,780-850). Later colour passes brightened the scene but left an area around Krishna unchanged. Brightness against v015 steps from about 1.01x to 1.18x.",
+          "repair": "Blend the tone across the edge. Localized pixel correction planned after this record merges, then an independent checker re-check."
         },
         {
           "id": "D051-S004-v019-PLAN-DEVIATION-CALVES",
@@ -161517,9 +161533,9 @@
       "version": "v011",
       "sha256": "71fdae09d258a8e70089fa07dda1d09d496a39b811bc354af861fe6f06816d57",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:17:45Z",
+      "inspected_at": "2026-12-27T11:22:34Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
+      "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
       "contracts": [
         {
@@ -161562,7 +161578,7 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
+          "sha256": "14633549a4e706ecc29b56a24abdb6d3b505f55b8e1a9b62aba1919b7e07d549"
         }
       ],
       "checks": {
@@ -161587,11 +161603,19 @@
           "observations": "No lettering, border, signature, logo or watermark was reported."
         },
         "scene_style_continuity": {
-          "status": "needs-human-review",
-          "observations": "art/plans/d051.json must_show requires calves trapped with the cowherd group inside the python. Five boys are shown and no calves. Set brightness and palette measurements are recorded in the linked review report."
+          "status": "needs-fix",
+          "observations": "The mouth lining around Krishna is visibly darker, with a clear tone edge near (655-690,390-750). Later colour passes brightened the scene but left an area around Krishna unchanged. Brightness against v005 steps from about 1.01x to 1.30x across about 30 px. A dark halo also sits on the python's body behind Krishna's head and shoulder. art/plans/d051.json must_show requires calves trapped with the cowherd group inside the python. Five boys are shown and no calves. Set brightness and palette measurements are recorded in the linked review report."
         }
       },
       "findings": [
+        {
+          "id": "D051-S005-v011-TONE-EDGE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The mouth lining around Krishna is visibly darker, with a clear tone edge near (655-690,390-750). Later colour passes brightened the scene but left an area around Krishna unchanged. Brightness against v005 steps from about 1.01x to 1.30x across about 30 px. A dark halo also sits on the python's body behind Krishna's head and shoulder.",
+          "repair": "Blend the tone across the edge. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
         {
           "id": "D051-S005-v011-PLAN-DEVIATION",
           "severity": "low",
@@ -161612,7 +161636,7 @@
       "version": "v023",
       "sha256": "395e91c5c035d5737c3c88f4cdf3cbc57761731ec83a68e9ae79de80acaa2325",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:17:45Z",
+      "inspected_at": "2026-12-27T11:22:34Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161657,13 +161681,13 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
+          "sha256": "14633549a4e706ecc29b56a24abdb6d3b505f55b8e1a9b62aba1919b7e07d549"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Krishna, four boys, two calves and one python. Three repaired feet show five toes; other feet/hands count correctly with occlusions."
+          "observations": "Krishna, four boys, two calves and one python. Three repaired feet show five toes; hands count correctly with occlusions; some side-view feet show about three toes with the rest hidden, including Krishna's front foot."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -161683,7 +161707,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Three lower legs are still bright orange, above the limit of about 140 in series-amendment-v001.json: both legs of the first cream-dhoti boy near (848-935,770-860) and (980-1065,790-865), median R-B about 154-155, and the front leg of the red-dhoti boy near (1328-1405,785-857), about 152-154. The other boys' legs measure 129-134. Krishna's forehead has a few tiny pale dots near (503,269). They do not form the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead. Set brightness and palette measurements are recorded in the linked review report."
+          "observations": "Three lower legs are still bright orange, above the limit of about 140 in series-amendment-v001.json: both legs of the first cream-dhoti boy near (848-935,770-860) and (980-1065,790-865), median R-B about 154-155, and the front leg of the red-dhoti boy near (1328-1405,785-857), about 152-154. The other boys' legs measure 129-134. The mouth lining around Krishna has a soft tone change near (605-635,560-640). Later colour passes brightened the scene but left an area around Krishna unchanged. Brightness against v017 steps from about 1.00x to 1.17x. Krishna's forehead has a few tiny pale dots near (503,269). They do not form the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead. Set brightness and palette measurements are recorded in the linked review report."
         }
       },
       "findings": [
@@ -161694,6 +161718,14 @@
           "status": "open",
           "observed": "Three lower legs are still bright orange, above the limit of about 140 in series-amendment-v001.json: both legs of the first cream-dhoti boy near (848-935,770-860) and (980-1065,790-865), median R-B about 154-155, and the front leg of the red-dhoti boy near (1328-1405,785-857), about 152-154. The other boys' legs measure 129-134.",
           "repair": "Match these legs to the surrounding brown skin. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S006-v023-TONE-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The mouth lining around Krishna has a soft tone change near (605-635,560-640). Later colour passes brightened the scene but left an area around Krishna unchanged. Brightness against v017 steps from about 1.00x to 1.17x.",
+          "repair": "Blend the tone across the edge. Localized pixel correction planned after this record merges, then an independent checker re-check."
         },
         {
           "id": "D051-S006-v023-FOREHEAD-MARK",
@@ -161715,7 +161747,7 @@
       "version": "v020",
       "sha256": "d7b02496617339234317948579d738c4e63ae3b5a38812318171949ab771e189",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:17:45Z",
+      "inspected_at": "2026-12-27T11:22:34Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161760,13 +161792,13 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
+          "sha256": "14633549a4e706ecc29b56a24abdb6d3b505f55b8e1a9b62aba1919b7e07d549"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Fourteen humans including Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms; two cows and one python. Repaired boy foot has five toes."
+          "observations": "Fourteen humans including Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms; two cows and one python. Repaired boy foot has five toes; some side-view feet show about three toes with the rest hidden."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -161786,7 +161818,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "A flat yellow strip is painted over the robe of the sage behind the green-dhoti boy near (265-305,665-775). Krishna has no gold headband; the feather sits directly in his hair. The D051 plan and character-v002.json call for one low gold band with an upright peacock feather. Strong light rays spread from the dead python. The plan forbids beams and rays and asks for the light to merge into Krishna without visible rays; the picture follows the reviewer note's bright rising light. Krishna's forehead has a tiny pale stroke near (832,442). It is not the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead. The plan's composition has Krishna standing alone beneath a soft open sky, with gods dancing and singing above. The picture adds four boys, three sages, two cows, Brahma and the split python, and the gods shower flowers. The reviewer note covers the python, Brahma, the sages and the flowers, but not the boys or cows. Set brightness and palette measurements are recorded in the linked review report."
+          "observations": "A flat yellow strip is painted over the robe of the sage behind the green-dhoti boy near (265-305,665-775). A vertical tone seam runs down Krishna's yellow dhoti near (808-826,690-780). A later colour pass changed only one side of it: brightness against the first repaint steps from about 1.00x to 0.85x. Krishna has no gold headband; the feather sits directly in his hair. The D051 plan and character-v002.json call for one low gold band with an upright peacock feather. Strong light rays spread from the dead python. The plan forbids beams and rays and asks for the light to merge into Krishna without visible rays; the picture follows the reviewer note's bright rising light. Krishna's forehead has a tiny pale stroke near (832,442). It is not the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead. The plan's composition has Krishna standing alone beneath a soft open sky, with gods dancing and singing above. The picture adds four boys, three sages, two cows, Brahma and the split python, and the gods shower flowers. The reviewer note covers the python, Brahma, the sages and the flowers, but not the boys or cows. Set brightness and palette measurements are recorded in the linked review report."
         }
       },
       "findings": [
@@ -161797,6 +161829,14 @@
           "status": "open",
           "observed": "A flat yellow strip is painted over the robe of the sage behind the green-dhoti boy near (265-305,665-775).",
           "repair": "Restore the robe colour and folds. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S007-v020-TONE-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A vertical tone seam runs down Krishna's yellow dhoti near (808-826,690-780). A later colour pass changed only one side of it: brightness against the first repaint steps from about 1.00x to 0.85x.",
+          "repair": "Blend the tone across the edge. Localized pixel correction planned after this record merges, then an independent checker re-check."
         },
         {
           "id": "D051-S007-v020-PLAN-DEVIATION-HEADBAND",
@@ -161842,7 +161882,7 @@
       "version": "v011",
       "sha256": "9370124dca8658c2a8fce95cf404aa15cb0470d569f92ccea8af685cb50db1c5",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:17:45Z",
+      "inspected_at": "2026-12-27T11:22:34Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -161887,13 +161927,13 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
+          "sha256": "14633549a4e706ecc29b56a24abdb6d3b505f55b8e1a9b62aba1919b7e07d549"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-human-review",
-          "observations": "Fourteen figures: Krishna, Balarama (the fair boy), four boys on the left, three on the right, four cloud figures and Brahma with four visible faces and three visible hands (four arms required); about 22 cattle/calves. Visible feet show five toes or are covered by dhotis; visible hands show thumb plus four fingers or hold food."
+          "observations": "Fourteen figures: Krishna, Balarama (the fair boy), four boys on the left, three on the right, four cloud figures and Brahma with four visible faces and three visible hands (four arms required); about 22 cattle/calves. Most visible feet show five toes or are covered by dhotis, but the maroon-turban boy's foot shows none and the front-left foot shows two; visible hands show thumb plus four fingers or hold food."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -161934,6 +161974,14 @@
           "repair": "Clean the smudges and the loose mark. Localized pixel correction planned after this record merges, then an independent checker re-check."
         },
         {
+          "id": "D051-S008-v011-FOOT-TOES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Two visible feet do not show five toes. The maroon-turban boy's foot near (240-345,690-738) shows no toes, partly behind leaves. The foot at the front left near (115-150,845-890) shows two, partly covered by cloth.",
+          "repair": "Owner to judge whether the hidden toes are acceptable or the feet need repair."
+        },
+        {
           "id": "D051-S008-v011-PLAN-DEVIATION-BALARAMA",
           "severity": "low",
           "confidence": "high",
@@ -161969,7 +162017,7 @@
       "version": "v009",
       "sha256": "60f63a9a20af1c0d1d2a5d6d2d8dae0099e3811fad52e9dd9d1d4605df44fa25",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:17:45Z",
+      "inspected_at": "2026-12-27T11:22:34Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -162014,13 +162062,13 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
+          "sha256": "14633549a4e706ecc29b56a24abdb6d3b505f55b8e1a9b62aba1919b7e07d549"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-fix",
-          "observations": "Eleven figures: Krishna, five boys, Brahma, Shiva and three other cloud figures. Brahma has three visible faces and two visible arms (four required); Shiva one face and two arms. Four repaired feet show five toes; the green-dhoti boy's front foot shows three. A slightly doubled thin toe line remains on one Krishna foot, minor."
+          "observations": "Eleven figures: Krishna, five boys, Brahma, Shiva and three other cloud figures. Brahma has three visible faces and two visible arms (four required); Shiva one face and two arms. Four repaired feet show five toes; the green-dhoti boy's front foot shows three. Three partly hidden feet also show fewer: the maroon-dhoti boy's show three and two, and the right cream-dhoti boy's tucked foot shows three. A slightly doubled thin toe line remains on one Krishna foot, minor."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -162051,6 +162099,14 @@
           "status": "open",
           "observed": "The green-dhoti boy in front has two visible feet. The front one near (450-510,860-910) has two dividing lines and shows three toes; the other shows five.",
           "repair": "Repair the front foot to five toes. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S009-v009-PARTLY-HIDDEN-FEET",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Three more feet show fewer than five toes, each partly covered by cloth or a leg. The maroon-dhoti boy's feet show three toes near (1137-1197,770-806) and two near (1194-1226,788-806). The cream-dhoti boy on the right has a tucked foot near (1358-1430,870-893) that shows three.",
+          "repair": "Owner to judge whether the hidden toes are acceptable or the feet need repair."
         },
         {
           "id": "D051-S009-v009-BRAHMA-ARMS",
@@ -162088,7 +162144,7 @@
       "version": "v017",
       "sha256": "7133bcc9182ef217268c0178ca711861e42cc0c229fa85bd5ec734437edf6384",
       "reviewer": "Independent reviewer (Firstmate check); re-inspection by Claude Opus 5.6 review-phase agent (did not paint the picture)",
-      "inspected_at": "2026-12-27T11:17:45Z",
+      "inspected_at": "2026-12-27T11:22:34Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
@@ -162133,13 +162189,13 @@
       "evidence": [
         {
           "path": "art/reviews/d051-vol4-redraw-set-v001.md",
-          "sha256": "56853108e98cc2a2db9b689bf27e0c7dd0c7829db6f9bdc8e3b62db59f03c5d5"
+          "sha256": "14633549a4e706ecc29b56a24abdb6d3b505f55b8e1a9b62aba1919b7e07d549"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Twenty-seven figures: Krishna, ten boys on the left, eleven on the right, four cloud figures and Brahma; about 23 cattle/calves. Front-view feet show five toes; a side/top-view foot shows three toes with the rest hidden. Brahma has three visible faces and four arms."
+          "status": "needs-fix",
+          "observations": "Twenty-seven figures: Krishna, ten boys on the left, eleven on the right, four cloud figures and Brahma; about 23 cattle/calves. Most front-view feet show five toes; the fed boy's second foot is cream-coloured with about two toes, and the left red-dhoti boy's foot has toe lines but no separate toe shapes; a side/top-view foot shows three toes with the rest hidden. Brahma has three visible faces and four arms."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -162164,12 +162220,28 @@
       },
       "findings": [
         {
+          "id": "D051-S010-v017-CREAM-FOOT",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The boy being fed has a second foot under his dhoti near (1044-1081,760-772). It is painted the same cream as the cloth instead of brown skin and shows only about two toes.",
+          "repair": "Paint the foot in his brown skin and correct the visible toes, or cover it with cloth. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
           "id": "D051-S010-v017-FINGER-PATCHES",
           "severity": "low",
           "confidence": "high",
           "status": "open",
           "observed": "Orange patches with hard edges against the brown palm remain on the fingers of the yellow-shawl boy near (565-615,505-538) and of the boy being fed near (912-945,575-630). Sampled finger areas measure a median R-B of about 153-171, above the limit of about 140 in series-amendment-v001.json.",
           "repair": "Match the fingers to the surrounding brown skin. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S010-v017-FOOT-TOE-LINES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The left red-dhoti boy's foot near (355-445,790-825) has short toe lines drawn across its lower edge, without separate toe shapes, and broken outline marks in the grass below.",
+          "repair": "Redraw the toe ends and clean the marks. Localized pixel correction planned after this record merges, then an independent checker re-check."
         },
         {
           "id": "D051-S010-v017-PLAN-DEVIATION-BLUE-DEVA",
