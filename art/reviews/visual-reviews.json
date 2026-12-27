@@ -156478,7 +156478,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {
@@ -156596,7 +156596,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {
@@ -156674,7 +156674,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {
@@ -156752,7 +156752,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {
@@ -156821,7 +156821,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {
@@ -156915,7 +156915,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {
@@ -156951,7 +156951,7 @@
           "confidence": "high",
           "status": "resolved",
           "observed": "Producer inspection found remnants of the base calf under the new airborne calf. This version was not sent for independent check.",
-          "repair": "v028 composites over the union of old and new calf silhouettes."
+          "repair": "v028 composites over the union of old and new calf silhouettes. One small piece of the old muzzle outline remains there; it is tracked as D050-S005-v028-OLD-CALF-REMNANT."
         }
       ],
       "producer_observation": "Localized composite, no independent check; retained as a failed producer try. Two image-model outputs total on S005. Close crops were also inspected. First recorded at 2026-12-27T06:09:51Z by: Codex producer. The counts, check statuses, outcome and open findings are from the re-inspection named in reviewer and inspected_at."
@@ -156964,9 +156964,9 @@
       "version": "v028",
       "sha256": "6de30c8a8820a0bf042c256a56c54ba4647c91f6288c8e4506f8dc6dc59026a8",
       "reviewer": "Claude Opus 5.6 review-phase agent (re-inspection; did not paint the picture)",
-      "inspected_at": "2026-12-27T06:42:18Z",
+      "inspected_at": "2026-12-27T06:44:53Z",
       "method": "individual-native-resolution",
-      "outcome": "pass with disclosed deviation",
+      "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
       "contracts": [
         {
@@ -156993,7 +156993,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {
@@ -157010,8 +157010,8 @@
           "observations": "Visible faces are coherent at native size."
         },
         "duplication_fusion": {
-          "status": "pass",
-          "observations": "People and animals are distinct unless a version-specific finding says otherwise."
+          "status": "needs-fix",
+          "observations": "A leftover piece of the old v025 calf's lower-left muzzle outline, a dark curved stroke with a cream edge and a smudged shadow, sits alone on the ground at about x712-742, y828-850. No other piece of the old calf was found. Krishna and the new calf are distinct, with no extra limbs."
         },
         "text_artifacts": {
           "status": "pass",
@@ -157038,6 +157038,14 @@
           "status": "open",
           "observed": "The plan requires the calf fallen on the grove floor after impact; it is airborne, following the note to redraw the demon calf.",
           "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D050-S005-v028-OLD-CALF-REMNANT",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A leftover piece of the old v025 calf's lower-left muzzle outline, a dark curved stroke with a cream edge and a smudged shadow, sits alone on the ground at about x712-742, y828-850. A tiny red smudge of a few pixels is also on the ground near (1305,745); it is not part of the old calf. Checker step 31 passed the picture and does not mention either mark.",
+          "repair": "Localized pixel correction planned after this record merges: clean both marks to plain ground, then an independent checker re-check."
         }
       ],
       "producer_observation": "One Krishna and one Vatsasura; the calf has one head, four legs and one tail. Airborne in the fall moment. Two image-model outputs total. Close crops were also inspected. Independent exact-version check: step 31 of /home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md. First recorded at 2026-12-27T06:09:51Z by: Codex producer; independent checker result relayed by Firstmate. The counts, check statuses, outcome and open findings are from the re-inspection named in reviewer and inspected_at."
@@ -157083,7 +157091,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {
@@ -157193,7 +157201,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {
@@ -157319,7 +157327,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {
@@ -157421,7 +157429,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {
@@ -157523,7 +157531,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-round-v001.md",
-          "sha256": "e896507df0c6d436a676b2e4a2922b89dacf5710f5c3a0383f7583812013c439"
+          "sha256": "02ccf1e10b65017c880b439a1725c89fae88af5a79456a10a6703d41d1df436f"
         }
       ],
       "checks": {

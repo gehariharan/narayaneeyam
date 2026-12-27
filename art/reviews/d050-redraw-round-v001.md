@@ -9,6 +9,7 @@ Reviewer: Claude Opus 5.6 review-phase agent (re-inspection; did not paint the p
 Results that need attention:
 
 - S001 v028: sloka not fully shown (Balarama and the horn are absent). The back feet of boy 2 (blue dhoti) and boy 3 (green sash) show four toes each, and boy 1's front foot shows four full toe lobes. The boys' skin is over the bound limit (R-B about 165-180).
+- S005 v028: a small piece of the old calf's muzzle outline is left on the ground (about x712-742, y828-850).
 - S007 v022: boy 2's open hand behind Krishna has four digits, and the drinking boy's foot can be read as five or six toes. The boys' skin is at the bound limit (R-B about 137-141).
 - S009 v019: four fully visible feet have four toes, and the hanging hands of boys 1 and 3 show only a thumb and three fingers. A stray cream animal leg hangs behind boy 5's shawl, the gold hem of Krishna's orange shawl has letter-like marks, and human skin is over the bound limit and reads orange (R-B about 182-201).
 - S010 v019: Krishna's far flute hand has six digits, inherited from base v016. The redrawn Gopika feet are over the bound skin limit (R-B about 159-162).
@@ -16,7 +17,7 @@ Results that need attention:
 Planned follow-up, after this record merges:
 
 - S001: a further try is planned, with Balarama identifiable and Krishna carrying horn, flute and staff, then an independent check. The try must also bring all human skin within the bound limit, matching the warm brown of the accepted D050 set (slokas 2, 4, 6 and 8), and every foot must be counted: five toes, or toes properly hidden. Three image-model outputs remain.
-- S007, S009 and S010: localized correction planned for the faults above, then an independent checker re-count. For S009 this covers the toes, hands, stray leg, letter-like hem and skin tone; for S010, the six-digit hand and foot skin.
+- S005, S007, S009 and S010: localized correction planned for the faults above, then an independent checker re-count. For S005 this covers the leftover outline and a tiny red smudge; for S009 this covers the toes, hands, stray leg, letter-like hem and skin tone; for S010, the six-digit hand and foot skin.
 
 The checker's skin colours are averages over areas it chose, so they are not the same measurement as the medians here. Skin values are median red minus blue (R-B) on 11 × 11 pixel patches chosen by eye on flat skin. They are spot samples, so ranges may differ slightly from other measurements. The accepted D050 boys measure about 118-126 (S006 v015 and S008 v022); S002 v010 and S004 v012 show only blue-skinned Krishna, so they give no human-skin value.
 
@@ -110,6 +111,8 @@ Sloka 50-5:
 The stanza describes the demon's fall, the force breaking trees and ravaging the forest, and Devas showering flowers on Hari's head. The candidate shows the calf in the airborne fall.
 
 Disclosed plan deviation: the plan asks for the calf fallen on the grove floor after impact. Here it is airborne, following the reviewer note to redraw the demon calf and the repair row's lifted or rearing calf.
+
+Open finding, added on a further re-inspection recorded at 2026-12-27T06:44:53Z: A leftover piece of the old v025 calf's lower-left muzzle outline, a dark curved stroke with a cream edge and a smudged shadow, sits alone on the ground at about x712-742, y828-850. A tiny red smudge of a few pixels is also on the ground near (1305,745); it is not part of the old calf. Checker step 31 passed the picture and does not mention either mark. A localized pixel correction is planned after this record merges, then a checker re-check.
 
 Counts by eye:
 
