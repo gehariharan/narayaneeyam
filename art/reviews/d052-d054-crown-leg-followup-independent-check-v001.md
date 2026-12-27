@@ -1,0 +1,33 @@
+# D052 S008 crown and D054 S007 leg follow-up check record
+
+**Date:** 2026-12-27, UTC.  
+**Review type:** independent check and anatomy recount results relayed through Firstmate; not art approval.  
+**Attribution:** the Firstmate handover does not name the checker or recounter, and does not give their inspection times. No individual name or time is inferred here.  
+**Scope:** only D052 S008 v010/v011 and D054 S007 v022. No picture was selected or approved.
+
+## D052 S008 v010, base v009
+
+Candidate: `artifacts/d052/s008/landscape/candidate-v010.png`.  
+SHA-256: `eea5d2c98f142f1a362d884456dcdcd986ee3c0218799c605b51dc9b72cccf93`.
+
+Independent check: **FAULT**. The full classic kireeta reads as pasted on. Independent recount: **CLEAN**. The six people and existing limb counts remain unchanged; the handover says the recount was clean. This candidate is superseded by v011 and is not offered as the owner's choice.
+
+Six people are present; Brahma has four heads, three visible; the scene has 16 arms and hands. Narayana's two feet and the front sage's one foot are visible. Narayana's upper foot shows five toes; the lower foot has five toe forms, one mostly covered by Lakshmi's hand. No leg, hand or foot area changed.
+
+## D052 S008 v011, base v009
+
+Candidate: `artifacts/d052/s008/landscape/candidate-v011.png`.  
+SHA-256: `6b3d6d7892ded5e86d246fa7492404f075068ac9ad77a7307b360c9d86bfdf69`.
+
+Independent check: **PASS**. Independent recount: **CLEAN**. The classic kireeta is integrated into the picture's gold and outline; the side ornament sits against the crown and hair. Six people remain distinct. Narayana and Brahma each have four arms; Lakshmi and each of the three sages have two. The existing visible feet and toes are unchanged. v011 is offered beside v009 for the owner's choice; neither is selected.
+
+Six people are present; Brahma has four heads, three visible; the scene has 16 arms and hands. Narayana's two feet and the front sage's one foot are visible. Narayana's upper foot shows five toes; the lower foot has five toe forms, one mostly covered by Lakshmi's hand.
+
+## D054 S007 v022, base v021
+
+Candidate: `artifacts/d054/s007/landscape/candidate-v022.png`.  
+SHA-256: `5f52ae35972deef4eb7821969728385f7aa0b4a18d89e6bd5cb4f068e15207b5`.
+
+Independent check: **PASS**. Independent recount: **CLEAN**. The repaired far-right gopa's rear leg emerges from below the dhoti hem and joins naturally. The scene contains four people and heads, eight arms and hands, and eight legs and feet. The corrected gopa has two legs and two feet; visible feet show five toes. The change is confined to the leg, hem and nearby background.
+
+CLEAN refers to the anatomy recount; PASS refers to the independent visual check. The other three people, their heads, hands and feet are unchanged from v021. Neither result changes the book/site selection or approval manifest.
