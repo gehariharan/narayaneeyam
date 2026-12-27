@@ -11,13 +11,13 @@ Results that need attention:
 - S001 v028: sloka not fully shown (Balarama and the horn are absent). The back feet of boy 2 (blue dhoti) and boy 3 (green sash) show four toes each, and boy 1's front foot shows four full toe lobes. The boys' skin is over the bound limit (R-B about 165-180).
 - S005 v028: a small piece of the old calf's muzzle outline is left on the ground (about x712-742, y828-850).
 - S007 v022: boy 2's open hand behind Krishna has four digits, and the drinking boy's foot can be read as five or six toes. The boys' skin is at the bound limit (R-B about 137-141).
-- S009 v019: four fully visible feet have four toes, and the hanging hands of boys 1 and 3 show only a thumb and three fingers. A stray cream animal leg hangs behind boy 5's shawl, the gold hem of Krishna's orange shawl has letter-like marks, and human skin is over the bound limit and reads orange (R-B about 182-201).
+- S009 v019: four fully visible feet have four toes, and the hanging hands of boys 1 and 3 show only a thumb and three fingers. A stray cream animal leg hangs behind boy 5's shawl, letter-like marks appear on the gold hem of Krishna's orange shawl and, less clearly, on the boys' shawl and dhoti hems and other gold bands, and human skin is over the bound limit and reads orange (R-B about 182-201).
 - S010 v019: Krishna's far flute hand has six digits, inherited from base v016. The redrawn Gopika feet are over the bound skin limit (R-B about 159-162).
 
 Planned follow-up, after this record merges:
 
 - S001: a further try is planned, with Balarama identifiable and Krishna carrying horn, flute and staff, then an independent check. The try must also bring all human skin within the bound limit, matching the warm brown of the accepted D050 set (slokas 2, 4, 6 and 8), and every foot must be counted: five toes, or toes properly hidden. Three image-model outputs remain.
-- S005, S007, S009 and S010: localized correction planned for the faults above, then an independent checker re-count. For S005 this covers the leftover outline and a tiny red smudge; for S009 this covers the toes, hands, stray leg, letter-like hem and skin tone; for S010, the six-digit hand and foot skin.
+- S005, S007, S009 and S010: localized correction planned for the faults above, then an independent checker re-count. For S005 this covers the leftover outline and a tiny red smudge; for S009 this covers the toes, hands, stray leg, skin tone and letter-like marks on every patterned hem and band, not only Krishna's shawl; for S010, the six-digit hand and foot skin.
 
 The checker's skin colours are averages over areas it chose, so they are not the same measurement as the medians here. Skin values are median red minus blue (R-B) on 11 × 11 pixel patches chosen by eye on flat skin. They are spot samples, so ranges may differ slightly from other measurements. The accepted D050 boys measure about 118-126 (S006 v015 and S008 v022); S002 v010 and S004 v012 show only blue-skinned Krishna, so they give no human-skin value.
 
@@ -145,7 +145,7 @@ Disclosed plan deviation: the plan asks for Krishna alone, with no companions, c
 Open findings added on re-inspection; checker step 19 passed the picture. It does not mention the stray leg, it recorded no lettering, and it accepted the palette:
 
 - A stray cream calf or cow leg with a hoof hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head.
-- The gold hem of Krishna's orange shawl (about x1062-1130, y540-650) carries letter-like marks that resemble Devanagari characters.
+- The gold hem of Krishna's orange shawl (about x1062-1130, y540-650) carries letter-like marks that resemble Devanagari characters. Less clear glyph-like rows appear on other gold hems: boy 1's blue shawl (about x150-185, y585-610, the clearest of these), boy 3's green shawl (about x470-560, y570-645) and boy 5's dhoti (about x725-820, y690-725). Fainter marks of the same kind, which may be only ornament, are on boy 1's dhoti hem (about x200-300, y610-735), boy 4's dhoti hem (about x615-660, y615-650), boy 5's purple shawl (about x700-830, y590-645), the girl's skirt bands (about x1600-1670, y525-560) and boy 1's necklace (about x240-290, y375-400). Confidence is medium for Krishna's shawl and boy 1's shawl, and low for the rest. The wider hem check was recorded at 2026-12-27T06:47:03Z. The correction and the re-check must cover every patterned hem and band.
 - Skin tone: Skin R-B is about 189-201 in sampled patches on boys 1, 2 and 3 and about 182 on the elder at the house (review measured about 189-202), and it reads orange. Checker step 19 gave a lower averaged colour (171, 94, 50), R-B 121, and accepted the palette; this measurement disagrees. art/bible/series-amendment-v001.json says anything above about 140 needs a redraw.
 
 All three join the localized correction planned for the toes and hands.
