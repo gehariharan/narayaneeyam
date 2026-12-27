@@ -162737,6 +162737,618 @@
       ],
       "tool": "Plain pixel work: rear-leg join, dhoti hem and local paper texture; no image-model output.",
       "notes": "Plain pixel repair from v021; no image-model output. Independent check PASS and independent recount CLEAN. This closes the open v021 leg-join fault. No art is selected."
+    },
+    {
+      "chapter": 51,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d051/s004/landscape/candidate-v020.png",
+      "version": "v020",
+      "sha256": "3eb020b8e0a1f1d98ca2e5c632cfdef2c8ef1b397c87f44a4666ca93a8a4738c",
+      "reviewer": "Independent reviewer (individual not named; Firstmate-relayed)",
+      "inspected_at": "2026-12-27",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d051.json",
+          "sha256": "da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d051-aghasura/character.json",
+          "sha256": "82803d614431d3ee0abba43124e81f4ed030fc3b0881a55847339a33eb8b9f0f"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
+          "sha256": "b112f5b620bf7d5b01a47d129a22d326d01a1926d4cdb72984789d17c49060e9"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Five humans (Krishna and four boys), two calves, one python head. Feet: front/back views five toes; side views three with remainder occluded, except boy 4's front foot, raised on the python's lip at (1375-1410,650-690), which shows one toe tip with the rest hidden. Raised hand has four visible digits; thumb hidden. Four legs on each calf."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Independent check reported no attachment or proportion fault in the repaired area."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "No face was changed; carried-forward face inspection found no new issue."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No figure or body region outside the localized repair changed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, border, signature, logo or watermark reported."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "PASS for the mouth lining and upper lip only; the lower lip was not checked and its residue near (1150-1240,795-830) remains open. Mouth colour and grain are even, upper-lip scale edges continuous, no seam or tint at 8×. Two scale edges are faint at 6× but not visible at 1×. No changes outside the two repair zones. 2,863 px; zero-threshold box (963,513)-(1549,649), mouth and upper-lip scales only."
+        }
+      },
+      "findings": [
+        {
+          "id": "D051-S004-v020-LIP-SCALE-RESIDUE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Speckled brown and grey recolour residue remains on the python's cream lower-lip scales near (1150-1240,795-830), unchanged from v019. The upper-lip place is fixed. On the lip, the independent check and the recount looked only at the upper place.",
+          "repair": "Clean the lower-lip scales to their plain cream colour. A hand retouch follows separately, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S004-v020-TONE-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The path beside Krishna is darker than the rest, with a visible tone edge near (630-660,780-850). Later colour passes brightened the scene but left an area around Krishna unchanged. Brightness against v015 steps from about 1.01x to 1.18x.",
+          "repair": "Blend the tone across the edge. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S004-v020-PLAN-DEVIATION-CALVES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan's composition shows boys and calves at the threshold entering the mouth. Only boys enter; both calves stand outside behind Krishna.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        }
+      ],
+      "tool": "Plain pixel retouch from v019; mouth lining and upper-lip scale residue only; zero image-model outputs.",
+      "producer_observation": "Base v019; local pixel retouch, zero image-model outputs. Changed pixels: 2,863 px; zero-threshold box (963,513)-(1549,649), mouth and upper-lip scales only.",
+      "supplemental_inspections": [
+        {
+          "chapter": 51,
+          "sloka": 4,
+          "role": "matte",
+          "file": "artifacts/d051/s004/landscape/candidate-v020.png",
+          "version": "v020",
+          "sha256": "3eb020b8e0a1f1d98ca2e5c632cfdef2c8ef1b397c87f44a4666ca93a8a4738c",
+          "reviewer": "Independent recounter (individual not named; Firstmate-relayed)",
+          "inspected_at": "2026-12-27",
+          "method": "independent anatomy recount; Firstmate-relayed result",
+          "outcome": "pass",
+          "anatomy_basis": "Five humans (Krishna and four boys), two calves, one python head. Feet: front/back views five toes; side views three with remainder occluded, except boy 4's front foot, raised on the python's lip at (1375-1410,650-690), which shows one toe tip with the rest hidden. Raised hand has four visible digits; thumb hidden. Four legs on each calf.",
+          "contracts": [],
+          "evidence": [
+            {
+              "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
+              "sha256": "b112f5b620bf7d5b01a47d129a22d326d01a1926d4cdb72984789d17c49060e9"
+            }
+          ],
+          "checks": {
+            "limbs_hands_feet": {
+              "status": "pass",
+              "observations": "Five humans (Krishna and four boys), two calves, one python head. Feet: front/back views five toes; side views three with remainder occluded, except boy 4's front foot, raised on the python's lip at (1375-1410,650-690), which shows one toe tip with the rest hidden. Raised hand has four visible digits; thumb hidden. Four legs on each calf."
+            }
+          },
+          "findings": []
+        }
+      ],
+      "notes": "Hand-fix follow-up from v019; independent local-area check: PASS for the mouth lining and upper lip only; the lower lip was not checked and its residue near (1150-1240,795-830) remains open. Mouth colour and grain are even, upper-lip scale edges continuous, no seam or tint at 8×. Two scale edges are faint at 6× but not visible at 1×. No changes outside the two repair zones. Recount C: Five humans (Krishna and four boys), two calves, one python head. Feet: front/back views five toes; side views three with remainder occluded, except boy 4's front foot, raised on the python's lip at (1375-1410,650-690), which shows one toe tip with the rest hidden. Raised hand has four visible digits; thumb hidden. Four legs on each calf.. Plan departures remain open; no art is selected."
+    },
+    {
+      "chapter": 51,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d051/s007/landscape/candidate-v021.png",
+      "version": "v021",
+      "sha256": "285bd3781452248b4adbb3f028fec3eb657a1369397e2395a447e34b0abd03b8",
+      "reviewer": "Independent reviewer (individual not named; Firstmate-relayed)",
+      "inspected_at": "2026-12-27",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d051.json",
+          "sha256": "da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d051-aghasura/character.json",
+          "sha256": "82803d614431d3ee0abba43124e81f4ed030fc3b0881a55847339a33eb8b9f0f"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
+          "sha256": "b112f5b620bf7d5b01a47d129a22d326d01a1926d4cdb72984789d17c49060e9"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms, five cloud figures), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot. Observed result: the sage's leg runs bare to the bag with no robe hem, and a short dark stroke remains at (284-292,668-690)."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Independent check reported no attachment or proportion fault in the repaired area."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "No face was changed; carried-forward face inspection found no new issue."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No figure or body region outside the localized repair changed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, border, signature, logo or watermark reported."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "PASS. The yellow strip is gone; the strip is now the brown-tan of the sage's robe and runs down into his leg and foot. No other picture area changed. The paint is flatter than nearby robes and a thin stray stroke remains by the olive dhoti; neither is visible at 1×. Recount C observed that the sage's leg runs bare to the bag with no robe hem, and a short dark stroke remains at (284-292,668-690). 2,181 px; zero-threshold box (280,654)-(302,774)."
+        }
+      },
+      "findings": [
+        {
+          "id": "D051-S007-v021-TONE-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A vertical tone seam runs down Krishna's yellow dhoti near (808-826,690-780). A later colour pass changed only one side of it: brightness against the first repaint steps from about 1.00x to 0.85x.",
+          "repair": "Blend the tone across the edge. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S007-v021-PLAN-DEVIATION-HEADBAND",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Krishna has no gold headband; the feather sits directly in his hair. The D051 plan and character-v002.json call for one low gold band with an upright peacock feather.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D051-S007-v021-PLAN-DEVIATION-RAYS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Strong light rays spread from the dead python. The plan forbids beams and rays and asks for the light to merge into Krishna without visible rays; the picture follows the reviewer note's bright rising light.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D051-S007-v021-FOREHEAD-MARK",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Krishna's forehead has a tiny pale stroke near (832,442). It is not the clear U-shaped mark allowed by character-v002.json, which otherwise requires a bare forehead.",
+          "repair": "Owner to judge whether to keep or clear the mark."
+        },
+        {
+          "id": "D051-S007-v021-PLAN-DEVIATION-NOT-ALONE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan's composition has Krishna standing alone beneath a soft open sky, with gods dancing and singing above. The picture adds four boys, three sages, two cows, Brahma and the split python, and the gods shower flowers. The reviewer note covers the python, Brahma, the sages and the flowers, but not the boys or cows.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        }
+      ],
+      "tool": "Hand-painted local pixel retouch from v020; sage robe strip only; zero image-model outputs.",
+      "producer_observation": "Base v020; local pixel retouch, zero image-model outputs. Changed pixels: 2,181 px; zero-threshold box (280,654)-(302,774).",
+      "supplemental_inspections": [
+        {
+          "chapter": 51,
+          "sloka": 7,
+          "role": "matte",
+          "file": "artifacts/d051/s007/landscape/candidate-v021.png",
+          "version": "v021",
+          "sha256": "285bd3781452248b4adbb3f028fec3eb657a1369397e2395a447e34b0abd03b8",
+          "reviewer": "Independent recounter (individual not named; Firstmate-relayed)",
+          "inspected_at": "2026-12-27",
+          "method": "independent anatomy recount; Firstmate-relayed result",
+          "outcome": "pass",
+          "anatomy_basis": "Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms, five cloud figures), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot. Observed result: the sage's leg runs bare to the bag with no robe hem, and a short dark stroke remains at (284-292,668-690).",
+          "contracts": [],
+          "evidence": [
+            {
+              "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
+              "sha256": "b112f5b620bf7d5b01a47d129a22d326d01a1926d4cdb72984789d17c49060e9"
+            }
+          ],
+          "checks": {
+            "limbs_hands_feet": {
+              "status": "pass",
+              "observations": "Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms, five cloud figures), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot. Observed result: the sage's leg runs bare to the bag with no robe hem, and a short dark stroke remains at (284-292,668-690)."
+            }
+          },
+          "findings": []
+        }
+      ],
+      "notes": "Hand-fix follow-up from v020; independent local-area check: PASS. The yellow strip is gone; the strip is now the brown-tan of the sage's robe and runs down into his leg and foot. No other picture area changed. The paint is flatter than nearby robes and a thin stray stroke remains by the olive dhoti; neither is visible at 1×. Recount C: Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms, five cloud figures), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot. Observed result: the sage's leg runs bare to the bag with no robe hem, and a short dark stroke remains at (284-292,668-690). Plan departures remain open; no art is selected."
+    },
+    {
+      "chapter": 51,
+      "sloka": 8,
+      "role": "matte",
+      "file": "artifacts/d051/s008/landscape/candidate-v012.png",
+      "version": "v012",
+      "sha256": "4e44a3262db943a08f5943eedf0d4a1f9a64b39f6d2592ead267fc814708868f",
+      "reviewer": "Independent reviewer (individual not named; Firstmate-relayed)",
+      "inspected_at": "2026-12-27",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d051.json",
+          "sha256": "da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d051-aghasura/character.json",
+          "sha256": "82803d614431d3ee0abba43124e81f4ed030fc3b0881a55847339a33eb8b9f0f"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
+          "sha256": "b112f5b620bf7d5b01a47d129a22d326d01a1926d4cdb72984789d17c49060e9"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Fourteen figures (Krishna, Balarama, seven other boys, four cloud figures and Brahma); about 22 cattle/calves. Repaired hand has four fingers, thumb hidden. Counted feet include Krishna, fair boy, green boy, red-dhoti boy, lying boy, orange-dhoti boy and pink-cloth boy. Front views five toes; lying boy side view two tips with remainder hidden; pink-cloth boy toes hidden."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Independent check reported no attachment or proportion fault in the repaired area."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "No face was changed; carried-forward face inspection found no new issue."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No figure or body region outside the localized repair changed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, border, signature, logo or watermark reported."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "PASS with notes. The repaired hand/wrist is one even tone; fingers and lines remain intact and no seam appears at 8×. The hand is R-B 143-144, just above the limit of about 140, against 131-133 on the forearm; a small light-orange spot by the bangle near (1525,800) is unchanged outside the repair. Neither is visible at 1×. No other area changed. 1,401 px; zero-threshold box (1455,801)-(1513,864)."
+        }
+      },
+      "findings": [
+        {
+          "id": "D051-S008-v012-HAND-PATCHES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Orange patches with hard edges against the brown skin remain on several boys, above the limit of about 140 in series-amendment-v001.json. Red-dhoti boy on the right: raised fingers and thumb near (1483-1521,650-685), about 166-179, and small spots on his toes near (1383-1420,850-880). Yellow-dhoti boy: foot near (520-575,664-692), about 167, and an arm sliver near (488-500,588-606), about 171. Boy resting his chin on his hands: fingers near (406-438,662-690), about 146. The red-dhoti boy's lower hand is repaired to one even tone; it reads R-B 143-144, just above the limit, and a small light-orange spot remains by his bangle near (1525,800).",
+          "repair": "Match these areas to the surrounding brown skin. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S008-v012-DHOTI-SMUDGES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Faint blue-grey recolour smudges remain along the cream dhoti folds: the blue-turban boy near (1300-1440,700-810), Balarama near (930-1000,660-700) and the front-left boy near (130-240,740-800). A loose yellow mark also sits on the red-dhoti boy's arm beside his bangle near (1523-1537,717-730).",
+          "repair": "Clean the smudges and the loose mark. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S008-v012-FOOT-TOES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Two visible feet do not show five toes. The maroon-turban boy's foot near (240-345,690-738) shows no toes, partly behind leaves. The foot at the front left near (115-150,845-890) shows two, partly covered by cloth.",
+          "repair": "Owner to judge whether the hidden toes are acceptable or the feet need repair."
+        },
+        {
+          "id": "D051-S008-v012-PLAN-DEVIATION-BALARAMA",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Balarama is shown: he is the fair boy in the blue shawl seated beside Krishna. The plan says not to include Balarama; the picture follows the reviewer note, which asks for him.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D051-S008-v012-PLAN-DEVIATION-BRAHMA-FACES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "All four of Brahma's faces are visible from the front. His character contract asks for three visible faces in a front view, with the fourth hidden behind.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D051-S008-v012-BRAHMA-ARMS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Three of Brahma's hands are visible: one holds the lotus and two are joined in prayer. His character contract requires four distinct, visibly attached arms and hands.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        }
+      ],
+      "tool": "Plain pixel retouch from v011; red-dhoti boy lower hand tone only; zero image-model outputs.",
+      "producer_observation": "Base v011; local pixel retouch, zero image-model outputs. Changed pixels: 1,401 px; zero-threshold box (1455,801)-(1513,864).",
+      "supplemental_inspections": [
+        {
+          "chapter": 51,
+          "sloka": 8,
+          "role": "matte",
+          "file": "artifacts/d051/s008/landscape/candidate-v012.png",
+          "version": "v012",
+          "sha256": "4e44a3262db943a08f5943eedf0d4a1f9a64b39f6d2592ead267fc814708868f",
+          "reviewer": "Independent recounter (individual not named; Firstmate-relayed)",
+          "inspected_at": "2026-12-27",
+          "method": "independent anatomy recount; Firstmate-relayed result",
+          "outcome": "pass",
+          "anatomy_basis": "Fourteen figures (Krishna, Balarama, seven other boys, four cloud figures and Brahma); about 22 cattle/calves. Repaired hand has four fingers, thumb hidden. Counted feet include Krishna, fair boy, green boy, red-dhoti boy, lying boy, orange-dhoti boy and pink-cloth boy. Front views five toes; lying boy side view two tips with remainder hidden; pink-cloth boy toes hidden.",
+          "contracts": [],
+          "evidence": [
+            {
+              "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
+              "sha256": "b112f5b620bf7d5b01a47d129a22d326d01a1926d4cdb72984789d17c49060e9"
+            }
+          ],
+          "checks": {
+            "limbs_hands_feet": {
+              "status": "pass",
+              "observations": "Fourteen figures (Krishna, Balarama, seven other boys, four cloud figures and Brahma); about 22 cattle/calves. Repaired hand has four fingers, thumb hidden. Counted feet include Krishna, fair boy, green boy, red-dhoti boy, lying boy, orange-dhoti boy and pink-cloth boy. Front views five toes; lying boy side view two tips with remainder hidden; pink-cloth boy toes hidden."
+            }
+          },
+          "findings": []
+        }
+      ],
+      "notes": "Hand-fix follow-up from v011; independent local-area check: PASS with notes. The repaired hand/wrist is one even tone; fingers and lines remain intact and no seam appears at 8×. The hand is R-B 143-144, just above the limit of about 140, against 131-133 on the forearm; a small light-orange spot by the bangle near (1525,800) is unchanged outside the repair. Neither is visible at 1×. No other area changed. Recount C: Fourteen figures (Krishna, Balarama, seven other boys, four cloud figures and Brahma); about 22 cattle/calves. Repaired hand has four fingers, thumb hidden. Counted feet include Krishna, fair boy, green boy, red-dhoti boy, lying boy, orange-dhoti boy and pink-cloth boy. Front views five toes; lying boy side view two tips with remainder hidden; pink-cloth boy toes hidden.. Plan departures remain open; no art is selected."
+    },
+    {
+      "chapter": 51,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d051/s009/landscape/candidate-v010.png",
+      "version": "v010",
+      "sha256": "50117528b524164442dc65cc01bd23bc35fb1c288d229c54091bb9576ce22eb5",
+      "reviewer": "Independent reviewer (individual not named; Firstmate-relayed)",
+      "inspected_at": "2026-12-27",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d051.json",
+          "sha256": "da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d051-aghasura/character.json",
+          "sha256": "82803d614431d3ee0abba43124e81f4ed030fc3b0881a55847339a33eb8b9f0f"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
+          "sha256": "b112f5b620bf7d5b01a47d129a22d326d01a1926d4cdb72984789d17c49060e9"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-human-review",
+          "observations": "Eleven figures (Krishna, five boys, Brahma, Shiva and three other cloud figures). Green-dhoti boy’s repaired front foot five toes and second foot five; left boy five; Krishna five on each; right boy front foot five. Red-cloth boy’s feet show three and two tips; right boy tucked foot shows sole and two tips, remainder under cloth or shin. These three partly hidden feet remain borderline for owner review."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "Independent check reported no attachment or proportion fault in the repaired area."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "No face was changed; carried-forward face inspection found no new issue."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No figure or body region outside the localized repair changed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, border, signature, logo or watermark reported."
+        },
+        "scene_style_continuity": {
+          "status": "needs-human-review",
+          "observations": "PASS. The green-dhoti boy’s front foot now has four toe lines/five toes; line colour and shape match the picture. A tiny orange speck and thin/short lines are noted only at 8×. No other area changed. The v009 recount missed this foot; recount C corrected v009 to FAULT. 154 px; zero-threshold box (462,894)-(484,906)."
+        }
+      },
+      "findings": [
+        {
+          "id": "D051-S009-v010-PARTLY-HIDDEN-FEET",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Three more feet show fewer than five toes, each partly covered by cloth or a leg. The maroon-dhoti boy's feet show three toes near (1137-1197,770-806) and two near (1194-1226,788-806). The cream-dhoti boy on the right has a tucked foot near (1358-1430,870-893): the earlier inspection counted three toes, while recount C saw the sole and two toe tips and marked it borderline. That foot is unchanged from v009.",
+          "repair": "Owner to judge whether the hidden toes are acceptable or the feet need repair."
+        },
+        {
+          "id": "D051-S009-v010-BRAHMA-ARMS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Only two of Brahma's arms are visible, both in prayer. His character contract requires four distinct, visibly attached arms and hands.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D051-S009-v010-PLAN-DEVIATION-SHIVA",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "A grey-white Shiva with a trident is among the cloud figures. The plan does not name him and no Shiva contract is bound. Brahma is also outside the plan's cast for this scene, but the reviewer note asks for him.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D051-S009-v010-COW-SMUDGES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Grey smudges with uneven edges remain on the white cow at the left near (145-290,360-450).",
+          "repair": "Owner to judge whether to clean the smudges."
+        }
+      ],
+      "tool": "Plain pixel retouch from v009; green-dhoti boy front-foot toe lines only; zero image-model outputs.",
+      "producer_observation": "Base v009; local pixel retouch, zero image-model outputs. Changed pixels: 154 px; zero-threshold box (462,894)-(484,906).",
+      "supplemental_inspections": [
+        {
+          "chapter": 51,
+          "sloka": 9,
+          "role": "matte",
+          "file": "artifacts/d051/s009/landscape/candidate-v010.png",
+          "version": "v010",
+          "sha256": "50117528b524164442dc65cc01bd23bc35fb1c288d229c54091bb9576ce22eb5",
+          "reviewer": "Independent recounter (individual not named; Firstmate-relayed)",
+          "inspected_at": "2026-12-27",
+          "method": "independent anatomy recount; Firstmate-relayed result",
+          "outcome": "needs-human-review",
+          "anatomy_basis": "Eleven figures (Krishna, five boys, Brahma, Shiva and three other cloud figures). Green-dhoti boy’s repaired front foot five toes and second foot five; left boy five; Krishna five on each; right boy front foot five. Red-cloth boy’s feet show three and two tips; right boy tucked foot shows sole and two tips, remainder under cloth or shin. These three partly hidden feet remain borderline for owner review.",
+          "contracts": [],
+          "evidence": [
+            {
+              "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
+              "sha256": "b112f5b620bf7d5b01a47d129a22d326d01a1926d4cdb72984789d17c49060e9"
+            }
+          ],
+          "checks": {
+            "limbs_hands_feet": {
+              "status": "needs-human-review",
+              "observations": "Eleven figures (Krishna, five boys, Brahma, Shiva and three other cloud figures). Green-dhoti boy’s repaired front foot five toes and second foot five; left boy five; Krishna five on each; right boy front foot five. Red-cloth boy’s feet show three and two tips; right boy tucked foot shows sole and two tips, remainder under cloth or shin. These three partly hidden feet remain borderline for owner review."
+            }
+          },
+          "findings": []
+        }
+      ],
+      "notes": "Hand-fix follow-up from v009; independent local-area check: PASS. The green-dhoti boy’s front foot now has four toe lines/five toes; line colour and shape match the picture. A tiny orange speck and thin/short lines are noted only at 8×. No other area changed. The v009 recount missed this foot; recount C corrected v009 to FAULT. Recount C: Eleven figures (Krishna, five boys, Brahma, Shiva and three other cloud figures). Green-dhoti boy’s repaired front foot five toes and second foot five; left boy five; Krishna five on each; right boy front foot five. Red-cloth boy’s feet show three and two tips; right boy tucked foot shows sole and two tips, remainder under cloth or shin. These three partly hidden feet remain borderline for owner review.. Plan departures remain open; no art is selected."
     }
   ]
 }
