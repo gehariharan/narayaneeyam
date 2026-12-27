@@ -1191,7 +1191,7 @@ test('D082 comparison bundle discloses the eight exact captain-accepted residual
   await assert.rejects(validateBundle(f.root, f.directory), /Missing\/stale bundled review label: 82\/1\/matte\/v006/);
 });
 
-test('owner picture-board approval of 26 Dec 2026 selects the 33 final book pictures with exact checksums and honest review labels', async () => {
+test('owner picture-board approval of 26 Dec 2026 selects the 31 still-selected final book pictures with exact checksums and honest review labels', async () => {
   const root = fileURLToPath(new URL('..', import.meta.url));
   const batches = await loadSelections(root);
   const validation = await validateSelections(root, batches);
@@ -1255,7 +1255,7 @@ test('owner picture-board approval of 26 Dec 2026 selects the 33 final book pict
     const image = images.find(item => item.chapter === chapter && item.sloka === sloka && item.role === 'matte');
     for (const fault of faults) assert.match(reviewFor(validation, image).reviewLabel, fault);
   }
-  // The nine pictures this approval left open are not among the 33; the owner's final-nine approval selects them (next test).
+  // The nine pictures this approval left open are not among the 31 still-selected pictures; the owner's final-nine approval selects them (next test).
   for (const [chapter, sloka] of [[30, 4], [30, 5], [30, 6], [32, 2], [32, 3], [34, 4], [34, 10], [36, 10], [27, 8]]) {
     assert.ok(images.some(item => item.chapter === chapter && item.sloka === sloka && item.role === 'matte'), `${chapter}-${sloka}`);
     assert.ok(!approved.some(item => item[0] === chapter && item[1] === sloka));
@@ -1357,7 +1357,7 @@ test('owner tortoise selection of 27 Dec 2026 replaces 27-7 v007 and 27-10 v012 
 
 test('the 42 owner-approved pictures, and only they, read "Approved by the owner" at their exact approved checksum', async () => {
   const root = fileURLToPath(new URL('..', import.meta.url));
-  // The list in code is exactly the two approval records' tables.
+  // The list in code is exactly the three approval records' tables.
   const fromRecords = [];
   for (const record of ['owner-picture-board-approval-20261226', 'owner-final-nine-approval-20261226', 'owner-tortoise-pictures-20261227']) {
     const text = await fs.readFile(path.join(root, `art/reviews/${record}.md`), 'utf8');
