@@ -162791,7 +162791,7 @@
       "evidence": [
         {
           "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
-          "sha256": "f5aef358eddc6c1d634f38961d7832b201d4e3283772532acbe69892db761ea4"
+          "sha256": "45846e9613397ea7f04c9b26b8258a074f07514945dea99c538045933c4dd578"
         }
       ],
       "checks": {
@@ -162817,10 +162817,18 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "PASS. Mouth colour and grain are even, lip scale edges continuous, no seam or tint at 8×. Two scale edges are faint at 6× but not visible at 1×. No changes outside the two repair zones. 2,863 px; zero-threshold box (963,513)-(1549,649), mouth and lip scales only."
+          "observations": "PASS for the mouth lining and upper lip only; the lower lip was not checked and its residue near (1150-1240,795-830) remains open. Mouth colour and grain are even, upper-lip scale edges continuous, no seam or tint at 8×. Two scale edges are faint at 6× but not visible at 1×. No changes outside the two repair zones. 2,863 px; zero-threshold box (963,513)-(1549,649), mouth and upper-lip scales only."
         }
       },
       "findings": [
+        {
+          "id": "D051-S004-v020-LIP-SCALE-RESIDUE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Speckled brown and grey recolour residue remains on the python's cream lower-lip scales near (1150-1240,795-830), unchanged from v019. The upper-lip place is fixed. On the lip, the independent check and the recount looked only at the upper place.",
+          "repair": "Clean the lower-lip scales to their plain cream colour. A hand retouch follows separately, then an independent checker re-check."
+        },
         {
           "id": "D051-S004-v020-TONE-EDGE",
           "severity": "low",
@@ -162838,8 +162846,8 @@
           "repair": "Owner to judge the disclosed deviation before and after."
         }
       ],
-      "tool": "Plain pixel retouch from v019; mouth lining and lip-scale residue only; zero image-model outputs.",
-      "producer_observation": "Base v019; local pixel retouch, zero image-model outputs. Changed pixels: 2,863 px; zero-threshold box (963,513)-(1549,649), mouth and lip scales only.",
+      "tool": "Plain pixel retouch from v019; mouth lining and upper-lip scale residue only; zero image-model outputs.",
+      "producer_observation": "Base v019; local pixel retouch, zero image-model outputs. Changed pixels: 2,863 px; zero-threshold box (963,513)-(1549,649), mouth and upper-lip scales only.",
       "supplemental_inspections": [
         {
           "chapter": 51,
@@ -162857,7 +162865,7 @@
           "evidence": [
             {
               "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
-              "sha256": "f5aef358eddc6c1d634f38961d7832b201d4e3283772532acbe69892db761ea4"
+              "sha256": "45846e9613397ea7f04c9b26b8258a074f07514945dea99c538045933c4dd578"
             }
           ],
           "checks": {
@@ -162869,7 +162877,7 @@
           "findings": []
         }
       ],
-      "notes": "Hand-fix follow-up from v019; independent local-area check: PASS. Mouth colour and grain are even, lip scale edges continuous, no seam or tint at 8×. Two scale edges are faint at 6× but not visible at 1×. No changes outside the two repair zones. Recount C: Five humans (Krishna and four boys), two calves, one python head. Feet: front/back views five toes; side views three with remainder occluded. Raised hand has four visible digits; thumb hidden. Four legs on each calf.. Plan departures remain open; no art is selected."
+      "notes": "Hand-fix follow-up from v019; independent local-area check: PASS for the mouth lining and upper lip only; the lower lip was not checked and its residue near (1150-1240,795-830) remains open. Mouth colour and grain are even, upper-lip scale edges continuous, no seam or tint at 8×. Two scale edges are faint at 6× but not visible at 1×. No changes outside the two repair zones. Recount C: Five humans (Krishna and four boys), two calves, one python head. Feet: front/back views five toes; side views three with remainder occluded. Raised hand has four visible digits; thumb hidden. Four legs on each calf.. Plan departures remain open; no art is selected."
     },
     {
       "chapter": 51,
@@ -162924,13 +162932,13 @@
       "evidence": [
         {
           "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
-          "sha256": "f5aef358eddc6c1d634f38961d7832b201d4e3283772532acbe69892db761ea4"
+          "sha256": "45846e9613397ea7f04c9b26b8258a074f07514945dea99c538045933c4dd578"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot."
+          "observations": "Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot. Observed result: the sage's leg runs bare to the bag with no robe hem, and a short dark stroke remains at (284-292,668-690)."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -162950,7 +162958,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "PASS. The yellow strip is gone and the tan leg runs down to the foot. No other picture area changed. The paint is flatter than nearby robes and a thin stray stroke remains by the olive dhoti; neither is visible at 1×. 2,181 px; zero-threshold box (280,654)-(302,774)."
+          "observations": "PASS. The yellow strip is gone; the strip is now the brown-tan of the sage's robe and runs down into his leg and foot. No other picture area changed. The paint is flatter than nearby robes and a thin stray stroke remains by the olive dhoti; neither is visible at 1×. Recount C observed that the sage's leg runs bare to the bag with no robe hem, and a short dark stroke remains at (284-292,668-690). 2,181 px; zero-threshold box (280,654)-(302,774)."
         }
       },
       "findings": [
@@ -163009,24 +163017,24 @@
           "inspected_at": "2026-12-27",
           "method": "independent anatomy recount; Firstmate-relayed result",
           "outcome": "pass",
-          "anatomy_basis": "Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot.",
+          "anatomy_basis": "Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot. Observed result: the sage's leg runs bare to the bag with no robe hem, and a short dark stroke remains at (284-292,668-690).",
           "contracts": [],
           "evidence": [
             {
               "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
-              "sha256": "f5aef358eddc6c1d634f38961d7832b201d4e3283772532acbe69892db761ea4"
+              "sha256": "45846e9613397ea7f04c9b26b8258a074f07514945dea99c538045933c4dd578"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
               "status": "pass",
-              "observations": "Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot."
+              "observations": "Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot. Observed result: the sage's leg runs bare to the bag with no robe hem, and a short dark stroke remains at (284-292,668-690)."
             }
           },
           "findings": []
         }
       ],
-      "notes": "Hand-fix follow-up from v020; independent local-area check: PASS. The yellow strip is gone and the tan leg runs down to the foot. No other picture area changed. The paint is flatter than nearby robes and a thin stray stroke remains by the olive dhoti; neither is visible at 1×. Recount C: Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot.. Plan departures remain open; no art is selected."
+      "notes": "Hand-fix follow-up from v020; independent local-area check: PASS. The yellow strip is gone; the strip is now the brown-tan of the sage's robe and runs down into his leg and foot. No other picture area changed. The paint is flatter than nearby robes and a thin stray stroke remains by the olive dhoti; neither is visible at 1×. Recount C: Fourteen humans (Krishna, four boys, three sages, Brahma with three visible faces/four represented heads and four arms), two cows and one python. Sage has one leg. All eight boys’ feet counted; front views five toes, side views two or three with remainder hidden. Krishna has five toes on each foot. Observed result: the sage's leg runs bare to the bag with no robe hem, and a short dark stroke remains at (284-292,668-690). Plan departures remain open; no art is selected."
     },
     {
       "chapter": 51,
@@ -163038,7 +163046,7 @@
       "reviewer": "Independent reviewer (individual not named; Firstmate-relayed)",
       "inspected_at": "2026-12-27",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
+      "outcome": "needs-fix",
       "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
       "contracts": [
         {
@@ -163081,7 +163089,7 @@
       "evidence": [
         {
           "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
-          "sha256": "f5aef358eddc6c1d634f38961d7832b201d4e3283772532acbe69892db761ea4"
+          "sha256": "45846e9613397ea7f04c9b26b8258a074f07514945dea99c538045933c4dd578"
         }
       ],
       "checks": {
@@ -163107,7 +163115,7 @@
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "PASS with notes. The repaired hand/wrist is one even tone; fingers and lines remain intact and no seam appears at 8×. It is slightly lighter than the forearm; a small light-orange spot by the bangle is unchanged outside the repair. Neither is visible at 1×. No other area changed. 1,401 px; zero-threshold box (1455,801)-(1514,865)."
+          "observations": "PASS with notes. The repaired hand/wrist is one even tone; fingers and lines remain intact and no seam appears at 8×. The hand is R-B 143-144, just above the limit of about 140, against 131-133 on the forearm; a small light-orange spot by the bangle near (1525,800) is unchanged outside the repair. Neither is visible at 1×. No other area changed. 1,401 px; zero-threshold box (1455,801)-(1514,865)."
         }
       },
       "findings": [
@@ -163116,7 +163124,7 @@
           "severity": "medium",
           "confidence": "high",
           "status": "open",
-          "observed": "Orange patches with hard edges against the brown skin remain on several boys, above the limit of about 140 in series-amendment-v001.json. Red-dhoti boy on the right: lower hand near (1470-1500,805-830), median R-B about 173, raised fingers and thumb near (1483-1521,650-685), about 166-179, and small spots on his toes near (1383-1420,850-880). Yellow-dhoti boy: foot near (520-575,664-692), about 167, and an arm sliver near (488-500,588-606), about 171. Boy resting his chin on his hands: fingers near (406-438,662-690), about 146.",
+          "observed": "Orange patches with hard edges against the brown skin remain on several boys, above the limit of about 140 in series-amendment-v001.json. Red-dhoti boy on the right: raised fingers and thumb near (1483-1521,650-685), about 166-179, and small spots on his toes near (1383-1420,850-880). Yellow-dhoti boy: foot near (520-575,664-692), about 167, and an arm sliver near (488-500,588-606), about 171. Boy resting his chin on his hands: fingers near (406-438,662-690), about 146. The red-dhoti boy's lower hand is repaired to one even tone; it reads R-B 143-144, just above the limit, and a small light-orange spot remains by his bangle near (1525,800).",
           "repair": "Match these areas to the surrounding brown skin. Localized pixel correction planned after this record merges, then an independent checker re-check."
         },
         {
@@ -163179,19 +163187,19 @@
           "evidence": [
             {
               "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
-              "sha256": "f5aef358eddc6c1d634f38961d7832b201d4e3283772532acbe69892db761ea4"
+              "sha256": "45846e9613397ea7f04c9b26b8258a074f07514945dea99c538045933c4dd578"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
-              "status": "needs-human-review",
+              "status": "pass",
               "observations": "Fourteen figures (Krishna, Balarama, seven other boys, four cloud figures and Brahma); about 22 cattle/calves. Repaired hand has four fingers, thumb hidden. Counted feet include Krishna, fair boy, green boy, red-dhoti boy, lying boy, orange-dhoti boy and pink-cloth boy. Front views five toes; lying boy side view two tips with remainder hidden; pink-cloth boy toes hidden."
             }
           },
           "findings": []
         }
       ],
-      "notes": "Hand-fix follow-up from v011; independent local-area check: PASS with notes. The repaired hand/wrist is one even tone; fingers and lines remain intact and no seam appears at 8×. It is slightly lighter than the forearm; a small light-orange spot by the bangle is unchanged outside the repair. Neither is visible at 1×. No other area changed. Recount C: Fourteen figures (Krishna, Balarama, seven other boys, four cloud figures and Brahma); about 22 cattle/calves. Repaired hand has four fingers, thumb hidden. Counted feet include Krishna, fair boy, green boy, red-dhoti boy, lying boy, orange-dhoti boy and pink-cloth boy. Front views five toes; lying boy side view two tips with remainder hidden; pink-cloth boy toes hidden.. Plan departures remain open; no art is selected."
+      "notes": "Hand-fix follow-up from v011; independent local-area check: PASS with notes. The repaired hand/wrist is one even tone; fingers and lines remain intact and no seam appears at 8×. The hand is R-B 143-144, just above the limit of about 140, against 131-133 on the forearm; a small light-orange spot by the bangle near (1525,800) is unchanged outside the repair. Neither is visible at 1×. No other area changed. Recount C: Fourteen figures (Krishna, Balarama, seven other boys, four cloud figures and Brahma); about 22 cattle/calves. Repaired hand has four fingers, thumb hidden. Counted feet include Krishna, fair boy, green boy, red-dhoti boy, lying boy, orange-dhoti boy and pink-cloth boy. Front views five toes; lying boy side view two tips with remainder hidden; pink-cloth boy toes hidden.. Plan departures remain open; no art is selected."
     },
     {
       "chapter": 51,
@@ -163199,7 +163207,7 @@
       "role": "matte",
       "file": "artifacts/d051/s009/landscape/candidate-v010.png",
       "version": "v010",
-      "sha256": "50117528b524164442dc65cc00bd23bc35fb1c288d229c54091bb9576ce22eb5",
+      "sha256": "50117528b524164442dc65cc01bd23bc35fb1c288d229c54091bb9576ce22eb5",
       "reviewer": "Independent reviewer (individual not named; Firstmate-relayed)",
       "inspected_at": "2026-12-27",
       "method": "individual-native-resolution",
@@ -163246,7 +163254,7 @@
       "evidence": [
         {
           "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
-          "sha256": "f5aef358eddc6c1d634f38961d7832b201d4e3283772532acbe69892db761ea4"
+          "sha256": "45846e9613397ea7f04c9b26b8258a074f07514945dea99c538045933c4dd578"
         }
       ],
       "checks": {
@@ -163281,7 +163289,7 @@
           "severity": "low",
           "confidence": "high",
           "status": "open",
-          "observed": "Three more feet show fewer than five toes, each partly covered by cloth or a leg. The maroon-dhoti boy's feet show three toes near (1137-1197,770-806) and two near (1194-1226,788-806). The cream-dhoti boy on the right has a tucked foot near (1358-1430,870-893) that shows three.",
+          "observed": "Three more feet show fewer than five toes, each partly covered by cloth or a leg. The maroon-dhoti boy's feet show three toes near (1137-1197,770-806) and two near (1194-1226,788-806). The cream-dhoti boy on the right has a tucked foot near (1358-1430,870-893): the earlier inspection counted three toes, while recount C saw the sole and two toe tips and marked it borderline. That foot is unchanged from v009.",
           "repair": "Owner to judge whether the hidden toes are acceptable or the feet need repair."
         },
         {
@@ -163318,7 +163326,7 @@
           "role": "matte",
           "file": "artifacts/d051/s009/landscape/candidate-v010.png",
           "version": "v010",
-          "sha256": "50117528b524164442dc65cc00bd23bc35fb1c288d229c54091bb9576ce22eb5",
+          "sha256": "50117528b524164442dc65cc01bd23bc35fb1c288d229c54091bb9576ce22eb5",
           "reviewer": "Independent recounter (individual not named; Firstmate-relayed)",
           "inspected_at": "2026-12-27",
           "method": "independent anatomy recount; Firstmate-relayed result",
@@ -163328,7 +163336,7 @@
           "evidence": [
             {
               "path": "art/reviews/d051-four-hand-fixes-review-v001.md",
-              "sha256": "f5aef358eddc6c1d634f38961d7832b201d4e3283772532acbe69892db761ea4"
+              "sha256": "45846e9613397ea7f04c9b26b8258a074f07514945dea99c538045933c4dd578"
             }
           ],
           "checks": {
