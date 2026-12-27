@@ -13,12 +13,12 @@ Recorded 2026-12-27 for `artifacts/d051/s004/landscape/candidate-v021.png`, base
 
 - Independent check: PASS. At 7×–8×, the brown patches and speckled grey edges are gone; pale scales, curved outlines, and grain continue without a seam or tint. The independent checker also swept the upper lip, snout, fangs, lower-right and lower-left lip, mouth lining, throat, and python head at 1×, 3×, and 6× and found no brown or speckled residue. The full picture at 1× and 3× had no new issue. The checker found 1,602 changed pixels in its expanded inspection region `x1136-1262, y785-857`, with zero changes elsewhere.
 - Checker note: a very faint ochre smudge, about 8 px wide near `(1161,824)`, remains where the left patch was; it is visible only at 8×. The rest of the lower lip is clean.
-- Recount: CLEAN. Since only the lower lip changed, all anatomy counts carry over from v020: five humans (Krishna and four boys), two calves, one python head, and ten feet. Krishna and boys 1–3 each have a five-toed foot; the other feet are side views with the remainder hidden, except boy 4's raised front foot on the python's lip, which shows one toe tip and has the rest hidden. The raised hand has four visible digits and a hidden thumb; each calf has four legs. No lettering or border was reported.
+- Recount: CLEAN. Since only the lower lip changed, all anatomy counts carry over from v020: five humans (Krishna and four boys), two calves, one python head, and ten feet. Krishna and boys 1–3 each have a five-toed foot; the other feet are side views with the remainder hidden, except boy 4's raised front foot on the python's lip, which shows one toe tip and has the rest hidden. Boy 4's raised hand shows four digits; no thumb is drawn, and it is only marked hidden, an unchanged borderline item. The spotted calf shows four legs; the plain calf shows two front legs, with its hind legs hidden behind the spotted calf. No lettering or border was reported.
 - Recount note: a slightly darker tan trace of the former patch remains near `(1155-1168,818-830)` under an 8× contrast stretch, not visible at 1×–4×. An older hard-edged darker-red block in the left mouth lining near `(885-905,660-685)` predates v021 (present since at least v019); it is red rather than brown and was not part of this lower-lip repair.
 
 ## Open findings
 
-- Resolved: `D051-S004-v020-LIP-SCALE-RESIDUE`. The lower lip near `(1150-1240,795-830)` is repaired in v021 and passed its independent check and recount.
+- Resolved: `D051-S004-v020-LIP-SCALE-RESIDUE`. The lower lip near `(1150-1240,795-830)` is repaired in v021 and passed its independent check and recount. On the lip, the v020 check and recount looked only at the upper place.
 - Open: `D051-S004-v020-TONE-EDGE`, the path tone edge near `(630-660,780-850)`.
 - Open: `D051-S004-v020-PLAN-DEVIATION-CALVES`, because the calves remain outside the mouth while the plan composition shows boys and calves at the threshold.
 
