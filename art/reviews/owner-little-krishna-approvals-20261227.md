@@ -1,0 +1,19 @@
+# Little Krishna owner picture approvals, 27 Dec 2026
+
+Decision id: `owner-little-krishna-approvals-20261227`.
+
+The owner reviewed these exact candidate versions on the Little Krishna board on 27 Dec 2026. The answers below are recorded as owner approvals, with each choice bound to its candidate path and SHA-256. Reviewer names are not part of this record.
+
+| Dasakam | Sloka | Owner-approved version | Candidate | SHA-256 |
+|---|---:|---|---|---|
+| 037 | 1 | v008 | `artifacts/d037/s001/landscape/candidate-v008.png` | `4c86064ccd1aa4cb56f4b51562a56981d02447db0f9cad399723c69c330e2ba0` |
+| 037 | 2 | v004 | `artifacts/d037/s002/landscape/candidate-v004.png` | `5a9df26cfcda936574c2d5b95f73d1d055eec2cd45632311aed2c839fc3180e8` |
+| 052 | 2 | v013 | `artifacts/d052/s002/landscape/candidate-v013.png` | `2b5238c181e9513dc471837b5f644aefa4b567e2ab823ed4c633f054920fdc37` |
+| 058 | 3 | v005 | `artifacts/d058/s003/landscape/candidate-v005.png` | `517a25658f0fe0f29e140763a92da179b77d07c3394119e6b84061463da88b0b` |
+| 053 | 6 | v044 | `artifacts/d053/s006/landscape/candidate-v044.png` | `93eaf8cb56c1b2f76710692a2a2dfa317a56401dfc55028fcb467f64d52924a4` |
+
+For 053-6, the owner chose “Use v044” over v041. A later redraw note attached to v041 was followed by the owner's fresh “Use v044” answer with no note. The later answer supersedes that earlier note; it does not change the v041 card or clear either version's existing visual-review record.
+
+These are owner approvals of the pictured candidates only. They do not grant art approval, clear or replace any visual-review result, change an approval manifest, select pictures for the book or site, or change either selection.
+
+The hashes were checked against the retained board candidate files. The board's recorded answers and the superseded 053-6 note are preserved in `/home/gehariharan/firstmate-nara/data/nara-vol4-board/report.md`.
