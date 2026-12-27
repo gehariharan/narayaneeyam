@@ -37,6 +37,8 @@ Result: **CLEAN**.
 
 Each of the three fixed top-facing feet shows five toes with nails. Krishna's feet and hands, the visible gopa hands, and the cow and calf count correctly. The standing man's feet are hidden behind the reclining man.
 
+CLEAN covers the anatomy count only. The removal of Bhattathiri against `art/plans/d054.json` was not assessed in the recount and stays an open owner question.
+
 ## D052 S003 v013 follow-up recount
 
 Candidate: `artifacts/d052/s003/landscape/candidate-v013.png`.  

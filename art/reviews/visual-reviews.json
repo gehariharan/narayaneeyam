@@ -150124,7 +150124,7 @@
           "repair": "This version is rejected. Firstmate chose v041 with these known faults and stopped work, so no repaint is planned."
         }
       ],
-      "notes": "Pixel-only edit from v008; 35,667-pixel mask work was changed again in v040. v039 does not count as an image-model output. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher.",
+      "notes": "Pixel-only edit from v008; 35,667-pixel mask work was changed again in v040. v039 does not count as an image-model output. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher. Update 2026-12-27: two further outputs bring the recorded total to eight; see d052-d054-followup-producer-review-v001.md.",
       "retention": "Firstmate's final choice for D053 S006 is v041 (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). v008 was Firstmate's earlier accepted candidate; the review site still selects v005, and nothing is replaced until the owner decides. v042 is rejected; see d053-s006-v042-pixel-repair-review-v001.md."
     },
     {
@@ -150235,7 +150235,7 @@
           "repair": "This version is rejected. Firstmate chose v041 with these known faults and stopped work, so no repaint is planned."
         }
       ],
-      "notes": "Owner note asks for more jackals and pain/fear, with no number; team working range was five to six. v040 shows five. Pixel-only local repair. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher.",
+      "notes": "Owner note asks for more jackals and pain/fear, with no number; team working range was five to six. v040 shows five. Pixel-only local repair. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher. Update 2026-12-27: two further outputs bring the recorded total to eight; see d052-d054-followup-producer-review-v001.md.",
       "retention": "Firstmate's final choice for D053 S006 is v041 (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). v008 was Firstmate's earlier accepted candidate; the review site still selects v005, and nothing is replaced until the owner decides. v042 is rejected; see d053-s006-v042-pixel-repair-review-v001.md."
     },
     {
@@ -150849,6 +150849,10 @@
         {
           "path": "art/reviews/d053-s006-v041-pixel-repair-review-v001.md",
           "sha256": "4bcb91f231cf4bd9f29686d898047c077022a81d883a47bbe2628be803072086"
+        },
+        {
+          "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
+          "sha256": "4546a5451b55143bd6e71ace9e2223a2be8ea6116c04e5fbc82085db7bef9543"
         }
       ],
       "checks": {
@@ -150895,63 +150899,8 @@
           "repair": "None possible in this framing."
         }
       ],
-      "tool": "Plain pixel edit (no image model); sky texture from the same picture, original edges copied from v008. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher.",
-      "retention": "Firstmate's final choice for D053 S006 is v041, and work on this picture stops (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). The far-right jackal shows no tail; this stays as a known fault. The later v042 is rejected, see d053-s006-v042-pixel-repair-review-v001.md. The independent checker did not check v041 on its own and recommended v008. v008 was Firstmate's earlier accepted candidate; the review site still selects v005, and nothing is replaced until the owner decides.",
-      "supplemental_inspections": [
-        {
-          "chapter": 53,
-          "sloka": 6,
-          "role": "matte",
-          "file": "artifacts/d053/s006/landscape/candidate-v041.png",
-          "version": "v041",
-          "sha256": "985b72bd59f09e82f39bb666c70d0d6a7486d170ab62d0aab1886d7b87db21cc",
-          "reviewer": "Producer follow-up (Firstmate-managed task)",
-          "inspected_at": "2026-12-27T08:54:00Z",
-          "method": "two-authorized-raw-output-anatomy-counts; six-times visual inspection",
-          "outcome": "needs-fix",
-          "anatomy_basis": "Each jackal must show one complete head, four legs and one tail.",
-          "contracts": [],
-          "evidence": [
-            {
-              "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
-              "sha256": "6b482fb323dcb6ce4ff9e3f22ab56bd6d6e46075211e25823287b50fd2d21569"
-            }
-          ],
-          "checks": {
-            "limbs_hands_feet": {
-              "status": "needs-fix",
-              "observations": "Try 1 has five heads and tails but not four separately readable legs on every jackal. Try 2 has four clear legs on jackals 1–4 and only three on jackal 5. No candidate or after-check was made."
-            },
-            "attachment_proportions": {
-              "status": "uncertain",
-              "observations": "The raw attempts were stopped after the anatomy count; attachment was not independently checked."
-            },
-            "faces": {
-              "status": "uncertain",
-              "observations": "The attempts were counted for heads, but face quality was not checked."
-            },
-            "duplication_fusion": {
-              "status": "uncertain",
-              "observations": "No duplication/fusion check was recorded."
-            },
-            "text_artifacts": {
-              "status": "uncertain",
-              "observations": "No text-artifact check was recorded."
-            },
-            "scene_style_continuity": {
-              "status": "uncertain",
-              "observations": "No scene/style check was recorded."
-            }
-          },
-          "findings": [
-            {
-              "category": "incomplete-jackal-anatomy",
-              "status": "needs-fix",
-              "description": "Both additional raw outputs failed the six-times anatomy count. No candidate was made; v041 remains unchanged with existing faults labelled."
-            }
-          ]
-        }
-      ]
+      "tool": "Plain pixel edit (no image model); sky texture from the same picture, original edges copied from v008. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher. Update 2026-12-27: two further outputs bring the recorded total to eight; see d052-d054-followup-producer-review-v001.md.",
+      "retention": "Firstmate's final choice for D053 S006 is v041, and work on this picture stops (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). The far-right jackal shows no tail; this stays as a known fault. The later v042 is rejected, see d053-s006-v042-pixel-repair-review-v001.md. The independent checker did not check v041 on its own and recommended v008. v008 was Firstmate's earlier accepted candidate; the review site still selects v005, and nothing is replaced until the owner decides. The owner authorized two more image-model tries on 2026-12-27; both failed the anatomy count and neither became a candidate, so v041 is unchanged."
     },
     {
       "chapter": 28,
@@ -151230,7 +151179,7 @@
           "repair": "None possible in this framing."
         }
       ],
-      "tool": "Plain pixel edit (no image model); far-right jackal replaced by a mirrored, turned copy of the top-right jackal over synthesized sky from the same picture. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher.",
+      "tool": "Plain pixel edit (no image model); far-right jackal replaced by a mirrored, turned copy of the top-right jackal over synthesized sky from the same picture. Recorded image-model outputs for this picture: six (v006, v008, v020, v021, v022 and v023). Six is over the four-try limit; a separate four-try allowance for small crop repairs is recorded in d053-contract-followup-review-v001.md, and v020-v023 used it. v007 and v009-v015 have no generation entries in the retained logs, and v024-v038 have no review record. How those versions were made is not established here, so the true total may be higher. Update 2026-12-27: two further outputs bring the recorded total to eight; see d052-d054-followup-producer-review-v001.md.",
       "retention": "v042 is rejected: one independent checker failed it because the new jackal is a twin of the running one, its muzzle touches a palm frond, and a pale cut rim shows around it (data/nara-recheck-book-2/report.md, batch 3). Firstmate's final choice is v041, and work on this picture stops (data/nara-fixes/review-18-last-decisions.md, 2026-12-25 02:02Z). v008 was Firstmate's earlier accepted candidate; the review site still selects v005, and nothing is replaced until the owner decides."
     },
     {
@@ -157653,7 +157602,7 @@
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
+      "outcome": "needs-fix",
       "anatomy_basis": "Sloka 52-3 (“bahudhā”): Krishna becomes many, so four Krishna manifestations are deliberate, each with two arms. art/plans/d052.json is pinned as the contract this candidate departs from, not as support.",
       "contracts": [
         {
@@ -157713,12 +157662,20 @@
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
           "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
+        },
+        {
+          "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
+          "sha256": "4546a5451b55143bd6e71ace9e2223a2be8ea6116c04e5fbc82085db7bef9543"
+        },
+        {
+          "path": "art/reviews/d052-d054-followup-independent-check-v001.md",
+          "sha256": "7208c329d6732037fdbe2faf7236f88890e9e06d40a93df858ea70201fef30a5"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Counts and visible digits are recorded in the producer inspection; obscured limbs are identified rather than inferred as visible."
+          "status": "needs-fix",
+          "observations": "Counts and visible digits are recorded in the producer inspection; obscured limbs are identified rather than inferred as visible. Follow-up toe count: Eleven feet show four toes instead of five: b1, b6, b11, Krishna C's two feet, b13, b14, Krishna D's two feet and b16's two feet. No replacement is recorded."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -157751,6 +157708,11 @@
           "category": "minor_hand",
           "status": "needs-human-review",
           "description": "A small back-left Krishna hand remains smeared; the owner compares this candidate beside the present v006."
+        },
+        {
+          "category": "toe_count",
+          "status": "needs-fix",
+          "description": "Eleven feet show four toes instead of five: b1, b6, b11, Krishna C's two feet, b13, b14, Krishna D's two feet and b16's two feet. No replacement is recorded."
         }
       ],
       "supplemental_inspections": [
@@ -157823,7 +157785,7 @@
           "evidence": [
             {
               "path": "art/reviews/d052-d054-followup-independent-check-v001.md",
-              "sha256": "a6cd06ed682a768bbefb6f8c40fa82c3fce457a16eb7606d0b4f8f658ffe8393"
+              "sha256": "7208c329d6732037fdbe2faf7236f88890e9e06d40a93df858ea70201fef30a5"
             }
           ],
           "checks": {
@@ -158252,7 +158214,7 @@
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
         {
@@ -158296,12 +158258,16 @@
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
           "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
+        },
+        {
+          "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
+          "sha256": "4546a5451b55143bd6e71ace9e2223a2be8ea6116c04e5fbc82085db7bef9543"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Four people and heads, eight arms and hands, and eight legs and feet. Both Krishna hands have a thumb and four fingers. The four palm-side fingertip highlights are gone. A slight little-finger outline irregularity is visible only at 10x and does not affect the hand count."
+          "status": "needs-fix",
+          "observations": "Four people and heads, eight arms and hands, and eight legs and feet. Both Krishna hands have a thumb and four fingers. The four palm-side fingertip highlights are gone. A slight little-finger outline irregularity is visible only at 10x and does not affect the hand count. Follow-up toe count: Krishna's front left foot shows four toes instead of five: the big toe and three stacked toes. v017 is the retouched version."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -158324,7 +158290,13 @@
           "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "category": "toe_count",
+          "status": "needs-fix",
+          "description": "Krishna's front left foot shows four toes instead of five: the big toe and three stacked toes. v017 is the retouched version."
+        }
+      ],
       "supplemental_inspections": [
         {
           "chapter": 54,
@@ -158536,7 +158508,7 @@
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
         {
@@ -158580,12 +158552,16 @@
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
           "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
+        },
+        {
+          "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
+          "sha256": "4546a5451b55143bd6e71ace9e2223a2be8ea6116c04e5fbc82085db7bef9543"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Four people and heads, eight arms and hands, and eight attached legs and feet. The added foot has five top-facing toes."
+          "status": "needs-fix",
+          "observations": "Four people and heads, eight arms and hands, and eight attached legs and feet. The added foot has five top-facing toes. Follow-up toe count: Krishna's front foot shows four toes instead of five. v021 is the retouched version."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -158608,7 +158584,13 @@
           "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "category": "toe_count",
+          "status": "needs-fix",
+          "description": "Krishna's front foot shows four toes instead of five. v021 is the retouched version."
+        }
+      ],
       "supplemental_inspections": [
         {
           "chapter": 54,
@@ -158820,7 +158802,7 @@
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
         {
@@ -158864,12 +158846,16 @@
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
           "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
+        },
+        {
+          "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
+          "sha256": "4546a5451b55143bd6e71ace9e2223a2be8ea6116c04e5fbc82085db7bef9543"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Four people and heads, eight arms and hands, and eight legs and feet. The nail highlight on the sole-view toe is gone; a faint rim shade remains at high magnification and does not read as a nail."
+          "status": "needs-fix",
+          "observations": "Four people and heads, eight arms and hands, and eight legs and feet. The nail highlight on the sole-view toe is gone; a faint rim shade remains at high magnification and does not read as a nail. Follow-up toe count: Three sole-view feet show four toes instead of five: the green-dhoti man's front sole, the prostrating man's seen sole and the red-dhoti man's near sole. v012 is the retouched version."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -158892,7 +158878,13 @@
           "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "category": "toe_count",
+          "status": "needs-fix",
+          "description": "Three sole-view feet show four toes instead of five: the green-dhoti man's front sole, the prostrating man's seen sole and the red-dhoti man's near sole. v012 is the retouched version."
+        }
+      ],
       "supplemental_inspections": [
         {
           "chapter": 54,
@@ -158959,7 +158951,7 @@
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
       "method": "individual-native-resolution",
-      "outcome": "needs-human-review",
+      "outcome": "needs-fix",
       "anatomy_basis": "Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies. art/plans/d054.json is pinned as the contract this candidate departs from by removing Bhattathiri, not as support.",
       "contracts": [
         {
@@ -159003,12 +158995,16 @@
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
           "sha256": "a2cc582aa05c4690cabecec157aa955ffde9991094681cf781e9ea99076c4467"
+        },
+        {
+          "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
+          "sha256": "4546a5451b55143bd6e71ace9e2223a2be8ea6116c04e5fbc82085db7bef9543"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Four people and heads, eight arms and hands, and eight legs and feet by figure count. The standing gopa’s second leg is hidden by the dhoti and the foreground figure."
+          "status": "needs-fix",
+          "observations": "Four people and heads, eight arms and hands, and eight legs and feet by figure count. The standing gopa’s second leg is hidden by the dhoti and the foreground figure. Follow-up toe count: Three feet show four toes instead of five: the seated red-dhoti man's seen foot and both feet of the reclining man. v019 is the retouched version."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -159041,6 +159037,11 @@
           "category": "open_reading_and_palette",
           "status": "needs-human-review",
           "description": "The comparison is labelled “our reading of an unclear note”; the owner question stays open. The standing leg is partly occluded, and the palette differs from the warm base."
+        },
+        {
+          "category": "toe_count",
+          "status": "needs-fix",
+          "description": "Three feet show four toes instead of five: the seated red-dhoti man's seen foot and both feet of the reclining man. v019 is the retouched version."
         }
       ],
       "supplemental_inspections": [
@@ -160392,7 +160393,7 @@
       "sha256": "67a33550422b50cdefed4e00a020112757e96aad6ef164b8d287e4f05a17f3c7",
       "reviewer": "Producer inspection (Firstmate-managed follow-up)",
       "inspected_at": "2026-12-27T08:53:00Z",
-      "method": "pixel-retouch-native-resolution",
+      "method": "individual-native-resolution",
       "outcome": "pass",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
@@ -160436,7 +160437,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
-          "sha256": "6b482fb323dcb6ce4ff9e3f22ab56bd6d6e46075211e25823287b50fd2d21569"
+          "sha256": "4546a5451b55143bd6e71ace9e2223a2be8ea6116c04e5fbc82085db7bef9543"
         }
       ],
       "checks": {
@@ -160483,7 +160484,7 @@
           "evidence": [
             {
               "path": "art/reviews/d052-d054-followup-independent-check-v001.md",
-              "sha256": "a6cd06ed682a768bbefb6f8c40fa82c3fce457a16eb7606d0b4f8f658ffe8393"
+              "sha256": "7208c329d6732037fdbe2faf7236f88890e9e06d40a93df858ea70201fef30a5"
             }
           ],
           "checks": {
@@ -160492,8 +160493,8 @@
               "observations": "Krishna has four dividing lines and five toes on the fixed foot; his other visible foot and the three boys’ feet also show five toes. Hands count correctly. The cows each have one head, four legs and one tail; one leg is occluded."
             },
             "attachment_proportions": {
-              "status": "pass",
-              "observations": "No attachment fault was reported in the recount."
+              "status": "uncertain",
+              "observations": "The recount did not report a limb-attachment inspection."
             },
             "faces": {
               "status": "uncertain",
@@ -160514,7 +160515,8 @@
           },
           "findings": []
         }
-      ]
+      ],
+      "tool": "Plain pixel hand retouch of v016 (no image model): one small toe added to the side-view toe row of Krishna's front left foot; 301 pixels changed in (418,782)-(438,805)."
     },
     {
       "chapter": 54,
@@ -160525,7 +160527,7 @@
       "sha256": "6232e15f3374b4a92094d77a79cd292a95c322c3b65b66c2f0e9f3bf0d6639d7",
       "reviewer": "Producer inspection (Firstmate-managed follow-up)",
       "inspected_at": "2026-12-27T08:53:00Z",
-      "method": "pixel-retouch-native-resolution",
+      "method": "individual-native-resolution",
       "outcome": "pass",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
@@ -160569,7 +160571,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
-          "sha256": "6b482fb323dcb6ce4ff9e3f22ab56bd6d6e46075211e25823287b50fd2d21569"
+          "sha256": "4546a5451b55143bd6e71ace9e2223a2be8ea6116c04e5fbc82085db7bef9543"
         }
       ],
       "checks": {
@@ -160616,7 +160618,7 @@
           "evidence": [
             {
               "path": "art/reviews/d052-d054-followup-independent-check-v001.md",
-              "sha256": "a6cd06ed682a768bbefb6f8c40fa82c3fce457a16eb7606d0b4f8f658ffe8393"
+              "sha256": "7208c329d6732037fdbe2faf7236f88890e9e06d40a93df858ea70201fef30a5"
             }
           ],
           "checks": {
@@ -160625,8 +160627,8 @@
               "observations": "Krishna’s fixed foot has five toes with nails. All eight feet show five toes or are side views with the remainder hidden. Visible hands count correctly; background cows each have four legs."
             },
             "attachment_proportions": {
-              "status": "pass",
-              "observations": "No attachment fault was reported in the recount."
+              "status": "uncertain",
+              "observations": "The recount did not report a limb-attachment inspection."
             },
             "faces": {
               "status": "uncertain",
@@ -160647,7 +160649,8 @@
           },
           "findings": []
         }
-      ]
+      ],
+      "tool": "Plain pixel hand retouch of v020 (no image model): one small toe with a matching nail added to Krishna's front foot; 985 pixels changed in (834,878)-(882,915)."
     },
     {
       "chapter": 54,
@@ -160658,7 +160661,7 @@
       "sha256": "d0a14fc777351bc07608816270cf245570c7ece7a82fa1978f59b19f48b8436f",
       "reviewer": "Producer inspection (Firstmate-managed follow-up)",
       "inspected_at": "2026-12-27T08:53:00Z",
-      "method": "pixel-retouch-native-resolution",
+      "method": "individual-native-resolution",
       "outcome": "pass",
       "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
       "contracts": [
@@ -160702,7 +160705,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
-          "sha256": "6b482fb323dcb6ce4ff9e3f22ab56bd6d6e46075211e25823287b50fd2d21569"
+          "sha256": "4546a5451b55143bd6e71ace9e2223a2be8ea6116c04e5fbc82085db7bef9543"
         }
       ],
       "checks": {
@@ -160749,7 +160752,7 @@
           "evidence": [
             {
               "path": "art/reviews/d052-d054-followup-independent-check-v001.md",
-              "sha256": "a6cd06ed682a768bbefb6f8c40fa82c3fce457a16eb7606d0b4f8f658ffe8393"
+              "sha256": "7208c329d6732037fdbe2faf7236f88890e9e06d40a93df858ea70201fef30a5"
             }
           ],
           "checks": {
@@ -160758,8 +160761,8 @@
               "observations": "All three fixed sole-view feet show four dividing lines and five toes, with no toenails. Krishna’s visible foot and hands count correctly; the cow and calf are intact."
             },
             "attachment_proportions": {
-              "status": "pass",
-              "observations": "No attachment fault was reported in the recount."
+              "status": "uncertain",
+              "observations": "The recount did not report a limb-attachment inspection."
             },
             "faces": {
               "status": "uncertain",
@@ -160780,7 +160783,8 @@
           },
           "findings": []
         }
-      ]
+      ],
+      "tool": "Plain pixel hand retouch of v011 (no image model): one toe added to each of three sole-view feet, without nails; 2,957 pixels changed in (20,649)-(453,900)."
     },
     {
       "chapter": 54,
@@ -160791,8 +160795,8 @@
       "sha256": "0748a2f2eb29974acfd0782cc09f31510f4af084e06761ce5ed58574313a0683",
       "reviewer": "Producer inspection (Firstmate-managed follow-up)",
       "inspected_at": "2026-12-27T08:53:00Z",
-      "method": "pixel-retouch-native-resolution",
-      "outcome": "pass",
+      "method": "individual-native-resolution",
+      "outcome": "needs-human-review",
       "anatomy_basis": "Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies. art/plans/d054.json is pinned as the contract this candidate departs from by removing Bhattathiri, not as support.",
       "contracts": [
         {
@@ -160835,7 +160839,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-d054-followup-producer-review-v001.md",
-          "sha256": "6b482fb323dcb6ce4ff9e3f22ab56bd6d6e46075211e25823287b50fd2d21569"
+          "sha256": "4546a5451b55143bd6e71ace9e2223a2be8ea6116c04e5fbc82085db7bef9543"
         }
       ],
       "checks": {
@@ -160864,7 +160868,18 @@
           "observations": "Bhattathiri is removed, departing from art/plans/d054.json, as our reading of an unclear reviewer note; the owner question stays open. The palette differs from the warm base and approaches D054 S009."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "category": "plan_deviation",
+          "status": "needs-human-review",
+          "description": "Disclosed deviation: art/plans/d054.json has Bhattathiri kneeling before Krishna; v019 keeps him removed, as in v013, as our reading of an unclear reviewer note. The owner decides."
+        },
+        {
+          "category": "open_reading_and_palette",
+          "status": "needs-human-review",
+          "description": "The comparison is labelled “our reading of an unclear note”; the owner question stays open. The standing leg is partly occluded, and the palette differs from the warm base."
+        }
+      ],
       "supplemental_inspections": [
         {
           "chapter": 54,
@@ -160882,7 +160897,7 @@
           "evidence": [
             {
               "path": "art/reviews/d052-d054-followup-independent-check-v001.md",
-              "sha256": "a6cd06ed682a768bbefb6f8c40fa82c3fce457a16eb7606d0b4f8f658ffe8393"
+              "sha256": "7208c329d6732037fdbe2faf7236f88890e9e06d40a93df858ea70201fef30a5"
             }
           ],
           "checks": {
@@ -160891,8 +160906,8 @@
               "observations": "Each of the three fixed top-facing feet shows five toes with nails. Krishna’s feet and hands and visible gopa hands count correctly; the cow and calf are intact. The standing man’s feet are hidden."
             },
             "attachment_proportions": {
-              "status": "pass",
-              "observations": "No attachment fault was reported in the recount."
+              "status": "uncertain",
+              "observations": "The recount did not report a limb-attachment inspection."
             },
             "faces": {
               "status": "uncertain",
@@ -160908,12 +160923,13 @@
             },
             "scene_style_continuity": {
               "status": "uncertain",
-              "observations": "The recount did not report a scene or style inspection."
+              "observations": "The recount did not report a scene or style inspection. The Bhattathiri plan deviation was not assessed and stays an open owner question."
             }
           },
           "findings": []
         }
-      ]
+      ],
+      "tool": "Plain pixel hand retouch of v013 (no image model): one toe with a small nail added to each of three top-facing feet; 2,649 pixels changed in (811,618)-(970,913)."
     }
   ]
 }

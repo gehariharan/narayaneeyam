@@ -4,6 +4,13 @@
 **Date:** 2026-12-27, UTC.
 **Scope:** this records candidate history and checks only. No picture is selected, no approval manifest is changed, and nothing is deployed.
 
+## Inspection of the four D054 candidates
+
+- Independent recounter (`/home/gehariharan/firstmate-nara/data/nara-vol4-recount-c/report.md`): opened each of the four candidates individually and judged it from its own pixels at native size (1672 x 941), figure by figure, with crops at 3x to 16x.
+- Independent checker (`/home/gehariharan/firstmate-nara/data/nara-brahma-check/report.md`, step 55): opened a copy of each candidate beside its base version and inspected every changed place at 5x to 8x, including 6x. That step does not record a separate native-size pass. Its result for all four is PASS (minor): thinner toe lines in S006 v017, one partly dotted line in S007 v021, one tiny dark speck in S009 v012 and one slightly doubled line in S010 v019.
+
+The base versions S006 v016, S007 v020, S009 v011 and S010 v013 have the four-toed feet described below. Their ledger records are now `needs-fix`.
+
 ## D054 S006 v017, from v016
 
 Candidate: `artifacts/d054/s006/landscape/candidate-v017.png`  
@@ -36,7 +43,9 @@ Independent recount: **CLEAN**. All three changed feet show four dividing lines 
 Candidate: `artifacts/d054/s010/landscape/candidate-v019.png`  
 SHA-256: `0748a2f2eb29974acfd0782cc09f31510f4af084e06761ce5ed58574313a0683`.
 
-Plain pixel retouch; zero new image-model outputs. Three feet changed from four toes to five: the seen foot of the seated red-dhoti man and both feet of the reclining man. The toes are seen from above, so each added toe has a small nail like its neighbours. Big toes and their nails are unchanged. 2,649 pixels changed in `(811,618)-(970,913)`. The other counts and the v013 plan-default depiction remain unchanged.
+Plain pixel retouch; zero new image-model outputs. Three feet changed from four toes to five: the seen foot of the seated red-dhoti man and both feet of the reclining man. The toes are seen from above, so each added toe has a small nail like its neighbours. Big toes and their nails are unchanged. 2,649 pixels changed in `(811,618)-(970,913)`. The other counts are unchanged.
+
+The v013 plan deviation carries over unchanged: `art/plans/d054.json` has Bhattathiri kneeling before Krishna, and he is removed here as our reading of an unclear reviewer note. The owner question stays open, so v019 is `needs-human-review`.
 
 Independent recount: **CLEAN**. All three changed feet show five toes. Krishna's feet and hands, the visible hands of the gopas, and the cow and calf count correctly. The standing man's feet remain hidden behind the reclining man.
 
@@ -51,7 +60,7 @@ A hand retouch was prepared in scratch space to add one toe to each of the 11 fe
 
 ## D053 S006 stopped follow-up
 
-No candidate was made from the two extra Codex ImageGen outputs. Six outputs had already been recorded (v006, v008, v020-v023); the owner then authorized two more with “Yeah try it” on 2026-12-27. Total recorded outputs: **eight**. The two new outputs are not clean: try 1 has five heads and five tails, but the legs are not all separately readable; try 2 has five heads and five tails, four distinct legs on jackals 1-4, and only three clearly readable legs on jackal 5. Both fail the six-times anatomy count. No independent check is claimed for either raw output. v041 remains unchanged with its existing faults labelled; no v043 candidate or sheet was made.
+No candidate was made from the two extra Codex ImageGen outputs. Six outputs had already been recorded (v006, v008, v020-v023); the owner then authorized two more with “Yeah try it” on 2026-12-27. Total recorded outputs: **eight**. The two new outputs are not clean: try 1 has five heads and five tails, but the legs are not all separately readable; try 2 has five heads and five tails, four distinct legs on jackals 1-4, and only three clearly readable legs on jackal 5. Both fail the six-times anatomy count. No independent check is claimed for either raw output. v041 remains unchanged with its existing faults labelled; neither raw output was saved as a candidate.
 
 The two raw output checksums and numbered boxes are kept in the external task hand-over under `data/nara-vol4-d052-54/tries/`. They are not project candidates.
 
