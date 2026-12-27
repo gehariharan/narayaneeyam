@@ -158990,6 +158990,1290 @@
           ]
         }
       ]
+    },
+    {
+      "chapter": 50,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d050/s001/landscape/candidate-v035.png",
+      "version": "v035",
+      "sha256": "663846e59ff1f47d1c1fab21d541b4faa4f2706625c802d8d79239912a5c2fa5",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:13:39Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Checker Step 54 records the repaint, counts and style direction; hard-edged skin and ground patches remained. Recounter C FAULT: the far-right boy's left foot shows four toes, and his right foot shows four clear toes with a fifth only hinted."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "Checker step 54 counts 5 people (Krishna and four boys) with 1 head each, and 3 calves with 1 head and 4 legs each; the middle calf's far hind leg is behind the staff. Recounter C gives the same head and leg counts. Fused bodies were not separately judged."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "Checker step 54: \"No lettering, no border, no frame at the edges.\""
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Checker Step 54 records the repaint, counts and style direction; hard-edged skin and ground patches remained. Orange skin sits next to corrected brown skin: the left boy's far upper arm (about x219-229, y415-440) and far leg (about x105-150, y745-825), the green-sash boy's arm between armlet and bracelet (about x1228-1288, y458-562), and the yellow-shawl boy's side above the waist (about x1562-1590, y475-525). R-B is about 159-173 against a limit of about 140; corrected skin measures about 122. Stray gold dots sit below Krishna's necklace (about x792-812, y328-342), a gold smear is on the left boy's maroon cloth (about x140-155, y402-425), and a pale ground patch remains between his front leg and the calf (about x55-75, y771-811). Disclosed deviation from art/plans/d050.json: Krishna carries a horn, which sloka 50-1 names and the plan excludes."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S001-v035-FOLLOW-UP",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Checker Step 54 records the repaint, counts and style direction; hard-edged skin and ground patches remained.",
+          "repair": "v044 distinguished Balarama and corrected the patches checker step 56 sampled. The areas it left are tracked as D050-S001-v035-SKIN-REMNANTS and D050-S001-v035-STRAY-MARKS."
+        },
+        {
+          "id": "D050-S001-v035-FAR-RIGHT-BOY-TOES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Recounter C FAULT: the far-right boy's left foot shows four toes, and his right foot shows four clear toes with a fifth only hinted. Checker step 54 recorded five toes on both feet; the recount disagrees.",
+          "repair": "v044 redrew both feet and v045 keeps those pixels; recounter C counted five toes on each foot in v045."
+        },
+        {
+          "id": "D050-S001-v035-SKIN-REMNANTS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Orange skin sits next to corrected brown skin: the left boy's far upper arm (about x219-229, y415-440) and far leg (about x105-150, y745-825), the green-sash boy's arm between armlet and bracelet (about x1228-1288, y458-562), and the yellow-shawl boy's side above the waist (about x1562-1590, y475-525). R-B is about 159-173 against a limit of about 140; corrected skin measures about 122. The sampled medians are the same in v035, v044, v045 and v046.",
+          "repair": "Bring these areas to the corrected brown with no hard edge, then an independent check of every skin area."
+        },
+        {
+          "id": "D050-S001-v035-STRAY-MARKS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Stray gold dots sit below Krishna's necklace (about x792-812, y328-342), a gold smear is on the left boy's maroon cloth (about x140-155, y402-425), and a pale ground patch remains between his front leg and the calf (about x55-75, y771-811).",
+          "repair": "Clean the marks in the same localized correction, then an independent check."
+        },
+        {
+          "id": "D050-S001-v035-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan says not to add a horn; Krishna carries one at his waist. Sloka 50-1 names the horn, and the sloka wins.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Codex ImageGen full repaint with local pixel retouch"
+    },
+    {
+      "chapter": 50,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d050/s001/landscape/candidate-v044.png",
+      "version": "v044",
+      "sha256": "7b5cc29895c80837dbb96f2481234bc348366cfabb979ce96a30cb263aec9724",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:13:39Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Checker Step 56 records corrected patches, ground spill and Balarama distinction; orange crumb fringe remained on Balarama’s cream skin. Orange nail-shaped rims sit on the thumb tip and two fingertips of Balarama's palm-up hand, which breaks the nail rule."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "Checker step 56 repeats the step 54 counts: 5 people (Krishna and four boys) with 1 head each, and 3 calves with 1 head and 4 legs each. Fused bodies were not separately judged."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "Checker step 56: \"no lettering or border\"."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Checker Step 56 records corrected patches, ground spill and Balarama distinction; orange crumb fringe remained on Balarama’s cream skin. Orange skin sits next to corrected brown skin: the left boy's far upper arm (about x219-229, y415-440) and far leg (about x105-150, y745-825), the green-sash boy's arm between armlet and bracelet (about x1228-1288, y458-562), and the yellow-shawl boy's side above the waist (about x1562-1590, y475-525). R-B is about 159-173 against a limit of about 140; corrected skin measures about 122. Stray gold dots sit below Krishna's necklace (about x792-812, y328-342), a gold smear is on the left boy's maroon cloth (about x140-155, y402-425), and a pale ground patch remains between his front leg and the calf (about x55-75, y771-811). Disclosed deviation from art/plans/d050.json: Krishna carries a horn, which sloka 50-1 names and the plan excludes."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S001-v044-FOLLOW-UP",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Checker Step 56 records corrected patches, ground spill and Balarama distinction; orange crumb fringe remained on Balarama’s cream skin.",
+          "repair": "v045 removed the fringe (checker step 57); the last fingertip rims were removed in v046 (checker step 61)."
+        },
+        {
+          "id": "D050-S001-v044-PALM-SIDE-RIMS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Orange nail-shaped rims sit on the thumb tip and two fingertips of Balarama's palm-up hand, which breaks the nail rule. Seen in an enlarged crop; recounter C did not count v044.",
+          "repair": "v046 removed the rims (checker step 61, recounter C CLEAN)."
+        },
+        {
+          "id": "D050-S001-v044-SKIN-REMNANTS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Orange skin sits next to corrected brown skin: the left boy's far upper arm (about x219-229, y415-440) and far leg (about x105-150, y745-825), the green-sash boy's arm between armlet and bracelet (about x1228-1288, y458-562), and the yellow-shawl boy's side above the waist (about x1562-1590, y475-525). R-B is about 159-173 against a limit of about 140; corrected skin measures about 122. The sampled medians are the same in v035, v044, v045 and v046.",
+          "repair": "Bring these areas to the corrected brown with no hard edge, then an independent check of every skin area."
+        },
+        {
+          "id": "D050-S001-v044-STRAY-MARKS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Stray gold dots sit below Krishna's necklace (about x792-812, y328-342), a gold smear is on the left boy's maroon cloth (about x140-155, y402-425), and a pale ground patch remains between his front leg and the calf (about x55-75, y771-811).",
+          "repair": "Clean the marks in the same localized correction, then an independent check."
+        },
+        {
+          "id": "D050-S001-v044-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan says not to add a horn; Krishna carries one at his waist. Sloka 50-1 names the horn, and the sloka wins.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Local pixel retouch"
+    },
+    {
+      "chapter": 50,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d050/s001/landscape/candidate-v045.png",
+      "version": "v045",
+      "sha256": "56181ee1b048cc238d2a19d205664df216c8ddf6df9397da022609534dca8f70",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:13:39Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Checker Step 57: orange fringe and ground smear removed; localized changes stayed on Balarama. Recounter C later found palm-side fingertip rims. The rims read as nails on the palm side."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "Checker step 57 found changes only on Balarama. Recounter C recounted him whole: 1 head, 2 arms, 2 legs. Fused bodies were not separately judged."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Checker Step 57: orange fringe and ground smear removed; localized changes stayed on Balarama. Recounter C later found palm-side fingertip rims. Orange skin sits next to corrected brown skin: the left boy's far upper arm (about x219-229, y415-440) and far leg (about x105-150, y745-825), the green-sash boy's arm between armlet and bracelet (about x1228-1288, y458-562), and the yellow-shawl boy's side above the waist (about x1562-1590, y475-525). R-B is about 159-173 against a limit of about 140; corrected skin measures about 122. Stray gold dots sit below Krishna's necklace (about x792-812, y328-342), a gold smear is on the left boy's maroon cloth (about x140-155, y402-425), and a pale ground patch remains between his front leg and the calf (about x55-75, y771-811). Disclosed deviation from art/plans/d050.json: Krishna carries a horn, which sloka 50-1 names and the plan excludes."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S001-v045-PALM-SIDE-RIMS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Recounter C FAULT: orange nail-shaped rims sit on the thumb tip and two fingertips of Balarama's palm-up hand, which breaks the nail rule. Checker step 57 passed the picture.",
+          "repair": "v046 removed the rims (checker step 61, recounter C CLEAN)."
+        },
+        {
+          "id": "D050-S001-v045-SKIN-REMNANTS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Orange skin sits next to corrected brown skin: the left boy's far upper arm (about x219-229, y415-440) and far leg (about x105-150, y745-825), the green-sash boy's arm between armlet and bracelet (about x1228-1288, y458-562), and the yellow-shawl boy's side above the waist (about x1562-1590, y475-525). R-B is about 159-173 against a limit of about 140; corrected skin measures about 122. The sampled medians are the same in v035, v044, v045 and v046.",
+          "repair": "Bring these areas to the corrected brown with no hard edge, then an independent check of every skin area."
+        },
+        {
+          "id": "D050-S001-v045-STRAY-MARKS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Stray gold dots sit below Krishna's necklace (about x792-812, y328-342), a gold smear is on the left boy's maroon cloth (about x140-155, y402-425), and a pale ground patch remains between his front leg and the calf (about x55-75, y771-811).",
+          "repair": "Clean the marks in the same localized correction, then an independent check."
+        },
+        {
+          "id": "D050-S001-v045-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan says not to add a horn; Krishna carries one at his waist. Sloka 50-1 names the horn, and the sloka wins.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Local pixel retouch"
+    },
+    {
+      "chapter": 50,
+      "sloka": 1,
+      "role": "matte",
+      "file": "artifacts/d050/s001/landscape/candidate-v046.png",
+      "version": "v046",
+      "sha256": "1c974beb648ef8b4b50569ad9d235e839a3fe5cb7290333a7736ff59d34ee025",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:13:39Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d072-balarama-vraja-youth/character.json",
+          "sha256": "d2fa330bf7a21fe9430fe1e5a05400fed866366200c4574fac06cda652cdabdc"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Checker Step 61: palm-up hand is thumb plus four fingers, orange nail-shaped rims removed, and only 39 pixels differ from v045."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "Recounter C found only the fingertips changed from v045, where every other figure counted correctly. Fused bodies were not separately judged."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Checker Step 61: palm-up hand is thumb plus four fingers, orange nail-shaped rims removed, and only 39 pixels differ from v045. Orange skin sits next to corrected brown skin: the left boy's far upper arm (about x219-229, y415-440) and far leg (about x105-150, y745-825), the green-sash boy's arm between armlet and bracelet (about x1228-1288, y458-562), and the yellow-shawl boy's side above the waist (about x1562-1590, y475-525). R-B is about 159-173 against a limit of about 140; corrected skin measures about 122. Stray gold dots sit below Krishna's necklace (about x792-812, y328-342), a gold smear is on the left boy's maroon cloth (about x140-155, y402-425), and a pale ground patch remains between his front leg and the calf (about x55-75, y771-811). Disclosed deviation from art/plans/d050.json: Krishna carries a horn, which sloka 50-1 names and the plan excludes."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S001-v046-PARTIAL-RECHECK",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Checker step 61 and recounter C re-checked only the 39 changed pixels on Balarama's palm-up fingertips; attachments, faces, duplication and text were not separately stated.",
+          "repair": "Record a full inspection of this exact version covering all six checks before any clearance."
+        },
+        {
+          "id": "D050-S001-v046-SKIN-REMNANTS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Orange skin sits next to corrected brown skin: the left boy's far upper arm (about x219-229, y415-440) and far leg (about x105-150, y745-825), the green-sash boy's arm between armlet and bracelet (about x1228-1288, y458-562), and the yellow-shawl boy's side above the waist (about x1562-1590, y475-525). R-B is about 159-173 against a limit of about 140; corrected skin measures about 122. The sampled medians are the same in v035, v044, v045 and v046.",
+          "repair": "Bring these areas to the corrected brown with no hard edge, then an independent check of every skin area."
+        },
+        {
+          "id": "D050-S001-v046-STRAY-MARKS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Stray gold dots sit below Krishna's necklace (about x792-812, y328-342), a gold smear is on the left boy's maroon cloth (about x140-155, y402-425), and a pale ground patch remains between his front leg and the calf (about x55-75, y771-811).",
+          "repair": "Clean the marks in the same localized correction, then an independent check."
+        },
+        {
+          "id": "D050-S001-v046-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan says not to add a horn; Krishna carries one at his waist. Sloka 50-1 names the horn, and the sloka wins.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Local pixel retouch"
+    },
+    {
+      "chapter": 50,
+      "sloka": 5,
+      "role": "matte",
+      "file": "artifacts/d050/s005/landscape/candidate-v029.png",
+      "version": "v029",
+      "sha256": "13e358b468b9251362ac93c1873dc57d3b72c3dcdd51e116861bd3dec7bf8392",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d050-vatsasura/character.json",
+          "sha256": "e71775bf42e95156f8338b2f1e31b76a690d1e0be944f35922202a75b3ff61d7"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Checker Step 55: fingertip nail marks removed; recounter C later found one remaining thumb-tip highlight."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "The leftover piece of the old calf's muzzle outline (about x712-742, y828-850) and the tiny red smudge near (1305,745) are still on the ground; both areas have 0 changed pixels from v028."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
+        },
+        "scene_style_continuity": {
+          "status": "pass with disclosed deviation",
+          "observations": "Checker Step 55: fingertip nail marks removed; recounter C later found one remaining thumb-tip highlight. Disclosed deviation from art/plans/d050.json: Vatsasura is airborne, not fallen on the grove floor after impact."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S005-v029-OLD-CALF-REMNANT",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The leftover piece of the old calf's muzzle outline (about x712-742, y828-850) and the tiny red smudge near (1305,745) are still on the ground; both areas have 0 changed pixels from v028. Carried forward from D050-S005-v028-OLD-CALF-REMNANT.",
+          "repair": "Clean both marks to plain ground in a localized pixel correction, then an independent checker re-check."
+        },
+        {
+          "id": "D050-S005-v029-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires the calf fallen on the grove floor after impact; it is airborne. Carried forward from D050-S005-v028-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D050-S005-v029-THUMB-NAIL",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Recounter C FAULT: a nail highlight remains on the thumb tip of Krishna's palm-up hand (about 702-707,438-443), which breaks the nail rule. Checker step 55 passed the picture.",
+          "repair": "v030 removed the highlight (checker step 58, recounter C CLEAN)."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Local pixel retouch"
+    },
+    {
+      "chapter": 50,
+      "sloka": 5,
+      "role": "matte",
+      "file": "artifacts/d050/s005/landscape/candidate-v030.png",
+      "version": "v030",
+      "sha256": "f6157c693ea81870bc1208088215ca434d2ad8cdd3b3f2db4838cf91ee456740",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d050-vatsasura/character.json",
+          "sha256": "e71775bf42e95156f8338b2f1e31b76a690d1e0be944f35922202a75b3ff61d7"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Checker Step 58: thumb-tip highlight removed; only the thumb patch changed, with no seam or blur."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "The leftover piece of the old calf's muzzle outline (about x712-742, y828-850) and the tiny red smudge near (1305,745) are still on the ground; both areas have 0 changed pixels from v028."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
+        },
+        "scene_style_continuity": {
+          "status": "pass with disclosed deviation",
+          "observations": "Checker Step 58: thumb-tip highlight removed; only the thumb patch changed, with no seam or blur. Disclosed deviation from art/plans/d050.json: Vatsasura is airborne, not fallen on the grove floor after impact."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S005-v030-OLD-CALF-REMNANT",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The leftover piece of the old calf's muzzle outline (about x712-742, y828-850) and the tiny red smudge near (1305,745) are still on the ground; both areas have 0 changed pixels from v028. Carried forward from D050-S005-v028-OLD-CALF-REMNANT.",
+          "repair": "Clean both marks to plain ground in a localized pixel correction, then an independent checker re-check."
+        },
+        {
+          "id": "D050-S005-v030-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires the calf fallen on the grove floor after impact; it is airborne. Carried forward from D050-S005-v028-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Local pixel retouch"
+    },
+    {
+      "chapter": 50,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d050/s007/landscape/candidate-v023.png",
+      "version": "v023",
+      "sha256": "9c5b585749b36b3f43e6f68cbb5c537f3c81da285d10c26e98d8108e775f08b3",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d050-bakasura/character.json",
+          "sha256": "71d51fcaea9a8a81733ce533e21a42e52daac5f8eb5dab1007def5950178bd42"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Checker Step 55: Krishna front-foot toe lines corrected; recounter C later found six toes on the drinking boy’s tucked foot. Boy 2's open hand behind Krishna shows four digits; the area has 0 changed pixels from v022."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "Recounter C counts 5 people (Krishna and four boys) with 1 head each, and 1 crane with 1 head, 2 wings and 2 legs. Fused bodies were not separately judged."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
+        },
+        "scene_style_continuity": {
+          "status": "pass with disclosed deviation",
+          "observations": "Checker Step 55: Krishna front-foot toe lines corrected; recounter C later found six toes on the drinking boy’s tucked foot. Disclosed deviation from art/plans/d050.json: the beak is open; the plan requires it closed. Boys' skin is at the limit, unchanged from v022."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S007-v023-FOUR-DIGIT-HAND",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boy 2's open hand behind Krishna shows four digits; the area has 0 changed pixels from v022. Recounter B read four fingers with the thumb hidden and recounter C read a thumb and four fingers; the visible count is four. Carried forward from D050-S007-v022-FOUR-DIGIT-HAND.",
+          "repair": "Give the hand one thumb and four fingers in a localized correction, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S007-v023-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires the beak closed; it is open. Carried forward from D050-S007-v022-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D050-S007-v023-MINOR-SKIN-AT-LIMIT",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boys' skin R-B is about 137-141 as measured on v022, at the limit of about 140 in art/bible/series-amendment-v001.json; only small foot areas have changed since. Carried forward from D050-S007-v022-MINOR-SKIN-AT-LIMIT.",
+          "repair": "Do not let a localized correction raise it further; the independent checker is to re-measure."
+        },
+        {
+          "id": "D050-S007-v023-DRINKING-BOY-TOES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Recounter C FAULT: the drinking boy's tucked foot has six toes. Checker step 55 re-checked only Krishna's front foot.",
+          "repair": "v024 removed the extra stroke; checker step 59 and recounter C counted five toes."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Local pixel retouch"
+    },
+    {
+      "chapter": 50,
+      "sloka": 7,
+      "role": "matte",
+      "file": "artifacts/d050/s007/landscape/candidate-v024.png",
+      "version": "v024",
+      "sha256": "461d2124441a5e05f5212a9030e0ca63e7f386c00fba56346b1269d57bdb9681",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d050-bakasura/character.json",
+          "sha256": "71d51fcaea9a8a81733ce533e21a42e52daac5f8eb5dab1007def5950178bd42"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "needs-fix",
+          "observations": "Checker Step 59: one extra toe line removed from the drinking boy’s tucked foot; five toes counted, only that foot changed. Boy 2's open hand behind Krishna shows four digits; the area has 0 changed pixels from v022."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "Recounter C found only the drinking boy's tucked foot changed from v023, where it counted 5 people with 1 head each and 1 crane with 1 head, 2 wings and 2 legs. Fused bodies were not separately judged."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
+        },
+        "scene_style_continuity": {
+          "status": "pass with disclosed deviation",
+          "observations": "Checker Step 59: one extra toe line removed from the drinking boy’s tucked foot; five toes counted, only that foot changed. Disclosed deviation from art/plans/d050.json: the beak is open; the plan requires it closed. Boys' skin is at the limit, unchanged from v022."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S007-v024-FOUR-DIGIT-HAND",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boy 2's open hand behind Krishna shows four digits; the area has 0 changed pixels from v022. Recounter B read four fingers with the thumb hidden and recounter C read a thumb and four fingers; the visible count is four. Carried forward from D050-S007-v022-FOUR-DIGIT-HAND.",
+          "repair": "Give the hand one thumb and four fingers in a localized correction, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S007-v024-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires the beak closed; it is open. Carried forward from D050-S007-v022-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D050-S007-v024-MINOR-SKIN-AT-LIMIT",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boys' skin R-B is about 137-141 as measured on v022, at the limit of about 140 in art/bible/series-amendment-v001.json; only small foot areas have changed since. Carried forward from D050-S007-v022-MINOR-SKIN-AT-LIMIT.",
+          "repair": "Do not let a localized correction raise it further; the independent checker is to re-measure."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Local pixel retouch"
+    },
+    {
+      "chapter": 50,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d050/s009/landscape/candidate-v020.png",
+      "version": "v020",
+      "sha256": "469f8d91a7bdfddc6667a77fef96b9800aed8a2b8ae8c7f4665ed36cb4747145",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:13:39Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Checker Step 50: pillar was recolored and the elder’s forearm seam remained; the exact-version count report noted a clean count with seam. The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "One extra animal leg is present. The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
+        },
+        "text_artifacts": {
+          "status": "needs-fix",
+          "observations": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725)."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Checker Step 50: pillar was recolored and the elder’s forearm seam remained; the exact-version count report noted a clean count with seam. Leftover orange skin remains, R-B up to about 197 against a limit of about 140, with hard edges against the recoloured skin: boy 1's rear heel (about x92-107, y762-795), boy 3's index finger (about x654-662, y578-604), boy 4's flank under the arm (about x625-633, y385-420), the thighs of boy 2 (about x350-420, y625-653) and boy 4 (about x620-680, y630-655) below the dhoti hems, and the woman's hand under the plate (about x1554-1565, y345-355) and foot (about x1562-1580, y520-528). The v020 recolour spilled outside the skin or left it mismatched: a hard-edged grey band along the white cow's jaw (about x106-163, y390-420), boy 4's side behind the staff now flat grey-brown (about x672-698, y405-455), a grey patch on boy 2's dhoti (about x364-384, y665-692), the darkened tree trunk between boys 3 and 4 (about x575-587, y262-300), a grey patch on the right-hand pillar (about x1655-1672, y315-333), and a falling petal (about x474-497, y194-215) and a ground petal (about x677-695, y848-858) turned dull brown. Disclosed deviation from art/plans/d050.json: companions, cattle and other people were added and the defeated crane is not shown."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S009-v020-FOLLOW-UP",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Checker Step 50: pillar was recolored and the elder’s forearm seam remained; the exact-version count report noted a clean count with seam.",
+          "repair": "v021 restored the pillar and matched the forearm (checker step 52)."
+        },
+        {
+          "id": "D050-S009-v020-STRAY-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced. Carried forward from D050-S009-v019-STRAY-LEG.",
+          "repair": "Remove the leg and patch and restore the background, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v020-LETTERLIKE-HEMS",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725). The fainter marks listed in D050-S009-v019-LETTERLIKE-HEMS were not separately re-judged. Carried forward from that finding.",
+          "repair": "Replace the marks with plain or clearly floral bands on every patterned hem listed in D050-S009-v019-LETTERLIKE-HEMS and on boy 1's necklace, then an independent checker re-check of every hem and band."
+        },
+        {
+          "id": "D050-S009-v020-SKIN-REMNANTS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Leftover orange skin remains, R-B up to about 197 against a limit of about 140, with hard edges against the recoloured skin: boy 1's rear heel (about x92-107, y762-795), boy 3's index finger (about x654-662, y578-604), boy 4's flank under the arm (about x625-633, y385-420), the thighs of boy 2 (about x350-420, y625-653) and boy 4 (about x620-680, y630-655) below the dhoti hems, and the woman's hand under the plate (about x1554-1565, y345-355) and foot (about x1562-1580, y520-528). Remainder of D050-S009-v019-SKIN-TONE.",
+          "repair": "Bring every listed area to the surrounding skin tone with no hard edge, then an independent check of every skin area."
+        },
+        {
+          "id": "D050-S009-v020-HANGING-HANDS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view. Carried forward from D050-S009-v019-HANGING-HANDS.",
+          "repair": "Include these hands in the localized correction, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v020-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires Krishna alone, without companions, cattle or other people, and the defeated crane small in the distance. Companions, cattle and six other people were added, and the crane is not shown. Carried forward from D050-S009-v019-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D050-S009-v020-RECOLOUR-SPILL",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The v020 recolour spilled outside the skin or left it mismatched: a hard-edged grey band along the white cow's jaw (about x106-163, y390-420), boy 4's side behind the staff now flat grey-brown (about x672-698, y405-455), a grey patch on boy 2's dhoti (about x364-384, y665-692), the darkened tree trunk between boys 3 and 4 (about x575-587, y262-300), a grey patch on the right-hand pillar (about x1655-1672, y315-333), and a falling petal (about x474-497, y194-215) and a ground petal (about x677-695, y848-858) turned dull brown. All were clean in v019.",
+          "repair": "Restore the cow, dhoti, tree, pillar and petals from v019, match boy 4's side to his other skin, then an independent check against v019."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Local pixel retouch"
+    },
+    {
+      "chapter": 50,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d050/s009/landscape/candidate-v021.png",
+      "version": "v021",
+      "sha256": "6c13f381511f7b5bacfbca45bd52245b047a39f5141e6422bfff28e1ed6b0b38",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:13:39Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Checker Step 52: pillar and forearm were corrected, but a blue-grey hair streak and pale-blue sash marks remained. The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "One extra animal leg is present. The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
+        },
+        "text_artifacts": {
+          "status": "needs-fix",
+          "observations": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725)."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Checker Step 52: pillar and forearm were corrected, but a blue-grey hair streak and pale-blue sash marks remained. Leftover orange skin remains, R-B up to about 197 against a limit of about 140, with hard edges against the recoloured skin: boy 1's rear heel (about x92-107, y762-795), boy 3's index finger (about x654-662, y578-604), boy 4's flank under the arm (about x625-633, y385-420), the thighs of boy 2 (about x350-420, y625-653) and boy 4 (about x620-680, y630-655) below the dhoti hems, and the woman's hand under the plate (about x1554-1565, y345-355) and foot (about x1562-1580, y520-528). The v020 recolour spilled outside the skin or left it mismatched: a hard-edged grey band along the white cow's jaw (about x106-163, y390-420), boy 4's side behind the staff now flat grey-brown (about x672-698, y405-455), a grey patch on boy 2's dhoti (about x364-384, y665-692), the darkened tree trunk between boys 3 and 4 (about x575-587, y262-300), a grey patch on the right-hand pillar (about x1655-1672, y315-333), and a falling petal (about x474-497, y194-215) and a ground petal (about x677-695, y848-858) turned dull brown. Disclosed deviation from art/plans/d050.json: companions, cattle and other people were added and the defeated crane is not shown."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S009-v021-FOLLOW-UP",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Checker Step 52: pillar and forearm were corrected, but a blue-grey hair streak and pale-blue sash marks remained.",
+          "repair": "v022 removed the hair streak and sash marks (checker step 55)."
+        },
+        {
+          "id": "D050-S009-v021-STRAY-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced. Carried forward from D050-S009-v019-STRAY-LEG.",
+          "repair": "Remove the leg and patch and restore the background, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v021-LETTERLIKE-HEMS",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725). The fainter marks listed in D050-S009-v019-LETTERLIKE-HEMS were not separately re-judged. Carried forward from that finding.",
+          "repair": "Replace the marks with plain or clearly floral bands on every patterned hem listed in D050-S009-v019-LETTERLIKE-HEMS and on boy 1's necklace, then an independent checker re-check of every hem and band."
+        },
+        {
+          "id": "D050-S009-v021-SKIN-REMNANTS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Leftover orange skin remains, R-B up to about 197 against a limit of about 140, with hard edges against the recoloured skin: boy 1's rear heel (about x92-107, y762-795), boy 3's index finger (about x654-662, y578-604), boy 4's flank under the arm (about x625-633, y385-420), the thighs of boy 2 (about x350-420, y625-653) and boy 4 (about x620-680, y630-655) below the dhoti hems, and the woman's hand under the plate (about x1554-1565, y345-355) and foot (about x1562-1580, y520-528). Remainder of D050-S009-v019-SKIN-TONE.",
+          "repair": "Bring every listed area to the surrounding skin tone with no hard edge, then an independent check of every skin area."
+        },
+        {
+          "id": "D050-S009-v021-HANGING-HANDS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view. Carried forward from D050-S009-v019-HANGING-HANDS.",
+          "repair": "Include these hands in the localized correction, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v021-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires Krishna alone, without companions, cattle or other people, and the defeated crane small in the distance. Companions, cattle and six other people were added, and the crane is not shown. Carried forward from D050-S009-v019-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D050-S009-v021-RECOLOUR-SPILL",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The v020 recolour spilled outside the skin or left it mismatched: a hard-edged grey band along the white cow's jaw (about x106-163, y390-420), boy 4's side behind the staff now flat grey-brown (about x672-698, y405-455), a grey patch on boy 2's dhoti (about x364-384, y665-692), the darkened tree trunk between boys 3 and 4 (about x575-587, y262-300), a grey patch on the right-hand pillar (about x1655-1672, y315-333), and a falling petal (about x474-497, y194-215) and a ground petal (about x677-695, y848-858) turned dull brown. All were clean in v019.",
+          "repair": "Restore the cow, dhoti, tree, pillar and petals from v019, match boy 4's side to his other skin, then an independent check against v019."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Local pixel retouch"
+    },
+    {
+      "chapter": 50,
+      "sloka": 9,
+      "role": "matte",
+      "file": "artifacts/d050/s009/landscape/candidate-v022.png",
+      "version": "v022",
+      "sha256": "9e56358da3ba33ff8347223f87560d8fd2de4b46f8981d13630165fef7b5ece9",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:13:39Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "uncertain",
+          "observations": "Checker Step 55: hair streak and sash marks removed; only those two local areas changed. The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view."
+        },
+        "attachment_proportions": {
+          "status": "needs-fix",
+          "observations": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "needs-fix",
+          "observations": "One extra animal leg is present. The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
+        },
+        "text_artifacts": {
+          "status": "needs-fix",
+          "observations": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725)."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Checker Step 55: hair streak and sash marks removed; only those two local areas changed. Leftover orange skin remains, R-B up to about 197 against a limit of about 140, with hard edges against the recoloured skin: boy 1's rear heel (about x92-107, y762-795), boy 3's index finger (about x654-662, y578-604), boy 4's flank under the arm (about x625-633, y385-420), the thighs of boy 2 (about x350-420, y625-653) and boy 4 (about x620-680, y630-655) below the dhoti hems, and the woman's hand under the plate (about x1554-1565, y345-355) and foot (about x1562-1580, y520-528). The v020 recolour spilled outside the skin or left it mismatched: a hard-edged grey band along the white cow's jaw (about x106-163, y390-420), boy 4's side behind the staff now flat grey-brown (about x672-698, y405-455), a grey patch on boy 2's dhoti (about x364-384, y665-692), the darkened tree trunk between boys 3 and 4 (about x575-587, y262-300), a grey patch on the right-hand pillar (about x1655-1672, y315-333), and a falling petal (about x474-497, y194-215) and a ground petal (about x677-695, y848-858) turned dull brown. Disclosed deviation from art/plans/d050.json: companions, cattle and other people were added and the defeated crane is not shown."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S009-v022-STRAY-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced. Carried forward from D050-S009-v019-STRAY-LEG.",
+          "repair": "Remove the leg and patch and restore the background, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v022-LETTERLIKE-HEMS",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725). The fainter marks listed in D050-S009-v019-LETTERLIKE-HEMS were not separately re-judged. Carried forward from that finding.",
+          "repair": "Replace the marks with plain or clearly floral bands on every patterned hem listed in D050-S009-v019-LETTERLIKE-HEMS and on boy 1's necklace, then an independent checker re-check of every hem and band."
+        },
+        {
+          "id": "D050-S009-v022-SKIN-REMNANTS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Leftover orange skin remains, R-B up to about 197 against a limit of about 140, with hard edges against the recoloured skin: boy 1's rear heel (about x92-107, y762-795), boy 3's index finger (about x654-662, y578-604), boy 4's flank under the arm (about x625-633, y385-420), the thighs of boy 2 (about x350-420, y625-653) and boy 4 (about x620-680, y630-655) below the dhoti hems, and the woman's hand under the plate (about x1554-1565, y345-355) and foot (about x1562-1580, y520-528). Remainder of D050-S009-v019-SKIN-TONE.",
+          "repair": "Bring every listed area to the surrounding skin tone with no hard edge, then an independent check of every skin area."
+        },
+        {
+          "id": "D050-S009-v022-HANGING-HANDS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view. Carried forward from D050-S009-v019-HANGING-HANDS.",
+          "repair": "Include these hands in the localized correction, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v022-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires Krishna alone, without companions, cattle or other people, and the defeated crane small in the distance. Companions, cattle and six other people were added, and the crane is not shown. Carried forward from D050-S009-v019-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D050-S009-v022-RECOLOUR-SPILL",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The v020 recolour spilled outside the skin or left it mismatched: a hard-edged grey band along the white cow's jaw (about x106-163, y390-420), boy 4's side behind the staff now flat grey-brown (about x672-698, y405-455), a grey patch on boy 2's dhoti (about x364-384, y665-692), the darkened tree trunk between boys 3 and 4 (about x575-587, y262-300), a grey patch on the right-hand pillar (about x1655-1672, y315-333), and a falling petal (about x474-497, y194-215) and a ground petal (about x677-695, y848-858) turned dull brown. All were clean in v019.",
+          "repair": "Restore the cow, dhoti, tree, pillar and petals from v019, match boy 4's side to his other skin, then an independent check against v019."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Local pixel retouch"
+    },
+    {
+      "chapter": 50,
+      "sloka": 10,
+      "role": "matte",
+      "file": "artifacts/d050/s010/landscape/candidate-v020.png",
+      "version": "v020",
+      "sha256": "fedc3c8545ebdeda2448743b8f3d43fcbb4b40873c670e5bc0cccb5d0bb5c8ba",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d050.json",
+          "sha256": "8e860a9d985339654dc0bdce5a671b8fd592c2cdeabd82c785201428e281c7e0"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/gopikas/character.json",
+          "sha256": "a467a2342ad1504311a8ca82cc388c25940823adb8b5705be1bcf641f8b17665"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d050-redraw-follow-up-v001.md",
+          "sha256": "dc00c6831ae1d92ad0202ffe92213b5cdc7c506b5ecfaca1570e3c8e186238b4"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Checker Step 50: extra raised flute-hand finger removed; 488 pixels changed only in the hand; faint flat foliage patch noted as minor."
+        },
+        "attachment_proportions": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+        },
+        "faces": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
+        },
+        "duplication_fusion": {
+          "status": "uncertain",
+          "observations": "Recounter B counts 4 people (Krishna and three Gopikas) with 1 head and 2 arms each. Fused bodies were not separately judged."
+        },
+        "text_artifacts": {
+          "status": "uncertain",
+          "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Checker Step 50: extra raised flute-hand finger removed; 488 pixels changed only in the hand; faint flat foliage patch noted as minor. The redrawn Gopika feet have 0 changed pixels from v019 and stay over the skin limit: R-B about 159-162 as measured on v019, and about 150-161 in new spot samples, against a limit of about 140."
+        }
+      },
+      "findings": [
+        {
+          "id": "D050-S010-v020-FOOT-SKIN-TONE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The redrawn Gopika feet have 0 changed pixels from v019 and stay over the skin limit: R-B about 159-162 as measured on v019, and about 150-161 in new spot samples, against a limit of about 140. Carried forward from D050-S010-v019-FOOT-SKIN-TONE.",
+          "repair": "Bring the foot skin back to the untouched skin tone, then an independent check."
+        }
+      ],
+      "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
+      "tool": "Local pixel retouch"
     }
   ]
 }
