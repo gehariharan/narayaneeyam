@@ -161269,11 +161269,11 @@
       "evidence": [
         {
           "path": "art/reviews/d052-d054-crown-leg-followup-producer-v001.md",
-          "sha256": "4365abfdbe6027a473d0b84e8485a3296aade4edec7193c9cde9e50be6790161"
+          "sha256": "179d7d83a53534b032c2b049fec001ac69a23b9b109265f9105893b8aca9f00f"
         },
         {
           "path": "art/reviews/d052-d054-crown-leg-followup-independent-check-v001.md",
-          "sha256": "86a0f35bb956044551103af68319976304d6729f806575d44753a83663fa5014"
+          "sha256": "36a532ce16f057d190ce939929046795f0a574d1a989e1ae5e6735201021e3c2"
         }
       ],
       "checks": {
@@ -161310,9 +161310,41 @@
           "status": "needs-fix",
           "observed": "The full classic kireeta reads as pasted on.",
           "repair": "Match the crown gold and outline to the picture, seat the side ornament against the crown and hair, and restore the hair behind it."
+        },
+        {
+          "id": "D052-S008-V010-FOOT-OCCLUSION",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Carried over unchanged from v009: One toe of Narayana's lower foot is mostly covered by Lakshmi's hand, so its shape is not fully visible.",
+          "repair": "Owner to judge at full size; the covered digits cannot be counted."
+        },
+        {
+          "id": "D052-S008-V010-GRIP-DIGITS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Carried over unchanged from v009: Digits overlap on the other object grips and the sages' joined palms, so exact finger counts on those hands are uncertain.",
+          "repair": "Owner to judge at full size; the covered digits cannot be counted."
+        },
+        {
+          "id": "D052-S008-V010-SPECK",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Carried over unchanged from v009: A pale speck of about two pixels on the raised index finger, also in v006, and a very faint shadow on the sky right of the wrist.",
+          "repair": "Owner to decide whether to retouch them in a new version."
+        },
+        {
+          "id": "D052-S008-V010-ORNAMENT",
+          "severity": "low",
+          "confidence": "low",
+          "status": "uncertain",
+          "observed": "Carried over unchanged from v009: Bracelet and anklet ornament has letter-like shapes when enlarged, but no readable words.",
+          "repair": "Owner to decide whether the ornament needs repainting."
         }
       ],
-      "notes": "Pixel retouch from v009; no image-model output. Independent check FAULT for the pasted-on appearance; independent recount CLEAN. Superseded by v011, which is also based on v009. Owner choice remains between v009 and v011; nothing is selected.",
+      "notes": "Pixel retouch from v009; no image-model output. Independent check FAULT for the pasted-on appearance; independent recount CLEAN. The four v009 uncertainties remain open. Superseded by v011, which is also based on v009. Owner choice remains between v009 and v011; nothing is selected.",
       "tool": "Plain pixel work in the crown area; no image-model output.",
       "supplemental_inspections": [
         {
@@ -161331,11 +161363,11 @@
           "evidence": [
             {
               "path": "art/reviews/d052-d054-crown-leg-followup-producer-v001.md",
-              "sha256": "4365abfdbe6027a473d0b84e8485a3296aade4edec7193c9cde9e50be6790161"
+              "sha256": "179d7d83a53534b032c2b049fec001ac69a23b9b109265f9105893b8aca9f00f"
             },
             {
               "path": "art/reviews/d052-d054-crown-leg-followup-independent-check-v001.md",
-              "sha256": "86a0f35bb956044551103af68319976304d6729f806575d44753a83663fa5014"
+              "sha256": "36a532ce16f057d190ce939929046795f0a574d1a989e1ae5e6735201021e3c2"
             }
           ],
           "checks": {
@@ -161358,7 +161390,7 @@
       "reviewer": "Independent reviewer (individual not named; Firstmate-relayed)",
       "inspected_at": "2026-12-27",
       "method": "Firstmate-relayed individual check; focused crown inspection",
-      "outcome": "pass",
+      "outcome": "uncertain",
       "anatomy_basis": "Narayana has four arms; Brahma has four arms and four heads, three of them visible from the front; Lakshmi and the sages have two arms. The serpent has seven heads on one body.",
       "contracts": [
         {
@@ -161417,17 +161449,17 @@
       "evidence": [
         {
           "path": "art/reviews/d052-d054-crown-leg-followup-producer-v001.md",
-          "sha256": "4365abfdbe6027a473d0b84e8485a3296aade4edec7193c9cde9e50be6790161"
+          "sha256": "179d7d83a53534b032c2b049fec001ac69a23b9b109265f9105893b8aca9f00f"
         },
         {
           "path": "art/reviews/d052-d054-crown-leg-followup-independent-check-v001.md",
-          "sha256": "86a0f35bb956044551103af68319976304d6729f806575d44753a83663fa5014"
+          "sha256": "36a532ce16f057d190ce939929046795f0a574d1a989e1ae5e6735201021e3c2"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Independent recount CLEAN. Six people remain; Narayana and Brahma each have four arms, Lakshmi and each of the three sages have two. Visible foot and hand counts are unchanged from v009."
+          "status": "uncertain",
+          "observations": "Independent recount CLEAN. Six people remain; Narayana and Brahma each have four arms, Lakshmi and each of the three sages have two. Visible foot and hand counts are unchanged from v009. One toe of Narayana's lower foot is still mostly covered by Lakshmi's hand, and exact digits on the other object grips and joined palms are still uncertain."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -161443,15 +161475,48 @@
         },
         "text_artifacts": {
           "status": "uncertain",
-          "observations": "The crown retouch added no readable text, border, signature, logo or watermark. The v009 letter-like bracelet/anklet pattern and small speck remain unchanged."
+          "observations": "The crown retouch added no readable text, border, signature, logo or watermark. The v009 letter-like bracelet/anklet pattern, small speck and faint shadow right of the wrist remain unchanged."
         },
         "scene_style_continuity": {
           "status": "pass",
           "observations": "Crown gold and outline match the picture finish; changes remain within the crown area."
         }
       },
-      "findings": [],
-      "notes": "Pixel retouch from v009; no image-model output. Independent check PASS and independent recount CLEAN. Offered beside v009 for the owner to choose; neither version is selected.",
+      "findings": [
+        {
+          "id": "D052-S008-V011-FOOT-OCCLUSION",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Carried over unchanged from v009: One toe of Narayana's lower foot is mostly covered by Lakshmi's hand, so its shape is not fully visible.",
+          "repair": "Owner to judge at full size; the covered digits cannot be counted."
+        },
+        {
+          "id": "D052-S008-V011-GRIP-DIGITS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "Carried over unchanged from v009: Digits overlap on the other object grips and the sages' joined palms, so exact finger counts on those hands are uncertain.",
+          "repair": "Owner to judge at full size; the covered digits cannot be counted."
+        },
+        {
+          "id": "D052-S008-V011-SPECK",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "Carried over unchanged from v009: A pale speck of about two pixels on the raised index finger, also in v006, and a very faint shadow on the sky right of the wrist.",
+          "repair": "Owner to decide whether to retouch them in a new version."
+        },
+        {
+          "id": "D052-S008-V011-ORNAMENT",
+          "severity": "low",
+          "confidence": "low",
+          "status": "uncertain",
+          "observed": "Carried over unchanged from v009: Bracelet and anklet ornament has letter-like shapes when enlarged, but no readable words.",
+          "repair": "Owner to decide whether the ornament needs repainting."
+        }
+      ],
+      "notes": "Pixel retouch from v009; no image-model output. Independent check PASS and independent recount CLEAN; these do not clear the four v009 uncertainties, which remain open. Offered beside v009 for the owner to choose; neither version is selected.",
       "tool": "Plain pixel work in the crown area; no image-model output.",
       "supplemental_inspections": [
         {
@@ -161470,11 +161535,11 @@
           "evidence": [
             {
               "path": "art/reviews/d052-d054-crown-leg-followup-producer-v001.md",
-              "sha256": "4365abfdbe6027a473d0b84e8485a3296aade4edec7193c9cde9e50be6790161"
+              "sha256": "179d7d83a53534b032c2b049fec001ac69a23b9b109265f9105893b8aca9f00f"
             },
             {
               "path": "art/reviews/d052-d054-crown-leg-followup-independent-check-v001.md",
-              "sha256": "86a0f35bb956044551103af68319976304d6729f806575d44753a83663fa5014"
+              "sha256": "36a532ce16f057d190ce939929046795f0a574d1a989e1ae5e6735201021e3c2"
             }
           ],
           "checks": {
@@ -161540,17 +161605,17 @@
       "evidence": [
         {
           "path": "art/reviews/d052-d054-crown-leg-followup-producer-v001.md",
-          "sha256": "4365abfdbe6027a473d0b84e8485a3296aade4edec7193c9cde9e50be6790161"
+          "sha256": "179d7d83a53534b032c2b049fec001ac69a23b9b109265f9105893b8aca9f00f"
         },
         {
           "path": "art/reviews/d052-d054-crown-leg-followup-independent-check-v001.md",
-          "sha256": "86a0f35bb956044551103af68319976304d6729f806575d44753a83663fa5014"
+          "sha256": "36a532ce16f057d190ce939929046795f0a574d1a989e1ae5e6735201021e3c2"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Independent recount CLEAN. Four people and heads, eight arms and hands, and eight legs and feet. The repaired gopa has two legs and two feet; visible feet show five toes."
+          "observations": "Independent recount CLEAN. Four people and heads, eight arms and hands, and eight legs and feet. The repaired gopa has two legs and two feet; the scene's feet show five toes or are side views with the remainder hidden, as in v021."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -161586,22 +161651,22 @@
           "inspected_at": "2026-12-27",
           "method": "independent anatomy recount; Firstmate-relayed result",
           "outcome": "pass",
-          "anatomy_basis": "Independent recount CLEAN. Four people and heads, eight arms and hands, eight legs and feet; the corrected gopa has two legs and two feet, and visible feet show five toes.",
+          "anatomy_basis": "Independent recount CLEAN. Four people and heads, eight arms and hands, eight legs and feet; the corrected gopa has two legs and two feet, and the scene's feet show five toes or are side views with the remainder hidden, as in v021.",
           "contracts": [],
           "evidence": [
             {
               "path": "art/reviews/d052-d054-crown-leg-followup-producer-v001.md",
-              "sha256": "4365abfdbe6027a473d0b84e8485a3296aade4edec7193c9cde9e50be6790161"
+              "sha256": "179d7d83a53534b032c2b049fec001ac69a23b9b109265f9105893b8aca9f00f"
             },
             {
               "path": "art/reviews/d052-d054-crown-leg-followup-independent-check-v001.md",
-              "sha256": "86a0f35bb956044551103af68319976304d6729f806575d44753a83663fa5014"
+              "sha256": "36a532ce16f057d190ce939929046795f0a574d1a989e1ae5e6735201021e3c2"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
               "status": "pass",
-              "observations": "Independent recount CLEAN. Four people and heads, eight arms and hands, eight legs and feet; the corrected gopa has two legs and two feet, and visible feet show five toes."
+              "observations": "Independent recount CLEAN. Four people and heads, eight arms and hands, eight legs and feet; the corrected gopa has two legs and two feet, and the scene's feet show five toes or are side views with the remainder hidden, as in v021."
             }
           },
           "findings": []
