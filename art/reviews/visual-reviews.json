@@ -163349,6 +163349,147 @@
         }
       ],
       "notes": "Hand-fix follow-up from v009; independent local-area check: PASS. The green-dhoti boy’s front foot now has four toe lines/five toes; line colour and shape match the picture. A tiny orange speck and thin/short lines are noted only at 8×. No other area changed. The v009 recount missed this foot; recount C corrected v009 to FAULT. Recount C: Eleven figures (Krishna, five boys, Brahma, Shiva and three other cloud figures). Green-dhoti boy’s repaired front foot five toes and second foot five; left boy five; Krishna five on each; right boy front foot five. Red-cloth boy’s feet show three and two tips; right boy tucked foot shows sole and two tips, remainder under cloth or shin. These three partly hidden feet remain borderline for owner review.. Plan departures remain open; no art is selected."
+    },
+    {
+      "chapter": 51,
+      "sloka": 4,
+      "role": "matte",
+      "file": "artifacts/d051/s004/landscape/candidate-v021.png",
+      "version": "v021",
+      "sha256": "672f3c113a243e8a8f0e3979f6f175f71c67ac7457e54d98f5240281d43e2268",
+      "reviewer": "Independent reviewer (individual not named; Firstmate-relayed)",
+      "inspected_at": "2026-12-27",
+      "method": "individual-native-resolution",
+      "outcome": "needs-fix",
+      "anatomy_basis": "Ordinary human anatomy and the scene-specific divine forms were assessed against the frozen D051 plan and character contracts.",
+      "contracts": [
+        {
+          "path": "art/bible/series.json",
+          "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
+        },
+        {
+          "path": "art/bible/series-amendment-v001.json",
+          "sha256": "1f9eb6feea1f78827d1597a9eb74cc16cd6a2aca363ae4719da31c8a7d592476"
+        },
+        {
+          "path": "art/plans/d051.json",
+          "sha256": "da4f1ee31e99156c8638f1774f74bd83213a8cb39942b77235c57ea4d2d855ca"
+        },
+        {
+          "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
+          "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
+        },
+        {
+          "path": "art/bible/characters/d046-cowherd-boys/character.json",
+          "sha256": "72f2876be4d885c91eddbcd26abdd4b2012e6ae63cbec81b55e13c9bdc968496"
+        },
+        {
+          "path": "art/bible/characters/d051-aghasura/character.json",
+          "sha256": "82803d614431d3ee0abba43124e81f4ed030fc3b0881a55847339a33eb8b9f0f"
+        },
+        {
+          "path": "art/bible/characters/sages/character.json",
+          "sha256": "4c8c717e6cb38c11f39463c131d2bec5528d65fc20c564ccdd203240eaf1152c"
+        },
+        {
+          "path": "art/bible/characters/devas/character.json",
+          "sha256": "e6b8240053a9bf48c4b2a1843394000aa4f360ec9de318400c21dcdaf4e2f138"
+        },
+        {
+          "path": "art/bible/characters/brahma/character.json",
+          "sha256": "839148939946eb9fa1931b0bc34e015026a21a423c3234cd03a373d3c7dd2389"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "art/reviews/d051-s004-lower-lip-followup-v001.md",
+          "sha256": "879c6879ee3d87534f15f74af2d41f1906fd114286c845b5be61b85fbffa4c5d"
+        }
+      ],
+      "checks": {
+        "limbs_hands_feet": {
+          "status": "pass",
+          "observations": "Five humans (Krishna and four boys), two calves, one python head, and ten feet. Krishna and boys 1–3 each have a five-toed foot; other feet are side views with the remainder hidden, except boy 4’s raised front foot on the python’s lip, which shows one toe tip and has the rest hidden. Raised hand has four visible digits and a hidden thumb; each calf has four legs. All counts carry over from v020 because only the lower lip changed."
+        },
+        "attachment_proportions": {
+          "status": "pass",
+          "observations": "The independent checker found no new attachment or proportion issue. The lower-lip scales and leaf edges remain joined cleanly."
+        },
+        "faces": {
+          "status": "pass",
+          "observations": "No faces changed; the carried-forward face check found no new issue."
+        },
+        "duplication_fusion": {
+          "status": "pass",
+          "observations": "No figure or body region outside the lower-lip repair changed."
+        },
+        "text_artifacts": {
+          "status": "pass",
+          "observations": "No lettering, border, signature, logo or watermark was reported."
+        },
+        "scene_style_continuity": {
+          "status": "needs-fix",
+          "observations": "Independent check PASS for the lower lip and the full mouth sweep. Brown patches and speckled grey edges are gone, with pale scale edges and grain continuous. A faint ochre smudge about 8 px wide remains near (1161,824), visible only at 8x. The checker notes an older hard-edged darker-red block in the left lining near (885-905,660-685), present since at least v019 and outside this repair. The path tone edge and calves plan departure remain open. Producer zero-threshold diff: 1,602 pixels in (1146,795)-(1251,846); no other pixels changed."
+        }
+      },
+      "findings": [
+        {
+          "id": "D051-S004-v020-LIP-SCALE-RESIDUE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Speckled brown and grey recolour residue remained on the python's cream lower-lip scales near (1150-1240,795-830) in v020. v021 removes the patches; only a very faint ochre smudge about 8 px wide near (1161,824) remains at 8x.",
+          "repair": "v021 restores the lower-lip scales, preserves the v019 colour grade, and passes the independent check and recount."
+        },
+        {
+          "id": "D051-S004-v020-TONE-EDGE",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The path beside Krishna is darker than the rest, with a visible tone edge near (630-660,780-850). Later colour passes brightened the scene but left an area around Krishna unchanged. Brightness against v015 steps from about 1.01x to 1.18x.",
+          "repair": "Blend the tone across the edge. Localized pixel correction planned after this record merges, then an independent checker re-check."
+        },
+        {
+          "id": "D051-S004-v020-PLAN-DEVIATION-CALVES",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan's composition shows boys and calves at the threshold entering the mouth. Only boys enter; both calves stand outside behind Krishna.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        }
+      ],
+      "tool": "Plain pixel retouch from v020; lower-lip residue and 41 spilled leaf-edge pixels only; zero image-model outputs.",
+      "producer_observation": "Base v020; restored the lower-lip residue from v018 pixels through a ring-fitted colour map to preserve v019 grade. Zero-threshold diff: 1,602 changed pixels in (1146,795)-(1251,846); everything else is identical to v020.",
+      "supplemental_inspections": [
+        {
+          "chapter": 51,
+          "sloka": 4,
+          "role": "matte",
+          "file": "artifacts/d051/s004/landscape/candidate-v021.png",
+          "version": "v021",
+          "sha256": "672f3c113a243e8a8f0e3979f6f175f71c67ac7457e54d98f5240281d43e2268",
+          "reviewer": "Independent recounter (individual not named; Firstmate-relayed)",
+          "inspected_at": "2026-12-27",
+          "method": "independent anatomy recount; Firstmate-relayed result",
+          "outcome": "pass",
+          "anatomy_basis": "CLEAN. Only the lower lip changed, so all ten feet and the hands count as in v020: Krishna and boys 1–3 each have a foot with five toes; other feet are side views with the remainder hidden. Boy 4’s raised front foot shows one toe tip, the rest hidden. The borderline on boy 4’s thumb is unchanged.",
+          "contracts": [],
+          "evidence": [
+            {
+              "path": "art/reviews/d051-s004-lower-lip-followup-v001.md",
+              "sha256": "879c6879ee3d87534f15f74af2d41f1906fd114286c845b5be61b85fbffa4c5d"
+            }
+          ],
+          "checks": {
+            "limbs_hands_feet": {
+              "status": "pass",
+              "observations": "Five humans (Krishna and four boys), two calves, one python head, and ten feet. Krishna and boys 1–3 each have a five-toed foot; other feet are side views with the remainder hidden, except boy 4’s raised front foot on the python’s lip, which shows one toe tip and has the rest hidden. Raised hand has four visible digits and a hidden thumb; each calf has four legs. All counts carry over from v020 because only the lower lip changed."
+            }
+          },
+          "findings": []
+        }
+      ],
+      "notes": "Plain pixel repair from v020. The lower-lip residue is resolved by v021 and independently passes; the faint 8x smudge and older darker-red lining block are disclosed. The v020 path tone edge and calves plan departure remain open. No art is selected."
     }
   ]
 }
