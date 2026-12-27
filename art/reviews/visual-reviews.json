@@ -158998,8 +158998,8 @@
       "file": "artifacts/d050/s001/landscape/candidate-v035.png",
       "version": "v035",
       "sha256": "663846e59ff1f47d1c1fab21d541b4faa4f2706625c802d8d79239912a5c2fa5",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -159032,13 +159032,13 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Checker Step 54 records the repaint, counts and style direction; hard-edged skin and ground patches remained."
+          "status": "needs-fix",
+          "observations": "Checker Step 54 records the repaint, counts and style direction; hard-edged skin and ground patches remained. Recounter C FAULT: the far-right boy's left foot shows four toes, and his right foot shows four clear toes with a fifth only hinted."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -159066,9 +159066,17 @@
           "id": "D050-S001-v035-FOLLOW-UP",
           "severity": "medium",
           "confidence": "high",
-          "status": "open",
+          "status": "resolved",
           "observed": "Checker Step 54 records the repaint, counts and style direction; hard-edged skin and ground patches remained.",
-          "repair": "A later exact-version passing review records the correction in the follow-up report."
+          "repair": "v044 corrected the patches and distinguished Balarama (checker step 56)."
+        },
+        {
+          "id": "D050-S001-v035-FAR-RIGHT-BOY-TOES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Recounter C FAULT: the far-right boy's left foot shows four toes, and his right foot shows four clear toes with a fifth only hinted. Checker step 54 recorded five toes on both feet; the recount disagrees.",
+          "repair": "v044 redrew both feet and v045 keeps those pixels; recounter C counted five toes on each foot in v045."
         }
       ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
@@ -159081,8 +159089,8 @@
       "file": "artifacts/d050/s001/landscape/candidate-v044.png",
       "version": "v044",
       "sha256": "7b5cc29895c80837dbb96f2481234bc348366cfabb979ce96a30cb263aec9724",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -159115,13 +159123,13 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Checker Step 56 records corrected patches, ground spill and Balarama distinction; orange crumb fringe remained on Balarama’s cream skin."
+          "status": "needs-fix",
+          "observations": "Checker Step 56 records corrected patches, ground spill and Balarama distinction; orange crumb fringe remained on Balarama’s cream skin. Orange nail-shaped rims sit on the thumb tip and two fingertips of Balarama's palm-up hand, which breaks the nail rule."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -159149,9 +159157,17 @@
           "id": "D050-S001-v044-FOLLOW-UP",
           "severity": "medium",
           "confidence": "high",
-          "status": "open",
+          "status": "resolved",
           "observed": "Checker Step 56 records corrected patches, ground spill and Balarama distinction; orange crumb fringe remained on Balarama’s cream skin.",
-          "repair": "A later exact-version passing review records the correction in the follow-up report."
+          "repair": "v045 removed the fringe (checker step 57); the last fingertip rims were removed in v046 (checker step 61)."
+        },
+        {
+          "id": "D050-S001-v044-PALM-SIDE-RIMS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Orange nail-shaped rims sit on the thumb tip and two fingertips of Balarama's palm-up hand, which breaks the nail rule. Seen in an enlarged crop; recounter C did not count v044.",
+          "repair": "v046 removed the rims (checker step 61, recounter C CLEAN)."
         }
       ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
@@ -159164,10 +159180,10 @@
       "file": "artifacts/d050/s001/landscape/candidate-v045.png",
       "version": "v045",
       "sha256": "56181ee1b048cc238d2a19d205664df216c8ddf6df9397da022609534dca8f70",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
       "contracts": [
         {
@@ -159198,13 +159214,13 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Checker Step 57: orange fringe and ground smear removed; localized changes stayed on Balarama. Recounter C later found palm-side fingertip rims."
+          "status": "needs-fix",
+          "observations": "Checker Step 57: orange fringe and ground smear removed; localized changes stayed on Balarama. Recounter C later found palm-side fingertip rims. The rims read as nails on the palm side."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -159227,7 +159243,16 @@
           "observations": "Checker Step 57: orange fringe and ground smear removed; localized changes stayed on Balarama. Recounter C later found palm-side fingertip rims."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "id": "D050-S001-v045-PALM-SIDE-RIMS",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Recounter C FAULT: orange nail-shaped rims sit on the thumb tip and two fingertips of Balarama's palm-up hand, which breaks the nail rule. Checker step 57 passed the picture.",
+          "repair": "v046 removed the rims (checker step 61, recounter C CLEAN)."
+        }
+      ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
       "tool": "Local pixel retouch"
     },
@@ -159238,10 +159263,10 @@
       "file": "artifacts/d050/s001/landscape/candidate-v046.png",
       "version": "v046",
       "sha256": "1c974beb648ef8b4b50569ad9d235e839a3fe5cb7290333a7736ff59d34ee025",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "uncertain",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
       "contracts": [
         {
@@ -159272,7 +159297,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
@@ -159301,7 +159326,16 @@
           "observations": "Checker Step 61: palm-up hand is thumb plus four fingers, orange nail-shaped rims removed, and only 39 pixels differ from v045."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "id": "D050-S001-v046-PARTIAL-RECHECK",
+          "severity": "low",
+          "confidence": "high",
+          "status": "uncertain",
+          "observed": "No fault is known in this version. Checker step 61 and recounter C re-checked only the 39 changed pixels on Balarama's palm-up fingertips; attachments, faces, duplication and text were not separately stated.",
+          "repair": "Record a full inspection of this exact version covering all six checks before any clearance."
+        }
+      ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
       "tool": "Local pixel retouch"
     },
@@ -159312,10 +159346,10 @@
       "file": "artifacts/d050/s005/landscape/candidate-v029.png",
       "version": "v029",
       "sha256": "13e358b468b9251362ac93c1873dc57d3b72c3dcdd51e116861bd3dec7bf8392",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
       "contracts": [
         {
@@ -159342,12 +159376,12 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
+          "status": "needs-fix",
           "observations": "Checker Step 55: fingertip nail marks removed; recounter C later found one remaining thumb-tip highlight."
         },
         "attachment_proportions": {
@@ -159359,19 +159393,44 @@
           "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "The supplied exact-version checker summary does not separately state a duplication or fusion result."
+          "status": "needs-fix",
+          "observations": "The leftover piece of the old calf's muzzle outline (about x712-742, y828-850) and the tiny red smudge near (1305,745) are still on the ground; both areas have 0 changed pixels from v028."
         },
         "text_artifacts": {
           "status": "uncertain",
           "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Checker Step 55: fingertip nail marks removed; recounter C later found one remaining thumb-tip highlight."
+          "status": "pass with disclosed deviation",
+          "observations": "Checker Step 55: fingertip nail marks removed; recounter C later found one remaining thumb-tip highlight. Disclosed deviation from art/plans/d050.json: Vatsasura is airborne, not fallen on the grove floor after impact."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "id": "D050-S005-v029-OLD-CALF-REMNANT",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The leftover piece of the old calf's muzzle outline (about x712-742, y828-850) and the tiny red smudge near (1305,745) are still on the ground; both areas have 0 changed pixels from v028. Carried forward from D050-S005-v028-OLD-CALF-REMNANT.",
+          "repair": "Clean both marks to plain ground in a localized pixel correction, then an independent checker re-check."
+        },
+        {
+          "id": "D050-S005-v029-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires the calf fallen on the grove floor after impact; it is airborne. Carried forward from D050-S005-v028-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D050-S005-v029-THUMB-NAIL",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Recounter C FAULT: a nail highlight remains on the thumb tip of Krishna's palm-up hand (about 702-707,438-443), which breaks the nail rule. Checker step 55 passed the picture.",
+          "repair": "v030 removed the highlight (checker step 58, recounter C CLEAN)."
+        }
+      ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
       "tool": "Local pixel retouch"
     },
@@ -159382,10 +159441,10 @@
       "file": "artifacts/d050/s005/landscape/candidate-v030.png",
       "version": "v030",
       "sha256": "f6157c693ea81870bc1208088215ca434d2ad8cdd3b3f2db4838cf91ee456740",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
       "contracts": [
         {
@@ -159412,7 +159471,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
@@ -159429,19 +159488,36 @@
           "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "The supplied exact-version checker summary does not separately state a duplication or fusion result."
+          "status": "needs-fix",
+          "observations": "The leftover piece of the old calf's muzzle outline (about x712-742, y828-850) and the tiny red smudge near (1305,745) are still on the ground; both areas have 0 changed pixels from v028."
         },
         "text_artifacts": {
           "status": "uncertain",
           "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Checker Step 58: thumb-tip highlight removed; only the thumb patch changed, with no seam or blur."
+          "status": "pass with disclosed deviation",
+          "observations": "Checker Step 58: thumb-tip highlight removed; only the thumb patch changed, with no seam or blur. Disclosed deviation from art/plans/d050.json: Vatsasura is airborne, not fallen on the grove floor after impact."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "id": "D050-S005-v030-OLD-CALF-REMNANT",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The leftover piece of the old calf's muzzle outline (about x712-742, y828-850) and the tiny red smudge near (1305,745) are still on the ground; both areas have 0 changed pixels from v028. Carried forward from D050-S005-v028-OLD-CALF-REMNANT.",
+          "repair": "Clean both marks to plain ground in a localized pixel correction, then an independent checker re-check."
+        },
+        {
+          "id": "D050-S005-v030-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires the calf fallen on the grove floor after impact; it is airborne. Carried forward from D050-S005-v028-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        }
+      ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
       "tool": "Local pixel retouch"
     },
@@ -159452,10 +159528,10 @@
       "file": "artifacts/d050/s007/landscape/candidate-v023.png",
       "version": "v023",
       "sha256": "9c5b585749b36b3f43e6f68cbb5c537f3c81da285d10c26e98d8108e775f08b3",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
       "contracts": [
         {
@@ -159486,13 +159562,13 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "uncertain",
-          "observations": "Checker Step 55: Krishna front-foot toe lines corrected; recounter C later found six toes on the drinking boy’s tucked foot."
+          "status": "needs-fix",
+          "observations": "Checker Step 55: Krishna front-foot toe lines corrected; recounter C later found six toes on the drinking boy’s tucked foot. Boy 2's open hand behind Krishna shows four digits; the area has 0 changed pixels from v022."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -159511,11 +159587,44 @@
           "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Checker Step 55: Krishna front-foot toe lines corrected; recounter C later found six toes on the drinking boy’s tucked foot."
+          "status": "pass with disclosed deviation",
+          "observations": "Checker Step 55: Krishna front-foot toe lines corrected; recounter C later found six toes on the drinking boy’s tucked foot. Disclosed deviation from art/plans/d050.json: the beak is open; the plan requires it closed. Boys' skin is at the limit, unchanged from v022."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "id": "D050-S007-v023-FOUR-DIGIT-HAND",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boy 2's open hand behind Krishna shows four digits; the area has 0 changed pixels from v022. Recounter B read four fingers with the thumb hidden and recounter C read a thumb and four fingers; the visible count is four. Carried forward from D050-S007-v022-FOUR-DIGIT-HAND.",
+          "repair": "Give the hand one thumb and four fingers in a localized correction, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S007-v023-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires the beak closed; it is open. Carried forward from D050-S007-v022-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D050-S007-v023-MINOR-SKIN-AT-LIMIT",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boys' skin R-B is about 137-141 as measured on v022, at the limit of about 140 in art/bible/series-amendment-v001.json; only small foot areas have changed since. Carried forward from D050-S007-v022-MINOR-SKIN-AT-LIMIT.",
+          "repair": "Do not let a localized correction raise it further; the independent checker is to re-measure."
+        },
+        {
+          "id": "D050-S007-v023-DRINKING-BOY-TOES",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "resolved",
+          "observed": "Recounter C FAULT: the drinking boy's tucked foot has six toes. Checker step 55 re-checked only Krishna's front foot.",
+          "repair": "v024 removed the extra stroke; checker step 59 and recounter C counted five toes."
+        }
+      ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
       "tool": "Local pixel retouch"
     },
@@ -159526,10 +159635,10 @@
       "file": "artifacts/d050/s007/landscape/candidate-v024.png",
       "version": "v024",
       "sha256": "461d2124441a5e05f5212a9030e0ca63e7f386c00fba56346b1269d57bdb9681",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
       "contracts": [
         {
@@ -159560,13 +159669,13 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Checker Step 59: one extra toe line removed from the drinking boy’s tucked foot; five toes counted, only that foot changed."
+          "status": "needs-fix",
+          "observations": "Checker Step 59: one extra toe line removed from the drinking boy’s tucked foot; five toes counted, only that foot changed. Boy 2's open hand behind Krishna shows four digits; the area has 0 changed pixels from v022."
         },
         "attachment_proportions": {
           "status": "uncertain",
@@ -159585,11 +159694,36 @@
           "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Checker Step 59: one extra toe line removed from the drinking boy’s tucked foot; five toes counted, only that foot changed."
+          "status": "pass with disclosed deviation",
+          "observations": "Checker Step 59: one extra toe line removed from the drinking boy’s tucked foot; five toes counted, only that foot changed. Disclosed deviation from art/plans/d050.json: the beak is open; the plan requires it closed. Boys' skin is at the limit, unchanged from v022."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "id": "D050-S007-v024-FOUR-DIGIT-HAND",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boy 2's open hand behind Krishna shows four digits; the area has 0 changed pixels from v022. Recounter B read four fingers with the thumb hidden and recounter C read a thumb and four fingers; the visible count is four. Carried forward from D050-S007-v022-FOUR-DIGIT-HAND.",
+          "repair": "Give the hand one thumb and four fingers in a localized correction, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S007-v024-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires the beak closed; it is open. Carried forward from D050-S007-v022-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        },
+        {
+          "id": "D050-S007-v024-MINOR-SKIN-AT-LIMIT",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boys' skin R-B is about 137-141 as measured on v022, at the limit of about 140 in art/bible/series-amendment-v001.json; only small foot areas have changed since. Carried forward from D050-S007-v022-MINOR-SKIN-AT-LIMIT.",
+          "repair": "Do not let a localized correction raise it further; the independent checker is to re-measure."
+        }
+      ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
       "tool": "Local pixel retouch"
     },
@@ -159600,8 +159734,8 @@
       "file": "artifacts/d050/s009/landscape/candidate-v020.png",
       "version": "v020",
       "sha256": "469f8d91a7bdfddc6667a77fef96b9800aed8a2b8ae8c7f4665ed36cb4747145",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -159630,33 +159764,33 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Checker Step 50: pillar was recolored and the elder’s forearm seam remained; the exact-version count report noted a clean count with seam."
+          "observations": "Checker Step 50: pillar was recolored and the elder’s forearm seam remained; the exact-version count report noted a clean count with seam. The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+          "status": "needs-fix",
+          "observations": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
         },
         "faces": {
           "status": "uncertain",
           "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "The supplied exact-version checker summary does not separately state a duplication or fusion result."
+          "status": "needs-fix",
+          "observations": "One extra animal leg is present. The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
         },
         "text_artifacts": {
-          "status": "uncertain",
-          "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
+          "status": "needs-fix",
+          "observations": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725)."
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Checker Step 50: pillar was recolored and the elder’s forearm seam remained; the exact-version count report noted a clean count with seam."
+          "observations": "Checker Step 50: pillar was recolored and the elder’s forearm seam remained; the exact-version count report noted a clean count with seam. Boy 1's rear heel (about x92-107, y762-795) and boy 3's index finger (about x654-662, y578-604) are still orange, R-B about 180-197 against a limit of about 140; the heel has a hard vertical edge. Disclosed deviation from art/plans/d050.json: companions, cattle and other people were added and the defeated crane is not shown."
         }
       },
       "findings": [
@@ -159664,9 +159798,49 @@
           "id": "D050-S009-v020-FOLLOW-UP",
           "severity": "medium",
           "confidence": "high",
-          "status": "open",
+          "status": "resolved",
           "observed": "Checker Step 50: pillar was recolored and the elder’s forearm seam remained; the exact-version count report noted a clean count with seam.",
-          "repair": "A later exact-version passing review records the correction in the follow-up report."
+          "repair": "v021 restored the pillar and matched the forearm (checker step 52)."
+        },
+        {
+          "id": "D050-S009-v020-STRAY-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced. Carried forward from D050-S009-v019-STRAY-LEG.",
+          "repair": "Remove the leg and patch and restore the background, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v020-LETTERLIKE-HEMS",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725). The fainter marks listed in D050-S009-v019-LETTERLIKE-HEMS were not separately re-judged. Carried forward from that finding.",
+          "repair": "Replace the marks with plain or clearly floral bands on every patterned hem listed in D050-S009-v019-LETTERLIKE-HEMS and on boy 1's necklace, then an independent checker re-check of every hem and band."
+        },
+        {
+          "id": "D050-S009-v020-SKIN-REMNANTS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boy 1's rear heel (about x92-107, y762-795) and boy 3's index finger (about x654-662, y578-604) are still orange, R-B about 180-197 against a limit of about 140; the heel has a hard vertical edge. The rest of the skin-tone fault D050-S009-v019-SKIN-TONE was corrected in v020 and v021.",
+          "repair": "Bring both areas to the surrounding skin tone with no hard edge, then an independent check."
+        },
+        {
+          "id": "D050-S009-v020-HANGING-HANDS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view. Carried forward from D050-S009-v019-HANGING-HANDS.",
+          "repair": "Include these hands in the localized correction, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v020-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires Krishna alone, without companions, cattle or other people, and the defeated crane small in the distance. Companions, cattle and six other people were added, and the crane is not shown. Carried forward from D050-S009-v019-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
         }
       ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
@@ -159679,8 +159853,8 @@
       "file": "artifacts/d050/s009/landscape/candidate-v021.png",
       "version": "v021",
       "sha256": "6c13f381511f7b5bacfbca45bd52245b047a39f5141e6422bfff28e1ed6b0b38",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
       "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
@@ -159709,33 +159883,33 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
           "status": "uncertain",
-          "observations": "Checker Step 52: pillar and forearm were corrected, but a blue-grey hair streak and pale-blue sash marks remained."
+          "observations": "Checker Step 52: pillar and forearm were corrected, but a blue-grey hair streak and pale-blue sash marks remained. The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+          "status": "needs-fix",
+          "observations": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
         },
         "faces": {
           "status": "uncertain",
           "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "The supplied exact-version checker summary does not separately state a duplication or fusion result."
+          "status": "needs-fix",
+          "observations": "One extra animal leg is present. The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
         },
         "text_artifacts": {
-          "status": "uncertain",
-          "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
+          "status": "needs-fix",
+          "observations": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725)."
         },
         "scene_style_continuity": {
           "status": "needs-fix",
-          "observations": "Checker Step 52: pillar and forearm were corrected, but a blue-grey hair streak and pale-blue sash marks remained."
+          "observations": "Checker Step 52: pillar and forearm were corrected, but a blue-grey hair streak and pale-blue sash marks remained. Boy 1's rear heel (about x92-107, y762-795) and boy 3's index finger (about x654-662, y578-604) are still orange, R-B about 180-197 against a limit of about 140; the heel has a hard vertical edge. Disclosed deviation from art/plans/d050.json: companions, cattle and other people were added and the defeated crane is not shown."
         }
       },
       "findings": [
@@ -159743,9 +159917,49 @@
           "id": "D050-S009-v021-FOLLOW-UP",
           "severity": "medium",
           "confidence": "high",
-          "status": "open",
+          "status": "resolved",
           "observed": "Checker Step 52: pillar and forearm were corrected, but a blue-grey hair streak and pale-blue sash marks remained.",
-          "repair": "A later exact-version passing review records the correction in the follow-up report."
+          "repair": "v022 removed the hair streak and sash marks (checker step 55)."
+        },
+        {
+          "id": "D050-S009-v021-STRAY-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced. Carried forward from D050-S009-v019-STRAY-LEG.",
+          "repair": "Remove the leg and patch and restore the background, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v021-LETTERLIKE-HEMS",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725). The fainter marks listed in D050-S009-v019-LETTERLIKE-HEMS were not separately re-judged. Carried forward from that finding.",
+          "repair": "Replace the marks with plain or clearly floral bands on every patterned hem listed in D050-S009-v019-LETTERLIKE-HEMS and on boy 1's necklace, then an independent checker re-check of every hem and band."
+        },
+        {
+          "id": "D050-S009-v021-SKIN-REMNANTS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boy 1's rear heel (about x92-107, y762-795) and boy 3's index finger (about x654-662, y578-604) are still orange, R-B about 180-197 against a limit of about 140; the heel has a hard vertical edge. The rest of the skin-tone fault D050-S009-v019-SKIN-TONE was corrected in v020 and v021.",
+          "repair": "Bring both areas to the surrounding skin tone with no hard edge, then an independent check."
+        },
+        {
+          "id": "D050-S009-v021-HANGING-HANDS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view. Carried forward from D050-S009-v019-HANGING-HANDS.",
+          "repair": "Include these hands in the localized correction, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v021-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires Krishna alone, without companions, cattle or other people, and the defeated crane small in the distance. Companions, cattle and six other people were added, and the crane is not shown. Carried forward from D050-S009-v019-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
         }
       ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
@@ -159758,10 +159972,10 @@
       "file": "artifacts/d050/s009/landscape/candidate-v022.png",
       "version": "v022",
       "sha256": "9e56358da3ba33ff8347223f87560d8fd2de4b46f8981d13630165fef7b5ece9",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
       "contracts": [
         {
@@ -159788,36 +160002,77 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
         "limbs_hands_feet": {
-          "status": "pass",
-          "observations": "Checker Step 55: hair streak and sash marks removed; only those two local areas changed."
+          "status": "uncertain",
+          "observations": "Checker Step 55: hair streak and sash marks removed; only those two local areas changed. The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view."
         },
         "attachment_proportions": {
-          "status": "uncertain",
-          "observations": "The supplied exact-version checker summary does not separately state an attachment and proportion result."
+          "status": "needs-fix",
+          "observations": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
         },
         "faces": {
           "status": "uncertain",
           "observations": "The supplied exact-version checker summary does not separately state a face and eye result."
         },
         "duplication_fusion": {
-          "status": "uncertain",
-          "observations": "The supplied exact-version checker summary does not separately state a duplication or fusion result."
+          "status": "needs-fix",
+          "observations": "One extra animal leg is present. The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced."
         },
         "text_artifacts": {
-          "status": "uncertain",
-          "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
+          "status": "needs-fix",
+          "observations": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725)."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Checker Step 55: hair streak and sash marks removed; only those two local areas changed."
+          "status": "needs-fix",
+          "observations": "Checker Step 55: hair streak and sash marks removed; only those two local areas changed. Boy 1's rear heel (about x92-107, y762-795) and boy 3's index finger (about x654-662, y578-604) are still orange, R-B about 180-197 against a limit of about 140; the heel has a hard vertical edge. Disclosed deviation from art/plans/d050.json: companions, cattle and other people were added and the defeated crane is not shown."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "id": "D050-S009-v022-STRAY-LEG",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The stray cream calf or cow leg with a hoof still hangs behind boy 5's purple shawl (about x695-745, y635-740), with no body or head, and carries a hard-edged grey patch that v020 introduced. Carried forward from D050-S009-v019-STRAY-LEG.",
+          "repair": "Remove the leg and patch and restore the background, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v022-LETTERLIKE-HEMS",
+          "severity": "medium",
+          "confidence": "medium",
+          "status": "open",
+          "observed": "Letter-like marks remain on the gold hems: Krishna's orange shawl (about x1062-1130, y540-650), boy 1's blue shawl (about x150-185, y585-610) and boy 3's green shawl (about x470-560, y570-645) have 0 changed pixels from v019, and glyph-like rows are still visible on boy 5's dhoti (about x725-820, y690-725). The fainter marks listed in D050-S009-v019-LETTERLIKE-HEMS were not separately re-judged. Carried forward from that finding.",
+          "repair": "Replace the marks with plain or clearly floral bands on every patterned hem listed in D050-S009-v019-LETTERLIKE-HEMS and on boy 1's necklace, then an independent checker re-check of every hem and band."
+        },
+        {
+          "id": "D050-S009-v022-SKIN-REMNANTS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Boy 1's rear heel (about x92-107, y762-795) and boy 3's index finger (about x654-662, y578-604) are still orange, R-B about 180-197 against a limit of about 140; the heel has a hard vertical edge. The rest of the skin-tone fault D050-S009-v019-SKIN-TONE was corrected in v020 and v021.",
+          "repair": "Bring both areas to the surrounding skin tone with no hard edge, then an independent check."
+        },
+        {
+          "id": "D050-S009-v022-HANGING-HANDS",
+          "severity": "low",
+          "confidence": "medium",
+          "status": "uncertain",
+          "observed": "The hanging hands of boys 1 and 3 each show a thumb and three fingers; recounter B reads the fourth finger as hidden by the side view. Carried forward from D050-S009-v019-HANGING-HANDS.",
+          "repair": "Include these hands in the localized correction, then an independent checker re-count."
+        },
+        {
+          "id": "D050-S009-v022-PLAN-DEVIATION",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The plan requires Krishna alone, without companions, cattle or other people, and the defeated crane small in the distance. Companions, cattle and six other people were added, and the crane is not shown. Carried forward from D050-S009-v019-PLAN-DEVIATION.",
+          "repair": "Owner to judge the disclosed deviation before and after."
+        }
+      ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
       "tool": "Local pixel retouch"
     },
@@ -159828,10 +160083,10 @@
       "file": "artifacts/d050/s010/landscape/candidate-v020.png",
       "version": "v020",
       "sha256": "fedc3c8545ebdeda2448743b8f3d43fcbb4b40873c670e5bc0cccb5d0bb5c8ba",
-      "reviewer": "independent reviewer",
-      "inspected_at": "2026-12-27T08:42:26Z",
+      "reviewer": "independent reviewer; open-fault re-check by Claude Opus 5.6 review-phase agent (did not paint the picture)",
+      "inspected_at": "2026-12-27T09:08:40Z",
       "method": "individual-native-resolution",
-      "outcome": "pass",
+      "outcome": "needs-fix",
       "anatomy_basis": "Use the D050 plan and its bound character contracts; ordinary humans have two arms and legs, while Vatsasura and Bakasura follow their respective calf and crane anatomy contracts.",
       "contracts": [
         {
@@ -159858,7 +160113,7 @@
       "evidence": [
         {
           "path": "art/reviews/d050-redraw-follow-up-v001.md",
-          "sha256": "24925a1a28c80d5cfe44d0c7c67ec4a532cfe9a60804e5baa5b2cb976455fc71"
+          "sha256": "70aed508b11108475591157309c0d78b12771130de140ed83512bf942a281ab1"
         }
       ],
       "checks": {
@@ -159883,11 +160138,20 @@
           "observations": "The supplied exact-version checker summary does not separately state a text or border result for this version."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "Checker Step 50: extra raised flute-hand finger removed; 488 pixels changed only in the hand; faint flat foliage patch noted as minor."
+          "status": "needs-fix",
+          "observations": "Checker Step 50: extra raised flute-hand finger removed; 488 pixels changed only in the hand; faint flat foliage patch noted as minor. The redrawn Gopika feet have 0 changed pixels from v019 and stay over the skin limit: R-B about 159-162 as measured on v019, and about 150-161 in new spot samples, against a limit of about 140."
         }
       },
-      "findings": [],
+      "findings": [
+        {
+          "id": "D050-S010-v020-FOOT-SKIN-TONE",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "The redrawn Gopika feet have 0 changed pixels from v019 and stay over the skin limit: R-B about 159-162 as measured on v019, and about 150-161 in new spot samples, against a limit of about 140. Carried forward from D050-S010-v019-FOOT-SKIN-TONE.",
+          "repair": "Bring the foot skin back to the untouched skin tone, then an independent check."
+        }
+      ],
       "producer_observation": "Producer history and exact-version checker and recounter results are recorded in the versioned follow-up report.",
       "tool": "Local pixel retouch"
     }
