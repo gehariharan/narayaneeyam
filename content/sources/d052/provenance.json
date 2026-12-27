@@ -45,5 +45,46 @@
   },
   "caption_policy": "Preserve supplied caption text verbatim as commentary with unpadded stanza keys; do not promote captions to canonical Sanskrit, IAST or translation.",
   "mapping_summary": "Each numbered picture has its own #N caption and maps to canonical stanza N. No stanza has a second picture or a gap. Both nostanza pictures are text/lyric images, not fitting scene images, and remain unmapped. Visual caption/photo partial matches and canonical deviations are detailed in reference-map.json.",
-  "canonical_text_is_verbatim": true
+  "canonical_text_is_verbatim": true,
+  "corrections": [
+    {
+      "date": "2026-12-27",
+      "stanza": 2,
+      "field": "commentary_en",
+      "change": "\"rice ball in his hand amidst his lunch\" to \"rice ball in HIS hand amidst HIS lunch\": HIS for Bhagwan, as the reviewer asked. No other words changed.",
+      "evidence": [
+        {
+          "path": "art/reviews/vol4-reviewer-text-fixes-20261227.md",
+          "entry": "52-2",
+          "note": "reviewer's text note of 8 Dec 2026 on the review site; owner said to start the Little Krishna text fixes on 26 Dec 2026, relayed by firstmate (message 204)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "stanza": 5,
+      "field": "commentary_en",
+      "change": "\"Paramatma himself goes\" to \"Paramatma HIMSELF goes\": HIMSELF for Bhagwan, as the reviewer asked. No other words changed.",
+      "evidence": [
+        {
+          "path": "art/reviews/vol4-reviewer-text-fixes-20261227.md",
+          "entry": "52-5",
+          "note": "reviewer's text note of 8 Dec 2026 on the review site; owner said to start the Little Krishna text fixes on 26 Dec 2026, relayed by firstmate (message 204)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "stanza": 8,
+      "field": "commentary_en",
+      "change": "\"massaging his feet\" to \"massaging HIS feet\": HIS for Bhagwan, as the reviewer asked. No other words changed.",
+      "evidence": [
+        {
+          "path": "art/reviews/vol4-reviewer-text-fixes-20261227.md",
+          "entry": "52-8",
+          "note": "reviewer's text note of 8 Dec 2026 on the review site; owner said to start the Little Krishna text fixes on 26 Dec 2026, relayed by firstmate (message 204)"
+        }
+      ]
+    }
+  ]
 }
