@@ -156447,8 +156447,8 @@
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
       "method": "individual-native-resolution; focused detail inspection; one full repaint",
-      "outcome": "pass",
-      "anatomy_basis": "D052 plan and stanza: Krishna’s multiplicity among Vraja boys and calves; recurring Krishna has two arms in each manifestation.",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "Sloka 52-3 (“bahudhā”): Krishna becomes many, so four Krishna manifestations are deliberate, each with two arms. art/plans/d052.json is pinned as the contract this candidate departs from, not as support.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -156474,7 +156474,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fac6e585e9851423fcd080068c9cf88910226eecd61afba5e2bb6d8995bfb526"
+          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
         }
       ],
       "checks": {
@@ -156492,18 +156492,23 @@
         },
         "duplication_fusion": {
           "status": "pass",
-          "observations": "No accidental duplicate or fused body was observed."
+          "observations": "The four Krishna manifestations are a deliberate reading of sloka 52-3, not an accidental duplicate. No fused body was observed."
         },
         "text_artifacts": {
           "status": "pass",
           "observations": "No readable text, caption, signature, logo or watermark was observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+          "status": "needs-human-review",
+          "observations": "The scene follows sloka 52-3 but departs from art/plans/d052.json, which asks for one singular Krishna. No border was observed."
         }
       },
       "findings": [
+        {
+          "category": "plan_deviation",
+          "status": "needs-human-review",
+          "description": "Disclosed deviation: art/plans/d052.json says to keep one clearly singular Krishna and not clone his face or body; v013 shows four Krishna manifestations because sloka 52-3 has him becoming many. The owner chooses between v006 and v013."
+        },
         {
           "category": "minor_hand",
           "status": "needs-human-review",
@@ -156522,66 +156527,45 @@
           "inspected_at": "2026-12-27T05:34:32Z",
           "method": "independent-native-resolution; focused detail and count review; Firstmate-relayed result",
           "outcome": "pass",
-          "anatomy_basis": "D052 plan and stanza: Krishna’s multiplicity among Vraja boys and calves; recurring Krishna has two arms in each manifestation.",
-          "contracts": [
-            {
-              "path": "art/bible/series.json",
-              "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-            },
-            {
-              "path": "art/plans/d052.json",
-              "sha256": "0dc978e70d589b58a5c52e4f82cd5524ce147bd8c280b1370d62b577c66552a0"
-            },
-            {
-              "path": "art/bible/characters/krishna-vrindavan-youth/character-v002.json",
-              "sha256": "eb5648dd98fdedb612963d9847b95bc47bde3cca7bb9cadb3a540277d2d15454"
-            },
-            {
-              "path": "art/bible/characters/vraja-boys/character.json",
-              "sha256": "70cedf227d0ad65abc880fa42062a4aa38e8d2f9e08f21d14fee619e5914ee53"
-            },
-            {
-              "path": "art/bible/characters/vraja-cattle/character.json",
-              "sha256": "38422f6861aaca040d43d24a0c89b8413893b80bf4a077c2906c89012f291361"
-            }
-          ],
+          "anatomy_basis": "The independent note does not state an anatomy basis or name the contract files consulted; it covered figure counts, attachments, hands, feet and sloka fidelity.",
+          "contracts": [],
           "evidence": [
             {
               "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-independent-check-v001.md",
-              "sha256": "e98bc363c9194c01fb054218f042f53e55d00afeab777cf1c7be9cc36b3f8288"
+              "sha256": "5c4d6be67e29ac72748ef07821a4a0b871273dcc7b5df3fe19bf65b577558ed6"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
               "status": "pass",
-              "observations": "Counts and visible digits are recorded in the producer inspection; obscured limbs are identified rather than inferred as visible."
+              "observations": "A back-left Krishna hand is smeared, with a lavender gap beside it."
             },
             "attachment_proportions": {
               "status": "pass",
-              "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+              "observations": "The note lists attachments in its inspection basis and reports no fault for this candidate."
             },
             "faces": {
-              "status": "pass",
-              "observations": "Visible faces are coherent at native size and enlarged view."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "duplication_fusion": {
-              "status": "pass",
-              "observations": "No accidental duplicate or fused body was observed."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "text_artifacts": {
               "status": "pass",
-              "observations": "No readable text, caption, signature, logo or watermark was observed."
+              "observations": "The note lists text and border artifacts in its inspection basis and reports no fault for this candidate."
             },
             "scene_style_continuity": {
               "status": "pass",
-              "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+              "observations": "The sloka-based alternative shows 4 Krishna manifestations among 12 gopas and 7 calves, returning toward Vraja at dusk."
             }
           },
           "findings": [
             {
               "category": "minor_hand",
               "status": "needs-human-review",
-              "description": "A small back-left Krishna hand remains smeared; the owner compares this candidate beside the present v006."
+              "description": "A back-left Krishna hand is smeared, with a lavender gap beside it. Present v006 stays beside this candidate for the owner to choose."
             }
           ]
         }
@@ -156628,7 +156612,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fac6e585e9851423fcd080068c9cf88910226eecd61afba5e2bb6d8995bfb526"
+          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
         }
       ],
       "checks": {
@@ -156661,7 +156645,7 @@
         {
           "category": "hand_marks",
           "status": "needs-human-review",
-          "description": "The open hand retained palm-side fingertip marks; later versions corrected both hands."
+          "description": "The open hand retained four palm-side fingertip marks. This version corrected the chest hand; v014 to v016 changed only the open hand’s fingertips, and v016 cleared the marks."
         }
       ],
       "supplemental_inspections": [
@@ -156676,70 +156660,45 @@
           "inspected_at": "2026-12-27T05:36:44Z",
           "method": "independent-native-resolution; focused detail and count review; Firstmate-relayed result",
           "outcome": "pass",
-          "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
-          "contracts": [
-            {
-              "path": "art/bible/series.json",
-              "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-            },
-            {
-              "path": "art/plans/d054.json",
-              "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
-            },
-            {
-              "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
-              "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
-            },
-            {
-              "path": "art/bible/characters/gopas/character.json",
-              "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
-            },
-            {
-              "path": "art/bible/characters/d054-cattle/character.json",
-              "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
-            },
-            {
-              "path": "art/bible/characters/bhattathiri/character.json",
-              "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
-            }
-          ],
+          "anatomy_basis": "The independent note does not state an anatomy basis or name the contract files consulted; it covered figure counts, attachments, hands, feet and sloka fidelity.",
+          "contracts": [],
           "evidence": [
             {
               "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-independent-check-v001.md",
-              "sha256": "e98bc363c9194c01fb054218f042f53e55d00afeab777cf1c7be9cc36b3f8288"
+              "sha256": "5c4d6be67e29ac72748ef07821a4a0b871273dcc7b5df3fe19bf65b577558ed6"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
               "status": "pass",
-              "observations": "Four people and heads, eight arms and hands, and eight legs and feet. The chest hand has a thumb and four fingers. The open hand remains unchanged and has four palm-side fingertip marks."
+              "observations": "The chest-hand correction gives Krishna a thumb and four fingers, with a soft index seam. The outstretched hand was unchanged and retained four palm-side fingertip marks."
             },
             "attachment_proportions": {
               "status": "pass",
-              "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+              "observations": "The note lists attachments in its inspection basis and reports no fault for this candidate."
             },
             "faces": {
-              "status": "pass",
-              "observations": "Visible faces are coherent at native size and enlarged view."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "duplication_fusion": {
-              "status": "pass",
-              "observations": "No accidental duplicate or fused body was observed."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "text_artifacts": {
               "status": "pass",
-              "observations": "No readable text, caption, signature, logo or watermark was observed."
+              "observations": "The note lists text and border artifacts in its inspection basis and reports no fault for this candidate."
             },
             "scene_style_continuity": {
               "status": "pass",
-              "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+              "observations": "The note lists sloka fidelity and palette in its inspection basis and reports no fault for this candidate."
             }
           },
           "findings": [
             {
               "category": "hand_marks",
               "status": "needs-human-review",
-              "description": "The open hand retained palm-side fingertip marks; later versions corrected both hands."
+              "description": "The outstretched hand was unchanged and retained four palm-side fingertip marks; the corrected chest hand has a soft index seam."
             }
           ]
         }
@@ -156786,7 +156745,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fac6e585e9851423fcd080068c9cf88910226eecd61afba5e2bb6d8995bfb526"
+          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
         }
       ],
       "checks": {
@@ -156834,70 +156793,45 @@
           "inspected_at": "2026-12-27T05:46:18Z",
           "method": "independent-native-resolution; focused detail and count review; Firstmate-relayed result",
           "outcome": "needs-fix",
-          "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
-          "contracts": [
-            {
-              "path": "art/bible/series.json",
-              "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-            },
-            {
-              "path": "art/plans/d054.json",
-              "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
-            },
-            {
-              "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
-              "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
-            },
-            {
-              "path": "art/bible/characters/gopas/character.json",
-              "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
-            },
-            {
-              "path": "art/bible/characters/d054-cattle/character.json",
-              "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
-            },
-            {
-              "path": "art/bible/characters/bhattathiri/character.json",
-              "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
-            }
-          ],
+          "anatomy_basis": "The independent note does not state an anatomy basis or name the contract files consulted; it covered figure counts, attachments, hands, feet and sloka fidelity.",
+          "contracts": [],
           "evidence": [
             {
               "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-independent-check-v001.md",
-              "sha256": "e98bc363c9194c01fb054218f042f53e55d00afeab777cf1c7be9cc36b3f8288"
+              "sha256": "5c4d6be67e29ac72748ef07821a4a0b871273dcc7b5df3fe19bf65b577558ed6"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
               "status": "needs-fix",
-              "observations": "Four people and heads, eight arms and hands, and eight legs and feet. Only the center pixel of each of four fingertip highlights changed, leaving pale rings."
+              "observations": "Only the center pixel of each of four fingertip marks changed, so pale rings remained visible."
             },
             "attachment_proportions": {
               "status": "pass",
-              "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+              "observations": "The note lists attachments in its inspection basis and reports no fault for this candidate."
             },
             "faces": {
-              "status": "pass",
-              "observations": "Visible faces are coherent at native size and enlarged view."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "duplication_fusion": {
-              "status": "pass",
-              "observations": "No accidental duplicate or fused body was observed."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "text_artifacts": {
               "status": "pass",
-              "observations": "No readable text, caption, signature, logo or watermark was observed."
+              "observations": "The note lists text and border artifacts in its inspection basis and reports no fault for this candidate."
             },
             "scene_style_continuity": {
               "status": "pass",
-              "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+              "observations": "The note lists sloka fidelity and palette in its inspection basis and reports no fault for this candidate."
             }
           },
           "findings": [
             {
               "category": "palm_highlight_rings",
               "status": "needs-fix",
-              "description": "Four pale fingertip highlight rings remained after center-pixel edits."
+              "description": "Pale rings remained visible because only the center pixel of each of four fingertip marks changed."
             }
           ]
         }
@@ -156944,7 +156878,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fac6e585e9851423fcd080068c9cf88910226eecd61afba5e2bb6d8995bfb526"
+          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
         }
       ],
       "checks": {
@@ -157022,7 +156956,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fac6e585e9851423fcd080068c9cf88910226eecd61afba5e2bb6d8995bfb526"
+          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
         }
       ],
       "checks": {
@@ -157070,70 +157004,45 @@
           "inspected_at": "2026-12-27T06:18:10Z",
           "method": "independent-native-resolution; focused detail and count review; Firstmate-relayed result",
           "outcome": "pass",
-          "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
-          "contracts": [
-            {
-              "path": "art/bible/series.json",
-              "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-            },
-            {
-              "path": "art/plans/d054.json",
-              "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
-            },
-            {
-              "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
-              "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
-            },
-            {
-              "path": "art/bible/characters/gopas/character.json",
-              "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
-            },
-            {
-              "path": "art/bible/characters/d054-cattle/character.json",
-              "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
-            },
-            {
-              "path": "art/bible/characters/bhattathiri/character.json",
-              "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
-            }
-          ],
+          "anatomy_basis": "The independent note does not state an anatomy basis or name the contract files consulted; it covered figure counts, attachments, hands, feet and sloka fidelity.",
+          "contracts": [],
           "evidence": [
             {
               "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-independent-check-v001.md",
-              "sha256": "e98bc363c9194c01fb054218f042f53e55d00afeab777cf1c7be9cc36b3f8288"
+              "sha256": "5c4d6be67e29ac72748ef07821a4a0b871273dcc7b5df3fe19bf65b577558ed6"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
               "status": "pass",
-              "observations": "Four people and heads, eight arms and hands, and eight legs and feet. Both Krishna hands have a thumb and four fingers. The four palm-side fingertip highlights are gone."
+              "observations": "Both hands have five digits. All four fingertip highlights are gone, with no other changes outside the hand."
             },
             "attachment_proportions": {
               "status": "pass",
-              "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+              "observations": "The note lists attachments in its inspection basis and reports no fault for this candidate."
             },
             "faces": {
-              "status": "pass",
-              "observations": "Visible faces are coherent at native size and enlarged view."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "duplication_fusion": {
-              "status": "pass",
-              "observations": "No accidental duplicate or fused body was observed."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "text_artifacts": {
               "status": "pass",
-              "observations": "No readable text, caption, signature, logo or watermark was observed."
+              "observations": "The note lists text and border artifacts in its inspection basis and reports no fault for this candidate."
             },
             "scene_style_continuity": {
               "status": "pass",
-              "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+              "observations": "The note lists sloka fidelity and palette in its inspection basis and reports no fault for this candidate."
             }
           },
           "findings": [
             {
               "category": "little_finger_outline",
               "status": "pass",
-              "description": "A slight little-finger outline irregularity is visible only at 10x and does not affect the hand count."
+              "description": "A slight little-finger outline irregularity appears only at 10x."
             }
           ]
         }
@@ -157180,7 +157089,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fac6e585e9851423fcd080068c9cf88910226eecd61afba5e2bb6d8995bfb526"
+          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
         }
       ],
       "checks": {
@@ -157228,70 +157137,45 @@
           "inspected_at": "2026-12-27T05:38:48Z",
           "method": "independent-native-resolution; focused detail and count review; Firstmate-relayed result",
           "outcome": "needs-fix",
-          "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
-          "contracts": [
-            {
-              "path": "art/bible/series.json",
-              "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-            },
-            {
-              "path": "art/plans/d054.json",
-              "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
-            },
-            {
-              "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
-              "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
-            },
-            {
-              "path": "art/bible/characters/gopas/character.json",
-              "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
-            },
-            {
-              "path": "art/bible/characters/d054-cattle/character.json",
-              "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
-            },
-            {
-              "path": "art/bible/characters/bhattathiri/character.json",
-              "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
-            }
-          ],
+          "anatomy_basis": "The independent note does not state an anatomy basis or name the contract files consulted; it covered figure counts, attachments, hands, feet and sloka fidelity.",
+          "contracts": [],
           "evidence": [
             {
               "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-independent-check-v001.md",
-              "sha256": "e98bc363c9194c01fb054218f042f53e55d00afeab777cf1c7be9cc36b3f8288"
+              "sha256": "5c4d6be67e29ac72748ef07821a4a0b871273dcc7b5df3fe19bf65b577558ed6"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
               "status": "needs-fix",
-              "observations": "The gopa has a second depicted leg, but it is detached from the body."
+              "observations": "The added second leg was detached from the gopa."
             },
             "attachment_proportions": {
               "status": "needs-fix",
-              "observations": "The added leg starts beside the dhoti hem and lacks an inner contour."
+              "observations": "The added second leg was detached from the gopa and its inner edge lacked a clear contour."
             },
             "faces": {
-              "status": "pass",
-              "observations": "Visible faces are coherent at native size and enlarged view."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "duplication_fusion": {
-              "status": "pass",
-              "observations": "No accidental duplicate or fused body was observed."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "text_artifacts": {
               "status": "pass",
-              "observations": "No readable text, caption, signature, logo or watermark was observed."
+              "observations": "The note lists text and border artifacts in its inspection basis and reports no fault for this candidate."
             },
             "scene_style_continuity": {
               "status": "pass",
-              "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+              "observations": "The note lists sloka fidelity and palette in its inspection basis and reports no fault for this candidate."
             }
           },
           "findings": [
             {
               "category": "detached_leg",
               "status": "needs-fix",
-              "description": "The added leg starts beside the dhoti hem instead of joining under it, and its inner contour is missing."
+              "description": "The added second leg was detached from the gopa and its inner edge lacked a clear contour."
             }
           ]
         }
@@ -157338,7 +157222,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fac6e585e9851423fcd080068c9cf88910226eecd61afba5e2bb6d8995bfb526"
+          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
         }
       ],
       "checks": {
@@ -157386,70 +157270,45 @@
           "inspected_at": "2026-12-27T05:49:20Z",
           "method": "independent-native-resolution; focused detail and count review; Firstmate-relayed result",
           "outcome": "pass",
-          "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
-          "contracts": [
-            {
-              "path": "art/bible/series.json",
-              "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-            },
-            {
-              "path": "art/plans/d054.json",
-              "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
-            },
-            {
-              "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
-              "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
-            },
-            {
-              "path": "art/bible/characters/gopas/character.json",
-              "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
-            },
-            {
-              "path": "art/bible/characters/d054-cattle/character.json",
-              "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
-            },
-            {
-              "path": "art/bible/characters/bhattathiri/character.json",
-              "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
-            }
-          ],
+          "anatomy_basis": "The independent note does not state an anatomy basis or name the contract files consulted; it covered figure counts, attachments, hands, feet and sloka fidelity.",
+          "contracts": [],
           "evidence": [
             {
               "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-independent-check-v001.md",
-              "sha256": "e98bc363c9194c01fb054218f042f53e55d00afeab777cf1c7be9cc36b3f8288"
+              "sha256": "5c4d6be67e29ac72748ef07821a4a0b871273dcc7b5df3fe19bf65b577558ed6"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
               "status": "pass",
-              "observations": "Counts and visible digits are recorded in the producer inspection; obscured limbs are identified rather than inferred as visible."
+              "observations": "The new leg has five top-facing toes."
             },
             "attachment_proportions": {
               "status": "pass",
-              "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+              "observations": "The new leg is attached and outlined; a soft dhoti join remains."
             },
             "faces": {
-              "status": "pass",
-              "observations": "Visible faces are coherent at native size and enlarged view."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "duplication_fusion": {
-              "status": "pass",
-              "observations": "No accidental duplicate or fused body was observed."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "text_artifacts": {
               "status": "pass",
-              "observations": "No readable text, caption, signature, logo or watermark was observed."
+              "observations": "The note lists text and border artifacts in its inspection basis and reports no fault for this candidate."
             },
             "scene_style_continuity": {
               "status": "pass",
-              "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+              "observations": "The note lists sloka fidelity and palette in its inspection basis and reports no fault for this candidate."
             }
           },
           "findings": [
             {
               "category": "leg_join_residue",
               "status": "pass",
-              "description": "A faint stray arc and soft join remain at high magnification; the leg is attached and outlined at viewing size."
+              "description": "A faint stray arc and soft dhoti join remain."
             }
           ]
         }
@@ -157496,7 +157355,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fac6e585e9851423fcd080068c9cf88910226eecd61afba5e2bb6d8995bfb526"
+          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
         }
       ],
       "checks": {
@@ -157544,70 +157403,45 @@
           "inspected_at": "2026-12-27T05:40:06Z",
           "method": "independent-native-resolution; focused detail and count review; Firstmate-relayed result",
           "outcome": "needs-fix",
-          "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
-          "contracts": [
-            {
-              "path": "art/bible/series.json",
-              "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-            },
-            {
-              "path": "art/plans/d054.json",
-              "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
-            },
-            {
-              "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
-              "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
-            },
-            {
-              "path": "art/bible/characters/gopas/character.json",
-              "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
-            },
-            {
-              "path": "art/bible/characters/d054-cattle/character.json",
-              "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
-            },
-            {
-              "path": "art/bible/characters/bhattathiri/character.json",
-              "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
-            }
-          ],
+          "anatomy_basis": "The independent note does not state an anatomy basis or name the contract files consulted; it covered figure counts, attachments, hands, feet and sloka fidelity.",
+          "contracts": [],
           "evidence": [
             {
               "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-independent-check-v001.md",
-              "sha256": "e98bc363c9194c01fb054218f042f53e55d00afeab777cf1c7be9cc36b3f8288"
+              "sha256": "5c4d6be67e29ac72748ef07821a4a0b871273dcc7b5df3fe19bf65b577558ed6"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
               "status": "needs-fix",
-              "observations": "A nail mark remains on a toe seen from underneath; the rest of the figure counts are intact."
+              "observations": "A pale nail mark remained on a toe seen from underneath."
             },
             "attachment_proportions": {
               "status": "pass",
-              "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+              "observations": "The note lists attachments in its inspection basis and reports no fault for this candidate."
             },
             "faces": {
-              "status": "pass",
-              "observations": "Visible faces are coherent at native size and enlarged view."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "duplication_fusion": {
-              "status": "pass",
-              "observations": "No accidental duplicate or fused body was observed."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "text_artifacts": {
               "status": "pass",
-              "observations": "No readable text, caption, signature, logo or watermark was observed."
+              "observations": "The note lists text and border artifacts in its inspection basis and reports no fault for this candidate."
             },
             "scene_style_continuity": {
               "status": "pass",
-              "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+              "observations": "The note lists sloka fidelity and palette in its inspection basis and reports no fault for this candidate."
             }
           },
           "findings": [
             {
               "category": "underside_toenail",
               "status": "needs-fix",
-              "description": "A nail mark is visible on a sole-facing toe."
+              "description": "A pale nail mark remained on a toe seen from underneath."
             }
           ]
         }
@@ -157654,7 +157488,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fac6e585e9851423fcd080068c9cf88910226eecd61afba5e2bb6d8995bfb526"
+          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
         }
       ],
       "checks": {
@@ -157702,63 +157536,38 @@
           "inspected_at": "2026-12-27T05:53:12Z",
           "method": "independent-native-resolution; focused detail and count review; Firstmate-relayed result",
           "outcome": "pass",
-          "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
-          "contracts": [
-            {
-              "path": "art/bible/series.json",
-              "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-            },
-            {
-              "path": "art/plans/d054.json",
-              "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
-            },
-            {
-              "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
-              "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
-            },
-            {
-              "path": "art/bible/characters/gopas/character.json",
-              "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
-            },
-            {
-              "path": "art/bible/characters/d054-cattle/character.json",
-              "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
-            },
-            {
-              "path": "art/bible/characters/bhattathiri/character.json",
-              "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
-            }
-          ],
+          "anatomy_basis": "The independent note does not state an anatomy basis or name the contract files consulted; it covered figure counts, attachments, hands, feet and sloka fidelity.",
+          "contracts": [],
           "evidence": [
             {
               "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-independent-check-v001.md",
-              "sha256": "e98bc363c9194c01fb054218f042f53e55d00afeab777cf1c7be9cc36b3f8288"
+              "sha256": "5c4d6be67e29ac72748ef07821a4a0b871273dcc7b5df3fe19bf65b577558ed6"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
               "status": "pass",
-              "observations": "Counts and visible digits are recorded in the producer inspection; obscured limbs are identified rather than inferred as visible."
+              "observations": "The nail highlight is gone, with a faint rim shade at high magnification that does not read as a nail."
             },
             "attachment_proportions": {
               "status": "pass",
-              "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+              "observations": "The note lists attachments in its inspection basis and reports no fault for this candidate."
             },
             "faces": {
-              "status": "pass",
-              "observations": "Visible faces are coherent at native size and enlarged view."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "duplication_fusion": {
-              "status": "pass",
-              "observations": "No accidental duplicate or fused body was observed."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "text_artifacts": {
               "status": "pass",
-              "observations": "No readable text, caption, signature, logo or watermark was observed."
+              "observations": "The note lists text and border artifacts in its inspection basis and reports no fault for this candidate."
             },
             "scene_style_continuity": {
               "status": "pass",
-              "observations": "The scene follows its stanza and the D052 or D054 accepted character look; no border was observed."
+              "observations": "The note lists sloka fidelity and palette in its inspection basis and reports no fault for this candidate."
             }
           },
           "findings": [
@@ -157781,8 +157590,8 @@
       "reviewer": "Producer inspection (Firstmate-managed task)",
       "inspected_at": "2026-12-27T06:23:57Z",
       "method": "individual-native-resolution; focused detail inspection; one full repaint",
-      "outcome": "pass",
-      "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
+      "outcome": "needs-human-review",
+      "anatomy_basis": "Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies. art/plans/d054.json is pinned as the contract this candidate departs from by removing Bhattathiri, not as support.",
       "contracts": [
         {
           "path": "art/bible/series.json",
@@ -157812,7 +157621,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-producer-review-v001.md",
-          "sha256": "fac6e585e9851423fcd080068c9cf88910226eecd61afba5e2bb6d8995bfb526"
+          "sha256": "fb3ecc280ee51fca8ad3b08a99f2cfa3514e9b0c17a8669df63c4c68f0f0ebb5"
         }
       ],
       "checks": {
@@ -157837,11 +157646,16 @@
           "observations": "No readable text, caption, signature, logo or watermark was observed."
         },
         "scene_style_continuity": {
-          "status": "pass",
-          "observations": "The comparison states “our reading of an unclear note” and keeps the owner question open. The palette differs from the warm base and approaches D054 S009."
+          "status": "needs-human-review",
+          "observations": "Bhattathiri is removed, departing from art/plans/d054.json, as our reading of an unclear reviewer note; the owner question stays open. The palette differs from the warm base and approaches D054 S009."
         }
       },
       "findings": [
+        {
+          "category": "plan_deviation",
+          "status": "needs-human-review",
+          "description": "Disclosed deviation: art/plans/d054.json has Bhattathiri kneeling before Krishna; v013 removes him as our reading of an unclear reviewer note. The owner decides."
+        },
         {
           "category": "open_reading_and_palette",
           "status": "needs-human-review",
@@ -157860,70 +157674,45 @@
           "inspected_at": "2026-12-27T05:42:30Z",
           "method": "independent-native-resolution; focused detail and count review; Firstmate-relayed result",
           "outcome": "pass",
-          "anatomy_basis": "D054 plan and stanza: Krishna and ordinary gopas have two arms; counts and occlusion are judged from the depicted bodies and scene.",
-          "contracts": [
-            {
-              "path": "art/bible/series.json",
-              "sha256": "cd883d8f451aa26812932ed2f35332d677e52cb7dd905e1d0972b17c92f07aaa"
-            },
-            {
-              "path": "art/plans/d054.json",
-              "sha256": "49261fbee4c5e4b24a46a0f505e733c79ae576cf30897ac51ffb43aedbb74eac"
-            },
-            {
-              "path": "art/bible/characters/krishna-vrindavan-youth/character.json",
-              "sha256": "bde3b6c529fbf0c2fbf24d7c553cc1df1050a6f9aab3a2417b3624912770db2d"
-            },
-            {
-              "path": "art/bible/characters/gopas/character.json",
-              "sha256": "06ba363afb4ceff408375ee6460f0ba83fc05d7c55dad42beb4d775d07d6bdb0"
-            },
-            {
-              "path": "art/bible/characters/d054-cattle/character.json",
-              "sha256": "deca33ca2cad0cfe51fd1ed7edd87ac7a960e5a89cf108465875b731fe43acc5"
-            },
-            {
-              "path": "art/bible/characters/bhattathiri/character.json",
-              "sha256": "85250f4fee4e6928bb7ba41d5c54aaccdb226879e7880d2cf79951e01897b535"
-            }
-          ],
+          "anatomy_basis": "The independent note does not state an anatomy basis or name the contract files consulted; it covered figure counts, attachments, hands, feet and sloka fidelity.",
+          "contracts": [],
           "evidence": [
             {
               "path": "art/reviews/d052-s003-d054-s006-s007-s009-s010-independent-check-v001.md",
-              "sha256": "e98bc363c9194c01fb054218f042f53e55d00afeab777cf1c7be9cc36b3f8288"
+              "sha256": "5c4d6be67e29ac72748ef07821a4a0b871273dcc7b5df3fe19bf65b577558ed6"
             }
           ],
           "checks": {
             "limbs_hands_feet": {
               "status": "pass",
-              "observations": "Four people and heads, eight arms and hands, and eight legs and feet by figure count. The standing gopa’s second leg is hidden by the dhoti and the foreground figure."
+              "observations": "One standing gopa’s leg is partly hidden."
             },
             "attachment_proportions": {
               "status": "pass",
-              "observations": "The visible heads, shoulders, hips and limb joins are connected except where a version-specific finding below says otherwise."
+              "observations": "The note lists attachments in its inspection basis and reports no fault for this candidate."
             },
             "faces": {
-              "status": "pass",
-              "observations": "Visible faces are coherent at native size and enlarged view."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "duplication_fusion": {
-              "status": "pass",
-              "observations": "No accidental duplicate or fused body was observed."
+              "status": "uncertain",
+              "observations": "The independent note does not report this check."
             },
             "text_artifacts": {
               "status": "pass",
-              "observations": "No readable text, caption, signature, logo or watermark was observed."
+              "observations": "The note lists text and border artifacts in its inspection basis and reports no fault for this candidate."
             },
             "scene_style_continuity": {
               "status": "pass",
-              "observations": "The comparison states “our reading of an unclear note” and keeps the owner question open. The palette differs from the warm base and approaches D054 S009."
+              "observations": "Bhattathiri is removed and three gopas are relaxed and healthy. The palette shifts from the warm base toward D054 S009."
             }
           },
           "findings": [
             {
               "category": "open_reading_and_palette",
               "status": "needs-human-review",
-              "description": "The comparison is labelled “our reading of an unclear note”; the owner question stays open. The standing leg is partly occluded, and the palette differs from the warm base."
+              "description": "The comparison says “our reading of an unclear note,” and the owner question remains open. One standing gopa’s leg is partly hidden, and the palette shifts from the warm base toward D054 S009."
             }
           ]
         }
