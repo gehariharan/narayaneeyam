@@ -163557,7 +163557,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-v014-v015-owner-choice-review-v001.md",
-          "sha256": "3f836afc7d22175608de83589a42f591e68680dfdeefd6e38318903540c4c403"
+          "sha256": "55b290e3299617e8ddb3891bf833455db7972c2acb245ea339fa8c18aa9638a2"
         }
       ],
       "version": "v014",
@@ -163567,7 +163567,7 @@
       "checks": {
         "limbs_hands_feet": {
           "status": "needs-human-review",
-          "observations": "Independent check PASS. Sixteen people and heads, seven calves; all eleven retouched feet show five toes. K1 back-left Krishna’s left hand remains smeared and is addressed in v015."
+          "observations": "Recount FAULT, corrected after the v015 recount: K1 back-left Krishna’s left hand is smeared and was first wrongly passed as five digits; it is addressed in v015. Independent check PASS with notes: it noted that hand without counting it against v014, and noted marks on seven of the eleven retouched feet. Sixteen people and heads, seven calves; all eleven retouched feet show five toes."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -163601,11 +163601,19 @@
         },
         {
           "id": "D052-S003-V014-HAND-SMEAR",
+          "severity": "medium",
+          "confidence": "high",
+          "status": "open",
+          "observed": "K1 back-left Krishna’s left hand remains smeared in v014. The recount verdict is FAULT for this hand, corrected after it was first wrongly passed as five digits.",
+          "repair": "See the hand retouch and independent check in v015."
+        },
+        {
+          "id": "D052-S003-V014-TOE-MARKS",
           "severity": "low",
           "confidence": "high",
           "status": "open",
-          "observed": "K1 back-left Krishna’s left hand remains smeared in v014.",
-          "repair": "See the hand retouch and independent check in v015."
+          "observed": "Independent check notes on seven of the eleven retouched feet: dark clumps at the small-toe tips on #4, #5, #6, #8 and #9; speckle on #6, just visible at 3×; a toe line on #10 that stops as a dot partway; and a dotted stretch in a toe line on #11. None is visible at 1× or half size.",
+          "repair": "Disclosed for the owner’s comparison; no further repair is recorded."
         },
         {
           "id": "D052-S003-V014-PLAN-DEVIATION",
@@ -163685,7 +163693,7 @@
       "evidence": [
         {
           "path": "art/reviews/d052-s003-v014-v015-owner-choice-review-v001.md",
-          "sha256": "3f836afc7d22175608de83589a42f591e68680dfdeefd6e38318903540c4c403"
+          "sha256": "55b290e3299617e8ddb3891bf833455db7972c2acb245ea339fa8c18aa9638a2"
         }
       ],
       "version": "v015",
@@ -163695,7 +163703,7 @@
       "checks": {
         "limbs_hands_feet": {
           "status": "pass",
-          "observations": "Independent check PASS and recount CLEAN with minor marks. The retouched hand has one raised thumb and four fingers. The eleven repaired feet remain five-toed."
+          "observations": "Independent check PASS with minor notes and recount CLEAN with minor marks. The retouched hand has one raised thumb and four fingers. The eleven repaired feet remain five-toed, with the v014 toe marks unchanged."
         },
         "attachment_proportions": {
           "status": "pass",
@@ -163740,7 +163748,15 @@
           "severity": "low",
           "confidence": "high",
           "status": "open",
-          "observed": "A short outline stub at the wrist, a flat dark olive-grey gap fill with a faint dotted edge, and a small pale smudge are visible only at 7×–12×.",
+          "observed": "A 4–6 px outline stub at the top of the wrist, a flat dark olive-grey gap fill with a faint dotted edge, and a small pale smudge near the thumb. The independent check’s verdict gives the fill edge and smudge as 7×–12× only, but its detailed notes say the dotted edge is just visible at 3×; nothing shows at 1×. The recount gives no magnification limit for the stub.",
+          "repair": "Disclosed for the owner’s comparison; no further repair is recorded."
+        },
+        {
+          "id": "D052-S003-V015-TOE-MARKS",
+          "severity": "low",
+          "confidence": "high",
+          "status": "open",
+          "observed": "Independent check notes on seven of the eleven retouched feet, unchanged from v014: dark clumps at the small-toe tips on #4, #5, #6, #8 and #9; speckle on #6, just visible at 3×; a toe line on #10 that stops as a dot partway; and a dotted stretch in a toe line on #11. None is visible at 1× or half size.",
           "repair": "Disclosed for the owner’s comparison; no further repair is recorded."
         },
         {
