@@ -18,7 +18,7 @@ The project paths below identify each candidate by its intended artifact path, a
 | S001 | v032 | `artifacts/d050/s001/landscape/candidate-v032.png` | `257ebb01bfc44dd5bad77c45f66766baefb6a7148d7208b70617f235e0ec0d8d` | Pixel skin-tone and foot revision. | Not individually inspected. |
 | S001 | v033 | `artifacts/d050/s001/landscape/candidate-v033.png` | `de3193d310cfa1fa89acd36fa82775fdd2d319cafd2e2451439428014e22ec9f` | Crop-only Balarama-foot model correction and local blend. | Not individually inspected. |
 | S001 | v034 | `artifacts/d050/s001/landscape/candidate-v034.png` | `f51789ce55c3172f249182c34fc45617af015f3a1be33af0e722fb58d2d96432` | Local hand and color retouch. | Not individually inspected. |
-| S001 | v035 | `artifacts/d050/s001/landscape/candidate-v035.png` | `663846e59ff1f47d1c1fab21d541b4faa4f2706625c802d8d79239912a5c2fa5` | Local hand and color retouch; submitted candidate. | FAULT: hard-edged skin and ground patches; Balarama not distinguished; recounter C FAULT: toes on the far-right boy's feet. |
+| S001 | v035 | `artifacts/d050/s001/landscape/candidate-v035.png` | `663846e59ff1f47d1c1fab21d541b4faa4f2706625c802d8d79239912a5c2fa5` | Local hand and color retouch; submitted candidate. | FAULT: hard-edged skin and ground patches; Balarama not distinguished; recounter C FAULT: toes on the far-right boy's feet. Orange skin areas from this version are still open in v046. |
 | S001 | v036 | `artifacts/d050/s001/landscape/candidate-v036.png` | `b5e0d5297c7cfdffecfe8b02d73f7156126facb386837a9656cf78036429b337` | Hand-only attempt. | Failed local attempt; no independent check. |
 | S001 | v037 | `artifacts/d050/s001/landscape/candidate-v037.png` | `0dfb6086bb4311ab71e9cccb06134e9e129b45390db2be4bda73f6d283721a16` | Hand-only attempt. | Failed local attempt; no independent check. |
 | S001 | v038 | `artifacts/d050/s001/landscape/candidate-v038.png` | `3df00053128f219590494538203623b5d1276783fd451016a7e43cda07373acc` | Hand-only attempt. | Failed local attempt; no independent check. |
@@ -27,9 +27,9 @@ The project paths below identify each candidate by its intended artifact path, a
 | S001 | v041 | `artifacts/d050/s001/landscape/candidate-v041.png` | `b9627675acd27236b0b4c09c7d29c38cf18fdcba8e5838dbdcd63f0bd1b2a1f4` | Retouch-worker version. | No independent check recorded. |
 | S001 | v042 | `artifacts/d050/s001/landscape/candidate-v042.png` | `d49b79881b1c0845284011465da35b4691fb9f4edf40074b874fc414da97889c` | Retouch-worker version. | No independent check recorded. |
 | S001 | v043 | `artifacts/d050/s001/landscape/candidate-v043.png` | `901e19fd523b06f998202418bff979280ca379bb77dbc23c1aee14b7abd1d14a` | Retouch-worker version. | No independent check recorded. |
-| S001 | v044 | `artifacts/d050/s001/landscape/candidate-v044.png` | `7b5cc29895c80837dbb96f2481234bc348366cfabb979ce96a30cb263aec9724` | Retouch-worker version from v035. | FAULT: orange edge remnants on Balarama, including palm-side fingertip rims. |
-| S001 | v045 | `artifacts/d050/s001/landscape/candidate-v045.png` | `56181ee1b048cc238d2a19d205664df216c8ddf6df9397da022609534dca8f70` | Retouch-worker cleanup from v044. | Reviewer PASS; recounter C FAULT: palm-side fingertip rims. |
-| S001 | v046 | `artifacts/d050/s001/landscape/candidate-v046.png` | `1c974beb648ef8b4b50569ad9d235e839a3fe5cb7290333a7736ff59d34ee025` | Retouch-worker cleanup from v045. | Checker PASS on the changed area; recounter C CLEAN. Recorded `uncertain`: no full six-check inspection. |
+| S001 | v044 | `artifacts/d050/s001/landscape/candidate-v044.png` | `7b5cc29895c80837dbb96f2481234bc348366cfabb979ce96a30cb263aec9724` | Retouch-worker version from v035. | FAULT: orange edge remnants on Balarama, including palm-side fingertip rims. Orange skin areas also still open. |
+| S001 | v045 | `artifacts/d050/s001/landscape/candidate-v045.png` | `56181ee1b048cc238d2a19d205664df216c8ddf6df9397da022609534dca8f70` | Retouch-worker cleanup from v044. | Reviewer PASS; recounter C FAULT: palm-side fingertip rims. Orange skin areas also still open. |
+| S001 | v046 | `artifacts/d050/s001/landscape/candidate-v046.png` | `1c974beb648ef8b4b50569ad9d235e839a3fe5cb7290333a7736ff59d34ee025` | Retouch-worker cleanup from v045. | Checker PASS on the changed area; recounter C CLEAN. `needs-fix`: orange skin areas and stray gold marks still open. |
 | S003 | v011 | `artifacts/d050/s003/landscape/candidate-v011.png` | `3f6179d5cb93d7048dddfa12e23bd7f0d12227c5de99cfd106c1577a588b7e0d` | Intermediate D050-S003 candidate. | Not independently checked; re-inspection record is `uncertain` (duplicate of v010). |
 | S003 | v012 | `artifacts/d050/s003/landscape/candidate-v012.png` | `b196d44382814912b1893869e3001f1ec8ed9543e7faf1c983173e299bf55547` | Small front-foot correction from v010. | FAULT: six toes. |
 | S003 | v013 | `artifacts/d050/s003/landscape/candidate-v013.png` | `6965ef2526ab48f1351d1bdb306af2ab8e5241434fa9562ebe6787c7785351d7` | Corrected front foot from v012. | PASS; recounter B CLEAN. |
@@ -42,9 +42,9 @@ The project paths below identify each candidate by its intended artifact path, a
 | S007 | v023 | `artifacts/d050/s007/landscape/candidate-v023.png` | `9c5b585749b36b3f43e6f68cbb5c537f3c81da285d10c26e98d8108e775f08b3` | Toe-line correction from v022. | Reviewer PASS for the changed foot; recounter C found six toes elsewhere. `needs-fix`: boy 2's four-digit hand also still open. |
 | S007 | v024 | `artifacts/d050/s007/landscape/candidate-v024.png` | `461d2124441a5e05f5212a9030e0ca63e7f386c00fba56346b1269d57bdb9681` | Removed the extra toe stroke from v023. | Checker PASS on the changed foot; recounter C CLEAN. `needs-fix`: boy 2's four-digit hand still open. |
 | S009 | v019 | `artifacts/d050/s009/landscape/candidate-v019.png` | `04948d4a28912a04f117731c033c348538b6bac6deef9f17a1b4f253a2a3187f` | Full repaint from v018. | Reviewer PASS with minor notes. Superseded by re-inspection `needs-fix`: `D050-S009-v019-STRAY-LEG`, `D050-S009-v019-LETTERLIKE-HEMS`, `D050-S009-v019-FOUR-TOE-FEET`, `D050-S009-v019-HANGING-HANDS`, `D050-S009-v019-SKIN-TONE`, `D050-S009-v019-PLAN-DEVIATION`. |
-| S009 | v020 | `artifacts/d050/s009/landscape/candidate-v020.png` | `469f8d91a7bdfddc6667a77fef96b9800aed8a2b8ae8c7f4665ed36cb4747145` | Skin and foot retouch from v019. | FAULT: pillar recolored and elder arm seam; recounter B count CLEAN with seam note. Stray leg and letter-like hems also still open. |
-| S009 | v021 | `artifacts/d050/s009/landscape/candidate-v021.png` | `6c13f381511f7b5bacfbca45bd52245b047a39f5141e6422bfff28e1ed6b0b38` | Local cleanup from v020. | FAULT: blue-grey hair streak and dotted sash; recounter B count CLEAN. Stray leg and letter-like hems also still open. |
-| S009 | v022 | `artifacts/d050/s009/landscape/candidate-v022.png` | `9e56358da3ba33ff8347223f87560d8fd2de4b46f8981d13630165fef7b5ece9` | Local hair and sash cleanup from v021. | Checker PASS on the hair and sash. `needs-fix`: stray leg with a grey patch, letter-like hems and leftover orange skin still open. |
+| S009 | v020 | `artifacts/d050/s009/landscape/candidate-v020.png` | `469f8d91a7bdfddc6667a77fef96b9800aed8a2b8ae8c7f4665ed36cb4747145` | Skin and foot retouch from v019. | FAULT: pillar recolored and elder arm seam; recounter B count CLEAN with seam note. Stray leg, letter-like hems, leftover orange skin and recolour spill also still open. |
+| S009 | v021 | `artifacts/d050/s009/landscape/candidate-v021.png` | `6c13f381511f7b5bacfbca45bd52245b047a39f5141e6422bfff28e1ed6b0b38` | Local cleanup from v020. | FAULT: blue-grey hair streak and dotted sash; recounter B count CLEAN. Stray leg, letter-like hems, leftover orange skin and recolour spill also still open. |
+| S009 | v022 | `artifacts/d050/s009/landscape/candidate-v022.png` | `9e56358da3ba33ff8347223f87560d8fd2de4b46f8981d13630165fef7b5ece9` | Local hair and sash cleanup from v021. | Checker PASS on the hair and sash. `needs-fix`: stray leg with a grey patch, letter-like hems, leftover orange skin and recolour spill still open. |
 | S010 | v017 | `artifacts/d050/s010/landscape/candidate-v017.png` | `77dcdc6d5dc10080b72220fcc247f62abf15e80861a89cf31177853d4a2eb60b` | Foot and anklet correction from v016. | FAULT: three visible feet still had fewer than five toes. |
 | S010 | v018 | `artifacts/d050/s010/landscape/candidate-v018.png` | `98e340d87abb31a29e4cf94bf3f93ba91dff506ff5fa1452f6ede81c2dda2bfc` | Second foot correction from v017. | FAULT: two visible feet still had four toes. |
 | S010 | v019 | `artifacts/d050/s010/landscape/candidate-v019.png` | `9bab4cde31fdfad59909da15f06a40c7e729bb02867453be3cd8ee67ab94ed43` | Hand-retouched feet and anklets from v018. | Reviewer PASS with minor notes. Superseded by re-inspection `needs-fix`: `D050-S010-v019-SIX-DIGIT-HAND`, `D050-S010-v019-FOOT-SKIN-TONE`. |
@@ -66,9 +66,9 @@ The entries below preserve the checker's separate outcome, including later recou
 | Stanza | Version | Checker result | Finding or closure |
 |---|---|---|---|
 | S001 | v035 | FAULT | Skin and ground patches remained, flute-hand speckles remained, and Balarama was not distinguished. |
-| S001 | v044 | FAULT | The remaining issue was orange edge remnants on Balarama's fair skin, including his palm-up fingertips. |
-| S001 | v045 | PASS | The orange fringe was reported removed; recounter C later found palm-side fingertip rims. |
-| S001 | v046 | PASS | The fingertip rims were removed and the rest of the image was unchanged from v045. |
+| S001 | v044 | FAULT | The remaining issue was orange edge remnants on Balarama's fair skin, including his palm-up fingertips. Orange skin areas the check did not mention remain open; see below. |
+| S001 | v045 | PASS | The orange fringe was reported removed; recounter C later found palm-side fingertip rims. Orange skin areas the check did not mention remain open; see below. |
+| S001 | v046 | PASS | The fingertip rims were removed and the rest of the image was unchanged from v045. Orange skin areas the check did not mention remain open; see below. |
 | S003 | v011 | Not independently checked | The re-inspection record is `uncertain`: the file is a byte-identical copy of v010. |
 | S003 | v012 | FAULT | The front foot increased to six toes. |
 | S003 | v013 | PASS | The extra toe was removed; both visible feet count five toes. |
@@ -122,17 +122,21 @@ This was not a full six-check inspection.
 
 | Stanza/versions | Open fault | Evidence |
 |---|---|---|
+| S001 v035, v044, v045, v046 | Orange skin next to corrected brown skin: the left boy's far upper arm (about x219-229, y415-440) and far leg (about x105-150, y745-825), the green-sash boy's arm between armlet and bracelet (about x1228-1288, y458-562), and the yellow-shawl boy's side above the waist (about x1562-1590, y475-525). | R-B about 159-173 against a limit of about 140, with the same medians in all four versions. Corrected skin measures about 122. Checker step 56 did not mention these areas. |
+| S001 v035, v044, v045, v046 | Small marks: stray gold dots below Krishna's necklace (about x792-812, y328-342), a gold smear on the left boy's maroon cloth (about x140-155, y402-425), and a pale ground patch between his front leg and the calf (about x55-75, y771-811). | Visible in enlarged crops of v035 and v046. |
 | S005 v029, v030 | Leftover old-calf muzzle outline (about x712-742, y828-850) and red smudge near (1305,745), from `D050-S005-v028-OLD-CALF-REMNANT`. | 0 changed pixels from v028 in both areas. |
 | S007 v023, v024 | Boy 2's open hand behind Krishna has four digits, from `D050-S007-v022-FOUR-DIGIT-HAND`. | 0 changed pixels from v022. Recounter B read four fingers with the thumb hidden and recounter C read a thumb and four fingers; four digits are visible, so the finding stays open. |
 | S007 v023, v024 | Boys' skin is at the limit (R-B about 137-141), from `D050-S007-v022-MINOR-SKIN-AT-LIMIT`. | Only small foot areas changed from v022. |
 | S009 v020, v021, v022 | Stray cream animal leg behind boy 5's shawl (about x695-745, y635-740), from `D050-S009-v019-STRAY-LEG`. | Still drawn. Since v020 it also carries a hard-edged grey patch. |
 | S009 v020, v021, v022 | Letter-like marks on the hems, from `D050-S009-v019-LETTERLIKE-HEMS`. | 0 changed pixels from v019 on Krishna's shawl hem, boy 1's shawl hem and boy 3's shawl hem; the marks on boy 5's dhoti hem are still visible. |
 | S009 v020, v021, v022 | The hanging hands of boys 1 and 3 show a thumb and three fingers, from `D050-S009-v019-HANGING-HANDS` (uncertain). | Recoloured only. Recounter B reads the fourth finger as hidden by the side view. |
-| S009 v020, v021, v022 | Leftover orange skin on boy 1's rear heel (about x92-107, y762-795) and boy 3's index finger (about x654-662, y578-604). | R-B about 180-197 against a limit of about 140. The heel has a hard vertical edge. The rest of the v019 skin-tone fault was corrected in v020 and v021. |
+| S009 v020, v021, v022 | Leftover orange skin: boy 1's rear heel (about x92-107, y762-795), boy 3's index finger (about x654-662, y578-604), boy 4's flank under the arm (about x625-633, y385-420), the thighs of boy 2 (about x350-420, y625-653) and boy 4 (about x620-680, y630-655) below the dhoti hems, and the woman's hand under the plate (about x1554-1565, y345-355) and foot (about x1562-1580, y520-528). | R-B up to about 197 against a limit of about 140. Edges against the recoloured skin are hard. |
+| S009 v020, v021, v022 | Recolour spill onto things that are not boys' skin or no longer match it: a grey band along the white cow's jaw (about x106-163, y390-420), boy 4's side behind the staff (about x672-698, y405-455), a grey patch on boy 2's dhoti (about x364-384, y665-692), the tree trunk between boys 3 and 4 (about x575-587, y262-300), a grey patch on the right-hand pillar (about x1655-1672, y315-333), a falling petal (about x474-497, y194-215) and a ground petal (about x677-695, y848-858). | Clean in v019; changed in v020 and still changed in v022. |
 | S010 v020 | Redrawn Gopika feet are over the skin limit, from `D050-S010-v019-FOOT-SKIN-TONE`. | 0 changed pixels from v019; R-B about 150-161 in new spot samples. |
 
 These disclosed plan deviations still wait for the owner to judge before and after:
 
+- S001 v035, v044, v045 and v046: Krishna carries a horn at his waist. Sloka 50-1 names the horn and the sloka wins; `art/plans/d050.json` excludes it.
 - S005 v029 and v030: the calf is airborne, not fallen on the grove floor.
 - S007 v023 and v024: the crane's beak is open, not closed.
 - S009 v020, v021 and v022: companions, cattle and other people were added, and the defeated crane is not shown.
@@ -143,13 +147,13 @@ The four-toe feet of S009 v019 were corrected in v020, and the six-digit hand of
 
 | Stanza | Version | Recorded outcome |
 |---|---|---|
-| S001 | v046 | `uncertain`: no known fault, but only the changed area was re-checked after v045. |
+| S001 | v046 | `needs-fix` |
 | S003 | v013 | `pass`, in the existing record. |
 | S005 | v030 | `needs-fix` |
 | S007 | v024 | `needs-fix` |
 | S009 | v022 | `needs-fix` |
 | S010 | v020 | `needs-fix` |
 
-Each final version has a checker PASS in the supplied check report, but for S005, S007, S009 and S010 that PASS covers only the last localized edit.
+Each final version has a checker PASS in the supplied check report, but for S001, S005, S007, S009 and S010 that PASS covers only the last localized edit.
 The recounter results above are preserved by exact version and are not generalized across later bytes unless the reports explicitly did so.
 No candidate was selected, no approval manifest was changed, and nothing was deployed.
